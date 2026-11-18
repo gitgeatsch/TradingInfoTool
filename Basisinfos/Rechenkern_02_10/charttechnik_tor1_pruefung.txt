@@ -1,0 +1,5 @@
+Charttechnik Tor 1 — Vorgriffsprobe und zweiter Weg (2026-11-18 05:38)
+30 Assets: ADA AAVE BOME THE SHELL BZRX ANKR CKB GAS GAL SAND AGLD EGLD ARB SUSD LEVER KLAY KAVA NULS EPX CYBER SAHARA SKL FIL BANANA PENGU HYPER MFT HAEDAL BNSOL
+M-A echte Ereignisse ab 2023-03 (Schleife ab 2022-11 auf gekürzten Reihen): 8287 verglichen, Assets mit Abweichung: 0 von 30 -> GLEICH
+M-C 20 Zeilen (Signal, sigma aus c[:i+1]; Ziel i+7): Abweichungen 0 -> GLEICH
+M-C Tageswerte zweiter Weg (pandas, VERSCHOBENES Signal k = 100, kein Urteil): größte Abweichung 8.9e-16 über 1352 Tage

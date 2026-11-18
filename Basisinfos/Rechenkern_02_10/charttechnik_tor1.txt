@@ -1,0 +1,53 @@
+Charttechnik Tor 1 — MESSUNG M-A (genau einmal, 2026-11-18 13:05) · Vorabfestlegung 17.11. mit E-180 (Nullpunkt aus synthetischen Welten)
+Schwelle bis M-C gemessen ist: Bonferroni 0,05/3 = 0.0167 je Frage (Nutzer 18.11.); M-C hier NICHT gemessen (Prüfer M1).
+VORLÄUFIG: unter dem späteren Holm über alle drei bleibt jedes „signifikant“ bestehen; ein „roh auffällig“ kann dann noch signifikant werden (P und Pg liegen in messung_ma_ergebnis.pkl).
+Je-Tag-Versatz aus Gruppen von 9 Welten (≈ echte Größe): M-A1 block +0.49 / spiegel +0.67, M-A2 -0.96 / -0.77 Pp (60er-Welten zum Vergleich +0.27 / +0.45, -1.35 / -1.07)
+Tore vor dem Lauf: Selbsttest bestanden · Versatz block/spiegel M-A1 +0.52/+0.35, M-A2 -0.92/-0.66 Pp (Grenze 0,28) · Fehlalarm volle Regel (oben bzw. zweiseitig; Bonferroni-Niveau): M-A1 block 4.0 % (0.5 %) · M-A1 spiegel 2.0 % (0.5 %) · M-A2 block 4.5 % (1.5 %) · M-A2 spiegel 5.0 % (1.0 %)
+Grundgesamtheit: Hauptmenge 521 Assets, mit Peg 538. Auf die Peg-Liste nachgetragen: BFUSD, USDSOLD · swing: nachgetragen 80 von 102136 Ereignissen ab 2023 (0.078 %), gebunden BNSOL/WBETH/WBTC 585 (0.57 %) · rund: nachgetragen 19 von 62105 Ereignissen ab 2023 (0.031 %), gebunden BNSOL/WBETH/WBTC 289 (0.47 %)
+
+M-A1 swing — Hauptmenge 521 Assets (Peg-Werte nur Auskunft), Urteilszeitraum ab 2023-01-01
+  echte Ereignisse 102056, Blöcke mit Ereignis 45 von 46 · pruefe_block Abstand 30: AK +0.052 -> Abhaengigkeit abgeklungen
+  Generator block  : Versatz +0.52 Pp (SE 0.03, 200 Welten) · Δ roh +0.50 Pp · Δ gegen Versatz -0.02 Pp, Band -0.32 … +0.26 · p oben 0.5295 unten 0.4715
+    Auskunft je Tag gleich gewichtet: +0.81 Pp gegen Versatz je Tag +0.49 -> +0.32 Pp
+  Generator spiegel: Versatz +0.35 Pp (SE 0.03, 200 Welten) · Δ roh +0.50 Pp · Δ gegen Versatz +0.14 Pp, Band -0.16 … +0.45 · p oben 0.2118 unten 0.7892
+    Auskunft je Tag gleich gewichtet: +0.81 Pp gegen Versatz je Tag +0.67 -> +0.14 Pp
+  Auskunft Menge mit Peg (538 Assets): Δ +0.47 Pp -> gegen Versatz -0.05 / +0.12
+  zweiter Weg der Zahl (pandas): Δ +0.495692 Pp gegen +0.495692 -> GLEICH
+  beide Generatoren gleiche Richtung: NEIN
+  Auskünfte (Δ gegen Versatz block / spiegel, Pp; Kern mit 3 Assets: Versatz aus 60er-Welten dort nicht belegt — Vorbehalt):
+    Kern     (  3 Assets,    898 Ereignisse): -2.15 / -1.99
+    übrige   (518 Assets, 101158 Ereignisse): -0.00 / +0.16
+    Epoche 2023 ( 26312 Ereignisse): +0.29 / +0.46
+    Epoche 2024 ( 29360 Ereignisse): +0.17 / +0.33
+    Epoche 2025 ( 27735 Ereignisse): -0.15 / +0.02
+    Epoche 2026 ( 18649 Ereignisse): -0.63 / -0.46
+    >= 2 Berührungen :  82980 Ereignisse, Umkehrquote echt 45.1 % (roh, ohne Vergleich)
+    1 Berührung      :  19076 Ereignisse, Umkehrquote echt 45.1 % (roh, ohne Vergleich)
+    Ausgänge echt: Umkehr 45.1 % · Bruch 39.4 % · offen 15.5 %
+    je 30-T-Block (Klassen, roh): Mittel +0.42 Pp, Blöcke über dem Versatz (block / spiegel): 21 / 24 von 45
+
+M-A2 rund — Hauptmenge 521 Assets (Peg-Werte nur Auskunft), Urteilszeitraum ab 2023-01-01
+  echte Ereignisse 62086, Blöcke mit Ereignis 45 von 46 · pruefe_block Abstand 30: AK +0.038 -> Abhaengigkeit abgeklungen
+  Generator block  : Versatz -0.92 Pp (SE 0.04, 200 Welten) · Δ roh -0.48 Pp · Δ gegen Versatz +0.44 Pp, Band -0.10 … +0.96 · p oben 0.0559 unten 0.9451 · zweiseitig 0.1119
+    Auskunft je Tag gleich gewichtet: -0.60 Pp gegen Versatz je Tag -0.96 -> +0.36 Pp
+  Generator spiegel: Versatz -0.66 Pp (SE 0.04, 200 Welten) · Δ roh -0.48 Pp · Δ gegen Versatz +0.19 Pp, Band -0.36 … +0.71 · p oben 0.2547 unten 0.7463 · zweiseitig 0.5095
+    Auskunft je Tag gleich gewichtet: -0.60 Pp gegen Versatz je Tag -0.77 -> +0.17 Pp
+  Auskunft Menge mit Peg (538 Assets): Δ -0.51 Pp -> gegen Versatz +0.40 / +0.15
+  zweiter Weg der Zahl (pandas): Δ -0.475144 Pp gegen -0.475144 -> GLEICH
+  beide Generatoren gleiche Richtung: ja
+  Auskünfte (Δ gegen Versatz block / spiegel, Pp; Kern mit 3 Assets: Versatz aus 60er-Welten dort nicht belegt — Vorbehalt):
+    Kern     (  3 Assets,    350 Ereignisse): -1.65 / -1.91
+    übrige   (518 Assets,  61736 Ereignisse): +0.45 / +0.20
+    Epoche 2023 ( 14671 Ereignisse): +0.64 / +0.39
+    Epoche 2024 ( 17972 Ereignisse): -0.20 / -0.45
+    Epoche 2025 ( 18021 Ereignisse): +1.18 / +0.92
+    Epoche 2026 ( 11422 Ereignisse): +0.12 / -0.14
+    Schrittklasse 0:  27242 Ereignisse, Umkehrquote echt 45.1 % (roh, ohne Vergleich)
+    Schrittklasse 1:  24842 Ereignisse, Umkehrquote echt 47.5 % (roh, ohne Vergleich)
+    Schrittklasse 2:  10002 Ereignisse, Umkehrquote echt 49.7 % (roh, ohne Vergleich)
+    Ausgänge echt: Umkehr 46.8 % · Bruch 37.6 % · offen 15.6 %
+    je 30-T-Block (Klassen, roh): Mittel -0.42 Pp, Blöcke über dem Versatz (block / spiegel): 29 / 27 von 45
+
+Bonferroni 0,05/3 = 0.0167 je Frage (je Frage das größere p der beiden Generatoren): M-A1 p 0.5295 nicht · M-A2 p 0.5095 nicht · Gegenrichtung M-A1 p 0.7892
+  M-A1  -> TRÄGT NICHT — ausgeschlossen ab 0.55–0.72 Pp (je nachdem, welcher Generator dem wahren Nullpunkt näher ist; gilt unter der Annahme von E-180, dass der wahre Nullpunkt zwischen beiden liegt)
+  M-A2  -> TRÄGT NICHT — ausgeschlossen ab 0.53–0.79 Pp (je nachdem, welcher Generator dem wahren Nullpunkt näher ist; gilt unter der Annahme von E-180, dass der wahre Nullpunkt zwischen beiden liegt; gepflanzt nur „mehr Umkehr“, für „weniger Umkehr“ nicht belegt)

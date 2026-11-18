@@ -1,0 +1,10 @@
+WEG 1 (zustaende.termine)
+A Dez25-Okt26 (Stufe 1)    Tage 335 · Bloecke gesamt 23 · Termin<=1T je Art {'fomc': 8, 'nfp': 11, 'cpi': 11} · irgendein<=1T: 30 Tage in 20 Bloecken · FOMC<=1T: 8 Tage/8 Bl. · FOMC<=3T: 24 Tage/10 Bl.
+B 2025 Jan-Nov (Stufe 5)   Tage 334 · Bloecke gesamt 23 · Termin<=1T je Art {'nfp': 10, 'cpi': 10, 'fomc': 7} · irgendein<=1T: 27 Tage in 17 Bloecken · FOMC<=1T: 7 Tage/7 Bl. · FOMC<=3T: 21 Tage/9 Bl.
+C 2024                     Tage 366 · Bloecke gesamt 25 · Termin<=1T je Art {'nfp': 14, 'cpi': 13, 'fomc': 8} · irgendein<=1T: 34 Tage in 18 Bloecken · FOMC<=1T: 8 Tage/8 Bl. · FOMC<=3T: 24 Tage/10 Bl.
+D 2023 Feb-Dez             Tage 334 · Bloecke gesamt 23 · Termin<=1T je Art {'fomc': 8, 'nfp': 11, 'cpi': 12} · irgendein<=1T: 31 Tage in 16 Bloecken · FOMC<=1T: 8 Tage/8 Bl. · FOMC<=3T: 22 Tage/10 Bl.
+WEG 2 (Rohlisten)
+A {'fomc': 8, 'cpi': 11, 'nfp': 11} irgendein: 30 Tage / 20 Bl. · FOMC<=3T: 24 / 10 Bl.
+B {'fomc': 7, 'cpi': 10, 'nfp': 10} irgendein: 27 Tage / 17 Bl. · FOMC<=3T: 21 / 9 Bl.
+C {'fomc': 8, 'cpi': 13, 'nfp': 14} irgendein: 34 Tage / 18 Bl. · FOMC<=3T: 24 / 10 Bl.
+D {'fomc': 8, 'cpi': 12, 'nfp': 11} irgendein: 31 Tage / 16 Bl. · FOMC<=3T: 22 / 10 Bl.

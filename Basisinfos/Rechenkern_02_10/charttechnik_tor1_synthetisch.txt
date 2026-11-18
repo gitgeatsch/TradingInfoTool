@@ -1,0 +1,4 @@
+Charttechnik Tor 1 — SYNTHETISCHE WELTEN M-A (2026-11-18 05:42): 200 Welten zu je 60 Assets, stationärer Block-Bootstrap (mittl. Block 20 T)
+M-A1 swing: Δ über die Welten Mittel +0.52 Pp (Std. 0.43, Standardfehler 0.03) · Fehlalarm oben 31.0 % · unten 0.5 %
+M-A2 rund: Δ über die Welten Mittel -0.92 Pp (Std. 0.51, Standardfehler 0.04) · Fehlalarm oben 0.0 % · unten 54.5 % · zweiseitig 46.0 %
+Laufzeit 68 min. Soll: mittleres Δ innerhalb ± der halben Auflösung (Selbsttest) und Fehlalarm <= 6,5 % je Seite.

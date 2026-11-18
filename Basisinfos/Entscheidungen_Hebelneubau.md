@@ -2485,3 +2485,60 @@ Die **Diagnose** bekommt `spot_b4_fuenftel` (K-B4-D1).
 - Begründung: Bis dahin klären die Auswertung der NB-Probe (bis 20.11.; API sperrt 245 von 299 Abrufen) und das Ergebnis von Stufe 3, ob der Rohdatenweg gebraucht wird. Solange lässt sich der Befund „gangbar“ ohne neuen Download nachrechnen (R-R11). 465 MB bei 88 GB frei auf D:.
 - Gelöscht wird nach dem Scheideweg **nur nach Ansage** an den Nutzer (Memory: nie still löschen). Ein späterer Neubezug von GDELT braucht ein eigenes Ja zum Download.
 - Nicht gewählt: b) jetzt löschen (jede Nachprüfung bräuchte einen neuen Download) · c) dauerhaft behalten.
+
+# E-178 · Scheideweg Frage 1 (Fall 5, S8): kein Stufe-5-Lauf für S8, der Arm „Termin ≤ 1 T“ ohne LLM wird vorgemerkt (17.11.2026)
+
+**17.11.2026** · Nutzer: *„c) Arm vormerken“* (Vorlage im Gespräch, drei Möglichkeiten mit Auswirkung) · Grundlage: Vorabfestlegung Scheideweg §3.2 Fall 5 und Mischregel · Zählung `Rechenkern_02_10/scheideweg_s8_zaehlung.txt` (zwei Wege, gleich)
+
+**Entschieden (c von 3, als Vormerkung):**
+- **M-S8 bleibt KEIN BEFUND**, Lesart: mit dieser Fragestellung **nicht messbar**, nicht widerlegt. Der Termin bleibt Fakt in Mail und Statusseite (O52). Am Betrieb ändert sich nichts.
+- **Kein Stufe-5-Lauf für S8.** Begründung, gezählt: Das LLM urteilt fast nur vor FOMC (6 von 7 Tagen). Selbst wenn jeder Tag mit FOMC ≤ 3 T auffällig wäre, hat ein Jahr höchstens 9–10 Blöcke (2025: 9, 2024: 10, 2023: 10). Das Mindestmaß 20 ist in keinem Jahr erreichbar.
+- **Vorgemerkt:** der Arm **„Termin ≤ 1 T“ ohne LLM** als mögliche eigene Vorab-Messung (R-R11), gepoolt 2023-02 bis 2026-10 (122 Tage, ≈ 71 Blöcke), gegen BTC |ertrag_s| H = 1. **Jetzt nicht gemessen.** Er kommt bei den W-Wegen als Baustein zur Sprache. Ein Ergebnis ändert den Betrieb nur, wenn F-B (E-170, kein Deckel aus Markt/Makro) ausdrücklich geändert wird.
+- Damit ist die Fall-5-Frage beantwortet, als Nächstes kommt **Fall 4** (Ursachenanalyse, dann die W-Wege einzeln).
+- Nicht gewählt: a) abschließen ohne Vormerkung · b) Stufe 5 nur für S8 (≈ 350 Aufrufe, laut Zählung höchstens 9 Blöcke → wieder KEIN BEFUND; Wissensstand gpt-oss-120b ungeprüft).
+
+# E-179 · E-156 geöffnet für drei Charttechnik-Fragen, Tor 1 wird vorbereitet (17.11.2026)
+
+**17.11.2026** · Nutzer: *„a) Tor 1 jetzt“* (Vorlage im Gespräch, drei Möglichkeiten mit Auswirkung: a) jetzt öffnen, b) als W-IX/W-X im Scheideweg entscheiden, c) nicht öffnen) · Grundlage: `Voranalyse_Charttechnik_Marken_Trendfolge_17_11.md` §4 und §6 (Nutzer 17.11.: Video, Ampel, Time-Series-Momentum)
+
+**Entschieden (a von 3):**
+- **E-156 wird geöffnet — nur für die Familie aus Voranalyse §4:** Tor 1 = M-A1 Swing-Marken, M-A2 runde Zahlen (beide als Ereignisstudie gegen künstliche Marken), M-C Trendfolge 14 T → 7 T gegen die Drift; Holm m = 3. Tor 2 = M-B (die tragende Markenart an den REGEL0-Einstiegen) **nur**, wenn M-A trägt, mit eigener Vorabfestlegung.
+- **Für alles andere gilt E-156 und Befund 2.650 weiter:** keine weiteren Kursmerkmale. 52-Wochen-Hoch, Volumenzonen (POC), Trendlinien, Fibonacci, Elliott sind **nicht** geöffnet.
+- **Gemessen wird erst nach Freigabe** der Vorabfestlegung (`Vorabfestlegung_Charttechnik_Tor1_17_11.md`) und nach bestandenem Selbsttest. Die Messung läuft genau einmal.
+- **Betrieb unverändert** (E-140). Die Ergebnisse gehen als **W-IX** (Marken) und **W-X** (Trendfolge) in den Scheideweg; der Grundsatzentscheid wartet auf sie.
+- Risiko benannt (E-155: weitere Einstiegsmessungen sind Mehrfachtesten): begrenzt durch die feste Familie und die Torreihenfolge, nicht beseitigt.
+- Nicht gewählt: b) erst bei den W-Wegen entscheiden (Ergebnis 1–2 Wochen später) · c) nicht öffnen (Recherche nur Auskunft).
+
+# E-180 · Tor 1: Nullpunkt aus synthetischen Welten, vorher Gegenprobe mit zweitem Generator (18.11.2026)
+
+**18.11.2026** · Nutzer: *„a) Ja, mit Gegenprobe“* (Vorlage im Gespräch, zwei Möglichkeiten mit Auswirkung: a) Nullpunkt aus synthetischen Welten mit Gegenprobe, b) Tor 1 beenden) · Grundlage: `Vorabfestlegung_Charttechnik_Tor1_17_11.md` §10 (Selbsttest nicht bestanden, Versatz gemessen)
+
+**Entschieden (a von 2) — Änderung der Vorabfestlegung vor jeder Messung:**
+- **Nullpunkt M-A** = mittleres Δ (Abstandsklassen wie §3) in synthetischen Welten ohne echte Marken, statt 0. Unsicherheit wie vorab (gepaarter 30-T-Block-Bootstrap auf der echten Menge), dazu die Unsicherheit des Versatzes.
+- **Nullpunkt M-C** = mittlerer Abstand S₀ − Bahnmittel in synthetischen Welten ohne Trendfolge (Vorzeichen zufällig, Beträge und Drift echt); Streuung aus denselben Welten (volle Menge je Welt); p normal.
+- **Gegenprobe vor der Messung:** zweiter Generator je Frage — M-A „Spiegelwelten“ (Tagesrichtung je Tag für alle Assets gemeinsam zufällig gespiegelt um die Asset-Drift, Beträge und Volatilitätsfolge echt) gegen den Block-Bootstrap; M-C mit echtem Marktverlauf und nur zufälligem Asset-Rest.
+- **Regel, vorab:** Gerechnet wird mit **beiden** Versätzen; „trägt“ nur, wenn unter beiden Holm-signifikant (bei M-A2 zweiseitig). Weichen die Versätze einer Frage um mehr als die halbe Auflösung ab (M-A 0,28 Pp, M-C 0,04 σ) oder hält der Fehlalarm im zweiten Generator nicht (> 6,5 %), wird **nicht** gemessen und neu vorgelegt.
+- Alles Übrige der Vorabfestlegung (Daten, Ereignisse, Holm m = 3, Lesart, Auskünfte) bleibt; Messung genau einmal; Betrieb unverändert (E-140).
+- Nicht gewählt: b) Tor 1 beenden (Charttechnik-Frage bliebe offen).
+
+
+# E-181 · Tor 1: M-A jetzt messen, M-C später mit treuem Generator (18.11.2026)
+
+Nutzer 18.11.: *„Ok a deine Empfehlung“* · Anlass: unabhängige Prüfung nach E-180 (Vorabfestlegung §11) — die synthetischen M-C-Welten sind nicht treu (M1), M-A ist kalibriert.
+
+**Entschieden (a von 2):**
+- M-A1 und M-A2 werden **jetzt** gemessen, genau einmal, nach Einbau der Prüferpunkte M2–M4 und SOLLTE, Probelauf auf einer synthetischen Vollwelt und erneutem Prüfer.
+- Bis M-C gemessen ist, gilt für M-A **Bonferroni 0,05/3** je Frage, auch für „verkehrt“ (= erste Holm-Stufe; jede Ablehnung bleibt unter dem späteren Holm über alle drei bestehen).
+- M-C wird später gemessen, mit einem neuen Generator und einer **Treueprobe** an den verschobenen Bahnen als Freigabebedingung.
+- Nicht gewählt: b) alles zusammen später (M-A hätte am M-C-Generator gehangen).
+
+# E-182 · M-C: Zielgröße ohne Asset-Mittel (18.11.2026)
+
+Nutzer 18.11.: *„a) Zielgröße ohne Mittel“* · Anlass: Treueprobe §13 — der Generator bildet die Bindung Asset-Mittel → Anteil der +-Signale 4- bis 5-mal zu stark nach (T1 +0,07…+0,09 gegen echt +0,002); ohne Asset-Mittel passen T1 und T3.
+
+**Entschieden (a von 3):**
+- Zielgröße z_R = z minus Mittel des Abschnitts im Urteilszeitraum; S₀ unverschoben direkt gegen die Nullwelten von G-S und G-M (größeres p zählt); keine Kreisbahn mehr (Vorabfestlegung §14).
+- Treueprobe T1–T3 auf z_R mit 400 Welten je Generator, Regel unverändert; fällt sie (auch nur T2) durch, keine Messung.
+- Messung danach genau einmal, eigene Freigabe.
+- Nicht gewählt: b) zweiter Generator mit Schiefe für die Kreisbahn (Ausgang offen, Gefahr des Probierens); c) M-C beenden.
+- **Ergebnis 18.11.** (Freigabe Nutzer: *„Ja, messen“*): Treueprobe 2 × 400 bestanden, Messung genau einmal — **M-C TRÄGT NICHT** (S₀ −0,072 σ gegen Versatz −0,030 / −0,013 σ, p 0,96, Gegenrichtung 0,13, ausgeschlossen ab 0,15 σ); Gegenprüfung gleich. Tor 1 abgeschlossen, W-IX/W-X entfallen als Signalweg (Vorabfestlegung §15).

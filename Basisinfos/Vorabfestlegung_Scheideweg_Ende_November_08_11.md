@@ -233,3 +233,12 @@ nachgeprüft (E-170 F-B, Stufe 1 S1-1, E-140, E-155, Fütterung §4) und alle be
 | M6 | ohne Commit keine Vorabfestlegung | §5 Schritt 0 |
 | Soll | S7w P98,25; Fall 1 über den Tag; Fall-5-Verlängerung; Stufe-3-Bau ohne Voranalyse zu knapp; W-I/W-V einseitig; Ursachenanalyse in Fall 4; GDELT in §3.3 widersprüchlich; „ungeprüft“ falsch; 0c unter „belegt“; S3 als „leer“; Asset-Leser ändert die S7-Eingabe; fehlende Wege W-VI/W-VII; R-b = E-140 Option B | alle eingearbeitet |
 | Hinweise | Zeitplan nachgezählt und bestätigt; Stufe-3-Code fehlt bestätigt; E-Nummern in §1.2; Namensdopplung „E1“; „stützen sich gegenseitig“ überzeichnet; Frist für Stufe 3 ist neu | eingearbeitet |
+
+## 7. Nachtrag 17.11.2026 — Stand am Scheideweg (nichts an der Festlegung geändert)
+
+| | |
+|---|---|
+| Lesart | M-S8 KEIN BEFUND, M-S7 nicht trennbar, M-St3 nicht trennbar (a p 0,48, b p 0,36). **S1 heißt nach §3.1 „verkehrt“** (p 0,988 über P95, auch ohne LLM; am 07.11. als „entgegen der Frage“ vermerkt, §0 Satz 1 sagt „trägt nicht“). Am Fall ändert das nichts: Fall 4 |
+| Fall 5 (S8) | entschieden **E-178**: kein Stufe-5-Lauf für S8 (höchstens 9–10 Blöcke je Jahr, gezählt auf zwei Wegen), Arm „Termin ≤ 1 T“ ohne LLM vorgemerkt |
+| Fall 4 | Ursachen gerechnet und gegengerechnet: [`Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md`](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md) §5 — das finale LLM urteilt zu einem Drittel über den Tag und begründet mit Marktsichten (vor allem S1), Asset-Information kaum; Platz für eine Auswahl je Einstieg wäre da |
+| §4.2 | Nutzer 17.11.: Grundsatzentscheid erst nach Prüfung **aller** Optionen, neue Optionen einbringen, W-Wege einzeln und laufend vorlegen. Die Einschätzung „ehrlich in Frage kommen W-I und W-V“ ist damit **keine Vorauswahl** mehr; die Frist 30.11. darf überschritten werden |

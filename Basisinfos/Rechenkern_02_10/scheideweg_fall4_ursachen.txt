@@ -1,0 +1,64 @@
+SCHEIDEWEG FALL 4 — URSACHENPRÜFUNGEN · Werkzeug 9e78889de3587541 · Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md §2 · alles AUSKUNFT
+
+0  REPRODUKTION B5 (R-R11) — muss g7_stufe3_messung.txt treffen (a +0,0102 p 0,483 · b −0,0333 p 0,359)
+   b: n 2379 · Tage 321 · Anteil Bedenken 0.768 · Stat -0.0333 · p 0.359 · Band unten -0.1370
+   a: n 903 · Tage 204 · Anteil Bedenken 0.787 · Stat +0.0102 · p 0.483 · Band unten -0.3064
+
+P-U6  STREUUNG TAG GEGEN EINSTIEG (ANOVA, ungleiche Gruppen)
+   b ertrag_s  N 2379 Tage 321 n0 7.40 · Streuung gesamt 1.100 σ · zwischen Tagen 0.584 σ · innerhalb 0.933 σ · Tagesanteil 28.2 %
+   b ertrag24  N 2379 Tage 321 n0 7.40 · Streuung gesamt 7.022 % · zwischen Tagen 2.773 % · innerhalb 6.454 % · Tagesanteil 15.6 %
+   a ertrag_s  N  903 Tage 204 n0 4.41 · Streuung gesamt 1.127 σ · zwischen Tagen 0.744 σ · innerhalb 0.849 σ · Tagesanteil 43.4 %
+   a ertrag24  N  903 Tage 204 n0 4.41 · Streuung gesamt 4.856 % · zwischen Tagen 2.904 % · innerhalb 3.901 % · Tagesanteil 35.7 %
+   b: Tage mit ≥ 2 Einstiegen 313 (Einstiege 2371); Median Einstiege je Tag 6
+
+P-U1  WAS IST AUSGESCHLOSSEN? (Orakel-Trennung als Maßstab, Auflösung aus den Selbsttests)
+   b: Bedenken-Anteil 0.768 · Orakel je Tag -1.303 σ (-7.66 % roh) · Orakel gesamt -1.785 σ · Median σ_Tag 4.68 %
+      Auflösung (g7_stufe3_anlage_mengen.txt): 0.05σ (≈0.23 %): 19/ 14 · 0.10σ (≈0.47 %): 60/ 34 · 0.20σ (≈0.94 %): 98/ 79 · 0.30σ (≈1.40 %): 100/ 98 · 26 s
+   a: Bedenken-Anteil 0.787 · Orakel je Tag -1.097 σ (-4.93 % roh) · Orakel gesamt -1.963 σ · Median σ_Tag 4.22 %
+      Auflösung (g7_stufe3_anlage_mengen.txt): 0.05σ (≈0.21 %): 4/ 10 · 0.10σ (≈0.42 %): 12/ 18 · 0.20σ (≈0.84 %): 48/ 42 · 0.30σ (≈1.27 %): 91/ 72 · 8 s
+   S1 / S7 (Selbsttests, σ der Zielgröße): S1 0,2 σ 66 % · 0,3 σ 90 % · S7 0,2 σ 71 % · 0,3 σ 93 % (g7_stufe2_s1s3_selbsttest.txt, g7_s7_anlage.txt)
+
+P-U3  IST DIE BEDENKEN-STUFE EINE TAGESSTIMMUNG?
+   b: Tagesanteil der Bedenken 31.6 % (Null aus 200 Mischungen: Mittel 0.4 %, P95 1.7 %) · Tage mit ≥ 2: 313, davon alle gleich 137 (44 %), gemischt 176
+   a: Tagesanteil der Bedenken 28.8 % (Null aus 200 Mischungen: Mittel 1.2 %, P95 4.8 %) · Tage mit ≥ 2: 146, davon alle gleich 79 (54 %), gemischt 67
+   Verteilung Bedenken 0/1/2 (b): {0: np.int64(552), 1: np.int64(1785), 2: np.int64(42)}
+
+P-U2  WORAUF STÜTZT DAS LLM SEINE BEDENKEN? (Kennungen der Gründe, gezählt)
+   Urteile je Stufe: {0: 552, 1: 1785, 2: 42} · je Urteil zwei Gründe
+   Beleg            Stufe 0 (je 100 Urteile)  Stufe 1 (je 100 Urteile)  Stufe 2 (je 100 Urteile)
+   S1                                 27.0                    75.8                    71.4
+   S3                                 73.2                    19.8                    14.3
+   S2                                  2.0                    31.3                     7.1
+   S7                                 10.0                    28.2                    16.7
+   Hebel-Abstand                      74.1                     8.6                     4.8
+   S4                                  1.6                    14.6                     0.0
+   S8                                  0.0                    14.3                     4.8
+   Meldung (E…)                        3.6                     4.3                    81.0
+   Kurs-Lage                           2.7                     2.2                     0.0
+   REGEL0-Lage                         5.8                     0.7                     0.0
+   (leer)                              0.0                     0.1                     0.0
+   Wörter in den Gründen (je 100 Urteile): Trend 3/2/0 · 200-T-Schnitt/Durchschnitt 7/8/7 · Abwärts/Rückgang 3/7/31 · Liquidation/Hebel 90/23/21 · Ton/Stimmung 2/19/12  (Stufe 0/1/2)
+   Stichprobe (8, zufällig, Saat 17) — erster Grund:
+     2026-04-29 STRK     B1 [S7] Protokoll-Sicherheitsvorfälle belasten den DeFi-Bereich, was das spezifische Risiko für das Asset STRK erhöht.
+     2026-06-24 PROM     B0 [Hebel-Abstand] Der großzügige Liquidationsabstand von 4,8 Tagesschwankungen bietet ausreichend Puffer für den engen 24-Stunden-Zeithorizont.
+     2026-04-05 IDOL     B1 [S1] Das allgemeine Kryptomarktsentiment ist tief und belastet, was eine schnelle Gegenbewegung innerhalb von 24 Stunden erschweren kann.
+     2026-01-11 SUN      B1 [S1] Der breite Kryptomarkt ist durch zurückhaltende US-Käufer und einen eingetrübten Nachrichtenton kurzfristig belastet.
+     2025-12-24 STRK     B1 [S1] Die stark nachlassende Marktbreite und Preisabschläge bei US-Käufern belasten den Kryptomarkt und erhöhen das Risiko, dass eine Gegenbewegung ausbleib
+     2026-06-27 EPIC     B1 [S1] Der anhaltende Verkaufsdruck aus den Vereinigten Staaten und das sinkende Stablecoin-Angebot belasten den Kryptomarkt kurzfristig.
+     2026-05-20 AVAX     B2 [E1] Die kurzfristig anstehende Entfernung des Spot-Trading-Paars bei Binance erzeugt akuten Abwärtsdruck und unkalkulierbare Risiken für die nächsten 24 S
+     2026-09-13 PLAY     B1 [S7] Anhaltende ETF-Abflüsse und Inflationsängste belasten das Marktumfeld und erschweren nachhaltige Gegenbewegungen.
+
+P-U5  SAGEN BEDENKEN DAS RISIKO? — Hauptgröße b24 (−5 %% vor +5 %% binnen 24 h), Tagesbahn, einseitig OBEN, Hinweis > P95
+   b: b24 ja 0.219 / nein 0.219 · Stat +0.0003 · Band P5/P95 -0.0428/+0.0456 · p oben 0.484 · 320 Verschiebungen · kein Hinweis (im Band)
+   a: b24 ja 0.131 / nein 0.161 · Stat -0.0307 · Band P5/P95 -0.0663/+0.0612 · p oben 0.783 · 203 Verschiebungen · kein Hinweis (im Band)
+
+P-U10  VORZEICHEN ALLER VORHANDENEN MESSUNGEN — nur zusammengestellt, kein neuer Blick
+   S1 LLM       erwartet unten · +0,209 · Band −0,166/+0,165 · p 0,988 → VERKEHRT (über P95)         g7_stufe2_s1s3.txt
+   S1 ohne LLM  erwartet unten · +0,214 (Zahl ● gleicher Tage)                → gleiche Seite wie LLM  Stufe 1 §4.3
+   S7 (d)       erwartet oben  · t +0,18 · Grenze P96,5 +4,16 · p 0,464        → richtige Seite, im Band Stufe 1 §4.5
+   S7w (e)      erwartet oben  · t −0,27 · p 0,563                              → falsche Seite, im Band  Stufe 1 §4.5
+   S8           erwartet oben  · +0,170 · Band bis +0,678 · p 0,231 (Auskunft)  → richtige Seite, im Band g7_stufe2_s8.txt
+   St3 a        erwartet unten · +0,0102 · p unten 0,483                        → falsche Seite, im Band  g7_stufe3_messung.txt
+   St3 b        erwartet unten · −0,0333 · p unten 0,359                        → richtige Seite, im Band g7_stufe3_messung.txt
+   N5           erwartet stützt > dagegen · 2025 −2,60 Pp · 2026 −3,95 Pp        → VERKEHRT                Memory N5 / Schritt7 §23.51
+   M1 B stützend (ohne LLM) erwartet oben · t +1,84 · p 0,028 (roh)             → richtige Seite, Holm nicht E-173 / G18 M1 §7

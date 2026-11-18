@@ -1,0 +1,8 @@
+Charttechnik Tor 1 — SYNTHETISCHE WELTEN M-C (2026-11-18 07:00): 200 Welten ohne Trendfolge (Vorzeichen zufällig, Beträge echt) — Gegenprobe E-180: Marktverlauf echt, nur Asset-Rest zufällig
+null         Abstand Mittel +0.0351 Std 0.0239 · Rang (vorab) 54.5 % (Holm 36.0 %) · Blockbootstrap 21 T 36.5 % (Holm 17.5 %) · Vorhersageintervall t 48.0 % (Holm 28.0 %)
+vorurteil    Abstand Mittel +0.0201 Std 0.0168 · Rang (vorab) 38.0 % (Holm 26.0 %) · Blockbootstrap 21 T 20.5 % (Holm 6.0 %) · Vorhersageintervall t 30.5 % (Holm 18.0 %)
+pflanz_0.02  Abstand Mittel +0.0549 Std 0.0239 · Rang (vorab) Fund 70 % · Blockbootstrap 21 T Fund 48 % · Vorhersageintervall t Fund 62 %
+pflanz_0.05  Abstand Mittel +0.0845 Std 0.0239 · Rang (vorab) Fund 94 % · Blockbootstrap 21 T Fund 88 % · Vorhersageintervall t Fund 92 %
+pflanz_0.10  Abstand Mittel +0.1340 Std 0.0239 · Rang (vorab) Fund 100 % · Blockbootstrap 21 T Fund 100 % · Vorhersageintervall t Fund 100 %
+effektive Bahnlänge (unabhängige Verschiebungen): Median 18, 10.-90. Perzentil 12-25
+Soll: Fehlalarm Null und Vorurteil <= 5 % (Toleranz 6,5 %); 200 Welten -> Standardfehler ~1,5 Pp. Laufzeit 27 min

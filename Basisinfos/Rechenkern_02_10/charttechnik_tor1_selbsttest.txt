@@ -1,0 +1,26 @@
+Charttechnik Tor 1 — SELBSTTEST vor dem ersten Blick (2026-11-18 07:04)
+Es wird KEINE Zahl echt gegen künstlich und KEIN unverschobenes M-C-Signal gerechnet.
+Hauptmenge: 523 Assets (ohne 15 Peg-Werte); Vorrat 100 Ziehungen x 46 Blöcke
+
+M-A1 swing — Generator-Nullwelten (1.000) und Pflanzung (200 je Stufe)
+  Ereignisse je Ziehung im Urteilszeitraum: Mittel 82713, Blöcke mit Ereignis 45 von 46
+  Fehlalarm einseitig oben 2.0 % · unten 4.0 % (Soll <= 5 %, Toleranz 6,5 %)
+  -> BESTANDEN
+  gepflanzt q = 1 Pp (wirksam 0.55 Pp, Grundquote 44.5 %): Fundquote beim Holm-Niveau 0,05/3 100 %
+  gepflanzt q = 2 Pp (wirksam 1.11 Pp, Grundquote 44.5 %): Fundquote beim Holm-Niveau 0,05/3 100 %
+  gepflanzt q = 4 Pp (wirksam 2.22 Pp, Grundquote 44.5 %): Fundquote beim Holm-Niveau 0,05/3 100 %
+  gepflanzt q = 8 Pp (wirksam 4.44 Pp, Grundquote 44.5 %): Fundquote beim Holm-Niveau 0,05/3 100 %
+  Auflösung (Fundquote >= 80 %): 0.55 Pp
+
+M-A2 rund — Generator-Nullwelten (1.000) und Pflanzung (200 je Stufe)
+  Ereignisse je Ziehung im Urteilszeitraum: Mittel 62324, Blöcke mit Ereignis 45 von 46
+  Fehlalarm zweiseitig 3.4 % (je Ende oben 0.8 / unten 2.6 %) (Soll <= 5 %, Toleranz 6,5 %)
+  -> BESTANDEN
+  gepflanzt q = 1 Pp (wirksam 0.53 Pp, Grundquote 47.0 %): Fundquote beim Holm-Niveau 0,05/3 90 %
+  gepflanzt q = 2 Pp (wirksam 1.06 Pp, Grundquote 47.0 %): Fundquote beim Holm-Niveau 0,05/3 100 %
+  gepflanzt q = 4 Pp (wirksam 2.12 Pp, Grundquote 47.0 %): Fundquote beim Holm-Niveau 0,05/3 100 %
+  gepflanzt q = 8 Pp (wirksam 4.24 Pp, Grundquote 47.0 %): Fundquote beim Holm-Niveau 0,05/3 100 %
+  Auflösung (Fundquote >= 80 %): 0.53 Pp
+
+M-C: Selbsttest über synthetische Welten (E-180), hier nicht gerechnet
+ERGEBNIS SELBSTTEST M-A (Generator, Pflanzung; Nullpunkt-Versatz über synthetische Welten): BESTANDEN

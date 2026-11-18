@@ -1,0 +1,14 @@
+Toene im Rueckspiel: ['aktien', 'fed'] · K1 ok False · K3 ok True
+  aktien  mittel7  gleich 10/12 (83 %)
+  aktien  niveau   gleich 9/12 (75 %)
+  fed     mittel7  gleich 12/12 (100 %)
+  fed     niveau   gleich 10/12 (83 %)
+je Mass: {'mittel7': (22, 24), 'niveau': (19, 24)}
+       ton         tag     mass klasse_live klasse_rueck  rang_live  rang_rueck  stand_live stand_rueck
+4      fed  2026-11-04   niveau   sehr hoch         hoch  96.544944   82.070707  2026-11-03  2026-11-04
+6   aktien  2026-11-04   niveau   sehr hoch         hoch  96.434587   82.295174  2026-11-03  2026-11-04
+22  aktien  2026-11-08   niveau      normal    sehr tief  34.839978    1.599327  2026-11-07  2026-11-08
+23  aktien  2026-11-08  mittel7      normal         tief  28.270634   15.347924  2026-11-07  2026-11-08
+40     fed  2026-11-13   niveau        hoch       normal  87.780899   28.647587  2026-11-12  2026-11-13
+42  aktien  2026-11-13   niveau      normal         tief  21.083661   12.710438  2026-11-12  2026-11-13
+43  aktien  2026-11-13  mittel7   sehr tief         tief   4.744526    8.221100  2026-11-12  2026-11-13

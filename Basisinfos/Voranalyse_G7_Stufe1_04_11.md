@@ -239,6 +239,8 @@ gilt für den Betrieb. Trägt S1 nicht, entfällt die Ton-Frage für S1.
 | **S1** | +0,209 (Band −0,166/+0,165, p 0,988) | +0,214 | D −0,005, p 0,53 | **trägt nicht** |
 | **S3** | +0,240 (Auskunft, 3 Blöcke) | −0,903 (Auskunft, nur 12 Blöcke) | — | **KEIN BEFUND** |
 
+⚠️ **Nachtrag 17.11.2026:** Nach der Lesart der Vorabfestlegung Scheideweg §3.1 (festgelegt 08.11., nach dieser Messung) heißt der unten beschriebene Wert „entgegen der Frage, außerhalb des oberen Bands“ **„verkehrt“** — kein Signal, kein Gegenbefund. Da der Vergleichsarm ohne LLM genauso liegt, hängt die Umkehr an den **Zuständen**, nicht am LLM (`Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md`, U10).
+
 **Lesart, ohne mehr hineinzulegen:**
 - **S1:** Das Vorzeichen ist **entgegen** der Frage. Nach „auffällig“-Tagen fiel die Breite in 3 Tagen **flacher** als nach „normal“-Tagen.
   Das liegt außerhalb des oberen Bands, ist aber nach Vorabfestlegung (einseitig) nur **Auskunft**, kein Gegenbefund. Alle

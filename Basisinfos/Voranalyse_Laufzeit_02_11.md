@@ -228,6 +228,28 @@ Bau G8 mit einem Abruf klären; bis dahin ist es eine Vermutung.
 darin) · **kein Abruf** (gar kein Versuch, Rechner aus). Prüfung **44/44** (neu: Sperre → 2 × gesperrt; GDELT ohne 3 Tage → 3 × Quelle fehlt,
 andere Töne frei; Rechner 36 h aus → 1 × kein Abruf bei allen Tönen; saubere Welt ohne Ursache).
 
+### 7.6 Probe zu Ende (16.11.2026) — K1 verfehlt, die Probe HÄLT NICHT
+
+**Nutzer:** *„ok gib bescheid wenn GDELT fertig“* · *„Ja, auswerten“*. Zeile `fertig` am 16.11. 18:08:29 UTC, Protokoll 472 Zeilen.
+Auswertung `gdelt_probe_auswertung.py` → `gdelt_probe_auswertung.txt` (16.11. 19:27 UTC).
+
+| | |
+|---|---|
+| Ablauf | **57 von 57 Runden**, 412 Abrufe: **80 × 200**, 331 × 429, 1 × Netzfehler · 1 Neustart · 0 kaputte Zeilen · Quelltextgleichheit 9/9 |
+| **K1 Abdeckung** (Soll ≤ 10 %) | 13 Live-Tage (02.–14.11.): Lücken **Aktien 5 (38 %) · Fed 4 (31 %) · Konflikt 5 (38 %) · Krypto 5 (38 %)** → **NICHT erfüllt** |
+| Ursachen (Auskunft) | gesperrt 10 · Quelle fehlt 9 · kein Abruf 0 — also **beides**: Sperren und GDELT, das den Tag noch nicht hat (13.11. bei allen vier Tönen) |
+| Verzug bis zum ersten Wert | Median 6,7–12,5 h, längster 84,5 h (Krypto) |
+| **K3 Form** | 0 Abrufe ohne Tagesauflösung → erfüllt |
+| K2 Gleichheit | **nicht geholt:** Rückspiel vom Desktop am 16.11. viermal gesperrt (19:2x, 19:58, 21:04, 22:11 UTC; je 429 schon beim ersten Ton) — wie §7.3 (Desktop-Adresse 8/8 gesperrt). K2 entscheidet nichts mehr: das Urteil verlangt K1 **und** K2 **und** K3. **Nachgeholt 17.11. je Ton** (`gdelt_probe_rueckspiel_je_ton.py`, nach 20 Versuchen aufgegeben, 18 × 429): aktien + fed geholt, krypto + konflikt fehlen. Auf den zwei Tönen (`gdelt_probe_k2_teil.py`): niveau 19/24 (79 %), mittel7 22/24 (92 %) → **verfehlt**. Alle 7 Abweichungen: live der Vortageswert (Lücke K1), Rückspiel der Tageswert — K2 scheitert an K1, nicht an einer Revision |
+| Fensterprobe · Revision (Auskunft) | 196 gemeinsame Werte mit der Historie, **0 abweichend** · 48 Ton-Tage mehrfach abgerufen, **0 revidiert** — wenn ein Wert kommt, stimmt er |
+
+**Gegenprüfung** (zweiter Weg, reines Python direkt aus dem Protokoll, ohne Skript und ohne pandas): 13 Live-Tage, dieselben Lücken je Ton
+mit denselben Ursachen, K3 0 — **ohne Abweichung**.
+
+**Urteil: die Probe HÄLT NICHT.** Vorab festgelegt (§9.2 der G7-Voranalyse): dann wird **c** neu vorgelegt (Ton auch aus dem Rückspiel nehmen).
+Wohin das gehört: die Frage Rohdatenweg ja/nein liegt laut Vorabfestlegung Scheideweg bei **G8b**; die Rohdaten sind gangbar (07.11.) und
+`data/_gdelt_roh/` bleibt bis dahin liegen (E-177). Keine der G7-Sichten trägt (Stufe 2, Stufe 3) — die Dringlichkeit ist damit gering.
+
 ---
 
 ## 8. A1 fertig, zweiter Weg gerechnet (04.11.2026, Nutzer: *„Entscheide du wähle die sinnvollste Variante“*)

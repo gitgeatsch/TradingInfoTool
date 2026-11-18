@@ -1,0 +1,4 @@
+Charttechnik Tor 1 — SYNTHETISCHE WELTEN M-A (2026-11-18 07:00): 200 Welten zu je 60 Assets, Spiegelwelten (Tagesrichtung je Tag gemeinsam zufällig um die Asset-Drift gespiegelt, E-180)
+M-A1 swing: Δ über die Welten Mittel +0.35 Pp (Std. 0.44, Standardfehler 0.03) · Fehlalarm oben 17.0 % · unten 1.0 %
+M-A2 rund: Δ über die Welten Mittel -0.66 Pp (Std. 0.56, Standardfehler 0.04) · Fehlalarm oben 1.0 % · unten 34.0 % · zweiseitig 22.0 %
+Laufzeit 68 min. Soll: mittleres Δ innerhalb ± der halben Auflösung (Selbsttest) und Fehlalarm <= 6,5 % je Seite.

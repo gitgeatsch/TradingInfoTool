@@ -1,0 +1,122 @@
+# Voranalyse Scheideweg Fall 4 — warum trägt nichts? Ursachen und Prüfplan (17.11.2026)
+
+> Zurück zum laufenden Plan: [`Gesamtplan.md`](Gesamtplan.md) · Grundlage: [`Vorabfestlegung_Scheideweg_Ende_November_08_11.md`](Vorabfestlegung_Scheideweg_Ende_November_08_11.md)
+> §3.2 Fall 4 · E-178 (S8, Fall 5 erledigt) · Nutzer 17.11.: *„ein Grundsatzentscheid erfolgt erst wenn wir alle Optionen geprüft
+> haben … auch neue Optionen und Möglichkeiten in die Diskussion bringen“*
+
+**Stand: gerechnet und gegengerechnet am 17.11. (§5), Nutzer: *„ja alle Punkte mit P-U5“*.** Die Ursachenanalyse kommt vor den W-Wegen, weil eine
+belegte Ursache den Kreis der sinnvollen Wege ändern kann (Vorabfestlegung §4.2). Ein Teil der Ursachen lässt sich mit den
+**vorhandenen Daten** prüfen, ohne LLM-Aufrufe und ohne neue Messung gegen eine registrierte Hypothese.
+
+## 0. Das Ergebnis in sechs Sätzen
+
+1. Gemessen ist: M-S7 nicht trennbar, M-St3 trägt nicht (a p 0,48, b p 0,36), S3 und S8 KEIN BEFUND; davor E-155/E-156, M1, N5,
+   H-1 ohne Befund.
+2. ⚠️ **S1 ist nach der Lesart von §3.1 „verkehrt“, nicht nur „trägt nicht“:** Statistik +0,209 über P95 (+0,165), p 0,988, und der
+   Vergleichsarm **ohne LLM** liegt mit +0,214 gleich. Am 07.11. stand „trägt nicht“, mit dem Vermerk „entgegen der Frage“;
+   die Kategorie „verkehrt“ wurde erst am 08.11. festgelegt. Am Fall ändert das nichts (verkehrt gehört zu Fall 4), wohl aber an den Ursachen (U10).
+3. Zehn Ursachen kommen in Frage (§1). U8 und U9 sind weitgehend geklärt, U4 und U7 nur mit LLM-Aufrufen oder einem anderen Zeitraum
+   prüfbar.
+4. **Sechs Prüfungen auf vorhandenen Daten** (§2), zusammen etwa 1,5–2 Tage. Keine davon ist eine neue Messung, alle sind **Auskunft**.
+5. Die zwei wichtigsten zuerst: **P-U6** (wie viel Streuung bleibt innerhalb eines Tages, also für eine Auswahl je Einstieg?) und
+   **P-U1** (welche Wirkungsgröße ist ausgeschlossen?). Sie entscheiden, ob ein Filter auf REGEL0-Einstiegen grundsätzlich etwas
+   bringen *kann*.
+6. Erst danach die W-Wege, einzeln.
+
+## 1. Die Ursachen
+
+| # | Ursache (Hypothese) | Was schon belegt ist | Stand |
+|---|---|---|---|
+| **U1** | **Die Messung ist zu klein.** „Nicht trennbar“ verdeckt eine Wirkung unterhalb der Auflösung | Auflösung: S1 0,2 σ zu 66 %, 0,3 σ zu 90 % · S7 0,2 σ zu 71 % · St3 a sicher erst ab ≈ 1,3 % je Handel, 3a ab ≈ 0,9 % · die G7-Selbsttests liegen nahe am Soll (S1/S3 4,3–5,9 % Fehlalarm, Stufe 3 2,9–4,8 %) | **offen** — nie in eine **ausgeschlossene Größe** übersetzt |
+| **U2** | **Die Eingänge tragen zu wenig.** Das LLM kann nur gewichten, was es bekommt | 0c: Zustände \|ρ\| 0,07–0,23 nur für die Marktrichtung · M1 0/9 · E-155/E-156 · Urteil 2 bei S7: das LLM bringt nicht mehr als die Typ-Regel · N5 Ursache 3 | **weitgehend belegt**, für Stufe 3 offen: worauf stützt das finale LLM seine Bedenken? (Erste Zeile der Ablage begründet mit dem „übergeordneten Trend“ — Trendlogik wie in N5) |
+| **U3** | **Das Urteil ist fast konstant.** Ein Urteil, das fast immer gleich ausfällt, kann wenig trennen | St3 Bedenken 0/1/2 = 552/1.785/42 (≥ 1 bei 77–79 %) · S8 auffällig 2 % · S3 nur eine Phase · N5: Pessimismus 43–52 % „dagegen“ | **offen** für Stufe 3: ist die Bedenken-Stufe eine **Tagesstimmung** oder je Asset verschieden? |
+| U4 | Das Modell ist zu schwach (flash-lite), oder das Urteil **rauscht** (N5 Ursache 4: 5/5 einig nur 34–45 %) | Stufe 3 hat einen Aufruf je Einstieg, keine Wiederholungen | **nur mit LLM-Aufrufen prüfbar** → ein Lösungsweg, keine Ursachenprüfung |
+| **U5** | **Falsche Zielgröße.** Der Prompt fragt nach **Risiko** („bedenken 1 = vorsichtiger: die Abwägung ergibt ein erhöhtes Risiko für die Wette“), gemessen wurde der **Mittelwert** nach 24 h | Mit Hebel zählt die Strecke bis zur Liquidation, nicht nur der Schluss | **offen** — der stärkste Kandidat unter den Zielgrößen |
+| **U6** | **Die Grundmenge lässt keinen Platz.** Die REGEL0-Einstiege laufen wie der Markt (M0 D3 −0,08 %), der 24-h-Ertrag ist vor allem **Tag** — dann kann eine Auswahl je Einstieg wenig gewinnen | Arm TAG trägt nicht (a −0,033, b +0,003) · Regime 12× wichtiger als die Lage (Memory) | **offen** — nie zerlegt |
+| U7 | Zeitraum und Regime | G7: Dez. 2025 – Okt. 2026; M1 lief dagegen auf 2024-01 bis 2026-08 (E-173). Epochen bringen kein gleiches Ergebnis (Memory) | für G7 nur mit einem anderen Zeitraum prüfbar (Stufe 5 / W-VII) |
+| U8 | Fehler in Anlage oder Daten | Selbsttests mit gepflanzter Wirkung gefunden · alle Messungen auf zweitem Weg gegengerechnet · Vorgriff 0 · Eingaben unverändert 0. ⚠️ Das prüft Anlage und Rechnung, **nicht** ob die Zielgröße die richtige Frage stellt (→ U5) | **weitgehend geklärt** |
+| U9 | Das LLM kennt die Wette nicht | Der Prompt des finalen LLM nennt sie wörtlich („Gegenbewegung nach einem Rückgang … genau 24 Stunden“, `agent/finales_llm.py`) | **geklärt** für Stufe 3; ob es sie **übersetzt**, zeigt P-U2 |
+| **U10** | **Das Vorzeichen.** Bei einer Wette auf die Gegenbewegung kündigen Warnzeichen eher die Erholung an — „auffällig“ und „Bedenken“ zeigen dann in die **falsche Richtung** | S1 verkehrt, **auch ohne LLM** (+0,214) · N5 verkehrt (dagegen −2,60/−3,95 Pp) · St3 a: mit Bedenken um Haaresbreite besser (+0,010, im Band) · N5 Ursache 3: Richtung wechselt mit dem Regime | **offen** — nie zusammengestellt |
+
+## 2. Prüfplan — nur vorhandene Daten, keine LLM-Aufrufe
+
+| Prüfung | Frage | Wie | Daten | Aufwand | Was ein Ergebnis für die W-Wege bedeutet |
+|---|---|---|---|---|---|
+| **P-U6** | Wie viel Streuung des 24-h-Ertrags bleibt **innerhalb eines Tages**, also für eine Auswahl je Einstieg? | Zuerst die Arme TAG und EINSTIEG aus B5 wiederverwenden. Dann Zerlegung `ertrag_s` (und roh) in Tagesmittel und Abweichung, Menge b, **mit Korrektur für kleine Gruppen** (2–11 Einstiege je Tag, ICC); ausgewiesen wird auch die **absolute** Streuung innerhalb des Tages. Zweiter Weg: gemischtes Modell bzw. von Hand | `stufe3_zielgroesse_b.csv` | 2–3 h | Ist die Streuung innerhalb des Tages klein → eine Auswahl je Einstieg kann wenig gewinnen; Wege auf **Tagesebene** oder mit anderem Ziel gewinnen Gewicht |
+| **P-U1** | Welche Wirkung ist **ausgeschlossen**? | Je Messung die Grenze aus der **Auflösungskurve mit gepflanzter Wirkung** (Selbsttests), nicht aus „Statistik + Band“. St3 in **% je Handel**, S1 (Breite `tief_s`) und S7 in σ. Die Relevanzschwelle wird **vorab** begründet, und zwar **gegen die Drift** (M0-Regel), nicht gegen das Rohmittel D1 | Selbsttests und Messausgaben `g7_*`, Zielgröße | 3 h | Grenze **über** der Relevanzschwelle → „zu klein gemessen“ ist eine echte Ursache, mehr Daten wären ein Lösungsweg. Grenze **darunter** → eine relevante Wirkung ist ausgeschlossen, mehr Daten lohnen nicht |
+| **P-U3** | Ist die Bedenken-Stufe eine Tagesstimmung? | Anteil der Streuung der Bedenken, die der Tag erklärt (gleiche Korrektur wie P-U6); Tage mit gemischten Urteilen zählen | `finales_llm.db` (mode=ro) | 1–2 h | Tagesstimmung → das LLM urteilt über den **Markt**, nicht über das Asset (vgl. Fall 1-Tag) |
+| **P-U2** | Worauf stützt das LLM seine Bedenken? | Gezählt: welche Kennungen (`gruende[].beleg`: Kurs-Lage, REGEL0-Lage, S1–S8, Meldungen) je Bedenken-Stufe genannt werden; Stichprobe der Begründungen lesen (Trendlogik?) | `finales_llm.db` | 2–3 h | Stützt es sich auf Eingänge, die nachweislich nicht tragen → Ursache Information, nicht Urteil; Lösung nur über **neue** Information (W-II) oder eine andere Rolle |
+| **P-U5** | Sagen Bedenken das **Risiko**? | **Hauptgröße vorab festgelegt:** `b24` (−5 % vor +5 % binnen 24 h, wie in der REGEL0-Messung), Bedenken ≥ 1 gegen nein, Kreisbahn wie B5, einseitig oben, Menge a und b. Die Festlegung wird **vor dem Blick** im Arbeitsstand eingetragen | `stufe3_zielgroesse_b.csv` (enthält `b24`), `finales_llm.db` | 2 h | Trägt das als Hinweis **und** ist die Bedenken-Stufe keine Tagesstimmung (P-U3) → mögliche Rolle im **Schutz je Asset**; braucht eigene Vorab-Messung (R-R11) und zweiten Weg. Ist sie eine Tagesstimmung, wäre die Schutzrolle ein **Deckel aus dem Markt** (E-170 F-B) und ausgeschlossen |
+| **P-U10** | Zeigen die Urteile durchgehend in die Gegenrichtung? | **Nur zusammengestellt**, kein neuer Blick gegen den Kurs: Vorzeichen und Lage im Band aller vorhandenen Messungen (S1 mit/ohne LLM, S7, St3 a/b, N5, N4, M1) | vorhandene Ausgaben | 1–2 h | Durchgehend verkehrt → die **Umkehrung** wäre ein Kandidat für eine **eigene** Vorab-Messung (neuer Weg, nicht beiläufig); vereinzelt → Zufall/Regime |
+
+**Regeln für diese Prüfungen (vorab):**
+- Alles ist **Auskunft** und wird nie hochgestuft. Ein Treffer ist höchstens ein Hinweis für eine **eigene** Vorab-Messung (R-R11).
+- **P-U5 ist der einzige neue Blick gegen den Kurs** mit denselben Urteilen. `b24` hängt eng mit `ertrag_s` zusammen, ist also
+  keine unabhängige Zweitprüfung von B5. Das steht beim Ergebnis dabei.
+- Jede Prüfung bekommt einen **zweiten Weg** (andere Rechnung, gleiche Zahl) und die Doku im Arbeitsstand.
+- Nur lesend: `finales_llm.db`, Zielgrößen mit `mode=ro`; Ausgaben nur nach `Rechenkern_02_10/`.
+- Keine Änderung an Prompts, Eingaben, Messung B5, `g7_stufe3_anlage.py`; `--messung` wird nicht ausgeführt.
+
+## 3. Was danach kommt
+
+1. Ergebnisse der Prüfungen, je Ursache: belegt / nicht belegt / nicht prüfbar.
+2. **Lösungssuche je belegter Ursache** — daraus können neue Wege entstehen (W-VIII ff.).
+3. Die W-Wege einzeln, laufend zur Abstimmung (W-I bis W-VII und die neuen), jeweils mit dem, was die Ursachen dazu sagen.
+4. Der Grundsatzentscheid erst, wenn alle Wege geprüft sind.
+
+## 4. Gegenprüfung (17.11.2026, unabhängig, nur lesend)
+
+Ein Prüfer ohne Beteiligung am Entwurf hat jede Faktenangabe gegen die Quellen geprüft. Die Muss-Punkte habe ich an der Quelle
+nachgeprüft (`g7_stufe2_s1s3.txt` Z. 5, Stufe 1 §4.3, `agent/finales_llm.py` Z. 275–277, `g7_regel0_betrieb.py` Z. 204–205) und
+bestätigt. Eingearbeitet:
+
+| Punkt | Befund | geändert |
+|---|---|---|
+| Muss 1 | „Selbsttest 08.09.: 1 % statt 5 %“ falsch: 08.09. war 0/50; 1/100 stammt vom 20.09. aus der messnorm-Anlage. Die G7-Selbsttests liegen nahe am Soll | U1 |
+| Muss 2 | S1 ist nach §3.1 „verkehrt“ (p 0,988 über P95), auch der Vergleichsarm | §0 Satz 2, U10 |
+| Soll | fehlende Ursachen Vorzeichen und Urteilsrauschen · U5 stärker (Prompt fragt nach Risiko) · P-U5 ohne festgelegte Hauptgröße, `b24` vorhanden, Bezug zu F-B fehlte · P-U1 Relevanz gegen die Drift, Grenze aus der Auflösungskurve, S1/S7 nicht in % · P-U6 Korrektur kleiner Gruppen, absolute Streuung, B5-Arme zuerst · U7 M1 auf 2024–2026 · Aufwand zu knapp · U8 nur „weitgehend“ | alle eingearbeitet (U10 und P-U10 neu, U4 erweitert) |
+| bestätigt | M-St3-Zahlen, S8/S3, M1, M0 D3, 0c, N5, Auflösungen, Zeitraum, Vorgriff 0, Dateien und Spalten (`urteil` 2.379 Zeilen, `felder` mit `gruende[].beleg`; Zielgröße 2.435 Zeilen mit `b24`) | – |
+
+## 5. Ergebnis — 17.11.2026 (`Rechenkern_02_10/scheideweg_fall4_ursachen.py` → `.txt`, Werkzeug `9e78889de3587541`)
+
+Festlegung vor dem Rechnen im Arbeitsstand (Stand 17.11. abends). **Zuerst reproduziert (R-R11):** B5 a +0,0102 p 0,483 · b −0,0333
+p 0,359 — gleich `g7_stufe3_messung.txt`. **Gegengerechnet** auf zweitem Weg (nur Standardbibliothek, ohne Modul, ohne numpy/pandas, ohne
+Kenntnis dieses Werkzeugs): alle Zahlen gleich, siehe §5.2.
+
+### 5.1 Je Ursache
+
+| # | Ergebnis | Urteil |
+|---|---|---|
+| **P-U6** Tag gegen Einstieg | Menge b: Streuung `ertrag_s` 1,10 σ, davon **zwischen Tagen 0,58 σ, innerhalb des Tages 0,93 σ** — Tagesanteil 28 % (roh `ertrag24`: 16 %, innerhalb 6,5 %). Menge a: Tagesanteil 43 % (roh 36 %). Median 6 Einstiege je Tag, 313 von 321 Tagen mit ≥ 2 | **U6 nicht belegt.** Innerhalb eines Tages bleibt viel Streuung — eine Auswahl je Einstieg hätte Platz. Die perfekte Auswahl je Tag (Orakel) trennt **−1,30 σ** (b) bzw. **−1,10 σ** (a) |
+| **P-U1** ausgeschlossen | Gefunden mit ≥ 80 %: b ab **0,2 σ ≈ 0,94 %** je Handel (G-Handel 98 %, G-Tag 79 %) = **15 % der Orakel-Trennung**; a ab **0,3 σ ≈ 1,27 %** (91 % / 72 %) = 27 %. **Nicht** ausgeschlossen: 0,1 σ ≈ 0,47 % (b 60 % / 34 %). S1/S7: ab 0,3 σ (90 % / 93 %) | **U1 teilweise belegt.** Eine Wirkung in der Größe des ganzen REGEL0-Bands gegen die Drift (D3 [−0,53; +0,37] %) bliebe unentdeckt. Größere Wirkungen (≥ 0,9 % je Handel auf b) sind ausgeschlossen |
+| **P-U3** Tagesstimmung | Tag erklärt **32 %** der Streuung der Bedenken (b; Nullwelt aus 200 Mischungen: Mittel 0,4 %, P95 1,7 %), a 29 % (Null P95 4,8 %). Tage mit ≥ 2 Einstiegen: 44 % (b) einheitlich, 56 % gemischt. Bedenken 0/1/2 = 552/1.785/42 | **U3 belegt, teilweise.** Die Bedenken sind zu einem guten Teil eine **Tagesstimmung** und fast konstant (77 % ≥ 1); der Rest ist je Asset verschieden |
+| **P-U2** Gründe | Je 100 Urteile: Stufe 1 stützt sich auf **S1 76**, S2 31, S7 28, S3 20, S4 15, S8 14 — **Kurs-Lage 2, REGEL0-Lage 1, Meldungen 4**. Stufe 0 auf **Hebel-Abstand 74** und S3 73. Stufe 2 (42) auf **Meldungen 81** (z. B. Delisting). Trendwörter selten (2–3 je 100), anders als in N5 | **U2 belegt.** Das finale LLM begründet Bedenken überwiegend mit **Marktsichten**, am meisten mit **S1 — der Sicht, die selbst verkehrt liegt**. Asset-Information nutzt es kaum, außer bei harten Meldungen (Stufe 2) |
+| **P-U5** Risiko `b24` | b: 0,219 / 0,219, Stat +0,0003, Band −0,043/+0,046, p oben 0,484. a: 0,131 / 0,161, Stat −0,031, p oben 0,783 | **U5 nicht belegt.** Bedenken sagen das Risiko „−5 % vor +5 %“ nicht voraus; auf a liefen die mit Bedenken sogar seltener in −5 % |
+| **P-U10** Vorzeichen | verkehrt: S1 (mit und ohne LLM), N5. Richtige Seite im Band: S7, S8, St3 b, M1 B. Falsche Seite im Band: S7w, St3 a | **U10 nicht durchgehend.** Keine systematische Umkehr; S1 verkehrt hängt an den **Zuständen**, nicht am LLM (Vergleichsarm +0,214) |
+| U4, U7 | nicht geprüft (LLM-Aufrufe bzw. anderer Zeitraum nötig) | offen |
+| U8, U9 | – | weitgehend geklärt / geklärt |
+
+**Das Bild in drei Sätzen:**
+1. Für eine Auswahl unter den REGEL0-Einstiegen ist **Platz** da (innerhalb des Tages 0,93 σ), und die Messung hätte jede Wirkung ab
+   15 % (b) bzw. 27 % (a) der perfekten Auswahl gefunden.
+2. Das finale LLM nutzt diesen Platz kaum: Es urteilt zu einem Drittel über den **Tag** und begründet mit **Marktsichten** (vor allem
+   S1), die selbst nicht tragen; Asset-Information zieht es nur bei harten Meldungen heran.
+3. Der Engpass liegt damit bei der **Information über das Asset zum Einstieg** und bei der **Rolle** (was das LLM bekommt und
+   beurteilen soll), nicht an Anlage, Daten, Wette oder Zielgröße. Kleine Wirkungen um 0,5 % je Handel bleiben offen (U1).
+
+⚠️ Das sind **Auskünfte**: P-U2 zählt, was das LLM **sagt**, nicht was es **kausal** treibt; P-U5 war ein neuer Blick gegen den Kurs.
+Kein Ergebnis wird hochgestuft. Was daraus für die Wege folgt, gehört in die W-Vorlagen (§3), nicht hierher.
+
+### 5.2 Gegenrechnung (zweiter Weg)
+
+| Größe | Werkzeug | zweiter Weg |
+|---|---|---|
+| n / Tage / Anteil a, b | 903/204/0,787 · 2.379/321/0,768 | gleich |
+| ICC `ertrag_s` a / b | 43,4 % / 28,2 % | 0,4341 / 0,2817 |
+| ICC `ertrag24` a / b | 35,7 % / 15,6 % | 0,3566 / 0,1558 |
+| ICC u a / b | 28,8 % / 31,6 % | 0,2884 / 0,3163 |
+| innerhalb `ertrag_s` a / b | 0,849 / 0,933 σ | 0,8491 / 0,9329 |
+| Orakel je Tag `ertrag_s` a / b | −1,097 / −1,303 σ | −1,0970 / −1,3025 |
+| Orakel roh a / b | −4,93 / −7,66 % (sortiert nach `ertrag24`) | −4,8 / −7,1 % (sortiert nach `ertrag_s`) — **Definitionsunterschied**, kein Fehler: der zweite Weg wählt nach der normierten Größe |
+| P-U5 a / b | Stat −0,0307 / +0,0003 · P95 +0,0612 / +0,0456 · p oben 0,783 / 0,484 | gleich auf 4 Stellen, gleiche Zahl Verschiebungen (203 / 320) |
+| P-U2 Belege je Stufe | Tabelle §5.1 | alle 11 Zeilen gleich (auch die leere Kennung 0,1) |

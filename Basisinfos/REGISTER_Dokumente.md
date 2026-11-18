@@ -6,16 +6,16 @@
 | Art | Anzahl |
 |---|---|
 | Plan | 22 |
-| Messplan / Vorabfestlegung | 42 |
+| Messplan / Vorabfestlegung | 43 |
 | Regelwerk / Methodik | 9 |
 | Entscheidungen / Fakten | 8 |
 | Konzept | 20 |
-| Voranalyse / Recherche | 102 |
+| Voranalyse / Recherche | 104 |
 | Lage / Bilanz / Bericht | 12 |
 | Betrieb / Technik | 5 |
 | Befund / Ergebnis | 25 |
 | Sonstiges | 3 |
-| **gesamt** | **248** |
+| **gesamt** | **251** |
 
 ## Plan
 
@@ -76,6 +76,7 @@
 | [`Vorabfestlegung_33_Zielgroesse_hoch_und_kurz_27_09.md`](Vorabfestlegung_33_Zielgroesse_hoch_und_kurz_27_09.md) | Vorabfestlegung 33 — welche Zielgröße bildet „hoch und kurz" ab? | Arbeitsblatt |
 | [`Vorabfestlegung_34_Bewertung_ohne_Ertrag_27_09.md`](Vorabfestlegung_34_Bewertung_ohne_Ertrag_27_09.md) | Vorabfestlegung 34 — die Bewertung ohne Ertrag (Weg C) | Arbeitsblatt |
 | [`Vorabfestlegung_B0_ohne_Fuenftel4_24_09.md`](Vorabfestlegung_B0_ohne_Fuenftel4_24_09.md) | Vorabfestlegung 8 — B0: trägt `oi_aenderung` auch **ohne** Fünftel 4? | Arbeitsblatt |
+| [`Vorabfestlegung_Charttechnik_Tor1_17_11.md`](Vorabfestlegung_Charttechnik_Tor1_17_11.md) | Vorabfestlegung Charttechnik Tor 1 — Marken, runde Zahlen, Trendfolge (17.11.2026) | **laufend** |
 | [`Vorabfestlegung_Funding_Abstufung_23_09.md`](Vorabfestlegung_Funding_Abstufung_23_09.md) | Vorabfestlegung 4 — tragen die unteren vier Fünftel eine Ordnung? | Arbeitsblatt |
 | [`Vorabfestlegung_Funding_Form_23_09.md`](Vorabfestlegung_Funding_Form_23_09.md) | Vorabfestlegung — hat der Funding-Beitrag die richtige FORM? | Arbeitsblatt |
 | [`Vorabfestlegung_Funding_Glaettung_23_09.md`](Vorabfestlegung_Funding_Glaettung_23_09.md) | Vorabfestlegung 6 — die Kante ist nicht das Problem, die Schwankung ist es | Arbeitsblatt |
@@ -173,6 +174,7 @@
 | [`Voranalyse_A_Positionsfuehrung_01_10.md`](Voranalyse_A_Positionsfuehrung_01_10.md) | Voranalyse A — Positionsführung als erste Optimierung der REGEL0 (ENTWURF 01.10.2026, zur Abstimmung) | Arbeitsblatt |
 | [`Voranalyse_B_Kern_stabilisieren_01_10.md`](Voranalyse_B_Kern_stabilisieren_01_10.md) | Voranalyse B — den Kern stabilisieren (M1-3), mit der Ursache der Verluste als Auskunft (ENTWURF 01.10.2026, z | Arbeitsblatt |
 | [`Voranalyse_Beitrag_Kontext_Gewicht_29_09.md`](Voranalyse_Beitrag_Kontext_Gewicht_29_09.md) | Voranalyse — Beitrag, Kontext, Gewicht: die Begriffe und das Messprogramm W1–W5 (29.09.2026) | Arbeitsblatt |
+| [`Voranalyse_Charttechnik_Marken_Trendfolge_17_11.md`](Voranalyse_Charttechnik_Marken_Trendfolge_17_11.md) | Voranalyse Charttechnik — Unterstützung/Widerstand, runde Zahlen, Trendfolge: Forschung, eigene Vorarbeit, Mes | Arbeitsblatt |
 | [`Voranalyse_DVOL_Angstmass_26_10.md`](Voranalyse_DVOL_Angstmass_26_10.md) | Voranalyse DVOL / Angstmaß — Stufe 0 Machbarkeit (26.10.2026) | Arbeitsblatt |
 | [`Voranalyse_Dashboard_LLM_28_10.md`](Voranalyse_Dashboard_LLM_28_10.md) | Voranalyse Dashboard mit Fakten und LLM-Bewertung — Bestandsaufnahme und Expertenkonzept (28.10.2026) | **laufend** |
 | [`Voranalyse_Datenbasis_alle_Assets_01_10.md`](Voranalyse_Datenbasis_alle_Assets_01_10.md) | Voranalyse — Datenbasis: alle abrufbaren Krypto-Assets stündlich (01.10.2026) | Arbeitsblatt |
@@ -233,6 +235,7 @@
 | [`Voranalyse_Richtung_Kern_30_09.md`](Voranalyse_Richtung_Kern_30_09.md) | Voranalyse RICHTUNG — Rolle A auf dem Kern ausreizen (30.09.2026) | Arbeitsblatt |
 | [`Voranalyse_S1_Ergaenzung_01_11.md`](Voranalyse_S1_Ergaenzung_01_11.md) | Voranalyse S1 — die fehlenden Krypto-Zustände als Reihen mit `bekannt_ab` (01.11.2026) | **laufend** |
 | [`Voranalyse_S2_Jobs_alte_Kette_03_11.md`](Voranalyse_S2_Jobs_alte_Kette_03_11.md) | Voranalyse G13 / W-3 S-2: Die Jobs der alten Kette (03.11.2026) | **laufend** |
+| [`Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md`](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md) | Voranalyse Scheideweg Fall 4 — warum trägt nichts? Ursachen und Prüfplan (17.11.2026) | **laufend** |
 | [`Voranalyse_Schritt1_Beitrag_verdrahten_26_09.md`](Voranalyse_Schritt1_Beitrag_verdrahten_26_09.md) | Voranalyse Schritt 1 — den Hebel-Beitrag verdrahten | Arbeitsblatt |
 | [`Voranalyse_Schritt7_Betrieb_02_10.md`](Voranalyse_Schritt7_Betrieb_02_10.md) | Voranalyse Schritt 7 — die REGEL0 in den Betrieb am Notebook (ENTWURF 02.10.2026, zur Abstimmung) | **laufend** |
 | [`Voranalyse_Spot_Neubau_04_10.md`](Voranalyse_Spot_Neubau_04_10.md) | Voranalyse Spot-Neubau — die Grundlage aus fachlicher und technischer Sicht | **laufend** |

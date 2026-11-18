@@ -1,0 +1,18 @@
+Charttechnik Tor 1 — M-C TREUER GENERATOR, Treueprobe (§13, Zielgröße z_R ohne Asset-Mittel §14/E-182) 2026-11-18 18:35: 400 Welten je Generator G-S/G-M
+echt (nur verschobene Bahnen k = 60…379): T1 -0.0269 · T2 0.0347 · T3 0.0274 · 488459 Asset-Tage, 1352 Tage
+
+Generator G-S (400 Welten): Asset-Tage je Welt 489694
+  T1 echt -0.0269 · Welten Median -0.0307 (2,5–97,5 %: -0.0399 … -0.0195) · Verhältnis 1.14 · Perzentil echt 79.5 % · Rang-p 0.4140 -> ok
+  T2 echt +0.0347 · Welten Median +0.0275 (2,5–97,5 %: +0.0205 … +0.0349) · Verhältnis 0.79 · Perzentil echt 97.2 % · Rang-p 0.0599 -> ok
+  T3 echt +0.0274 · Welten Median +0.0267 (2,5–97,5 %: +0.0242 … +0.0301) · Verhältnis 0.97 · Perzentil echt 64.5 % · Rang-p 0.7132 -> ok
+  -> Generator G-S TREU
+
+Generator G-M (400 Welten): Asset-Tage je Welt 489694
+  T1 echt -0.0269 · Welten Median -0.0303 (2,5–97,5 %: -0.0395 … -0.0205) · Verhältnis 1.13 · Perzentil echt 81.2 % · Rang-p 0.3791 -> ok
+  T2 echt +0.0347 · Welten Median +0.0275 (2,5–97,5 %: +0.0210 … +0.0358) · Verhältnis 0.79 · Perzentil echt 96.5 % · Rang-p 0.0748 -> ok
+  T3 echt +0.0274 · Welten Median +0.0264 (2,5–97,5 %: +0.0243 … +0.0284) · Verhältnis 0.96 · Perzentil echt 86.5 % · Rang-p 0.2743 -> ok
+  -> Generator G-M TREU
+
+Profil echt S_k (Auskunft): 60:-0.138 100:-0.078 140:-0.025 180:-0.046 220:+0.001 260:-0.002 300:-0.024 340:+0.001
+ERGEBNIS TREUEPROBE (beide Generatoren, je T1–T3 Rang-p >= 0,05/3): BESTANDEN
+Laufzeit 29 min. S0 und Versatz werden hier NICHT ausgegeben (erst nach bestandener Treueprobe).

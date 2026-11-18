@@ -1,0 +1,28 @@
+Charttechnik Tor 1 — MESSUNG M-C (genau einmal, 2026-11-18 21:03) · Vorabfestlegung §14 / E-182: Zielgröße z_R ohne Asset-Mittel, Nullpunkt aus 400 Welten je Generator (G-S, G-M), größeres p zählt
+Tore vor dem Lauf: Treueprobe bestanden (G-S T1 p 0.414/T2 p 0.060/T3 p 0.713 · G-M T1 p 0.379/T2 p 0.075/T3 p 0.274) · Versatz G-S -0.0299 / G-M -0.0125 σ (Abstand 0.0174, Grenze halbe Auflösung 0.0750) · Fehlalarm volle Regel oben/unten (Niveau 0,05/3): G-S 3.0/5.0 % (0.5/1.5 %) · G-M 5.0/0.2 % (1.5/0.0 %) · Auflösung 0.15 σ–0.15 σ (je nach Generator der gepflanzten Welt)
+Vorab-Tore Code: Rohdaten reproduziert (2 Welten je Generator, |Δ| < 1e-9) · zweiter Weg vorab: echt k = 100 -0.078452 = -0.078452 · synthetisch k = 0 -0.024012 = -0.024012
+Hinweis (Prüfer 18.11.): das Fehlalarm-Tor kann bei Rang-p mit Leave-one-out nicht über 5 % steigen — es prüft die Rechnung, nicht die Wirklichkeit; die gilt unter der Annahme von E-180, dass der wahre Nullpunkt zwischen G-S und G-M liegt.
+Grundgesamtheit: 498 Assets, 488459 Asset-Tage (ohne Peg). Auf die Peg-Liste nachgetragen: BFUSD · gebunden BNSOL/WBETH/WBTC 2901 Asset-Tage (0.59 %)
+
+M-C Trendfolge 14 T -> 7 T, Zielgröße z_R (gegen Tagesmittel und Asset-Mittel)
+  Tage mit Wert 1333 · pruefe_block Abstand 21: AK -0.022 -> Abhaengigkeit abgeklungen
+  Blöcke zu 21 T: 65 (Mindestmaß 20) · S0 = -0.0723 σ
+  Generator G-S: Versatz -0.0299 σ (Streuung 0.0378, 400 Welten) · S0 gegen Versatz -0.0423 σ, Band -0.1185 … +0.0350 · Rang-p oben 0.8728 unten 0.1297
+  Generator G-M: Versatz -0.0125 σ (Streuung 0.0346, 400 Welten) · S0 gegen Versatz -0.0598 σ, Band -0.1359 … +0.0176 · Rang-p oben 0.9626 unten 0.0399
+  Auskunft gepoolt (Asset-Tage): -0.0270 -> gegen gepoolten Versatz -0.0128 / -0.0202
+  Auskunft Menge mit Peg (499120 Asset-Tage): S0 -0.0674 -> gegen Versatz -0.0375 / -0.0549
+  zweiter Weg der Zahl (pandas): S0 -0.0722952444 gegen -0.0722952444 -> GLEICH
+  beide Generatoren gleiche Richtung: ja
+  Auskünfte (kein Befund):
+    z mit Asset-Mittel (alte Zielgröße, nicht treu §13): S0 -0.0284 σ
+    roh in Pp gegen Tagesmittel       : S0 -0.142 Pp, ohne Asset-Mittel -0.330 Pp (ohne synthetischen Versatz)
+    absolut in Pp (ohne Drift-Abzug)  : S0 -0.142 Pp, ohne Asset-Mittel -0.332 Pp (ohne synthetischen Versatz)
+    Kern gepoolt (4056 Asset-Tage): Mittel z_R|+ − z_R|− +0.2150 (roh)
+    Epoche 2023: S0 -0.0776 σ (348 Tage; Versatz gilt für den ganzen Zeitraum)
+    Epoche 2024: S0 -0.0062 σ (364 Tage; Versatz gilt für den ganzen Zeitraum)
+    Epoche 2025: S0 -0.1754 σ (365 Tage; Versatz gilt für den ganzen Zeitraum)
+    Epoche 2026: S0 -0.0121 σ (256 Tage; Versatz gilt für den ganzen Zeitraum)
+    Profil verschobene Bahnen z_R (k = 60…379, je 40): 60:-0.138 100:-0.078 140:-0.025 180:-0.046 220:+0.001 260:-0.002 300:-0.024 340:+0.001
+
+Holm über die drei p (M-A gemessen 18.11., je Frage das größere p der beiden Generatoren): M-A1 p 0.5295 nicht · M-A2 p 0.5095 nicht · M-C p 0.9626 nicht · Gegenrichtung M-C p 0.1297
+  M-C  -> TRÄGT NICHT — ausgeschlossen ab 0.15 σ–0.15 σ (je nach Generator der gepflanzten Welt)
