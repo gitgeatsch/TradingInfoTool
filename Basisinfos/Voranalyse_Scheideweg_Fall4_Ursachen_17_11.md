@@ -120,3 +120,20 @@ Kein Ergebnis wird hochgestuft. Was daraus für die Wege folgt, gehört in die W
 | Orakel roh a / b | −4,93 / −7,66 % (sortiert nach `ertrag24`) | −4,8 / −7,1 % (sortiert nach `ertrag_s`) — **Definitionsunterschied**, kein Fehler: der zweite Weg wählt nach der normierten Größe |
 | P-U5 a / b | Stat −0,0307 / +0,0003 · P95 +0,0612 / +0,0456 · p oben 0,783 / 0,484 | gleich auf 4 Stellen, gleiche Zahl Verschiebungen (203 / 320) |
 | P-U2 Belege je Stufe | Tabelle §5.1 | alle 11 Zeilen gleich (auch die leere Kennung 0,1) |
+
+## 6. Lösungssuche je belegter Ursache — 19.11.2026 (Vorlage, nichts gemessen, nichts entschieden)
+
+| belegte Ursache | was daraus als Lösung folgt |
+|---|---|
+| **U2** das finale LLM begründet mit Marktsichten (S1 76 je 100), kaum mit Asset-Information | Marktsichten **aus** der Eingabe; nur Information über **dieses** Asset |
+| **U3** ein Drittel der Bedenken ist Tagesstimmung | Rolle so stellen, dass der Tag **nicht** urteilen kann: **Vergleich der Einstiege desselben Tages** |
+| **U6 nicht belegt** — innerhalb des Tages 0,93 σ, perfekte Auswahl −1,30 σ (b) | Platz ist da; die Frage *„welcher der heutigen Einstiege ist besser“* ist drift-frei (Tagesklammer) und mit Regel 3 vereinbar (Querschnitt) |
+| **U1 teilweise** — gefunden ab 0,2 σ ≈ 0,94 % je Handel (b) | eine Auswahl-Messung auf b hätte dieselbe Auflösung; Wirkungen um 0,5 % bleiben auch dort offen |
+| U4 (Rauschen, Modell) offen | als Variante: mehrere Stimmen je Einstieg, Modell vor dem Prüfzeitraum (Kontamination) |
+
+**Daraus neu: W-VIII Auswahl je Tag mit Asset-Information.** Unter den REGEL0-Einstiegen eines Tages wird gereiht, nur nach
+Information über das Asset (keine S1–S8, kein Markt). Zwei Formen: **a)** LLM reiht die Einstiege des Tages gegeneinander;
+**b)** deterministisch aus registrierten Asset-Beiträgen (welche schon auf REGEL0-Einstiegen gemessen sind, klärt die Voranalyse;
+M1 prüfte Markt-Tageszustände und Börsenereignisse, 0/9). Offen und vor jeder Messung zu klären: **welche Asset-Information im
+Rückspiel überhaupt vorliegt** (E-175 hat Block 2 auf Kurs-Lage, REGEL0-Lage, Hebel-Abstand gekürzt), Kontingent und Modell
+(nur vor dem Prüfzeitraum: gpt-oss-120b, ministral-8b), Laufzeit.

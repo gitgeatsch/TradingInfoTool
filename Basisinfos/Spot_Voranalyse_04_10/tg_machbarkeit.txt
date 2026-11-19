@@ -1,0 +1,16 @@
+Zeitraum Messbasis 2017-08-17 bis 2026-09-20 · Universum 519 (ohne 19 Sonder, 11 stabil) · eingestellt (letzter Kurs > 10 T vor Ende) 183
+
+Assets je Gruppe und Monat (Hauptzeitraum 2021-01 – 2026-09, 69 Monate): Median [min … max] · davon mit Zustand R2
+  BTC n    1 [  1 …   1] · mit Zustand    1 [  1 …   1] · Anteil draußen (Zustand, kein Ertrag) Median 0 %
+  G1  n   16 [ 11 …  24] · mit Zustand   16 [ 10 …  24] · Anteil draußen (Zustand, kein Ertrag) Median 54 %
+  G2  n  325 [158 … 385] · mit Zustand  294 [ 79 … 356] · Anteil draußen (Zustand, kein Ertrag) Median 89 %
+  E2: BTC Median 1 mit Zustand · G1 Median 15 mit Zustand · G2 Median 238 mit Zustand
+  E3: BTC Median 1 mit Zustand · G1 Median 16 mit Zustand · G2 Median 318 mit Zustand
+
+Zustandsmonate je Asset im Hauptzeitraum (Assets, die je in der Gruppe waren):
+  BTC   1 Assets · Monate Median 69 · >= 24 Monate 1 · >= 48 Monate 1 · Wechsel je Asset Median 4 · eingestellt 0
+  G1   69 Assets · Monate Median 64 · >= 24 Monate 66 · >= 48 Monate 53 · Wechsel je Asset Median 8 · eingestellt 9
+  G2  512 Assets · Monate Median 39 · >= 24 Monate 347 · >= 48 Monate 214 · Wechsel je Asset Median 5 · eingestellt 181
+
+Verschiebungen der Nullwelt bei 69 Monaten und k = 12 … n−12: 46
+Gruppenwechsel G1 <-> G2: Assets, die in beiden Gruppen waren: 65

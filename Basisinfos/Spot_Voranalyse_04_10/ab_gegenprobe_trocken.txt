@@ -1,0 +1,10 @@
+TROCKEN (Zufallskurse True, kein Ergebnis):
+  T1: Gewichte eigen gegen Werkzeug max. Abweichung 2.8e-17 · C eigen 0.0 / Werkzeug 0.0 · B eigen True / Werkzeug True → GLEICH
+  T2: Gewichte eigen gegen Werkzeug max. Abweichung 0.0e+00 · C eigen 0.0 / Werkzeug 0.0 · B eigen True / Werkzeug True → GLEICH
+TROCKEN (Zufallskurse scharf, kein Ergebnis):
+  T1: Gewichte eigen gegen Werkzeug max. Abweichung 2.8e-17 · C eigen 0.83 / Werkzeug 0.83 · B eigen False / Werkzeug False → GLEICH
+  T2: Gewichte eigen gegen Werkzeug max. Abweichung 0.0e+00 · C eigen 0.84 / Werkzeug 0.84 · B eigen False / Werkzeug False → GLEICH
+
+real	5m20.467s
+user	0m0.015s
+sys	0m0.015s

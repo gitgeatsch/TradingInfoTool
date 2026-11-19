@@ -1,0 +1,14 @@
+Alt-Teil: 28 Werte · ohne Kursreihe: MON, CANTON, ASTER, VSN, AERO (5.4 % des Alt-Gewichts)
+  2019-09-01: 31 % des heutigen Alt-Gewichts mit Kurs
+  2020-10-01: 40 % des heutigen Alt-Gewichts mit Kurs
+  2021-01-01: 49 % des heutigen Alt-Gewichts mit Kurs
+  2021-07-01: 49 % des heutigen Alt-Gewichts mit Kurs
+  2022-01-01: 53 % des heutigen Alt-Gewichts mit Kurs
+  2023-01-01: 53 % des heutigen Alt-Gewichts mit Kurs
+  2024-01-01: 66 % des heutigen Alt-Gewichts mit Kurs
+  2024-07-01: 79 % des heutigen Alt-Gewichts mit Kurs
+  2024-11-21: 89 % des heutigen Alt-Gewichts mit Kurs
+  2025-07-15: 95 % des heutigen Alt-Gewichts mit Kurs
+  ≥ 50 % ab 2021-07-29 · halbjährliche Starts mit ≥ 24 Monaten bis 2026-09-20: 7
+  ≥ 60 % ab 2023-09-07 · halbjährliche Starts mit ≥ 24 Monaten bis 2026-09-20: 2
+  ≥ 80 % ab 2024-10-31 · halbjährliche Starts mit ≥ 24 Monaten bis 2026-09-20: 0

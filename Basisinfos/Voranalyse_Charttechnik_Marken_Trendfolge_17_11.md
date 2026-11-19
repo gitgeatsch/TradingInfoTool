@@ -255,3 +255,161 @@ E-165, E-170 F-C, REGISTER_Befunde 2.648/2.650) und bestätigt.
 | Muss 6 | Stundenkerzen am Desktop enden 01.10. — Menge c braucht eine NB-Kopie | §3 |
 | Soll | Holm-Familie nicht fest → Torreihenfolge; 2.648/2.650 fehlten; M-C absolut = Markt-Timing → Entscheid gegen die Drift, Tagesblöcke, Selbsttest; M-A-Parameter vorab; Kap. 105/108.3/108.4 genauer; `pruefe_ohne_widerstand` laufen lassen; Deprez/Frömmel; Ampel-Wortlaut Elliott; Menge c 20.069/19.453 | alle eingearbeitet |
 | bestätigt | Kap. 104–115-Zahlen, Methodik 2.74/2.21.4, `marken` in 0.1e/0.2, `momentum`-Kandidaten, 2.604, E-133/E-151/F-B, Daten (537/538 Symbole, 174 eingestellt, Referenzmenge 10.732/127), Regel-3-Zuordnung, Forschungszahlen in Stichproben (Osler, Corbet, STW p 0,322, Fonseca, Liu/Tsyvinski) | – |
+
+## 9. Zusatzinfo Trendfolge (Nutzer 19.11.) — gegen unsere Messungen, in drei Ebenen (nichts neu gemessen)
+
+**Anlass:** vier Folien desselben Videos (Nutzer 19.11.): *Zeitebenen trennen* (Woche/Tag = Richtung „darf ich kaufen“, 4 h =
+Timing, 15 min = Rauschen) · *drei objektive Werkzeuge* (200-Tage-Linie, 12-Monats-Vergleich, Marktstruktur höhere Hochs/Tiefs) ·
+*der echte Vorteil: weniger Absturz, nicht mehr Rendite* (S&P 500 1901–2012, 10-Monats-Linie: 10,2 % statt 9,3 % je Jahr, größter
+Einbruch −50,3 % statt −83,5 %) · *Checkliste* (Trend mit fester Regel, nur in Trendrichtung, Einstieg an Zonen, Stop unter das
+letzte Tief, Positionsgröße = Risiko ÷ Stop-Abstand). Auftrag: für Aktien/Rohstoffe als belegt bewertet — für uns in Ebenen prüfen:
+**1** ganz Krypto · **2** Kernwerte **nach Nutzerwort** BTC, ETH, SOL, LINK (im System ist der Kern BTC/ETH/SOL, K-4; LINK ist
+Klasse H) · **3** nur BTC; Multiasset später vormerken.
+
+**Das Ergebnis in einem Satz:** Der Folien-Effekt *weniger Absturz* zeigt sich auch bei uns — aber überall, wo gemessen, kommt er
+zum großen Teil vom **Draußensein**, nicht von der **Trendinformation**: zufällig gelegte Phasen gleicher Länge leisten fast dasselbe.
+
+### 9.1 Was die Folien behaupten — und was M-C (18.11.) gemessen hat
+
+| | Folien (Faber-Form) | M-C 18.11. |
+|---|---|---|
+| Frage | **absolut, Zeitreihe:** bin ich drin oder draußen? | **relativ, Querschnitt:** sind Werte mit positivem 14-T-Vorzeichen besser als die anderen **desselben Tages**? |
+| Horizont | 10 Monate / 200 T / 12 Monate, gehalten Monate | 14 T Signal, 7 T Ziel |
+| Markt | steckt **drin** (das ist der Nutzen) | **abgezogen** (Tagesklammer; die „absolute“ Auskunft ist deshalb mit −0,142 Pp gleich der relativen) |
+| behaupteter Nutzen | kleinerer Absturz | Vorsprung gegen andere Assets |
+
+⇒ **M-C kann die Folien bauartbedingt nicht beantworten.** Die Folien-Frage ist bei uns aber **schon gemessen**, getrennt:
+
+### 9.2 Ebene 3 — nur BTC: **gemessen, genau in Folienform** (E-126; Spot-Voranalyse §60.5/§60.6, 21.10.2026)
+
+- Regel **R2 = 10-Monats-Linie** (Faber), BTC ↔ EURCV, 2011–2026 in EUR, Nullwelt = Zustandsreihe zirkulär verschoben
+  (gleicher Anteil draußen, gleiche Phasenlängen); **R1 = 200-T-Linie** und **R3 = 12-Monats-Vergleich** als Auskunft.
+- **Der Absturz-Teil der Folie wird reproduziert:** größter Rückgang Teil B −73 % statt −83 % (Teil A −83 % statt −92 %); in
+  **allen 15 Jahresstarts** 2012–2026 kleiner, um 10–32 Pp. **Der Rendite-Teil nur halb:** Teil B 1,40 × Halten, Teil A **0,735 ×**.
+- **Gegen Zufall gleicher Länge:** Nullwelt-Rang Rückgang 0,73 (A) / 0,80 (B) — nicht über der Schwelle 0,90; Endvermögen 0,91 (A,
+  **besteht**) / 0,86 (B, nicht) — das Kriterium verlangt beide Teile. Die Monate **draußen** waren im Mittel **positiv** (+4,0 % /
+  +0,9 %). Ausstieg 54–158 T nach dem Hoch, Wiedereinstieg 50–199 T nach dem Tief; schnelle Abstürze (2013, 2021-04) gar nicht
+  erfasst. Quelle: *„ein großer Teil davon ist **Mechanik**“* — wer ein Drittel der Zeit draußen ist, hat auch bei zufällig
+  verschobenen Phasen einen kleineren Rückgang. **R1 (200 T)** 0,43 / 0,80 × Halten, **R3 (12 M)** 0,55 / 0,59 × — beide schlechter.
+  Zerbrechlich: wird in B nur der **Zustand** aus USD gerechnet, 1,63; rechnet man A **ganz** in USD, 1,02.
+- Dazu: **2.599** schneller Regimewechsel BTC trägt nicht · **E-133** BTC 200 T als Marktfilter für REGEL0 nicht entscheidbar ·
+  **E-151 (L2-a)** BTC über 200 T als Hebel-Regime für BTC/ETH/SOL nicht entscheidbar (Selbsttest: Fehlalarm BTC 6 %, ETH 9 %;
+  72 Wechsel in 12 Jahren, Auflösung erst +3 Pp je 7 T).
+- **Was die Faber-Studie nicht hatte:** die Nullwelt mit gleicher Phasenstruktur. Ohne sie hätten wir beim Absturz dasselbe gefunden.
+
+**Urteil Ebene 3:** gemessen, trägt nicht (der Zeitpunkt ist nicht besser als Zufall). Neu messen hieße dieselbe Regel nachstellen
+(§60.5: *„dieselbe Regel wird nicht nachgestellt“*, R-R11); neue Jahre sind nicht in Sicht.
+
+### 9.3 Ebene 2 — Kernwerte: **ETH gemessen, SOL und LINK nicht**
+
+- **ETH mit R2** (E-126, Auskunft ab 2016-06): **0,135 × Halten**, Rückgang gleich (−93,6 %) — deutlich schlechter als BTC.
+- **SOL** (Daten ab 2020-08) und **LINK** (ab 2019-01): nie mit der Regel gerechnet. Bärenphasen nach der Definition von §60.6
+  (Zickzack −50 % / +100 %, nachgezählt auf `messdaten.db`, nur lesend, zweimal unabhängig):
+
+  | | abgeschlossen | laufend | nicht zeitgleich mit BTC |
+  |---|---|---|---|
+  | BTC (ab 2017-08) | 4 | 2025-10 → (−53 %) | – |
+  | SOL | 4 (2020-08, 2021-05, 2021-11 → 2022-12, **2025-01 → 04**) | 2025-09 → (−75 %) | 2020-08 → 12, 2025-01 → 04 |
+  | LINK | 7 (u. a. **2024-03 → 08**, **2024-12 → 2025-04**) | 2025-08 → (−73 %) | 2019, 2020 (dreimal), 2024 (zweimal) |
+
+  ⇒ Ebenso viele Fälle wie bei BTC, zum Teil **unabhängig** von BTC. **Messbar wie E-126** — beschreibend, mit derselben Regel und
+  derselben Nullwelt, ohne Parametersuche. Erwartung nach ETH und BTC eher nein, aber nicht vorweggenommen.
+- **Hinweise in beide Richtungen (kein Befund):** M-C-Auskunft **Kern gepoolt +0,215** (z_R, roh, 4.056 Asset-Tage, ohne Versatz —
+  zeigt eher **Trendfolge beim Kern**, gegen −0,072 σ über alle). `schnitt` (Abstand zum eigenen 200-T-Schnitt) ist ein
+  **Querschnitts**-Rang, also dieselbe Bauart wie M-C, und als Beitrag **offen**: die Werte vom 31.08. sind abgelöst (2.153,
+  Vorzeichen gedreht), die Wirkung ist zu vier Fünfteln Auswahl-Artefakt (2.222/2.335, Spearman +0,704 mit dem 250-T-Momentum) und
+  hält über die Zeit nicht (2.145-zeit). Für die Folien-Frage taugt er nicht.
+
+**Urteil Ebene 2:** ETH nein; **SOL und LINK sind offen und in E-126-Form messbar** (Aufwand ≈ 1–2 h, Messplan vorab).
+
+### 9.4 Ebene 1 — ganz Krypto: **Querschnitt gemessen; der Draußen-Zustand je Asset ebenfalls**
+
+- **Querschnitt** (relativ): M-C 14 T → 7 T trägt nicht (18.11.; Profil der verschobenen Bahnen in σ (z_R) = verzögerte Signale
+  über 2–12 Monate: −0,138 bei 60 T, −0,078 bei 100 T, danach ≈ 0) · `momentum` 250 T Querschnitts-Rang trägt nicht (09.09.) ·
+  Rückgang vom Jahreshoch trägt nicht (29.08.) · Spot-Zeitpunktregeln §15, §17, §18 schlagen BTC nicht.
+- **Ganzer Markt nach BTC-Trend** („darf ich überhaupt kaufen?“): W-III, E-133 nicht entscheidbar · **M-0b** BTC-Abstand zum
+  Schnitt gegen den Ertrag aller Assets im Folgemonat ρ −0,27, p 0,11, trägt nicht · **§52.2**: Watchlist-Zelle 12 M bei BTC
+  **unter** 200 T **+38 %** — draußen wäre eher entgangen.
+- **Der Draußen-Zustand je Asset ist gemessen — V-2b** (Spot §2.2; Messbasis 116 Assets **mit** eingestellten, 2024–26, absolut,
+  90 T danach): **unter dem eigenen 200-T-Schnitt** 2024 +2,4 % · 2025 −23,2 % · 2026 −16,5 % — gegen **jeden beliebigen Tag**
+  −11,6 % · −27,2 % · −17,0 %. Unter dem Schnitt lief es **nicht schlechter als zufällig**. Draußen sein hätte 2025/26 viel Verlust
+  erspart — aber genau so viel wie an jedem anderen Tag: das ist das **Regime** (2.598), nicht die Trendinformation. Umgekehrt:
+  **30 % darüber** war in allen drei Jahren am schlechtesten (−32,7 / −46,3 / −25,2 %) — eher gegen „nur in Trendrichtung“.
+- **Zeitreihen-Regel je Altcoin:** **Spot §17 M3** (Coin/BTC über dem 50-T-Schnitt kaufen, darunter verkaufen; H/M/S, E2/E3)
+  **trägt nicht** — Haltedauer 8–14 T, 14–23 % der Handel schlagen BTC, E3 M/S Rang 0,00. Die Führung mit **200-T-Ausstieg in
+  USD** (§14.4 S5) ist formal nie gelaufen; ihre Vorfrage (ist der Zustand draußen **schlechter** als zufällig?) beantwortet V-2b
+  für 2024–26 mit **nein**. Altbestand: Umbauplan Kap. 12.8 (37 Symbole, Trefferquote mit Stop/CRV): Trend 250 T +0,7 Pp trägt
+  nicht, Abstand zur 50-T-Linie +8,1 Pp.
+- **Was trägt bzw. fast trägt, ist kein Trendsignal, sondern Verlustbegrenzung:** B5 **X2** Nachlauf −35 % / Notbremse −50 %
+  (§21.6) — E3-Korb **−4 % statt −42 %**, kein Absturz ≤ −70 % mehr (statt 34 %); nach der festen Regel **knapp nicht bestätigt**
+  (Bootstrap E2 0,81 < 0,95). Ebenso E-158 Lauf A (Hebelgröße nach ATR): Rückgang −16 %, Rang 0,991, „Bremse ohne Ertragsverlust“,
+  aber nicht trennbar.
+
+**Urteil Ebene 1:** Querschnitt nein; der Draußen-Zustand nach dem eigenen 200-T-Schnitt trägt 2024–26 keine Information über das
+Regime hinaus (V-2b). Offen bleibt nur die **Verlustbegrenzung** (X2) für die Spot-Führung — Strang 2, nach E-169 erst Eckpunkte.
+
+### 9.5 Die Checkliste gegen unseren Stand
+
+| Folie | bei uns |
+|---|---|
+| Trend mit fester Regel | E-126 (BTC, ETH), L2-a, E-133 — siehe oben |
+| nur in Trendrichtung handeln | REGEL0 ist eine **Gegenbewegungs**-Wette; Trend des Assets bei REGEL0-Einstiegen aller Assets (E-165-h1b, Haltedauer) trägt nicht; V-2b: „30 % darüber“ am schlechtesten |
+| Einstieg an echten Zonen (Unterstützung, runde Zahl) | **M-A 18.11. trägt nicht** (Swing p 0,53, rund p 0,51); POC nie gemessen (Volumen in Stundenkerzen da) |
+| Stop unter das letzte Tief, Gewinne laufen lassen | Hebel: ATR-Stop; E-165 Haltedauer im Trend trägt nicht; Spot: X2 Nachlauf stark, knapp nicht bestätigt |
+| Positionsgröße = Risiko ÷ Stop-Abstand | Risikoregel, kein Signal (Fakt); Hebelgröße nach ATR „nicht trennbar“ (E-158) |
+| Zeitebenen: groß Richtung, klein Timing | „groß“ = Marktzeitpunkt (W-III, nicht entscheidbar); „klein“ = REGEL0 (Stunden) |
+
+### 9.6 Multiasset — vorgemerkt (Strang 3)
+
+Für Aktien, Anleihen, Rohstoffe ist der Trendfilter als **Bremse** belegt (E-129 R-A: *„Bremsen für Rückgänge … Trendfilter über
+mehrere Anlageklassen“*, engere Wahl W1 *Multi-Asset-Grundportfolio mit Trendfilter — Risiko, nicht Rendite*). Dort ist er
+Kandidat, wenn Strang 3 geöffnet wird; die Nullwelt mit gleicher Phasenstruktur (§9.2) gehört dann in den Messplan — sonst misst
+man wie die Folie das Draußensein mit.
+
+### 9.7 Gegenprüfung (19.11.2026, unabhängig, nur lesend)
+
+| Punkt | Befund | geändert |
+|---|---|---|
+| Muss 1 | `schnitt`-Werte abgelöst (2.153) und Richtung verkehrt gelesen; 2.222/2.335/2.145-zeit fehlten | §9.3 neu |
+| Muss 2 | V-2b (Draußen-Zustand je Asset, 2024–26) fehlte — beantwortet die Vorfrage gegen die Regel | §9.4 neu, Urteil geändert |
+| Muss 3 | Spot §17 M3 (Trendregel je Coin, trägt nicht) fehlte | §9.4 |
+| Muss 4 | SOL/LINK „ein bis zwei Phasen, zeitgleich mit BTC“ falsch: 4 + 1 bzw. 7 + 1, teils unabhängig — **selbst nachgezählt, gleich** | §9.3 neu, Urteil geändert |
+| Muss 5 | M-C-Auskunft Kern gepoolt +0,215 fehlte | §9.3 |
+| Soll | Teil A besteht S3 (0,91); „großer Teil Mechanik“; USD-Varianten; Rendite-Teil nur halb; Zitat aus §60.5 statt E-126; E-165-h1b auf allen Assets; `schnitt` Querschnitt; Profil 100 T und Einheit; §15/§17/§18; M-0b und §52.2; Kap. 12.8; Kern-Definition | alle eingearbeitet |
+| bestätigt | alle Zahlen aus §60.6, E-133, E-151, 2.599, E-165-h1b, 2.145, M-A, M-C, `momentum`, 29.08., §14.4/§14.6, §21.6, §30.2, E-158, E-129, E-169, Datenbeginn SOL/LINK | – |
+
+### 9.8 Klarstellung Nutzer 19.11. — gefragt ist die GRUPPE, nicht einzelne Werte
+
+*„ich habe nur beispiele für größere Assets gebracht deine Aufgabe wäre zu Unterscheiden wo die Anwendung sinn macht - btc mit
+Sonderstellung danach ALTcoins eth sol usw.“* ⇒ Die Ebenen sind **Gruppen**: **BTC** (Sonderstellung) · **große Altcoins**
+(ETH, SOL, LINK … — Klasse H) · **übrige Altcoins** (Klassen M/S). Stand je Gruppe:
+
+| Gruppe | gemessen | Lage |
+|---|---|---|
+| BTC | E-126, genau Folienform | trägt nicht als Zeitpunkt; kleinerer Absturz = Mechanik des Draußenseins |
+| große Altcoins | nur ETH (0,135 × Halten, Absturz gleich) | als **Gruppe** nie gemessen; erholen sich meist wie BTC → dasselbe Verspätungsproblem, dazu mehr Fehlausstiege |
+| übrige Altcoins | V-2b gepoolt (116 Assets, 2024–26, 90 T, **ohne** Gruppentrennung); §17 M3 gegen BTC | Draußen-Zustand nicht schlechter als zufällig; X2 Nachlauf stark, knapp nicht bestätigt; erholen sich oft nicht → hier hätte eine Bremse am ehesten Sinn |
+
+Die Unterscheidung wäre **eine** Messung: Regel R2 und Nullwelt wie E-126, je Asset auf der Messbasis (mit eingestellten Werten),
+ausgewiesen je Gruppe, BTC als schon gemessene Referenz (R-R11: zuerst reproduzieren).
+
+### 9.9 Berichtigung 19.11.2026 (Methodenprüfung und Expertenrecherche) — §9.2, §9.4 und §9.8 gelten nur mit diesen Änderungen
+
+| Stelle | bisher | richtig |
+|---|---|---|
+| §9.2 BTC | „nicht besser als Zufall“, „vom Draußensein, nicht von der Trendinformation“ | **Teil B nicht trennbar** (0,80 / 0,86), Rückgang **deutlich besser als der Median der Zufallslage** (−73 % gegen −80 %, Halten −83 %); **Teil A nicht entscheidbar** (schon ein um 3 Monate verzögertes Orakel trennt dort nicht); S1/S4 waren ungültig gestellt; draußen kumuliert −29 % — Spot §60.7 |
+| §9.4 V-2b | Draußen-Zustand ohne Information | **für den Filter nicht gemessen.** Der Bezug „jeder Tag“ besteht 2025 zu 79 % (27.644 von 34.891), 2026 zu 88 % aus den Unter-Tagen selbst; je Kalenderjahr fällt der Regimewechsel heraus; Assets, die binnen 90 T eingestellt wurden, fehlen. Lesbar ist nur: beim **Kauf** über 90 T lag „über dem Schnitt“ eher schlechter als „unter“ |
+| §9.4 Spot §17 M3 | Zeitreihen-Trendregel je Coin trägt nicht | **relativer Einstieg gegen BTC** trägt nicht; die Nullwelt behielt die Ausstiegsregel, geprüft ist nur der Einstieg (Urteil nach Kosten, brutto gleich) |
+| §9.4 X2 | knapp nicht bestätigt | Überlegenheit gegen Halten in E2 nicht belegt (0,81); **gegen Zufall gleicher Dauer Rang 0,99 / 1,00** — der einzige Beleg im Projekt, dass ein Ausstieg nach dem Preispfad Information trägt; −35 % auf E2 gewählt |
+| §9.1 / Arbeitsstand 18.11. | „M-C Trendfolge trägt nicht, W-X entfällt“ | **M-C (relative 14-T-Richtung gegen die Drift) trägt nicht**, W-X entfällt **nur in dieser Form**; die absolute Zeitreihen-Frage ist damit nicht beantwortet |
+
+**Aus der Recherche** (19.11., Quellen mit Einstufung im Arbeitsstand): Die Krypto-Evidenz für absolute Trendregeln liegt bei
+**Tagen bis Wochen** (Detzel u. a. 2021 [A]: BTC, SMA 5–100 T, Sharpe höher, max. Rückgang −66…−70 % statt −89,5 %, Rendite nicht
+höher, brutto, bis 2017; Liu/Tsyvinski 2021 [A]: TSMOM 1–3 Wochen, Bootstrap-t deutlich kleiner; Zarattini u. a. 2025 [S]:
+Donchian-Ensemble mit Zielvolatilität, Top-20 ohne Überlebensverzerrung). **Eine Studie zum 10-Monats-Filter bei Krypto gegen eine
+Nullwelt gibt es nicht** — E-126 ist die einzige. Bei kleinen Coins spricht die Evidenz eher für **Umkehr** (Zaremba 2021 [A],
+Dobrynskaya 2023 [A]). Methodisch: Volatilitätsskalierung trennen (Kim/Tse/Wald 2016 [A]), je Asset statt gepoolt (Huang u. a.
+2020 [A]), Delistings einbeziehen (Ammann u. a. 2022 [S]: Überlebensverzerrung 62 % p. a. bei Gleichgewichtung).
+
+⇒ Die **Gruppenfrage ist offen** und wird mit der Vorabfestlegung `Vorabfestlegung_Trendfilter_Gruppen_19_11.md` gemessen.
+

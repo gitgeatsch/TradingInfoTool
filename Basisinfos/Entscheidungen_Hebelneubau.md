@@ -1537,6 +1537,8 @@ Der Engpass ist die **Information**, nicht das Modell. Dazu kommt ein Kontaminat
 
 **Betrieb:** unverändert. **Gesamtbild:** Der Regimewechsel liefert bei BTC weder schnell (2.599) noch langsam (§60) einen Zeitpunkt.
 
+**Berichtigung 19.11.2026** (Methodenprüfung, nachgerechnet, Spot §60.7): Die Zahlen bleiben, das Urteil war zu stark. Teil A ist **nicht entscheidbar** (ein um 3 Monate verzögertes Orakel trennt dort nicht), Teil B ist **nicht trennbar** (R2 0,80 / 0,86 bei auflösender Anlage). S4 (Zickzack mit 7-Tage-Einbruch) und S1 (arithmetisch statt kumuliert; kumuliert draußen in B −29 %) waren ungültig gestellt. „Großer Teil Mechanik“ ist falsch: der Rückgang der Regel liegt deutlich über dem Median der Zufallslage.
+
 # E-127 · Grid-Trading endet an der Größe: die Rückkehr zur Mitte ist rund zehnmal zu klein für die Gebühr (22.10.2026)
 
 **22.10.2026** · Nutzer: *„ok, können eine kurze Prüfung machen für W-A, dann müssen wir u. U. zurück zu Alternativen oder Bestehendes noch einmal analysieren.“*

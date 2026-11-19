@@ -1,0 +1,13 @@
+  Kopie: alle w gleich                       OK
+  nie: Endwert = w·B + (1−w)·A               OK
+  jährlich: Endwert per Hand                 OK
+  Reihenende -> Bargeld zum letzten Kurs     OK
+  Bootstrap: gleiche Reihen -> Band 0        OK
+  Alt-Index eines Werts = dessen Erträge     OK
+  Absturz: größter Rückgang w=0 im Fenster   OK
+  Absturz: Hoch der Mischung nach BTC-Hoch   OK
+  netto = brutto ohne Umschichtung (Kopie)   OK
+  netto < brutto mit Umschichtung            OK
+D1 V2 R2 in USD: je Start 1.368 / 1.238 / 1.005 / 0.990 / 0.961 · Median 1.0046 · Rückgang Median -62.3 % · BTC -58.7 % · V2 R0 ab 2021 1.003
+  R-R11 gegen D1 (1,00 · −62 % · −59 % · 1,00; Toleranz ±0,01 / ±1 Pp): BESTANDEN
+D1 V2 R2 in EUR: je Start 1.400 / 1.263 / 1.004 / 0.990 / 0.963 · Median 1.0043 · Rückgang Median -65.1 % · BTC -61.4 % · V2 R0 ab 2021 1.012

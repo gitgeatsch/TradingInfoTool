@@ -5,8 +5,8 @@
 
 | Art | Anzahl |
 |---|---|
-| Plan | 22 |
-| Messplan / Vorabfestlegung | 43 |
+| Plan | 23 |
+| Messplan / Vorabfestlegung | 46 |
 | Regelwerk / Methodik | 9 |
 | Entscheidungen / Fakten | 8 |
 | Konzept | 20 |
@@ -15,7 +15,7 @@
 | Betrieb / Technik | 5 |
 | Befund / Ergebnis | 25 |
 | Sonstiges | 3 |
-| **gesamt** | **251** |
+| **gesamt** | **255** |
 
 ## Plan
 
@@ -75,6 +75,7 @@
 | [`Vorabfestlegung_32_Schwelle_Streckenanfang_27_09.md`](Vorabfestlegung_32_Schwelle_Streckenanfang_27_09.md) | Vorabfestlegung 32 — die Schwelle auf Streckenanfängen | Arbeitsblatt |
 | [`Vorabfestlegung_33_Zielgroesse_hoch_und_kurz_27_09.md`](Vorabfestlegung_33_Zielgroesse_hoch_und_kurz_27_09.md) | Vorabfestlegung 33 — welche Zielgröße bildet „hoch und kurz" ab? | Arbeitsblatt |
 | [`Vorabfestlegung_34_Bewertung_ohne_Ertrag_27_09.md`](Vorabfestlegung_34_Bewertung_ohne_Ertrag_27_09.md) | Vorabfestlegung 34 — die Bewertung ohne Ertrag (Weg C) | Arbeitsblatt |
+| [`Vorabfestlegung_Aufteilung_BTC_Alts_19_11.md`](Vorabfestlegung_Aufteilung_BTC_Alts_19_11.md) | Vorabfestlegung Aufteilung BTC zu Altcoins — drei Bestandsfragen (19.11.2026) | Arbeitsblatt |
 | [`Vorabfestlegung_B0_ohne_Fuenftel4_24_09.md`](Vorabfestlegung_B0_ohne_Fuenftel4_24_09.md) | Vorabfestlegung 8 — B0: trägt `oi_aenderung` auch **ohne** Fünftel 4? | Arbeitsblatt |
 | [`Vorabfestlegung_Charttechnik_Tor1_17_11.md`](Vorabfestlegung_Charttechnik_Tor1_17_11.md) | Vorabfestlegung Charttechnik Tor 1 — Marken, runde Zahlen, Trendfolge (17.11.2026) | **laufend** |
 | [`Vorabfestlegung_Funding_Abstufung_23_09.md`](Vorabfestlegung_Funding_Abstufung_23_09.md) | Vorabfestlegung 4 — tragen die unteren vier Fünftel eine Ordnung? | Arbeitsblatt |
@@ -90,6 +91,8 @@
 | [`Vorabfestlegung_S1_S4_H_Annahmen_25_08.md`](Vorabfestlegung_S1_S4_H_Annahmen_25_08.md) | – | vor Messstandard (2026-08-26) |
 | [`Vorabfestlegung_Scheideweg_Ende_November_08_11.md`](Vorabfestlegung_Scheideweg_Ende_November_08_11.md) | Vorabfestlegung Scheideweg Ende November — welches Ergebnis führt auf welchen Weg (08.11.2026) | **laufend** |
 | [`Vorabfestlegung_Stundenbasis_24_09.md`](Vorabfestlegung_Stundenbasis_24_09.md) | Vorabfestlegung 10 — der Hebel auf der Stundenbasis | Arbeitsblatt |
+| [`Vorabfestlegung_Trendfilter_Gruppen_19_11.md`](Vorabfestlegung_Trendfilter_Gruppen_19_11.md) | Vorabfestlegung Trendfilter je Gruppe — BTC, große Altcoins, übrige Altcoins (19.11.2026) | Arbeitsblatt |
+| [`Vorabfestlegung_Trendfilter_je_Asset_19_11.md`](Vorabfestlegung_Trendfilter_je_Asset_19_11.md) | Vorabfestlegung Trendfilter je Asset — Fassung 2 (19.11.2026) | Arbeitsblatt |
 | [`Zielgroessen_und_Erfolgsmasse.md`](Zielgroessen_und_Erfolgsmasse.md) | – | vor Messstandard (2026-08-26) |
 
 ## Regelwerk / Methodik

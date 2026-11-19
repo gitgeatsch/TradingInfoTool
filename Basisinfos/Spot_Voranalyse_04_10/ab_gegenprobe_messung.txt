@@ -1,0 +1,9 @@
+  w 40.0 %: größte Abweichung Endvermögen ÷ BTC 7.77e-16 · Rückgang 2.22e-14 Pp über 11 Starts
+  w 70.0 %: größte Abweichung Endvermögen ÷ BTC 3.33e-16 · Rückgang 1.11e-14 Pp über 11 Starts
+  w 26.4 %: größte Abweichung Endvermögen ÷ BTC 5.55e-16 · Rückgang 2.22e-14 Pp über 11 Starts
+  T1: Gewichte eigen gegen Werkzeug max. Abweichung 2.8e-17 · C eigen 0.7 / Werkzeug 0.7 · B eigen False / Werkzeug False → GLEICH
+  T2: Gewichte eigen gegen Werkzeug max. Abweichung 0.0e+00 · C eigen 0.69 / Werkzeug 0.69 · B eigen False / Werkzeug False → GLEICH
+
+real	1m18.186s
+user	0m0.000s
+sys	0m0.046s

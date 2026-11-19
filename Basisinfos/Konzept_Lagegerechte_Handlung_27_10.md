@@ -34,7 +34,7 @@ Jede Handlung beantwortet vier Fragen: **Ob** (handeln überhaupt), **Welches** 
 
 | Frage | Stand | Beleg |
 |---|---|---|
-| **Ob** – steigt der Markt, welches Regime? | ⛔ nicht vorab erkennbar. Die Grenze ist die Zahl der Regimewechsel, nicht die Rechenzeit; selbst ein Orakel-Filter ist von Zufall nicht zu trennen | 2.599 · E-133 · E-126 |
+| **Ob** – steigt der Markt, welches Regime? | ⛔ nicht vorab erkennbar. Die Grenze ist die Zahl der Regimewechsel, nicht die Rechenzeit; selbst ein Orakel-Filter ist von Zufall nicht zu trennen | 2.599 · E-133 (Berichtigung 19.11.: E-126 gehört nicht hierher — dort trennt die Nullwelt das Orakel, Spot §60.7) |
 | **Welches** – Auswahl des Assets | ◐ auf 12 Monate geordnet (Fortbestand, B4), auf 1 Monat und 24 h nicht belastbar | E-142 · E-154 |
 | **Wann** – Einstieg je Asset | ⛔ die REGEL0 ist nicht robust (Plus nur aus der Reife-Regel am Datenbeginn) | E-139 · E-156 |
 | **Extreme** – kurze, hohe Anstiege | ✔ `momentum_kurz` und `rsi` ordnen die Extreme (Fall-Kontrolle, Lift ≈ 1,9 unter der strengsten Kontrolle), obwohl sie im Mittel nichts bewegen | 2.648 · 2.597 |

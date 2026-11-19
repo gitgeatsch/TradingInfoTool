@@ -7584,3 +7584,25 @@ Nutzer 21.10.: *„ja Messplan so festlegen, prüfen gegenprüfen und doku“*.
 | **Schnelle Abstürze fängt sie gar nicht** | 2013 und 2021-04 blieb sie drin (0 % vermieden) |
 | **Was bleibt** | ein kleinerer größter Rückgang, aber nicht besser als zufällig verschobene Phasen gleicher Länge, und mit Ertragsverlust in Teil A. Kein Signal, kein Fakt für die Mail |
 | **Für das Gesamtbild** | Damit ist auch die **langsamste** Form eines Marktzeitpunkts geprüft. Der Regimewechsel liefert bei BTC keinen Zeitpunkt, an dem sich der Bestand besser führen ließe als durch Halten, weder schnell (2.599) noch langsam (hier) |
+
+### 60.7 Berichtigung 19.11.2026 — die Messung war richtig gerechnet, das Urteil zu stark (Methodenprüfung, nachgerechnet)
+
+Anlass: Nutzer 19.11. *„prüfen ob wir in unserem Ansatz etwas vergessen haben oder nicht korrekt gemessen wurde“*. Unabhängige
+Methodenprüfung (nur lesend) und eigene Nachrechnung mit eigenem Code (`Spot_Voranalyse_04_10/ma_positivkontrolle.py` → `.txt`, Funktionen aus `ma_messung.py`,
+`coinmetrics.db` nur lesend). **Die Zahlen von §60.6 bleiben, die Lesart ändert sich.**
+
+| | Befund | nachgerechnet |
+|---|---|---|
+| **Positivkontrolle fehlte** | Orakel draußen vom Hoch- bis zum Tiefmonat jeder bestätigten Phase, an beiden Enden um L Monate verzögert, gegen dieselbe Nullwelt | **Teil A:** bis L = 2 Rang 1,00 / 1,00, bei **L = 3 nur 0,78** (Rückgang) / 0,96, bei L = 4 0,62 / 0,93 und 0,82 × Halten. **Teil B:** bis L = 4 noch 0,98 / 0,95 |
+| ⇒ **Teil A nicht entscheidbar** | jede Trendregel hat 2–6 Monate Verzögerung (R2: 54–199 T); Teil A hängt fast nur an der kurzen Phase 2011 | „in A **und** B“ war für jede Trendregel unerreichbar |
+| ⇒ **Teil B: nicht trennbar** | die Anlage löst dort auf; R2 liegt mit 0,80 / 0,86 unter der Schwelle 0,90 | Urteil „trägt nicht“ → **„nicht trennbar“** |
+| **S4 unerfüllbar** | die Zickzack-Phasen enthalten Einbrüche von Tagen (2013-04-09 → 04-16, 7 T), die keine Monatsregel fangen kann — auch das Orakel L = 0 nicht | S4 war **ungültig gestellt**; auf den vorab in §60.3 genannten langen Phasen vermeidet R2 in jeder einen Teil (12 / 25 / 14 / 49 %) |
+| **S1 falsche Größe** | arithmetisches Mittel der Monatsrenditen draußen (+0,9 % in B) statt des **kumulierten** Ertrags draußen | B kumuliert draußen **−29 %** (= 1/1,401 − 1, ohne Kosten eine Identität). Die Umkehr lag in B **vor** |
+| **„großer Teil Mechanik“ falsch** | Median der Nullwelt beim Rückgang −91,9 % (A) / −80,1 % (B), Halten −92,2 % / −83,0 % | das Draußensein allein erklärt 0,3 bzw. 2,9 Pp von 9,5 bzw. 10 Pp; der Rückgang der Regel liegt **deutlich über dem Median der Zufallslage**, aber 20–27 % der Verschiebungen sind ebenso gut |
+
+**Richtige Lesart:** *R2 senkt bei BTC den größten Rückgang deutlich und mehr als eine typische zufällige Lage gleicher Länge; in
+Teil B mit 1,40 × Halten; trennbar von Zufall ist das bei vier langen Bärenphasen nicht (Rang 0,80 / 0,86). Teil A ist mit dieser
+Anlage nicht entscheidbar.* Offen bleiben: Nullwelt-Ränge für den Zustand aus USD (B 1,631), effektive Zahl unabhängiger
+Verschiebungen (≈ 5–10 statt 94), Vergleich mit einem festen Mix gleicher mittlerer Gewichtung (≈ 68 % BTC).
+Weiter verfolgt in `Vorabfestlegung_Trendfilter_Gruppen_19_11.md`.
+

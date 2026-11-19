@@ -1,0 +1,5 @@
+Orakel L=0: A Rang Rückgang 1.00 / Endverm. 1.00 (E/H 9.98, draußen 31 %) · B Rang Rückgang 1.00 / Endverm. 1.00 (E/H 11.17, draußen 31 %)
+Orakel L=1: A Rang Rückgang 1.00 / Endverm. 1.00 (E/H 15.40, draußen 31 %) · B Rang Rückgang 1.00 / Endverm. 1.00 (E/H 22.97, draußen 31 %)
+Orakel L=2: A Rang Rückgang 1.00 / Endverm. 1.00 (E/H 5.75, draußen 31 %) · B Rang Rückgang 1.00 / Endverm. 1.00 (E/H 5.49, draußen 31 %)
+Orakel L=3: A Rang Rückgang 0.78 / Endverm. 0.96 (E/H 1.51, draußen 31 %) · B Rang Rückgang 0.98 / Endverm. 1.00 (E/H 2.78, draußen 31 %)
+Orakel L=4: A Rang Rückgang 0.62 / Endverm. 0.93 (E/H 0.82, draußen 31 %) · B Rang Rückgang 0.98 / Endverm. 0.95 (E/H 1.59, draußen 31 %)
