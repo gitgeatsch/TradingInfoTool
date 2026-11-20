@@ -2,7 +2,7 @@
 
 > 🧭 **Laufender Plan:** [`Gesamtplan.md`](Gesamtplan.md) – Ziel, Betrieb, Vorhaben, offene Punkte und Dokumentenlandkarte.
 
-**Stand: FASSUNG 2.1 — gegengeprüft 19.11., 4 MUSS und 9 SOLLTE eingearbeitet (§13). Nichts gemessen, kein Ertrag angesehen.
+**Stand: FASSUNG 2.2 — Selbsttest 20.11. BESTANDEN, gegengeprüft (§16); `--messung` wartet auf Freigabe.** Werkzeug gebaut, Trockenlauf und Code-Prüfung (5 MUSS) eingearbeitet (§15). Fassung 2.1 — gegengeprüft 19.11., 4 MUSS und 9 SOLLTE eingearbeitet (§13). Nichts gemessen, kein Ertrag angesehen.
 Messung erst nach Freigabe durch den Nutzer.** Löst
 [Entwurf 1](Vorabfestlegung_Trendfilter_Gruppen_19_11.md) ab (dort §10: in jener Form nicht messbar). Nutzer 19.11.: *„Ja a aber
 bin nicht glücklich mit dem ergebnis für grosse assets vor allem wenn man bedenkt dass bei einem Ansatz von btc 70 prozent eth zB
@@ -245,3 +245,117 @@ Auskunft (§2) · X2 mit Wiedereinstieg (§4).
 - Ob ein Trendfilter das **Potential** eines Assets anzeigt — er ist eine Bremse für einen Bestand.
 - Hebel/REGEL0 — andere Frage. Multiasset (Strang 3) — vorgemerkt in Charttechnik §9.6.
 - Kombination Filter + X2, asymmetrischer Wiedereinstieg, andere Fensterlängen — nur mit eigener Vorabfestlegung.
+
+## 15. Fassung 2.2 — Bau, Trockenlauf und Code-Prüfung (19.11., vor jedem echten Ergebnis)
+
+Nutzer 19.11.: *„Ja, beides“* (committen, dann das Trendfilter-Werkzeug bauen). Werkzeug
+[`Spot_Voranalyse_04_10/tg_trendfilter_je_asset.py`](Spot_Voranalyse_04_10/tg_trendfilter_je_asset.py), Gegenprobe
+[`tg_gegenprobe.py`](Spot_Voranalyse_04_10/tg_gegenprobe.py). **Kein echtes Ergebnis einer Form angesehen** — geprüft wurde nur auf
+Zufalls- und Tagesvorzeichen-Welten; auf echten Kursen liefen nur R-R11 (bekannte Zahlen) und die Vorgriffsprobe.
+
+### 15.1 Was der Trockenlauf gefunden hat
+
+In einer **Tagesvorzeichen-Welt** (kein Trend) lag der Gruppen-Rang beim u-Weg (§6 Hauptweg) bei **0,00–0,01** für alle vier
+Formen — erwartet wäre irgendwo um 0,5. Ursache: der u-Weg verschiebt jeden Wert um ein **anderes** k und zerstört so den
+**Gleichlauf** der Zustände über die Werte, der in Krypto real ist; die Nullwelt wird viel zu eng (das Muster der geballten
+Signale, Memory *Nullwelt bei geballten Signalen*). Die gemeinsame Kalenderverschiebung lag bei 0,10–0,15.
+
+### 15.2 Code-Prüfung (unabhängig, nur lesend, synthetische Welten) und Einarbeitung
+
+| Befund | eingearbeitet |
+|---|---|
+| **MUSS F1** Kalender-Nullwelt **ungepaart**: R echt über alle Tage, die Nullwelt über die je k verbleibenden — bei ungleich langen Werten schief (nachgerechnet: Rang ≥ 0,90 in **21 %** statt 10 %) | **gepaart**: je Verschiebung k echt **und** verschoben auf **denselben** Asset-Tagen; Rang = Anteil k mit R_null < R_echt. Gegengeprüft (eigene Welten, Gleichlauf, ungleiche Längen, 150 je Fall): Mittel **0,47–0,49**, ≥ 0,90 in **7 %** |
+| **MUSS F2** Abgrenzung über die Tagesvorzeichen-Welt zerstört die Kopplung Vorzeichen–Schwankung (Hebel-Effekt): Quote **30 %** statt 10 % | **Form und Volatilitätsarm um dasselbe k gemeinsam verschoben**, Rang der Differenz ≥ 0,90. Gegengeprüft (GJR-Kurse ohne Trend, 100 Pfade je Fall): γ 0 / 0,08 / 0,15 → **2 / 5 / 6 %** (Soll ≤ 10 %) |
+| **MUSS F3** Q5 warf jeden späteren Q4-Wert ganz heraus — Q5 fehlten die Aufsteiger | Q5-Fenster **endet am Vortag des Q4-Eintritts ohne Verlust** (wie ein Tausch); der Eintritt nutzt nur Umsätze bis zum Vortag |
+| **MUSS F4** Q6 monatlich: der Ertrag jedes Monatsersten fehlte (Halten 1,71 statt 2,15) | Wachstum des Tages **vor** dem Zurücksetzen; Probe „Q6 Halten = Kursverhältnis“, Gegenprobe Q6 eigen **gleich** |
+| **MUSS F5** Ausgabe zeigte Ergebnisse auch bei NICHT ENTSCHEIDBAR | gesperrt: dann nur Urteil und Grund; Auskünfte (Q2 zweiter Weg, Schranke, Q6) je gesperrter Form ebenso |
+| SOLLTE F6 UMGEKEHRT vor K1 | UMGEKEHRT nur, wenn K1 verfehlt |
+| SOLLTE F7 Fehlalarm (a) lief nie; Selbsttest ohne Mindestzahl | (a) im Selbsttest (Einzelwert 1.000, Gruppe 100 Ziehungen), Ablage; `--messung` verlangt **1.000 Welten und (a)** |
+| SOLLTE F8 F1 (Auskunft) bestimmte das Fenster in Q3–Q5 | Fenster nur aus den **gemessenen** Formen; F1-Auskunft mit eigenem, späterem Fenster |
+| SOLLTE F9 Gegenprobe nur teilweise unabhängig | eigenes Fenster, eigene Erträge, eigene Blocklänge (pandas), eigene gepaarte Kalender-Nullwelt (Tagesschleife), eigene Q6-Rechnung — **alles gleich** |
+| SOLLTE F10 R-R11 nicht über das neue Werkzeug | R-R11 über `Wert`/`einzel`/`vermoegen` (Verschiebungen wie E-126 vorgegeben): **bestanden** |
+| KANN F11 Ertrag über eine Lücke | ein Tagesertrag zählt nur, wenn auch der Vortag zählt |
+| KANN F12 Einstellungs-Schranke wirkt auf die mittlere Tiefe nur ~1/n | offen gelegt; Endvermögen dazu ausgewiesen |
+| KANN F13 Schwelle anheben | Kandidat auch die kleinste mögliche Stufe (Rang 1,00). ⚠️ **Offen gelegt:** mit „obere 95-%-Grenze ≤ α/m“ wird die Schwelle **auch bei genau richtig geeichter Anlage** angehoben (bei Q1 etwa höchstens 23 statt 33 Treffer je 1.000) — so in §8.3 festgelegt, bleibt so |
+| KANN F14 Q6 drift ohne neue Kohortenwerte | offen gelegt (nur am ersten Tag gesetzt, Enden werden Bargeld) |
+| KANN F15 Epochengrenze | E3 ab **11.01.2024** (registrierte Grenze, wie in der Aufteilung); die „ab 2024-02“ in §5 war gerundet |
+| Punkt 3 NB-Grundgesamtheit | nicht berechenbar (NB-Kopie 500 T, Kohorte braucht 730 T Kurs) — in der Ausgabe offen gelegt |
+
+### 15.3 Stand vor dem Selbsttest
+
+- Probe **17/17**, R-R11 **bestanden** (1,401 · −73,0 % · 0,80/0,86 aus 94 · ETH 0,135 · −93,6 %), Vorgriffsprobe **100/100**, Kohorte nachgerechnet.
+- Gegenprobe (Tagesvorzeichen-Welt): r/R, Endvermögen, Fenster, Erträge, Blöcke, gepaarte Nullwelt, Q6 — **gleich** (Abweichung ≤ 3e-14).
+- **Laufzeit Selbsttest gemessen:** eine Welt 166 s allein (Q5 trägt 4 × 35 s: gepaarte Nullwelt mit 437 Werten und Abgrenzung).
+  Verteilt auf 8 Prozesse (jede Welt mit festem eigenem Zufallsstart [2026, i], Ergebnis unabhängig von der Verteilung,
+  Zwischenstand alle 10 Welten, fortsetzbar): **59 s je Welt → 1.000 Welten ≈ 16 Stunden.**
+- **Probelauf 16 Welten (nur Zeit und Plausibilität, kein Urteil):** Ränge gestreut statt 0,00. Bei den Formen mit **eigenem**
+  Zustand liegt der Rang im Mittel **unter 0,5** (Q5 F2 0,26, Q1 F1 0,31), bei B2/B3 um 0,5. **Lesart, vorab:** ohne Trend kauft
+  eine Trendregel nahe am Hoch und steigt spät aus — sie ist dort **wirklich** schlechter als ein zufälliger Zeitpunkt
+  (Mechanik, kein Fehler der Nullwelt). Für K1 (oberes Ende) macht das die Anlage vorsichtiger; ein UMGEKEHRT auf echten Kursen
+  heißt entsprechend „schlechter als zufälliger Zeitpunkt“. Die Quote Rang ≤ 0,10 wird im Selbsttest je Form ausgewiesen.
+- **Nächster Schritt: Fehlalarm-Selbsttest** (§8.3, 1.000 Welten, alle Fragen) — Freigabe beim Nutzer. Erst danach `--messung`
+  (genau einmal, nach Freigabe).
+
+## 16. Selbsttest (20.11., vor jedem echten Ergebnis) — bestanden
+
+Nutzer 19.11.: *„Ja, starten“*. Lauf `--fehlalarm --welten 1000 --prozesse 8 --schreiben`, 19.11. 19:11 bis 20.11. 13:28
+(18,3 h; davon Teil (a) 2,6 h auf einem Prozess). Ablage `data/_trendfilter/selbsttest_ergebnis.json`, Einzelwelten im
+Zwischenstand. **Kein echtes Ergebnis einer Form angesehen.**
+
+### 16.1 (b) Tagesvorzeichen-Welt, 1.000 Welten je Form
+
+| Form | K1 | obere 95-%-Grenze | Soll α/m | Rang r ≤ 0,10 | Rang r im Mittel | Abgrenzung ≥ 0,90 |
+|---|---|---|---|---|---|---|
+| Q1 F1 · F2 · F3 | 6 · 11 · 13 | 0,012 · 0,018 · 0,021 | 0,033 | 157 · 153 · 168 | 0,39 · 0,42 · 0,43 | 0,7 · 0,5 · 1,0 % |
+| Q2 F1 · F2 · F3 · B2 · B3 | 0 · 4 · 8 · 5 · 4 | 0,003 · 0,009 · 0,014 · 0,011 · 0,009 | 0,020 | 185 · 171 · 146 · 137 · 134 | 0,37 · 0,42 · 0,43 · 0,45 · 0,45 | 0,5 · 0,5 · 1,3 · 0,4 · 1,0 % |
+| Q3 F2 · F3 · B2 · B3 | 6 · 5 · 7 · 8 | 0,012 · 0,011 · 0,013 · 0,014 | 0,025 | 151 · 146 · 111 · 112 | 0,43 · 0,43 · 0,47 · 0,46 | 1,0 · 1,0 · 0,9 · 0,9 % |
+| Q4 F2 · F3 · B2 · B3 | 0 · 1 · 2 · 4 | 0,003 · 0,005 · 0,006 · 0,009 | 0,025 | 231 · 208 · 131 · 123 | 0,32 · 0,34 · 0,40 · 0,41 | 0,2 · 0,1 · 0,6 · 0,6 % |
+| Q5 F2 · F3 · B2 · B3 | 0 · 0 · 1 · 0 | 0,003 · 0,003 · 0,005 · 0,003 | 0,025 | 324 · 263 · 104 · 87 | 0,23 · 0,27 · 0,39 · 0,40 | 0,0 · 0,0 · 0,0 · 0,1 % |
+
+**Alle 20 Formen unter dem Soll — keine Schwelle angehoben, keine Form NICHT ENTSCHEIDBAR wegen Fehlalarm.**
+
+### 16.2 (a) verschobene echte Zustände als „Regel“
+
+| | 1.000 / 100 Ziehungen (Werkzeug) | exakt, jede Verschiebung einmal (Gegenprüfung) |
+|---|---|---|
+| Q1 F1 · F2 · F3 (Soll 0,033) | 37 · 37 · 27 je 1.000 | 24/747 · 26/794 · 26/796 = **0,032 · 0,033 · 0,033** |
+| Q2 F1 · F2 · F3 · B2 · B3 (0,020) | 19 · 21 · 19 · 22 · 21 | 10/505 · 10/529 · 10/531 · 10/529 · 10/531 = **0,019–0,020** |
+| Q3 F2 · F3 · B2 · B3 (0,025) | 22 · 27 · 25 · 22 | 7/298 · 7/300 · 7/298 · 7/300 = **0,023** |
+| Q4 F2 · F3 · B2 · B3 (0,025) | 0 je 100 | 0 · 0 · 0 · 1 von 195 (**0,000–0,005**) |
+| Q5 F2 · F3 · B2 · B3 (0,025) | 0 je 100 | 0 von 195 (kleinstes p 0,075–0,125) |
+
+⚠️ **Offen gelegt:** mit dem Maßstab aus (b) (obere 95-%-Grenze ≤ α/m) läge (a) bei **allen 20** Formen darüber. Das ist
+eine Eigenschaft des **Verfahrens**, nicht der Anlage: bei den Einzelwerten wird eine Verschiebung aus **derselben**
+Nullmenge gezogen und gegen die übrigen gerangt — ihr p ist dann **per Konstruktion** gleichverteilt, die Quote liegt
+**genau an** α/m (exakt durchgezählt: knapp darunter, wie es sein muss), und eine Grenze über einer Quote genau am Soll
+liegt immer darüber (vgl. F13). Bei den Gruppen reichen 100 Ziehungen mit 0 Treffern nicht unter 0,025 (erst ab 119).
+§8.3 hatte für (a) nur „Quote K1 bestanden“ festgelegt; **belegt ist es über die exakte Zählung**, die keine Grenze braucht.
+Wirkung auf die Messung: keine (die Messung liest (a) nur als vorhanden; Schwellen kommen aus (b)).
+
+### 16.3 Lesarten
+
+1. **K1 (oberes Ende): die Anlage ist eher vorsichtig** — 0–1,3 % statt bis zu 2,0–3,3 % erlaubt. Ein TRÄGT ist dadurch
+   schwerer, nicht leichter zu bekommen.
+2. ⚠️ **UMGEKEHRT ist ohne Trend häufig:** Rang r ≤ 0,10 in **8,7–32,4 %** der Welten statt ~10 % — am höchsten bei eigenem
+   Zustand in den Gruppen (Q5 F2 32 %, Q4 F2 23 %), bei den BTC-Formen 9–14 %. Der Rang liegt im Mittel bei 0,23–0,47.
+   **Lesart, nicht gemessen:** eine Trendregel steigt nach Rückgängen aus und nach Anstiegen ein. Ohne Trend ändert das den
+   Erwartungswert nicht, wohl aber die Form: viele kleine Fehlwechsel, seltene große Gewinne — mehr Zeit unter dem letzten
+   Hoch, also eine tiefere **mittlere** Tiefe als ein zufälliger Zeitpunkt. **Folge:** ein UMGEKEHRT auf echten Kursen heißt
+   „schlechter als ein zufälliger Zeitpunkt“, **kein** Beleg, dass der Markt gegen den Trend läuft. Die Folge nach §9 („wie
+   nicht trennbar“) bleibt unverändert; die Ausgabe der Messung zeigt bei UMGEKEHRT jetzt die Quote dieser Form aus dem
+   Selbsttest (Zusatzzeile, kein Urteil geändert, Probe danach 17/17). Der **Rang des Endvermögens** (zweiter UMGEKEHRT-Weg)
+   ist im Selbsttest nicht erfasst — offen gelegt.
+3. **Abgrenzung streng:** 0–1,3 % statt ~10 % — ohne Trend wird kaum je fälschlich „Zeitpunkt-Information“ ausgewiesen.
+
+### 16.4 Gegenprüfung (eigener Weg)
+
+| Prüfung | Ergebnis |
+|---|---|
+| Quoten aus den 1.000 Einzelwelten neu gezählt, eigene Clopper-Pearson-Grenze (Binomialsumme, ohne scipy) | 20 von 20 **gleich** |
+| drei Welten (3, 418, 977) frisch gerechnet | alle 20 Formen **gleich**, Abweichung 0 |
+| (a) Ziehfolge mit Startwert 7 nachgestellt | 37 · 37 · 27 · 19 … **gleich** |
+| (a) exakt über alle Verschiebungen (Einzelwerte und Gruppen) | alle ≤ Soll (§16.2) |
+
+Skripte und Ausgaben: `data/_trendfilter/st_*.py`, `st_*.txt`.
+
+- **Nächster Schritt: `--messung` genau einmal — Freigabe beim Nutzer.** Danach `tg_gegenprobe.py --messung`.
