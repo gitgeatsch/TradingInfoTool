@@ -2,7 +2,7 @@
 
 > 🧭 **Laufender Plan:** [`Gesamtplan.md`](Gesamtplan.md) – Ziel, Betrieb, Vorhaben, offene Punkte und Dokumentenlandkarte.
 
-**Stand: FASSUNG 2.2 — Selbsttest 20.11. BESTANDEN, gegengeprüft (§16); `--messung` wartet auf Freigabe.** Werkzeug gebaut, Trockenlauf und Code-Prüfung (5 MUSS) eingearbeitet (§15). Fassung 2.1 — gegengeprüft 19.11., 4 MUSS und 9 SOLLTE eingearbeitet (§13). Nichts gemessen, kein Ertrag angesehen.
+**Stand: GEMESSEN 20.11. 16:47 (genau einmal, §17): KEINE Form trägt — 8 entscheidbar, alle NICHT TRENNBAR; 12 NICHT ENTSCHEIDBAR. NIE wieder `--messung`.** **Voranalyse Endvermögen-Hinweis 20.11. (§18): Rang GEEICHT, Hinweis hält auf dem ganzen Fenster (BTC, ETH; Q4 F3 knapp) — Information über die DRIFT, nicht über die Schwankung; bei BTC ab 2023 nicht mehr; kein Befund (gesehene Daten).** Fassung 2.2 — Selbsttest 20.11. bestanden, gegengeprüft (§16). Werkzeug gebaut, Trockenlauf und Code-Prüfung (5 MUSS) eingearbeitet (§15). Fassung 2.1 — gegengeprüft 19.11., 4 MUSS und 9 SOLLTE eingearbeitet (§13). Nichts gemessen, kein Ertrag angesehen.
 Messung erst nach Freigabe durch den Nutzer.** Löst
 [Entwurf 1](Vorabfestlegung_Trendfilter_Gruppen_19_11.md) ab (dort §10: in jener Form nicht messbar). Nutzer 19.11.: *„Ja a aber
 bin nicht glücklich mit dem ergebnis für grosse assets vor allem wenn man bedenkt dass bei einem Ansatz von btc 70 prozent eth zB
@@ -359,3 +359,165 @@ Wirkung auf die Messung: keine (die Messung liest (a) nur als vorhanden; Schwell
 Skripte und Ausgaben: `data/_trendfilter/st_*.py`, `st_*.txt`.
 
 - **Nächster Schritt: `--messung` genau einmal — Freigabe beim Nutzer.** Danach `tg_gegenprobe.py --messung`.
+
+## 17. Ergebnis (gemessen 20.11.2026, 16:47 — genau einmal)
+
+Nutzer 20.11.: *„Ja, messen“* (nach Commit 3a0db074). Ausgabe `data/_trendfilter/messung.txt` (18 min), Marke
+`MESSUNG_TRENDFILTER_GELAUFEN.txt`. **R-R11 am Anfang bestanden** (1,401 · −73,0 % · −83,0 % · 0,80/0,86 aus 94 · ETH 0,135 ·
+−93,6 %). **Gegenprobe** (`gegenprobe_messung.txt`): r/R, Endvermögen, Blöcke, Nullwelt Q1 F2, gepaarte Kalender-Nullwelt Q4 F2,
+Q6 — **alle gleich** (≤ 4e-14).
+
+### 17.1 Urteile
+
+| Frage | Form | Urteil | r bzw. R | Rang r | p (Holm-Schwelle) | Endverm. ÷ Halten (Rang) | Volatilitätsarm r |
+|---|---|---|---|---|---|---|---|
+| Q1 BTC | F1 | NICHT ENTSCHEIDBAR (Positivkontrolle) | — | | | | |
+| | F2 | **NICHT TRENNBAR** | 0,320 | 0,80 | 0,199 (0,050) | 5,07 (1,00) | 0,586 |
+| | F3 | **NICHT TRENNBAR** | 0,379 | 0,89 | 0,112 (0,033) | 11,49 (1,00) | 0,588 |
+| Q2 ETH | F1 | NICHT ENTSCHEIDBAR (Sperre Phasen) | — | | | | |
+| | F2 | **NICHT TRENNBAR** | 0,425 | 0,92 | 0,077 (0,020) | 10,62 (1,00) | 0,504 |
+| | F3 | **NICHT TRENNBAR** | 0,294 | 0,79 | 0,211 (0,050) | 4,65 (0,99) | 0,488 |
+| | B2 | **NICHT TRENNBAR** | 0,351 | 0,87 | 0,132 (0,025) | 5,90 (0,98) | 0,473 |
+| | B3 | **NICHT TRENNBAR** | 0,334 | 0,84 | 0,165 (0,033) | 4,89 (0,99) | 0,462 |
+| Q3 SOL | F2 · F3 · B2 · B3 | NICHT ENTSCHEIDBAR (Positivkontrolle; Orakel p 0,051/0,057) | — | | | | |
+| Q4 große Altcoins (67) | F2 · B2 | NICHT ENTSCHEIDBAR (Positivkontrolle; Orakel p 0,0254 bei 0,025) | — | | | | |
+| | F3 | **NICHT TRENNBAR** | 0,376 | 0,85 | 0,151 (0,033) | 4,72 (0,98) | 0,623 |
+| | B3 | **NICHT TRENNBAR** | 0,326 | 0,91 | 0,096 (0,025) | 4,47 (0,96) | 0,507 |
+| Q5 übrige (506) | alle vier | NICHT ENTSCHEIDBAR (Positivkontrolle; Orakel p 0,089–0,100) | — | | | | |
+
+**Kein TRÄGT, kein UMGEKEHRT, keine Bremse in irgendeiner Frage.**
+
+### 17.2 Was die Zahlen sagen (Lesart; Zahlen aus der Ausgabe, nichts nachgerechnet außer der Gegenprobe)
+
+1. **Die Tiefe sinkt — aber nicht wegen des Zeitpunkts.** Jede entscheidbare Form senkt die mittlere Tiefe um 29–43 %
+   gegenüber Halten. Eine **zufällig verschobene** Folge mit demselben Draußen-Anteil schafft das aber fast genauso oft
+   (Rang 0,79–0,92, keine erreicht die Holm-Stufe). Der Gewinn kommt also **aus dem Anteil Zeit außerhalb des Marktes**, nicht
+   aus dem Wann.
+2. **Einfacher geht es mindestens so gut:** der Volatilitätsarm senkt die Tiefe **in jedem** entscheidbaren Fall stärker
+   (r 0,46–0,62 gegen 0,29–0,43; Differenz −0,08 bis −0,27). Ein **fester Anteil** in Höhe des mittleren Drinnen-Anteils
+   (Auskunft „fester Mix“) liegt bei BTC und ETH ebenfalls über den Formen (0,41–0,46). ⚠️ Beides ist **Auskunft**, nicht
+   gegen eine Nullwelt geprüft.
+3. ⚠️ **Hinweis, kein Befund — das Endvermögen:** der Rang des Endvermögens liegt bei **0,96–1,00** (BTC F2 5,1-fach, F3 11,5-fach
+   über 15 Jahre; ETH F2 10,6-fach). Er ist **nicht** die vorab festgelegte Zielgröße (K1 = Tiefe), im Selbsttest **nicht
+   geeicht** (§16.3), und er ist **auf diesen Daten gesehen** — eine Folgemessung auf denselben Kursen wäre keine unabhängige
+   Bestätigung. Netto nach Kosten bleibt bei BTC F2 2,17 / 1,49, bei ETH F2 0,80 (Breakeven je Wechsel 0,54–1,44 %).
+4. **Q2 zweiter Weg** (Binance ab 2017-08): Ränge 0,90–0,98 — höher als im Hauptweg (0,79–0,92), aber der zweite Weg ist nach
+   §9 nur Lesehilfe **zu einem TRÄGT**; es gibt keines.
+5. **Die Messanlage ist bei SOL, den übrigen Altcoins und F2/B2 der großen Altcoins blind:** selbst ein Orakel, das jeden
+   Absturz kennt und nur 21–25 Tage zu spät reagiert, wäre dort nicht nachweisbar. Für diese Werte sagt die Messung **nichts**
+   — weder dafür noch dagegen.
+6. **F1-Auskunft (Q4/Q5):** Rang 0,12 bzw. 0,06 — die 10-Monats-Linie liegt bei den Altcoins eher **unter** dem Zufall
+   (kein Kriterium, kein Urteil; Lesart der Trendregel-Mechanik §16.3).
+7. **Q6 dein Bestand 70/10/5/15** (eine Phase ab 2021-06, kein Urteil): mit F2/F3 auf dem Altcoin-Teil sinkt der größte
+   Rückgang von −76 % auf −36 bis −61 %, Endvermögen 1,5- bis 2,5-fach — **ohne** Nachweis, dass der Zeitpunkt dazu beiträgt
+   (siehe 1).
+
+### 17.3 Zwischenfazit zum Ziel
+
+- **Frage des Nutzers** (*„wo ergibt ein Trendfilter Sinn“*): **nirgends nachgewiesen.** Wo die Messung entscheiden kann (BTC, ETH,
+  große Altcoins mit F3/B3), ist der Filter **nicht besser als ein zufälliger Zeitpunkt** mit gleichem Draußen-Anteil.
+- **Für die Spot-Führung heißt das:** ein Zustandswechsel des Trendfilters ist **keine begründete Handlung** (Regel 4: ein
+  Zustand ist kein Signal). Die Tiefe lässt sich über den **Anteil** steuern — und das hat die Aufteilung (§11 der
+  Aufteilungs-Vorabfestlegung: kleinstes tragbares 63–70 % BTC) schon beantwortet.
+- **Offen** (Entscheidung beim Nutzer): ob der Endvermögen-Hinweis (17.2 Nr. 3) eine eigene Voranalyse bekommt — mit dem
+  Vorbehalt, dass die Daten gesehen sind — oder ob es mit W-VIII weitergeht.
+
+## 18. Voranalyse Endvermögen-Hinweis (20.11.2026 — KEINE Messung, kein Urteil, keine Vorabfestlegung)
+
+Nutzer 20.11.: *„ja Voranalyse aber nicht nur auf btc beschränkt - diese Erweitern wenn bei btc sinnvoll“*. Skripte und
+Ausgaben `data/_trendfilter/ev_*.py`, `ev_*.txt`, `ev_*.json`. **Nur schon gesehene Daten:** BTC (F2/F3), ETH (F2/F3/B2/B3),
+Q4 (F3/B3). **Nicht angesehen:** SOL, Q4 F2/B2, Q5 je Wert (gesperrt nach §9; Q5 und Q4-Rest sind über die Q6-Auskunft
+allerdings **als Bestand** schon gesehen, §17.2 Nr. 7). Kein Prompt, kein Betrieb, keine Schwelle berührt.
+
+### 18.1 Eichung — der Vorbehalt „nicht geeicht“ (§16.3) ist ausgeräumt
+
+Rang des Endvermögens gegen dieselben Verschiebungen wie in der Messung, in Welten **ohne Trend**. Tagesvorzeichen-Welt mit
+Startwert [2026, i] — **dieselben Welten wie §16** (Rang r je Welt gegen den Selbsttest-Zwischenstand: Abweichung 0 in 1.000
+von 1.000, je Form). Dazu für BTC eine Vorzeichen-Welt **mit** Drift (Vorzeichen auf die um den Mittelwert bereinigten
+Log-Erträge, Mittelwert zurück).
+
+| | Welten | Rang ≥ 0,96 | Rang ≥ 0,99 | Rang ≥ 0,999 (obere 95-%-Grenze) | echt (Messung) |
+|---|---|---|---|---|---|
+| BTC F2 · F3 ohne Drift | 1.000 | 2,9 · 2,3 % | 0,8 · 0,3 % | 0,1 · 0,0 % (0,0047 · 0,0030) | **0,999 · 0,999** |
+| BTC F2 · F3 mit Drift | 1.000 | 3,7 · 2,9 % | 0,9 · 0,3 % | 0 · 0 | |
+| ETH F2 · F3 · B2 · B3 | 1.000 | 3,4 · 4,4 · 4,6 · 3,0 % | 1,1 · 0,3 · 0,5 · 0,3 % | 0,1 · 0 · 0 · 0 | **0,996 · 0,989 · 0,983 · 0,987** |
+| Q4 F3 · B3 (gewichteter Rang je Wert) | 200 | Mittel 0,49 · 0,46; 95. Perz. 0,71 · 0,78 | | | **0,773 (p ≈ 0,02) · 0,734 (p ≈ 0,10)** |
+
+**Lesart:** ohne Trend ist der Rang des Endvermögens nahezu **gleichverteilt** (Mittel 0,48–0,50) — anders als der Rang der
+Tiefe (§16.3: UMGEKEHRT-lastig). Ein Rang 0,98–1,00 kommt ohne Trend in **≤ 1–5 %** der Welten vor. Der Hinweis ist damit
+**kein Messartefakt**. ⚠️ Er bleibt ein **Hinweis**: Zielgröße nachträglich gewählt, mehrere Blickwinkel, gesehene Daten.
+
+### 18.2 Woraus der Vorsprung besteht — aus der DRIFT, nicht aus der Schwankung
+
+log(Endvermögen Regel ÷ Halten) = −Σ log(1+r) über die Draußen-Tage = Mittelwert-Teil (−Σ r) + Schwankungs-Teil (Σ (r − log(1+r))).
+
+| | Mittelwert-Teil echt / Verschiebungen (Rang) | Schwankungs-Teil echt / Verschiebungen (Rang) |
+|---|---|---|
+| BTC F2 · F3 | −0,54 · +0,31 / −7,0 (1,00 · 1,00) | +2,16 · +2,13 / +2,37 (0,30 · 0,25) |
+| ETH F2 · F3 · B2 · B3 | +0,35 · −0,27 · −0,26 · −0,30 / −4,2 bis −4,7 (0,98–1,00) | 2,01 · 1,80 · 2,03 · 1,89 / 1,9–2,1 (0,15–0,63) |
+| Q4 F3 · B3 (Summe Überschuss über die Werte) | **+55,2 · +47,4** | −7,5 · −4,0 |
+
+**Die Regel ist draußen, wenn der Kurs im Saldo nicht steigt** (Summe der Draußen-Erträge ≈ 0); zufällig gelegte
+Draußen-Zeiten gleicher Länge verpassen dagegen die halbe Drift. Die Schwankung meidet sie **nicht** besser als der Zufall.
+Darum ist der **Volatilitätsarm** beim Endvermögen schwach (BTC 0,05, ETH 0,13–0,15 des Haltens, Rang 0,21–0,70) und der
+**feste Mix** gleichen Anteils fast wertlos (BTC 0,04) — beim Endvermögen kehrt sich die Rangfolge aus §17.2 Nr. 2 um.
+Die Differenz Form − Volatilität (gemeinsam verschoben) hat Rang 0,99–1,00.
+
+### 18.3 Wann — eigene Nullwelt je Teilfenster (Gegenprüfung, eigener Weg)
+
+| ab | BTC F2 | BTC F3 | ETH F2 | ETH F3 | ETH B2 | ETH B3 |
+|---|---|---|---|---|---|---|
+| Fensteranfang | 5,07 (1,00) | 11,49 (1,00) | 10,62 (1,00) | 4,65 (1,00) | 5,90 (0,99) | 4,89 (0,99) |
+| 2014 | 2,34 (0,99) | 3,41 (1,00) | | | | |
+| 2017 | 1,02 (0,96) | 1,71 (0,99) | 8,21 (0,99) | 4,22 (0,99) | 5,24 (0,99) | 6,90 (0,99) |
+| 2021 | 1,76 (0,96) | 2,56 (0,99) | 1,93 (0,97) | 5,23 (1,00) | 3,38 (1,00) | 4,37 (1,00) |
+| 2023 | **0,94 (0,94)** | **0,73 (0,81)** | 1,45 (0,91) | 1,59 (0,94) | 2,13 (0,97) | 1,35 (0,88) |
+| 2024-01-11 | **1,16 (0,86)** | **0,74 (0,44)** | 1,57 (0,79) | 2,72 (0,98) | 2,30 (0,93) | 1,48 (0,74) |
+
+Endvermögen ÷ Halten (Rang). **BTC:** 57–58 % der Summe aus drei Jahren (2011, 2013, 2021), 14 von 16 Jahren positiv; **ab
+2023 schlägt der Filter das Halten nicht mehr**, gegen den Zufall nur F2 noch knapp. **ETH:** 7–10 von 11 Jahren positiv,
+auch ab 2023/2024 über Halten (1,35–2,72). ⚠️ Kurze Teilfenster (2024: 131 Verschiebungen) sind schwach; kein Teilfenster
+ist ein Urteil.
+
+### 18.4 Verzögerung — kein Vorgriff, aber ein Endvermögen, das an einzelnen Tagen hängt
+
+Position zusätzlich d Tage später: BTC F2 d0/1/2/3/5/10/20 = 5,07 / 12,76 / 6,31 / 6,18 / 7,14 / 1,34 / 0,59 (Rang 1,00 bis
+d5, 0,99 / 0,96); F3 11,49 / 12,05 / 21,41 / 17,48 / 8,05 / 0,54 / 0,12 (Rang 1,00 bis d5, 0,96 / 0,86). ETH: Rang 0,96–0,99 bis
+d3, bei d5 0,89–0,99, bei d10 0,86–0,96, bei d20 0,70–0,93.
+**Der Rang trägt 1–5 Tage Verspätung** — also kein Vorgriff; das **Endvermögen** selbst springt um den Faktor 2–4 je Tag.
+Für eine Aussage taugt der **Rang** (bzw. der Mittelwert-Teil), nicht die Höhe des Endvermögens.
+
+### 18.5 Q4 große Altcoins je Wert (F3, B3)
+
+65 Werte: Rang im Mittel 0,72 / 0,65 (gewichtet 0,77 / 0,73), Rang ≥ 0,90 bei 18 / 17, über Halten 62 / 51. Gegen 200 Welten
+ohne Trend: **F3 p ≈ 0,02, B3 p ≈ 0,10.** Mit späterem Eintritt fällt der Rang (Eintritt ab 2023: 0,62 / 0,49; ab 2024:
+0,58 / 0,46). „Über Halten“ heißt hier vor allem: Halten fiel.
+
+### 18.6 Gegenprüfung (eigener Weg)
+
+| Prüfung | Ergebnis |
+|---|---|
+| BTC/ETH Endvermögen, Mittelwert-Teil, Verzögerung d1/d2 mit pandas neu (eigene Zustände, eigene Zeitregel) | **gleich** (zuerst einen Tag abweichend: mein Weg führte am Entscheidungsschluss aus — korrigiert, dann gleich) |
+| Q4: 5 Werte je Form neu | Endvermögen **gleich** (≤ 6e-15) nach Korrektur der ersten zwei Fenstertage (Zustand vor Fensterbeginn statt „drin“, Ursache nachgewiesen); Rang ± 0,04 (Verschiebungsbereich Tage statt Wochen) |
+| Eichung: dieselben Welten wie §16 | Rang r je Welt **gleich** (1.000/1.000, alle 6 Formen) |
+| Quoten neu gezählt, eigene Clopper-Pearson-Grenze (Binomialsumme) | **gleich** |
+| Drift-Welt wirkt | Rang r in 995 bzw. 997 von 1.000 Welten anders als ohne Drift |
+
+### 18.7 Zwischenfazit zum Ziel
+
+- **Der Trendzustand trägt Information über die DRIFT** — die Richtung dessen, was kommt (eine **Bewertung**, kein Fakt):
+  in Draußen-Zeiten steigt der Kurs im Saldo nicht, in zufälligen Zeiten gleicher Länge schon. Geeicht, gegengeprüft, bei
+  BTC, ETH und (schwächer) den großen Altcoins, robust gegen 1–5 Tage Verspätung.
+- **Das ist nicht, was §17 gemessen hat**: die Tiefe senkt er nicht besser als der Zufall (dort zählt die Schwankung). Beides
+  stimmt zugleich.
+- ⚠️ **Kein Befund:** nachträglich gewählte Zielgröße, mehrere Blickwinkel, gesehene Daten. Bei **BTC ab 2023 nicht mehr
+  sichtbar** (Messfokus ab 2023/2024!). Ein sauberer **unabhängiger Krypto-Weg fehlt**: SOL und Q4 F2/B2 sind ungesehen, aber
+  klein (die Positivkontrolle für die Tiefe fiel dort), Q5 ist über Q6 teilweise gesehen; Vorwärtsdaten am NB brauchen Jahre.
+- **Für die Spot-Führung** wäre die Frage nicht „Tiefe senken“, sondern „**Anteil senken, ohne die Drift zu verlieren**“
+  (Trend-Anteil ≈ 55 %: über das ganze Fenster weit über Halten, bei BTC ab 2023 etwa Halten oder darunter; ein fester Anteil
+  gleicher Höhe verliert fast alles: BTC 0,04, ab 2023 0,57). Das ist eine
+  **neue Frage** und braucht eine eigene Vorabfestlegung — nicht diese Messung nachgeschoben.
+- **Entscheidung beim Nutzer:** als eigener W-Weg vormerken (Grundsatzentscheid erst nach allen Optionen) oder sofort eine
+  Vorabfestlegung entwerfen; daneben W-VIII.
+- **Entschieden 21.11. (E-183, Nutzer: *„Als W-Weg vormerken“*):** vorgemerkt als **W-XI** in der Voranalyse Scheideweg Fall 4 §7;
+  keine Messung, keine Vorabfestlegung jetzt; weiter mit W-VIII.

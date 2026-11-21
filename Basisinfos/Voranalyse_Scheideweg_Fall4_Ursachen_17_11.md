@@ -137,3 +137,17 @@ Information über das Asset (keine S1–S8, kein Markt). Zwei Formen: **a)** LLM
 M1 prüfte Markt-Tageszustände und Börsenereignisse, 0/9). Offen und vor jeder Messung zu klären: **welche Asset-Information im
 Rückspiel überhaupt vorliegt** (E-175 hat Block 2 auf Kurs-Lage, REGEL0-Lage, Hebel-Abstand gekürzt), Kontingent und Modell
 (nur vor dem Prüfzeitraum: gpt-oss-120b, ministral-8b), Laufzeit.
+
+## 7. Neuer Weg W-XI — Trendzustand als Drift-Information (vorgemerkt 21.11.2026, E-183; nichts gemessen)
+
+Quelle: Voranalyse Endvermögen-Hinweis, [`Vorabfestlegung_Trendfilter_je_Asset_19_11.md`](Vorabfestlegung_Trendfilter_je_Asset_19_11.md)
+§18. Nutzer 21.11.: *„Als W-Weg vormerken“*.
+
+| | |
+|---|---|
+| **Die Frage** | Trägt der Trendzustand eines Assets (50-Tage-Linie, 28-Tage-Ertrag, BTC-Zustand) Information über seine **Drift** — so, dass man den **Anteil senken kann, ohne die Drift zu verlieren**? Strang 2 (Spot-Führung); ob daraus etwas für REGEL0/Hebel folgt (Richtung), ist **nur eine Frage**, nicht belegt |
+| **Was dafür spricht (Hinweis, kein Befund)** | Rang des Endvermögens gegen zufällige Draußen-Zeiten gleicher Länge: BTC 0,999, ETH 0,98–1,00, Q4 F3 p ≈ 0,02 (B3 p ≈ 0,10). **Geeicht**: ohne Trend nahezu gleichverteilt (1.000 Welten, mit und ohne Drift, ≥ 0,99 in ≤ 1,1 %). Der Vorsprung liegt im **Mittelwert-Teil** (draußen steigt der Kurs im Saldo nicht), nicht in der Schwankung; trägt 1–5 Tage Verspätung |
+| **Was dagegen spricht** | Zielgröße **nachträglich** gewählt, Daten **gesehen**, mehrere Blickwinkel. **BTC ab 2023 nicht mehr sichtbar** (0,94 / 0,73 des Haltens; Messfokus ab 2023/2024). BTC zu 57–58 % aus drei Jahren (2011, 2013, 2021). Die **Tiefe** senkt der Filter nicht besser als der Zufall (§17) |
+| **Abgrenzung W-X (M-C, trägt nicht, 18.11.)** | M-C fragte gepoolt über 498 Assets, ob die 14-T-Richtung die nächsten 7 T **ohne Asset-Mittel** vorhersagt (E-182) — die Drift war dort mit Absicht herausgenommen. W-XI fragt nach genau dieser Drift **im eigenen Zeitverlauf** je Asset. M-C widerlegt W-XI nicht; die Voranalyse Charttechnik §9.9 (Berichtigung 19.11.) hielt fest: *die absolute Zeitreihen-Frage ist damit nicht beantwortet*. Der Einwand Huang u. a. (Drift × Volatilitätsphasen erzeugt scheinbare Trendfolge) ist für den Rang hier geprüft: in der Driftwelt mit echten Beträgen bleibt der Rang gleichverteilt |
+| **Vor jeder Messung zu klären** | 1. **Unabhängiger Prüfweg** — in Krypto fehlt er sauber: ungesehen sind nur SOL und Q4 F2/B2 je Wert (wenig Daten; die Positivkontrolle der Tiefe fiel dort), Q5 ist über die Q6-Auskunft teilweise gesehen; Vorwärtsdaten am NB brauchen Jahre; andere Anlageklassen wären Strang 3. 2. **Zielgröße vorab**: Rang des Endvermögens bzw. Mittelwert-Teil gegen Verschiebungen (Eichung liegt vor, `data/_trendfilter/ev_eichung_*`). 3. **Vergleich**: gegen zufälligen Zeitpunkt **und** gegen Halten bzw. festen Anteil. 4. **Geltung ab 2023** gesondert. 5. Bezug zur Aufteilung (63–70 % BTC) |
+| **Stand** | **vorgemerkt** — wird mit allen anderen Wegen am Scheideweg entschieden (Grundsatzentscheid erst nach allen Optionen) |

@@ -2544,3 +2544,17 @@ Nutzer 18.11.: *„a) Zielgröße ohne Mittel“* · Anlass: Treueprobe §13 —
 - Messung danach genau einmal, eigene Freigabe.
 - Nicht gewählt: b) zweiter Generator mit Schiefe für die Kreisbahn (Ausgang offen, Gefahr des Probierens); c) M-C beenden.
 - **Ergebnis 18.11.** (Freigabe Nutzer: *„Ja, messen“*): Treueprobe 2 × 400 bestanden, Messung genau einmal — **M-C TRÄGT NICHT** (S₀ −0,072 σ gegen Versatz −0,030 / −0,013 σ, p 0,96, Gegenrichtung 0,13, ausgeschlossen ab 0,15 σ); Gegenprüfung gleich. Tor 1 abgeschlossen, W-IX/W-X entfallen als Signalweg (Vorabfestlegung §15).
+
+# E-183 · Endvermögen-Hinweis Trendfilter als W-XI vormerken (21.11.2026)
+
+Nutzer 21.11.: *„Als W-Weg vormerken“* · Anlass: Voranalyse Endvermögen-Hinweis (Vorabfestlegung Trendfilter §18) — der Rang des
+Endvermögens ist geeicht und hoch (BTC 0,999, ETH 0,98–1,00, Q4 F3 p ≈ 0,02), der Vorsprung liegt in der Drift; kein Befund
+(gesehene Daten, nachträgliche Zielgröße, BTC ab 2023 nicht sichtbar).
+
+**Entschieden (a von 2):**
+- Der Hinweis wird als **W-XI „Trendzustand als Drift-Information“** in die Wege am Scheideweg aufgenommen
+  (Voranalyse Scheideweg Fall 4 §7) und dort **mit allen anderen Wegen** entschieden.
+- Keine Messung, keine Vorabfestlegung jetzt. Der Trendfilter-Lauf bleibt gesperrt (`--messung` nie wieder).
+- Weiter mit W-VIII.
+- Nicht gewählt: b) sofort eine Vorabfestlegung „Anteil senken, ohne die Drift zu verlieren“ entwerfen (ohne unabhängigen
+  Prüfweg würde wieder auf gesehenen Daten gemessen).
