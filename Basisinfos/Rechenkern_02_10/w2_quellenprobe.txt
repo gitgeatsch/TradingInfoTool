@@ -1,0 +1,54 @@
+Menge b: 2435 Einstiege, 551 Symbole
+Upbit market/all: 200 300 KRW-Märkte
+  Upbit KRW: 211 von 551 Symbolen, 1219 von 2435 Einstiegen (50.1 %)
+  Upbit Tageskerze KRW-ARB vor 2025-12-02: 200 b'[{"market":"KRW-ARB","candle_date_time_utc":"2025-12-01T00:00:00","candle_date_time_kst":"2025-12-01T09:00:00","opening_price":317.00000000,"high_price":317.000'
+  Upbit Stundenkerze KRW-ARB vor 2025-12-02: 200 b'[{"market":"KRW-ARB","candle_date_time_utc":"2025-12-01T23:00:00","candle_date_time_kst":"2025-12-02T08:00:00","opening_price":294.00000000,"high_price":298.000'
+Bithumb market/all: 200 483
+  Bithumb KRW: 315 von 551 Symbolen, 1604 von 2435 Einstiegen (65.9 %)
+  Upbit oder Bithumb: 316 von 551 Symbolen, 1607 von 2435 Einstiegen (66.0 %)
+Coinbase products: 200 501
+  Coinbase USD: 239 von 551 Symbolen, 1351 von 2435 Einstiegen (55.5 %)
+  Coinbase Stundenkerzen ARB-USD 2025-12-01: 200 b'[[1764558000,0.1945,0.197,0.1968,0.1949,476490.92],[1764554400,0.1967,0.199,0.1968,0.1968,450395.16],[1764550800,0.1961,0.1993,0.1967,0.1969,810456.8],[17645472'
+Binance UM exchangeInfo: 200 658 USDT-Perps (laufend)
+  Binance UM-Perp (laufend gelistet): 478 von 551 Symbolen, 2241 von 2435 Einstiegen (92.0 %)
+  bookDepth ARBUSDT 2025-12-02: HEAD 200
+  bookDepth ARBUSDT 2026-10-15: HEAD 200
+  bookDepth BEAMXUSDT 2026-10-15: HEAD 200
+  bookDepth ARBUSDT 2026-11-20: HEAD 200
+  metrics ARBUSDT 2026-10-15: HEAD 200
+https://cryptocurrency.cv/api/archive?date=2026-03&ticker=ARB 200 50087
+ keys ['success', 'count', 'total', 'pagination', 'lang', 'availableLanguages', 'filters', 'format', 'articles']
+ n 39 39
+ bsp {'id': '8c20420b474ce003', 'schema_version': '2.0.0', 'title': "Arbitrum's $327M Stablecoin Gain Fails to Lift ARB as Seller", 'link': 'https://cryptodaily.co.uk/2026/11/arbitrums-327m-stablecoin-', 'canonical_link': 'https://cryptodaily.co.uk/2026/11/arbitrums-327m-stablecoin-', 'description': 'Arbitrum One led all chains in weekly stablecoin growth, yet'}
+https://cryptocurrency.cv/api/archive?date=2025-12&ticker=AWE 200 618
+ keys ['success', 'count', 'total', 'pagination', 'lang', 'availableLanguages', 'filters', 'format', 'articles']
+ n 0 0
+filters {'start_date': None, 'end_date': None, 'source': None, 'ticker': 'ARB', 'search': None, 'sentiment': None, 'tags': None} pagination {'limit': 50, 'offset': 0, 'hasMore': False}
+['id', 'schema_version', 'title', 'link', 'canonical_link', 'description', 'source', 'source_key', 'category', 'pub_date', 'first_seen', 'last_seen', 'fetch_count', 'tickers', 'entities', 'tags', 'sentiment', 'market_context', 'content_hash', 'meta']
+['pub_date', 'sentiment']
+Counter({'2026-11': 39})
+start_date=2026-03-01&end_date=2026-03-31&ticker=ARB | count 0 total 0 | Monate Counter() | first_seen Counter()
+start_date=2025-12-01&end_date=2025-12-31&ticker=ARB | count 0 total 0 | Monate Counter() | first_seen Counter()
+start_date=2026-03-01&end_date=2026-03-31 | count 0 total 0 | Monate Counter() | first_seen Counter()
+bookDepth ARBUSDT 2026-03-10 (200, '522288')
+bookDepth BEAMXUSDT 2026-03-10 (200, '518870')
+bookDepth BTCUSDT 2026-03-10 (200, '528607')
+bookDepth ARB 2023-06-01 (200, '326949')
+bookDepth ARB 2024-01-02 (200, '465704')
+Bithumb Stunde KRW-ARB vor 2025-12-02 200 b'[{"market":"KRW-ARB","candle_date_time_utc":"2025-12-01T14:00:00","candle_date_time_kst":"2025-12-01T23:00:00","opening_price":288,"high_price":292,"l'
+UM: Symbol-Tage 2241
+Korea oder Coinbase: 1720 von 2435 (70.6 %)
+m
+2025-12    180/196
+2026-01      81/87
+2026-02    236/249
+2026-03    250/267
+2026-04    228/236
+2026-05    235/249
+2026-06    214/228
+2026-07    217/236
+2026-08    232/263
+2026-09    191/217
+2026-10    177/207
+Tage mit >=2 Einstiegen (alle): 314 | UM: 311 | KR/CB: 292
+Spalten ['teil', 'symbol', 'signalstunde', 'stunde', 'zusatz', 'stufe', 'schalter', 'vh', 'tag', 'vp', 'm']

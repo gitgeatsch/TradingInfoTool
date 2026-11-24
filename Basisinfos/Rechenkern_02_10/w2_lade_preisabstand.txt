@@ -1,0 +1,21 @@
+W-II Ladung L-A · 2026-11-22 23:34 · Menge b 2435 Einstiege
+Märkte heute: upbit 300 · bithumb 483 · coinbase 497
+Ladung 2699 s: {'upbit': {'vorhanden': 5, 'geladen': 1214, 'fehler': 0}, 'bithumb': {'vorhanden': 5, 'geladen': 1599, 'fehler': 0}, 'coinbase': {'vorhanden': 5, 'geladen': 1346, 'fehler': 0}}
+  Wechselkurs upbit: 8385 Stunden 2025-11-15 00:00:00 – 2026-10-30 23:00:00, Median 1476
+  Wechselkurs bithumb: 8386 Stunden 2025-11-15 00:00:00 – 2026-10-30 23:00:00, Median 1476
+  Wechselkurs coinbase: 8276 Stunden 2025-11-20 00:00:00 – 2026-10-31 00:00:00, Median 0.9995
+
+Auswertung je Börse (Einstiege)
+  upbit    gelistet 1219 · gültig 1060 · Ausschlüsse {'keine Kerzen (damals nicht gelistet)': 147, 'kein Handel/Kurs in der Signalstunde': 6, 'zu wenig Vorstunden': 2, 'Ticker-Identität': 4} · Kerzen nach der Signalstunde in Antworten (verworfen): 0
+           Ticker-Identität verworfen: {'EDGE': np.int64(4)}
+  bithumb  gelistet 1604 · gültig 1419 · Ausschlüsse {'keine Kerzen (damals nicht gelistet)': 103, 'kein Handel/Kurs in der Signalstunde': 72, 'Ticker-Identität': 8, 'zu wenig Vorstunden': 2} · Kerzen nach der Signalstunde in Antworten (verworfen): 0
+           Ticker-Identität verworfen: {'EDGE': np.int64(4), 'SOLV': np.int64(3), 'XVS': np.int64(1)}
+  coinbase gelistet 1351 · gültig 1258 · Ausschlüsse {'keine Kerzen (damals nicht gelistet)': 52, 'kein Handel/Kurs in der Signalstunde': 32, 'zu wenig Vorstunden': 4, 'Ticker-Identität': 5} · Kerzen nach der Signalstunde in Antworten (verworfen): 1271
+           Ticker-Identität verworfen: {'EDGE': np.int64(4), 'IOTX': np.int64(1)}
+
+x_A bekannt: 1618 Einstiege · Börsen je Einstieg {0: np.int64(817), 1: np.int64(336), 2: np.int64(445), 3: np.int64(837)}
+Hauptmenge (x_A und ertrag_s bekannt, Tage mit ≥ 2): 1574 Einstiege · 273 Tage · 331 Assets · 23 Blöcke (15 T)
+Verteilung x_A (nur das Merkmal): P5 -0.0043 · P25 -0.0012 · Median -0.0001 · P75 +0.0009 · P95 +0.0043
+  Niveau upbit    P5 -0.0042 · Median -0.0001 · P95 +0.0053
+  Niveau bithumb  P5 -0.0136 · Median -0.0011 · P95 +0.0035
+  Niveau coinbase P5 -0.0030 · Median +0.0000 · P95 +0.0037

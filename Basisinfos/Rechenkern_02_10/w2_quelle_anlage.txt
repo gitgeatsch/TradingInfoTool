@@ -1,0 +1,34 @@
+W-II PREISABSTAND (A) und ORDERBUCH (B) — Anlage, Selbsttest, Auflösung · 2026-11-23 16:17
+
+1  MENGE b: 2435 Einstiege · ertrag_s bekannt 2379 · x_A bekannt 1618 · x_B bekannt 2245 · beide 1559
+      (A) Preisabstand: roh Anteil Asset-Niveau an Var(x) 0.40 · Lag-1 der Abweichung je Asset (1243 Paare) -0.37
+         -> G-Asset+Zeit kalibriert b 0.30, phi -0.40 (liefert auf derselben Anlage roh 0.40 / -0.40, Abstand 0.0007)
+      (B) Orderbuch: roh Anteil Asset-Niveau an Var(x) 0.37 · Lag-1 der Abweichung je Asset (1738 Paare) -0.11
+         -> G-Asset+Zeit kalibriert b 0.15, phi 0.20 (liefert auf derselben Anlage roh 0.36 / -0.06, Abstand 0.0028)
+   HAUPTMENGE (A) Preisabstand  1574 Einstiege · 273 Tage · 331 Assets · Blöcke (15 T) 23
+      je Tag Median 5, P90 11, max 24 · Spot 813 / Terminmarkt 761 · x P5 -0.0043 · Median -0.0001 · P95 +0.0042 · Gleichstände im Tag 0
+      Einstiege je Asset Median 2, max 41 (LINK) · ρ(x, σ) +0.01  [nur Merkmal gegen Merkmal, kein Ertrag]
+   HAUPTMENGE (B) Orderbuch     2208 Einstiege · 308 Tage · 470 Assets · Blöcke (15 T) 23
+      je Tag Median 6, P90 12, max 28 · Spot 949 / Terminmarkt 1259 · x P5 -0.0776 · Median +0.0991 · P95 +0.2975 · Gleichstände im Tag 0
+      Einstiege je Asset Median 3, max 41 (LINK) · ρ(x, σ) -0.06  [nur Merkmal gegen Merkmal, kein Ertrag]
+      gemeinsame Einstiege beider Hauptmengen 1515 · ρ(x_A, x_B) auf ihnen -0.06  [Merkmal gegen Merkmal]
+
+   Gegenproben der Rechenwege (Platzhalter-Merkmale, nicht die echten):
+     (A) Preisabstand: S Matrix gegen Tagesschleife 9.7e-17 · Vertauschung im Tag True · Platzhalter erhält |Abweichung| True · höchstes x = +0,5 True
+     (B) Orderbuch: S Matrix gegen Tagesschleife 1.2e-16 · Vertauschung im Tag True · Platzhalter erhält |Abweichung| True · höchstes x = +0,5 True
+     Holm an sechs Hand-Fällen: alle richtig
+
+2  SELBSTTEST NULL (Platzhalter ohne Bezug zur Zukunft, ECHTES ertrag_s; einseitig oben; 1000 Ziehungen, Nullwelt je Ziehung 400)
+   Soll je Kandidat ≤ 2,5 % (Toleranz 3,5 %) · Familie (Holm, mind. einer verworfen) ≤ 5 % (Toleranz 6,5 %)
+   Generator                                           (A) ≤ 0,025  (B) ≤ 0,025      FAMILIE   Auskunft: im Tag (A)/(B) · unten (A)/(B)
+   G-Asset (nur Niveau)                                      2.6 %        1.6 %        4.2 %   2.6 / 1.7 % · 2.6 / 3.1 %
+   G-Asset+Zeit (Niveau/Beharrlichkeit echt)                 3.1 %        2.9 %        5.9 %   2.7 / 3.4 % · 2.8 / 2.9 %
+   G-Handel (unabhängig)                                     3.2 %        2.4 %        5.6 %   3.3 / 2.5 % · 4.0 / 2.5 %
+   Auskunft: G-Asset+Zeit wie W-VIII (b roh, AR 0,9)         2.6 %        3.1 %        5.5 %   2.2 / 2.4 % · 2.6 / 3.0 %
+
+3  AUFLÖSUNG (Pflanzung ertrag_s + s·q(Platzhalter G-Asset+Zeit) in EINEN Kandidaten; 300 Ziehungen je Stärke)
+   in (A) Preisabstand  (σ Median 4.40 %, (B) Orderbuch unbepflanzt): 0.05σ (≈0.22 %):  11 % · 0.10σ (≈0.44 %):  37 % · 0.20σ (≈0.88 %):  91 % · 0.30σ (≈1.32 %): 100 % · 0.50σ (≈2.20 %): 100 %
+   in (B) Orderbuch     (σ Median 4.74 %, (A) Preisabstand unbepflanzt): 0.05σ (≈0.24 %):  15 % · 0.10σ (≈0.47 %):  41 % · 0.20σ (≈0.95 %):  92 % · 0.30σ (≈1.42 %): 100 % · 0.50σ (≈2.37 %): 100 %
+   (s = Unterschied höchster − niedrigster Einstieg desselben Tages; obere Tageshälfte gegen untere ≈ s/2; Fund = unter Holm verworfen)
+
+   => ANLAGE BESTANDEN (alle drei Generatoren in der Toleranz) (933 s)

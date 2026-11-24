@@ -151,3 +151,24 @@ Quelle: Voranalyse Endvermögen-Hinweis, [`Vorabfestlegung_Trendfilter_je_Asset_
 | **Abgrenzung W-X (M-C, trägt nicht, 18.11.)** | M-C fragte gepoolt über 498 Assets, ob die 14-T-Richtung die nächsten 7 T **ohne Asset-Mittel** vorhersagt (E-182) — die Drift war dort mit Absicht herausgenommen. W-XI fragt nach genau dieser Drift **im eigenen Zeitverlauf** je Asset. M-C widerlegt W-XI nicht; die Voranalyse Charttechnik §9.9 (Berichtigung 19.11.) hielt fest: *die absolute Zeitreihen-Frage ist damit nicht beantwortet*. Der Einwand Huang u. a. (Drift × Volatilitätsphasen erzeugt scheinbare Trendfolge) ist für den Rang hier geprüft: in der Driftwelt mit echten Beträgen bleibt der Rang gleichverteilt |
 | **Vor jeder Messung zu klären** | 1. **Unabhängiger Prüfweg** — in Krypto fehlt er sauber: ungesehen sind nur SOL und Q4 F2/B2 je Wert (wenig Daten; die Positivkontrolle der Tiefe fiel dort), Q5 ist über die Q6-Auskunft teilweise gesehen; Vorwärtsdaten am NB brauchen Jahre; andere Anlageklassen wären Strang 3. 2. **Zielgröße vorab**: Rang des Endvermögens bzw. Mittelwert-Teil gegen Verschiebungen (Eichung liegt vor, `data/_trendfilter/ev_eichung_*`). 3. **Vergleich**: gegen zufälligen Zeitpunkt **und** gegen Halten bzw. festen Anteil. 4. **Geltung ab 2023** gesondert. 5. Bezug zur Aufteilung (63–70 % BTC) |
 | **Stand** | **vorgemerkt** — wird mit allen anderen Wegen am Scheideweg entschieden (Grundsatzentscheid erst nach allen Optionen) |
+
+## 8. W-VIII — Voranalyse 21.11.2026 (nichts gemessen)
+
+Ausgearbeitet in [`Voranalyse_W8_Auswahl_je_Tag_21_11.md`](Voranalyse_W8_Auswahl_je_Tag_21_11.md): im Rückspiel liegt für jeden Einstieg
+nur Kursinformation vor (andere Quellen 9–57 %, Meldungen 12 %); Form b ist mit A2 Teil 2 (zwölf Zahlen innerhalb des Tages, 0
+bestätigt), H-1, Wale und Atlas im Kern schon gemessen; Form a hätte kaum Asset-Information. **Korrektur zu §6:** für Dez. 2025 –
+Okt. 2026 ist gemini-3.5-flash-lite sauber (Horizont Okt./Nov. 2025) — die Beschränkung auf gpt-oss-120b/ministral-8b war pauschal
+übertragen. Entscheidung offen (Vorlage §5).
+
+**E-184 / Ergebnis 22.11.:** Liquidität innerhalb des Tages auf 1.682 Spot-Einstiegen gemessen, genau einmal — **trägt nicht**
+(S −0,030 σ, P95 +0,091, p 0,70; Größe 2024 ausgeschlossen). ➤ **W-VIII im Kern beantwortet**, Engpass „Information über das
+Asset“ → W-II ([`Vorabfestlegung_W8_Liquiditaet_je_Tag_21_11.md`](Vorabfestlegung_W8_Liquiditaet_je_Tag_21_11.md) §7).
+
+**W-II Voranalyse 22.11.:** CryptoCompare entfällt (nicht mehr frei); zwei freie, nie gemessene Quellen decken Menge b — Preisabstand
+anderer Börsen (71 %) und Orderbuch-Schieflage (92 %); Empfehlung beide als feste Familie
+([`Voranalyse_W2_Neue_Quelle_22_11.md`](Voranalyse_W2_Neue_Quelle_22_11.md)). **Entschieden E-185:** beide gemeinsam, Holm über zwei — [`Vorabfestlegung_W2_Neue_Quelle_22_11.md`](Vorabfestlegung_W2_Neue_Quelle_22_11.md).
+
+**Ergebnis 23.11.:** beide geladen, Selbsttest bestanden, genau einmal gemessen — **(A) trägt nicht** (S +0,016 σ, p 0,385), **(B) trägt
+nicht** (S −0,014 σ, p 0,603); zweiter und dritter Weg gleich. ➤ **W-II beantwortet** (Vorabfestlegung §9.4/§7): Die freie Information
+über das Asset ist erschöpft — nach LLM, Charttechnik, Trendfilter, Liquidität jetzt auch Preisabstand und Orderbuch. Zurück an den
+Scheideweg; vorgemerkt bleibt W-XI (E-183).

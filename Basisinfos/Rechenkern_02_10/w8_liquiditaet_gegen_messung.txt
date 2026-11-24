@@ -1,0 +1,4 @@
+1  Liquidität Hauptmenge: 1682 Zeilen · größte relative Abweichung 1.1e-14 · Markt gleich True
+4  Hauptmenge gleich: True (1682 gegen 1682)
+3  ertrag_s neu aus den Kursen: 1682 Zeilen · gleich (< 1e-9) 1682 · größte Abweichung 2.5e-14
+5  S per Tagesschleife (LIQUIDITÄT): -0.029557

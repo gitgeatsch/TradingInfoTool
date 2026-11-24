@@ -1,0 +1,35 @@
+W-II PREISABSTAND (A) und ORDERBUCH (B) — MESSUNG (genau einmal) · 2026-11-23 21:19
+
+(A) Preisabstand: 1574 Einstiege · 273 Tage · 331 Assets · 23 Blöcke
+   S = +0.0164 σ (höchster − niedrigster Einstieg desselben Tages) · Platzhalter-Null Mitte -0.0009, P5 -0.1030, P95 +0.1024 · p(oben) 0.3845
+   Auskunft Vertauschung im Tag p(oben) 0.4055 · Gegenrichtung p(unten) 0.6155
+
+(B) Orderbuch: 2208 Einstiege · 308 Tage · 470 Assets · 23 Blöcke
+   S = -0.0140 σ (höchster − niedrigster Einstieg desselben Tages) · Platzhalter-Null Mitte +0.0016, P5 -0.0982, P95 +0.0988 · p(oben) 0.6030
+   Auskunft Vertauschung im Tag p(oben) 0.5975 · Gegenrichtung p(unten) 0.3970
+
+HOLM über zwei (kleinerer p ≤ 0,025, dann der andere ≤ 0,05; dazu ≥ 20 Blöcke):
+   (A) Preisabstand => TRÄGT NICHT
+   (B) Orderbuch => TRÄGT NICHT
+
+AUSKUNFT (kein Urteil, kein Befund, vorab festgelegt §6):
+   a) (A) nur upbit      998 Einstiege 210 Tage: S +0.033
+   a) (A) nur bithumb   1370 Einstiege 256 Tage: S -0.002
+   a) (A) nur coinbase  1197 Einstiege 232 Tage: S +0.105
+   b) (A) Niveau p_b(Signalstunde) statt Abweichung 1574 Einstiege 273 Tage: S +0.011
+   c) (A) Preisabstand Spot (zusatz 0)          755 Einstiege 157 Tage: S -0.058
+   c) (A) Preisabstand Terminmarkt (zusatz 1)   736 Einstiege 240 Tage: S +0.065
+   d) (A) Preisabstand Dez–Apr                  653 Einstiege 111 Tage: S -0.152
+   d) (A) Preisabstand Mai–Okt                  921 Einstiege 162 Tage: S +0.135
+   d) (A) Preisabstand nur gemailt (a)          710 Einstiege 138 Tage: S +0.008
+   c) (B) Orderbuch Spot (zusatz 0)          891 Einstiege 185 Tage: S +0.045
+   c) (B) Orderbuch Terminmarkt (zusatz 1)  1246 Einstiege 295 Tage: S +0.061
+   d) (B) Orderbuch Dez–Apr                  963 Einstiege 134 Tage: S +0.046
+   d) (B) Orderbuch Mai–Okt                 1245 Einstiege 174 Tage: S -0.061
+   d) (B) Orderbuch nur gemailt (a)          842 Einstiege 146 Tage: S +0.011
+   e) (A) Preisabstand obere − untere Tageshälfte über 273 Tage: ertrag_s +0.006 σ · Ertrag 24 h -0.00 % · Chance−Spiegel (A24−B24) -0.057
+   e) (B) Orderbuch obere − untere Tageshälfte über 308 Tage: ertrag_s +0.026 σ · Ertrag 24 h -0.07 % · Chance−Spiegel (A24−B24) +0.013
+   f) (B) Tiefe ±2 % / Umsatz 24 h (ln)    2208 Einstiege 308 Tage: S -0.045
+   f) (B) Schieflage nur ±1 %              2208 Einstiege 308 Tage: S -0.012
+   f) (B) Schieflage nur ±2 %              2208 Einstiege 308 Tage: S -0.062
+   g) beide zusammen (Rangsumme) auf 1514 gemeinsamen Einstiegen, 267 Tage: S -0.058  — nur Auskunft, kein dritter Test

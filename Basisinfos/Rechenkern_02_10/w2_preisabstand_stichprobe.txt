@@ -1,0 +1,5 @@
+upbit: Signalstunden-Schluss gespeichert = frisch bei 10 von 10
+bithumb: Signalstunden-Schluss gespeichert = frisch bei 10 von 10
+  coinbase ALICE 2026-04-14 06:00:00: gespeichert None · frisch None (Zeiten frisch [])
+coinbase: Signalstunden-Schluss gespeichert = frisch bei 9 von 10
+Coinbase: späteste Kerze in einer Antwort liegt 1:00:00 nach der Signalstunde (verworfen; erlaubt ist nur +1 h aus dem Anfragefenster)

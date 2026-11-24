@@ -1,0 +1,4 @@
+Upbit: 211 Symbole verglichen, Median 1.0011, P5 0.9936, P95 1.0070, ausserhalb 0,8–1,25: 4 {'AI': np.float64(1.299), 'BLUR': np.float64(1.279), 'KAVA': np.float64(1.283), 'EDGE': np.float64(0.295)}
+Bithumb: 313 Symbole verglichen, Median 0.9938, P5 0.9829, P95 1.0065, ausserhalb 0,8–1,25: 3 {'KAVA': np.float64(2.103), 'EDGE': np.float64(0.293), 'AI': np.float64(1.302)}
+Coinbase (Stichprobe 39 von 238): Median 0.9986, P5 0.9948, P95 1.0088, ausserhalb: 0 {}
+Einstiege mit Korea-Ticker anderer Münze (Upbit oder Bithumb): 9

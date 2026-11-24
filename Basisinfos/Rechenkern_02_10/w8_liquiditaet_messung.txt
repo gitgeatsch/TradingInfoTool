@@ -1,0 +1,17 @@
+W-VIII LIQUIDITÄT INNERHALB DES TAGES — MESSUNG (genau einmal) · 2026-11-22 07:46
+
+HAUPT: 1682 Einstiege · 283 Tage · 363 Assets · 23 Blöcke
+   S = -0.0296 σ (dünnster − liquidester desselben Tages) · Platzhalter-Null Mitte +0.0001, P5 -0.0940, P95 +0.0914, p(oben) 0.704
+   Auskunft Vertauschung im Tag: P5 -0.0981, P95 +0.0961, p(oben) 0.689
+   => TRÄGT NICHT
+
+AUSKUNFT (kein Urteil, vorab festgelegt):
+   a) dünne Hälfte − liquide Hälfte je Tag, gemittelt über 283 Tage: ertrag_s -0.034 σ · Ertrag 24 h -0.16 % · Chance−Spiegel (A24−B24) +0.009
+   b) innerhalb σ niedrig  484 Einstiege: S -0.011
+   b) innerhalb σ mittel   492 Einstiege: S +0.022
+   b) innerhalb σ hoch     480 Einstiege: S +0.020
+   c) Dez–Apr           707 Einstiege 114 Tage: S -0.056
+   c) Mai–Okt           975 Einstiege 169 Tage: S -0.011
+   c) nur gemailt (a)   713 Einstiege 138 Tage: S +0.020
+   d) Terminmarkt-Einstiege unter sich: 578 Einstiege 204 Tage: S -0.079 · Platzhalter P95 +0.160, p(oben) 0.788
+   e) absolute Stufen wie 2.704 (ertrag_s abzüglich Tagesmittel): < 1 Mio -0.033 (636) · 1–5 Mio +0.061 (451) · 5–20 Mio -0.015 (293) · ≥ 20 Mio -0.006 (302)

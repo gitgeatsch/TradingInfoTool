@@ -2558,3 +2558,45 @@ Endvermögens ist geeicht und hoch (BTC 0,999, ETH 0,98–1,00, Q4 F3 p ≈ 0,02
 - Weiter mit W-VIII.
 - Nicht gewählt: b) sofort eine Vorabfestlegung „Anteil senken, ohne die Drift zu verlieren“ entwerfen (ohne unabhängigen
   Prüfweg würde wieder auf gesehenen Daten gemessen).
+
+# E-184 · W-VIII: vorher die Liquidität innerhalb des Tages messen (21.11.2026)
+
+Nutzer 21.11.: *„2 Liquidität messen“* · Anlass: Voranalyse W-VIII
+([`Voranalyse_W8_Auswahl_je_Tag_21_11.md`](Voranalyse_W8_Auswahl_je_Tag_21_11.md) §5) — im Rückspiel liegt je Einstieg nur
+Kursinformation vollständig vor, Form b ist mit A2 Teil 2 im Kern gemessen; offen ist allein der Hinweis 2.704
+(2024: geringe Liquidität hatte die bessere Chance), der auf 2025–26 nie angesehen wurde.
+
+**Entschieden (2 von 3):**
+- Vor dem Urteil über W-VIII wird die **Liquidität (USD-Volumen 24 h) innerhalb des Tages** auf den Einstiegen der Menge b
+  (Dez. 2025 – Okt. 2026) gemessen: Vorabfestlegung, Selbsttest, zweiter Weg, dann **genau einmal** nach eigener Freigabe.
+- Ohne LLM, kein Kontingent. Richtung aus 2024 vorab: geringe Liquidität besser (einseitig).
+- Nicht gewählt: 1) W-VIII sofort als „im Kern beantwortet“ vermerken; 3) Form a als LLM-Rückspiel (322 Aufrufe).
+- **Ergebnis 22.11.** (Freigabe Nutzer: *„ja - prüfen gegenprüfen und begründen mit empfehlung“*): genau einmal gemessen —
+  **TRÄGT NICHT** (S −0,030 σ gegen P95 +0,091, p 0,70; zweiter Weg gleich; Größe 2024 0,5–1 % ausgeschlossen). W-VIII im Kern
+  beantwortet (Vorabfestlegung §6/§7), Engpass „Information über das Asset“ → W-II.
+
+# E-185 · W-II: Preisabstand anderer Börsen und Orderbuch-Schieflage gemeinsam messen (22.11.2026)
+
+Nutzer 22.11.: *„1 Beide gemeinsam“* · Anlass: Voranalyse W-II
+([`Voranalyse_W2_Neue_Quelle_22_11.md`](Voranalyse_W2_Neue_Quelle_22_11.md) §5) — CryptoCompare (E-155 b) ist nicht mehr kostenfrei;
+frei, nie gemessen und auf Menge b abdeckend sind nur noch (A) Preisabstand Upbit/Bithumb/Coinbase gegen Binance (71 %) und
+(B) Orderbuch-Schieflage aus dem Binance-Archiv `bookDepth` (92 %).
+
+**Entschieden (1 von 4):**
+- (A) und (B) in **einer** Vorabfestlegung als **feste Familie**, Holm über zwei, ein Lauf genau einmal, Messanlage wie W-VIII
+  ([`Vorabfestlegung_W2_Neue_Quelle_22_11.md`](Vorabfestlegung_W2_Neue_Quelle_22_11.md)).
+- Trägt keiner, ist W-II **beantwortet** — kein weiterer Kandidat ohne neue Quelle und neue Begründung.
+- Jede Ladung braucht ein eigenes Ja mit Umfang und Quelle; am NB ändert sich nichts.
+- Nicht gewählt: 2) nur (A); 3) nur (B); 4) W-II ohne Messung als beantwortet vermerken.
+
+# E-186 · W-II L-B: Zusatzstufe ±0,2 % im bookDepth-Archiv — nur ±1/±2 lesen (23.11.2026)
+
+Nutzer 23.11.: *„1 Nur ±1/±2 lesen“* · Anlass: Formatabweichung nach Vorabfestlegung W-II §3 (anhalten, vorlegen) —
+seit 2026-01-15 07:01 UTC führt das Archiv zusätzlich die Stufe ±0,2 % (2.019 von 2.256 Dateien); ±1/±2 sind in jeder
+Datei vorhanden und kumuliert, 0 Verstöße in 6,2 Mio. Aufnahmen ([`Vorabfestlegung_W2_Neue_Quelle_22_11.md`](Vorabfestlegung_W2_Neue_Quelle_22_11.md) §9.2).
+
+**Entschieden (1 von 2):**
+- Die Festlegung gilt wörtlich: x_B liest **nur** ±1 und ±2; die Stufe ±0,2 wird nie gelesen.
+- Die Formatprüfung lässt genau zwei Stufensätze zu (±1 … ±5 und ±0,2 + ±1 … ±5) und prüft weiter Spalten und Kumulierung.
+- Nicht gewählt: 2) nur Dateien ab 15.01. (−238 Dateien, ohne fachlichen Grund). Nicht angeboten: ±0,2 ins Merkmal
+  (neue Definition nach Datenansicht — nur als eigener Kandidat mit eigener Festlegung).

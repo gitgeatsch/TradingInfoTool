@@ -1,0 +1,10 @@
+1  (A) Preisabstand Hauptmenge gleich: True (1574 gegen 1574) · Merkmal größte Abweichung 1.0e-16 · Tage 273 · Blöcke 23
+1  (B) Orderbuch Hauptmenge gleich: True (2208 gegen 2208) · Merkmal größte Abweichung 1.1e-16 · Tage 308 · Blöcke 23
+2  (A) Preisabstand ertrag_s neu aus den Kursen: 1574 Zeilen · gleich (< 1e-9) 1574 · größte Abweichung 2.5e-14
+2  (B) Orderbuch ertrag_s neu aus den Kursen: 2208 Zeilen · gleich (< 1e-9) 2208 · größte Abweichung 5.4e-14
+3  (A) Preisabstand S (Platzhalter): Schleife -0.041369 · Stapel -0.041369 · Hauptwerkzeug -0.041369
+4  (A) Preisabstand Platzhalter-Null eigener Bauart: Mitte -0.0000 P95 +0.0903 p 0.7780 · Hauptwerkzeug Mitte -0.0005 P95 +0.0901 p 0.7685 · Unterschied p 0.0095 (≈ 0.7 SE)
+3  (B) Orderbuch S (Platzhalter): Schleife -0.007532 · Stapel -0.007532 · Hauptwerkzeug -0.007532
+4  (B) Orderbuch Platzhalter-Null eigener Bauart: Mitte +0.0001 P95 +0.0891 p 0.5585 · Hauptwerkzeug Mitte +0.0013 P95 +0.0964 p 0.5640 · Unterschied p 0.0055 (≈ 0.4 SE)
+5  Holm eigener Bauart gegen Hauptwerkzeug auf 20.000 p-Paaren: abweichend 0
+6  Selbsttest G-Handel eigener Bauart (300 Ziehungen, Nullwelt 200): (A) 5.3 % · (B) 1.7 % · Familie 6.3 %  (Soll 2,5 / 2,5 / 5; Zufallsband bei 300 Ziehungen etwa ±1,8 / ±1,8 / ±2,5 Pp)

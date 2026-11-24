@@ -1,0 +1,14 @@
+W-II Ladung L-B · 2026-11-23 05:48 · Menge b 2435 Einstiege
+Perpetuals (exchangeInfo, jeder Status): 659 · Assets mit Perpetual 484 von 551 · mit Präfix {'BONK': '1000BONKUSDT', 'FLOKI': '1000FLOKIUSDT', 'LUNC': '1000LUNCUSDT', 'PEPE': '1000PEPEUSDT', 'SHIB': '1000SHIBUSDT', 'XEC': '1000XECUSDT'}
+Ladung 15 s · 8 Aufträge · {'vorhanden': 0, 'geladen': 8, 'nicht im Archiv': 0, 'fehler': 0} · auf der Platte 3 MB
+
+Formatprüfung: 8 Dateien · 21784 vollständige Aufnahmen · unvollständig 0 · NICHT kumuliert 0 · Zeilen mit fremdem Datum 0 · Takt Median 30 s (P5 30, P95 30)
+
+Einstiege 8 · mit Perpetual 8 · Ausschlüsse {}
+Aufnahmen in der Signalstunde (gültig): P5 103 · Median 104 · P95 118
+Zeitstempel im Fenster: frühester Abstand zur Signalstunde min 0 days 00:00:08, spätester max 0 days 00:59:32
+
+x_B bekannt: 8 Einstiege (Spot 3 · Terminmarkt 5)
+Hauptmenge (x_B und ertrag_s bekannt, Tage mit ≥ 2): 8 Einstiege · 2 Tage · 8 Assets · 1 Blöcke (15 T)
+Verteilung x_B (nur das Merkmal): P5 +0.0016 · P25 +0.0745 · Median +0.1087 · P75 +0.1667 · P95 +0.2494
+  I_1 allein: P5 -0.0216 · Median +0.0957 · P95 +0.2500 · I_2 allein: P5 +0.0136 · Median +0.1210 · P95 +0.2488 · Korrelation I_1/I_2 0.937

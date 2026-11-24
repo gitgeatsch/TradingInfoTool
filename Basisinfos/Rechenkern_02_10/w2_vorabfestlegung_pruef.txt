@@ -1,0 +1,9 @@
+stunde - signalstunde: {Timedelta('0 days 01:00:00'): 2435}
+ertrag24 = close(stunde+24)/close(stunde)-1 auf Spot-Stichprobe: 13 von 13
+stunde-Format Beispiel: ('2024-12-17 09:00',)
+Symbol-Tage der Signalstunde (alle Menge b): 2435
+Coinbase USDT-USD: ['USDT-USD']
+  Coinbase 300er-Fenster: 300 Kerzen, erste Zeit 2025-12-01 00:00:00
+  Upbit KRW-USDT count=200 to=...20:00Z: 200 Kerzen, juengste utc 2025-12-02T19:00:00 kst 2025-12-03T04:00:00
+  Bithumb KRW-USDT to=2025-12-02T20:00:00Z : {'error': {'name': 400, 'message': 'Invalid parameter. Check the given value!'}}
+  Bithumb KRW-USDT to=2025-12-02%2020:00:00 : (200, '2025-12-02T10:00:00')

@@ -1,0 +1,9 @@
+1  (A) Preisabstand Hauptmenge gleich: True (1574 gegen 1574) · Merkmal größte Abweichung 1.0e-16 · Tage 273 · Blöcke 23
+1  (B) Orderbuch Hauptmenge gleich: True (2208 gegen 2208) · Merkmal größte Abweichung 1.1e-16 · Tage 308 · Blöcke 23
+2  (A) Preisabstand ertrag_s neu aus den Kursen: 1574 Zeilen · gleich (< 1e-9) 1574 · größte Abweichung 2.5e-14
+2  (B) Orderbuch ertrag_s neu aus den Kursen: 2208 Zeilen · gleich (< 1e-9) 2208 · größte Abweichung 5.4e-14
+3  (A) Preisabstand S (ECHTES MERKMAL): Schleife +0.016408 · Stapel +0.016408 · Hauptwerkzeug +0.016408
+4  (A) Preisabstand Platzhalter-Null eigener Bauart: Mitte +0.0010 P95 +0.1015 p 0.4050 · Hauptwerkzeug Mitte -0.0013 P95 +0.1016 p 0.3835 · Unterschied p 0.0215 (≈ 1.4 SE)
+3  (B) Orderbuch S (ECHTES MERKMAL): Schleife -0.014046 · Stapel -0.014046 · Hauptwerkzeug -0.014046
+4  (B) Orderbuch Platzhalter-Null eigener Bauart: Mitte +0.0007 P95 +0.0940 p 0.6025 · Hauptwerkzeug Mitte +0.0014 P95 +0.0979 p 0.6120 · Unterschied p 0.0095 (≈ 0.6 SE)
+5  Holm eigener Bauart gegen Hauptwerkzeug auf 20.000 p-Paaren: abweichend 0

@@ -6,16 +6,16 @@
 | Art | Anzahl |
 |---|---|
 | Plan | 23 |
-| Messplan / Vorabfestlegung | 46 |
+| Messplan / Vorabfestlegung | 48 |
 | Regelwerk / Methodik | 9 |
 | Entscheidungen / Fakten | 8 |
 | Konzept | 20 |
-| Voranalyse / Recherche | 104 |
+| Voranalyse / Recherche | 106 |
 | Lage / Bilanz / Bericht | 12 |
 | Betrieb / Technik | 5 |
 | Befund / Ergebnis | 25 |
 | Sonstiges | 3 |
-| **gesamt** | **255** |
+| **gesamt** | **259** |
 
 ## Plan
 
@@ -93,6 +93,8 @@
 | [`Vorabfestlegung_Stundenbasis_24_09.md`](Vorabfestlegung_Stundenbasis_24_09.md) | Vorabfestlegung 10 — der Hebel auf der Stundenbasis | Arbeitsblatt |
 | [`Vorabfestlegung_Trendfilter_Gruppen_19_11.md`](Vorabfestlegung_Trendfilter_Gruppen_19_11.md) | Vorabfestlegung Trendfilter je Gruppe — BTC, große Altcoins, übrige Altcoins (19.11.2026) | Arbeitsblatt |
 | [`Vorabfestlegung_Trendfilter_je_Asset_19_11.md`](Vorabfestlegung_Trendfilter_je_Asset_19_11.md) | Vorabfestlegung Trendfilter je Asset — Fassung 2 (19.11.2026) | Arbeitsblatt |
+| [`Vorabfestlegung_W2_Neue_Quelle_22_11.md`](Vorabfestlegung_W2_Neue_Quelle_22_11.md) | Vorabfestlegung W-II — Preisabstand anderer Börsen und Orderbuch-Schieflage (22.11.2026, VOR jeder Ladung) | **laufend** |
+| [`Vorabfestlegung_W8_Liquiditaet_je_Tag_21_11.md`](Vorabfestlegung_W8_Liquiditaet_je_Tag_21_11.md) | Vorabfestlegung W-VIII Option 2 — Liquidität innerhalb des Tages (21.11.2026, VOR der Messung) | Arbeitsblatt |
 | [`Zielgroessen_und_Erfolgsmasse.md`](Zielgroessen_und_Erfolgsmasse.md) | – | vor Messstandard (2026-08-26) |
 
 ## Regelwerk / Methodik
@@ -247,8 +249,10 @@
 | [`Voranalyse_Umschlag_Nutzung_22_09.md`](Voranalyse_Umschlag_Nutzung_22_09.md) | Voranalyse — `umschlag_naeherung` im Betrieb nutzen (22.09.2026) | Arbeitsblatt |
 | [`Voranalyse_Vorsprung_Restquellen_26_10.md`](Voranalyse_Vorsprung_Restquellen_26_10.md) | Voranalyse (b): Was könnte überhaupt noch einen Vorsprung liefern? (26.10.2026) | Arbeitsblatt |
 | [`Voranalyse_Vorsprungs_Atlas_25_10.md`](Voranalyse_Vorsprungs_Atlas_25_10.md) | Voranalyse Vorsprungs-Atlas (25.10.2026) | Arbeitsblatt |
+| [`Voranalyse_W2_Neue_Quelle_22_11.md`](Voranalyse_W2_Neue_Quelle_22_11.md) | Voranalyse W-II — neue Informationsquelle über das Asset (22.11.2026) | Arbeitsblatt |
 | [`Voranalyse_W2_Wetter_Gewicht_29_09.md`](Voranalyse_W2_Wetter_Gewicht_29_09.md) | Voranalyse W2 — ist das Wetter ein Gewicht auf rsi? Der Nachweis ab 2024 (29.09.2026) | Arbeitsblatt |
 | [`Voranalyse_W3_Stilllegung_alte_Kette_27_10.md`](Voranalyse_W3_Stilllegung_alte_Kette_27_10.md) | Voranalyse W-3: Die alte Spot-Kette stilllegen statt nur anhalten (27.10.2026) | **laufend** |
+| [`Voranalyse_W8_Auswahl_je_Tag_21_11.md`](Voranalyse_W8_Auswahl_je_Tag_21_11.md) | Voranalyse W-VIII — Auswahl je Tag mit Asset-Information (21.11.2026) | Arbeitsblatt |
 | [`Voranalyse_Wale_29_10.md`](Voranalyse_Wale_29_10.md) | Voranalyse Wale — welche Größe zeigt welches Verhalten (29.10.2026) | **laufend** |
 | [`Voranalyse_Wale_Stufe2_31_10.md`](Voranalyse_Wale_Stufe2_31_10.md) | Voranalyse G16 Stufe 2 — der Wal-Fluss als Gewicht in der REGEL0 (31.10.2026) | **laufend** |
 | [`Voranalyse_Weiterentwicklung_Fuehrung_26_10.md`](Voranalyse_Weiterentwicklung_Fuehrung_26_10.md) | Voranalyse: Das Fakten- und Führungssystem weiterentwickeln (26.10.2026) | Arbeitsblatt |

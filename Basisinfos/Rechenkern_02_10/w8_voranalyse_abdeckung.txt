@@ -1,0 +1,35 @@
+Menge b: 2435 Einstiege, 551 Symbole, 2025-12-02 20:00 .. 2026-10-29 20:00 · Tage 322, je Tag Median 6, P90 13, Max 29, Tage mit >= 2: 314
+je Monat: 2025-12:196 2026-01:87 2026-02:249 2026-03:267 2026-04:236 2026-05:249 2026-06:228 2026-07:236 2026-08:263 2026-09:217 2026-10:207
+
+WEG 1 (bisect) — Einstiege mit Wert bis zum Informationszeitpunkt (Spalte stunde):
+  funding (täglich)                    2019-09-10 .. 2026-08-31, 302 Symbole | 1372 / 2435 =  56.3 % | je Monat %: 25-12:64 26-01:54 26-02:71 26-03:69 26-04:70 26-05:70 26-06:71 26-07:64 26-08:69 26-09:2 26-10:0
+  OI stündlich (terminmarkt)           2021-12-01 .. 2026-09-02, 122 Symbole |  906 / 2435 =  37.2 % | je Monat %: 25-12:39 26-01:30 26-02:53 26-03:46 26-04:45 26-05:47 26-06:43 26-07:42 26-08:47 26-09:1 26-10:0
+  terminmarkt_tag                      2021-12-01 .. 2026-08-31, 100 Symbole |  440 / 2435 =  18.1 % | je Monat %: 25-12:21 26-01:14 26-02:23 26-03:22 26-04:24 26-05:22 26-06:22 26-07:22 26-08:21 26-09:1 26-10:0
+  onchain adractcnt                    2013-01-01 .. 2026-08-29,  66 Symbole |  230 / 2435 =   9.4 % | je Monat %: 25-12:13 26-01:7 26-02:12 26-03:13 26-04:12 26-05:12 26-06:10 26-07:10 26-08:11 26-09:0 26-10:0
+  Käuferanteil (richtung fluss)        2023-01-01 .. 2026-08-31, 116 Symbole |  803 / 2435 =  33.0 % | je Monat %: 25-12:36 26-01:28 26-02:48 26-03:41 26-04:40 26-05:43 26-06:38 26-07:36 26-08:41 26-09:0 26-10:0
+  Prämie (richtung premium)            2023-01-01 .. 2026-08-31, 116 Symbole |  803 / 2435 =  33.0 % | je Monat %: 25-12:36 26-01:28 26-02:48 26-03:41 26-04:40 26-05:43 26-06:38 26-07:36 26-08:41 26-09:0 26-10:0
+  Umlaufmenge CoinGecko                2025-09-21 .. 2026-09-22, 376 Symbole | 1388 / 2435 =  57.0 % | je Monat %: 25-12:67 26-01:53 26-02:66 26-03:65 26-04:64 26-05:69 26-06:68 26-07:57 26-08:63 26-09:44 26-10:0
+  TVL                                  2018-02-14 .. 2026-08-30, 188 Symbole |  433 / 2435 =  17.8 % | je Monat %: 25-12:25 26-01:23 26-02:20 26-03:21 26-04:19 26-05:23 26-06:23 26-07:19 26-08:22 26-09:0 26-10:0
+  Markpreis                            2023-01-01 .. 2026-08-31, 411 Symbole | 1106 / 2435 =  45.4 % | je Monat %: 25-12:58 26-01:69 26-02:49 26-03:55 26-04:58 26-05:53 26-06:56 26-07:59 26-08:49 26-09:0 26-10:0
+  turnover (markt_historie)            2025-09-13 .. 2026-09-12, 246 Symbole |  953 / 2435 =  39.1 % | je Monat %: 25-12:41 26-01:32 26-02:46 26-03:45 26-04:44 26-05:44 26-06:53 26-07:44 26-08:47 26-09:22 26-10:0
+  Kurse G7-Kopie (stundenkurse)        2021-12-01 .. 2026-11-02, 116 Symbole |  957 / 2435 =  39.3 % | je Monat %: 25-12:36 26-01:28 26-02:48 26-03:41 26-04:40 26-05:43 26-06:38 26-07:36 26-08:41 26-09:32 26-10:41
+  Kurse G7-Kopie (stundenkurse_alle)   2023-01-01 .. 2026-11-02, 556 Symbole | 1478 / 2435 =  60.7 % | je Monat %: 25-12:64 26-01:72 26-02:52 26-03:59 26-04:60 26-05:57 26-06:62 26-07:64 26-08:59 26-09:68 26-10:59
+
+WEG 2 (pandas merge_asof, Gegenprüfung):
+  funding (täglich)                    1372 / 2435 · Weg 1 1372 · GLEICH
+  OI stündlich (terminmarkt)            906 / 2435 · Weg 1  906 · GLEICH
+  terminmarkt_tag                       440 / 2435 · Weg 1  440 · GLEICH
+  onchain adractcnt                     230 / 2435 · Weg 1  230 · GLEICH
+  Käuferanteil (richtung fluss)         803 / 2435 · Weg 1  803 · GLEICH
+  Prämie (richtung premium)             803 / 2435 · Weg 1  803 · GLEICH
+  Umlaufmenge CoinGecko                1388 / 2435 · Weg 1 1388 · GLEICH
+  TVL                                   433 / 2435 · Weg 1  433 · GLEICH
+  Markpreis                            1106 / 2435 · Weg 1 1106 · GLEICH
+  turnover (markt_historie)             953 / 2435 · Weg 1  953 · GLEICH
+  Kurse G7-Kopie (stundenkurse)         957 / 2435 · Weg 1  957 · GLEICH
+  Kurse G7-Kopie (stundenkurse_alle)   1478 / 2435 · Weg 1 1478 · GLEICH
+
+MELDUNGEN ZUM ASSET (Block 3 der gespeicherten Eingabe, höchstens 7 Tage alt):
+  Weg 1: 290 von 2379 = 12.2 % mit >= 1 Meldung · je Monat %: 25-12:15 26-01:7 26-02:15 26-03:16 26-04:14 26-05:13 26-06:9 26-07:6 26-08:14 26-09:12 26-10:7
+  Weg 2: '(keine)' bei 2089 -> mit Meldung 290 · GLEICH
+  200-T-Schnitt 'zu kurze Reihe': 236 von 2379

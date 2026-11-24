@@ -1,0 +1,2 @@
+Zweiter Weg x_B: 2435 Einstiege · Gültigkeit gleich bei 2435 · abweichend 0 · Zahl gültiger Aufnahmen abweichend 0 · größte Abweichung im Wert 2.22e-16
+Dritter Blick: SHA-256 gegen .CHECKSUM des Archivs (frisch): 40 von 40 stimmen
