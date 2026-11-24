@@ -2600,3 +2600,66 @@ Datei vorhanden und kumuliert, 0 Verstöße in 6,2 Mio. Aufnahmen ([`Vorabfestle
 - Die Formatprüfung lässt genau zwei Stufensätze zu (±1 … ±5 und ±0,2 + ±1 … ±5) und prüft weiter Spalten und Kumulierung.
 - Nicht gewählt: 2) nur Dateien ab 15.01. (−238 Dateien, ohne fachlichen Grund). Nicht angeboten: ±0,2 ins Merkmal
   (neue Definition nach Datenansicht — nur als eigener Kandidat mit eigener Festlegung).
+
+# E-187 · Scheideweg P1 W-I: Bewertung in drei Stufen A → B → C (24.11.2026)
+
+Nutzer 24.11.: *„ok versuchen wir mit C gestuft - A B C“* · Anlass: Scheideweg-Voranalyse §9, P1
+([`Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md`](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md)) — Vorgabe 24.11.: W-I nur mit
+Aufbereitung **und** Bewertung.
+
+**Entschieden (1 von 3, Möglichkeit C):**
+- W-I wird in drei Stufen gebaut, jede erst nach der vorigen: **A** gemessene Befunde (Befund-Karte B1 aus
+  [`Voranalyse_G19_Dashboard_Bau_07_11.md`](Voranalyse_G19_Dashboard_Bau_07_11.md) §3) · **B** dazu Rückblick-Statistik je Lage und
+  Asset, immer gegen Schnitt und Band · **C** dazu LLM-Aufbereitung (verdichten, ordnen, Änderungen, Gegenargument).
+- Die **Bewertung** kommt nur aus A und B (gemessen); das LLM bereitet auf und urteilt **nicht** über die Zukunft — sein Teil
+  bleibt als ungeprüft gekennzeichnet, Zahlen prüft ein Prüfer nach.
+- Jede Stufe bekommt eine eigene Voranalyse und ein eigenes Ja; am NB ändert sich mit diesem Entscheid nichts.
+- Nicht gewählt: A) nur gemessene Befunde; B) A plus Rückblick-Statistik ohne LLM.
+- Offen, je eigene Frage: wann Stufe A gebaut wird (vor oder nach P2), Ausgabeort, Asset-Menge, Takt.
+
+# E-188 · Scheideweg P1 W-I: Stufe A (Befund-Karte) wird nach P2 gebaut (24.11.2026)
+
+Nutzer 24.11.: *„deine empfehlung bitte“* → Möglichkeit 1 · Anlass: E-187, offene Frage „wann Stufe A gebaut wird“.
+
+**Entschieden (1 von 3):**
+- Stufe A wird **nach P2** (Signal-Landkarte Strategie × Phase × Asset-Klasse) gebaut; ihr Strang-Raster übernimmt die Landkarte
+  statt der vier Stränge aus [`Voranalyse_G19_Dashboard_Bau_07_11.md`](Voranalyse_G19_Dashboard_Bau_07_11.md) §3.1.
+- Stufe A geht erst **zusammen mit Stufe B** ans NB (am 07.11. zurückgestellt, weil Befund-Verweise ohne Bewertung nicht helfen).
+- Nicht gewählt: 2) jetzt im G19-Raster bauen (Umbau nach P2 wahrscheinlich); 3) erst nach P2–P7 bauen (W-I hängt nicht am Grundsatz).
+
+# E-189 · Scheideweg P2: L1 Hebel-Ausstieg TP/SL gepaart als W-XII vorgemerkt, L2 Short zurückgestellt (24.11.2026)
+
+Nutzer 24.11.: *„OK - ich persönlich würde short vorerst zurücksetzen - die echte Lücke ist SPOT über einen Zyklus bw. Bärenmarkt / Bullenmarkt (z.B. 4 Jahre) wobei Zyklus mit vorsicht zu geniesen ist.“*
+· Anlass: Scheideweg-Voranalyse §10, P2 erste Frage (L1) — „OK“ auf die Empfehlung 1.
+
+**Entschieden:**
+- **L1** (Hebel-Ausstieg mit Ziel UND Stop gepaart, TP/SL wie bei Bitpanda) wird als **W-XII** vorgemerkt und im Grundsatz-Durchgang
+  mit allen anderen Wegen gewichtet; keine Messung, keine Vorabfestlegung jetzt.
+- **L2** (Short über den Einstieg hinaus, je Klasse) wird **zurückgestellt** — kein W-Weg, keine Messung; wieder vorlegen erst, wenn
+  der Nutzer es aufruft.
+- Neu eingebracht vom Nutzer: **Spot über einen ganzen Zyklus** (Bär und Bulle, ~4 Jahre) als die eigentliche Lücke, mit dem Vorbehalt
+  „Zyklus mit Vorsicht“ — Befundlage und Fassung als **L5** in Scheideweg-Voranalyse §11.
+- Nicht gewählt für L1: sofort Voranalyse; nicht aufnehmen.
+
+# E-190 · Scheideweg P2: L5 Spot über einen Zyklus als W-XIII „Zyklusprobe Spot“ vorgemerkt (24.11.2026)
+
+Nutzer 24.11.: *„Als W-XIII vormerken“* · Anlass: Scheideweg-Voranalyse §11 (L5), Empfehlung 1.
+
+**Entschieden (1 von 3):**
+- **W-XIII „Zyklusprobe Spot“** wird vorgemerkt und im Grundsatz-Durchgang mit allen anderen Wegen gewichtet; keine Messung, keine
+  Vorabfestlegung jetzt. Inhalt: (1) **B1 Mitnahme ×3 auf 2019–2022** (Altcoin-Saison 2021, Bär 2022) — für B1 ungesehene Jahre,
+  also ein echter Test; (2) das **Spot-Gesamtsystem als ein Bestand** über einen Zyklus gegen 100 % BTC und gegen den Kern allein.
+- Der Zyklus bleibt **nie Auslöser**, nur Fakt (Regel 1, E-132); geprüft wird Robustheit über die Phasen, keine Phasenerkennung.
+- Nur vorwärts prüfbar und nicht Teil von W-XIII: B1-Stufe je Phase, K1 im ETF-Markt, Alt-Zyklus E3.
+- Nicht gewählt: sofort Voranalyse; nicht aufnehmen.
+
+# E-191 · Scheideweg P2: L3 Hebel je Altcoin-Klasse H/M/S als W-XIV vorgemerkt (24.11.2026)
+
+Nutzer 24.11.: *„ja bitte vormerken“* · Anlass: Scheideweg-Voranalyse §12 (L3), Empfehlung 1.
+
+**Entschieden (1 von 3):**
+- **W-XIV „Hebel je Altcoin-Klasse H/M/S“** wird vorgemerkt und im Grundsatz-Durchgang mit allen anderen Wegen gewichtet; keine
+  Messung, keine Vorabfestlegung jetzt.
+- Bedingungen für eine spätere Messung (aus §12): Klasse aus **zeitrichtigem** CMC-Rang (E-151), dreifaches Testen vorab festlegen,
+  2024–26 ist gepoolt gesehen (eher Beschreibung). Messbar: Top 30 allein 1.466 Einstiege, MDE 24 h 0,60 Pp.
+- Nicht gewählt: sofort Voranalyse; zurückstellen wie Short.
