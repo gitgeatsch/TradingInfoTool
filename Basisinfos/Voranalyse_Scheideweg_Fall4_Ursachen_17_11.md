@@ -294,5 +294,143 @@ zwischen den Klassen ist trotzdem nie gefragt worden, und die Nutzervorgabe vom 
 **offen: L4** Ereignis-Regeln mit eigener Führung/Ausstieg (außer B3) — nächste Frage; danach P3 W-XI, P4 W-VII, P5 W-VI, P6 W-III/W-IV,
 P7 W-V, dann Grundsatzentscheid über alle W-Wege (vorgemerkt: W-XI E-183, W-XII, W-XIII, W-XIV). Stufe A von W-I wird nach P2 gebaut (E-188).
 
+## 13. L4 — Ereignis-Regeln mit eigener Führung/Ausstieg (24.11.2026 nach Neustart)
 
+**Weg:** eigene Durchsicht (Spot §38, §39.7, §42.2, §47.1, §53/§54; Schritt7 E-1 §2.4xx, §23.53/§23.56; E-83, E-103, E-108–E-112, E-178)
+· **Gegenprüfung:** zweite Instanz, 6 Behauptungen → alle bestätigt, zwei Ergänzungen an der Quelle nachgesehen und übernommen
+(B3 in Dollar knapp; Delisting-Zählung).
 
+**Was es gibt:**
+
+| Ereignis | gemessen als | Ergebnis | Betrieb |
+|---|---|---|---|
+| Upbit-KRW-Listing | Kauf +4 h, 7 T (§38.4) → als Halten umgedeutet (§47.1) | gegen BTC −10,0 Pp, **schadet** (0,014) · in Dollar −8,5 %, 25 von 32 fallen, Bootstrap **0,043 = knapp über 0,025** · 2024 +17,4 % (n 4) (§42.2) | **B3** gebaut: ganze Position verkaufen (E-103, Schalter) |
+| Futures-Start | Kauf +4 h, 7 T | −6,2 Pp, Bootstrap 0,26 → TN · **30 T −20,1 Pp nur Auskunft** | nur Zusatz in der Abbau-Zeile |
+| Token-Delisting / Monitoring | **Einstiegsfilter** an REGEL0 24 h (Schritt7 E-1) | 2 von 4 Mengen; Token-Delisting −0,9 bis −6,1 %, aber nur 17–24 Fälle | nur Fakt (E-83) |
+| Makro-Termin CPI/FOMC | Einstieg im 24-h-Fenster (§23.53) | +6,07 Pp, p 0,39, nicht belegt | Fakt (O52); Arm „Termin ≤ 1 T“ vorgemerkt (E-178) |
+| Verwässerung | 90-T-**Zustand** im Querschnitt (§53) | −7,4 log-Pp (p 0,0005), Betriebsform −3,8 (p 0,055); Ereignisform nur −2,9 Auskunft | Fakt (E-109/E-110); Regel erst ab 10/2027 (E-108) |
+| Nachrichten (S7, M1 B) | Einstieg/Marke | TN / hält Holm nicht | – |
+
+**Nie gemessen — mit freien Daten messbar:**
+1. **Delisting-/Monitoring-Ankündigung → gehaltenen Coin verkaufen** (+4 h gegen Halten bis Einstellung oder 30 T): 67 Token-Delistings,
+   55 Monitoring seit 06/2023, Kurse eingestellter Coins vorhanden. E-1 maß nur Einstiege.
+2. **Futures-Start als Spot-Ausstieg über 30 T auf ungesehenen Jahren 2020–2023** (Katalog bis 11/2019, Tageskurse `data/_hist`): die
+   −20,1 Pp sind gesehen, nach R-R11 hilft nur ein neuer Zeitraum.
+3. **B3 außerhalb der Stichprobe** (Upbit-Archiv ab 10/2017, Kurse ab 2019): Dollar-Beleg knapp, 2024 umgekehrt.
+4. **Hebel: offene Position vor CPI/FOMC schließen oder verkleinern** — gegen das **Risiko** (tiefster Stand, Stop-Treffer), nicht
+   gegen E[R]; ~100 Termine 2023–2026 → Auflösung gering. Nahe am vorgemerkten Arm E-178.
+
+**Nicht messbar / erst später:** Freigabe-Termin als Ausstieg (ab 10/2027, E-108) · Futures-Delisting bei offener Hebelposition (≤ 8 Fälle)
+· Nachrichten als Ausstieg (Dichte vor/nach 2023 ungleich, LLM-Kontamination) · Freigabepläne (kostenpflichtig).
+
+**Aussicht ehrlich:** Punkt 1 und 3 betreffen **Schutz des Bestands** (selten, ~1 Fall im Jahr je Bestand), nicht Potential; Punkt 2
+hat die größte Wirkung (−20 Pp), ist aber nur mit alten Jahren prüfbar; Punkt 4 dient dem Risiko, kaum der Rendite.
+
+**L4, Frage (24.11. vorgelegt):** als W-XV „Ereignis-Ausstieg“ (Punkte 1–4) vormerken · sofort Voranalyse · zurückstellen.
+
+**Entschieden E-192** (Nutzer 24.11.: *„Als W-XV vormerken“*): **W-XV „Ereignis-Ausstieg“** mit den Punkten 1–4 vorgemerkt, im
+Grundsatz-Durchgang gewichtet; keine Messung, keine Vorabfestlegung jetzt. B3 läuft unverändert weiter. Damit ist **P2 abgeschlossen**
+(L1 W-XII, L2 zurückgestellt, L3 W-XIV, L4 W-XV, L5 W-XIII); nächster Punkt **P3 W-XI**.
+
+## 14. P3 — W-XI Trendzustand als Drift-Information, im Detail (25.11.2026)
+
+**Weg:** eigene Durchsicht (Vorabf. Trendfilter §2, §8, §9, §17, §18; §7 hier; E-126, E-182, E-183; Befund 2.599; Kandidat `schnitt50`;
+Spot §60.7) · **Gegenprüfung:** zweite Instanz, 8 Behauptungen → 6 bestätigt, 2 teilweise (Hebel-Bezug, F1), keine widerlegt; beide
+an der Quelle nachgesehen und übernommen, dazu drei Ergänzungen (effektive Zahl der Verschiebungen, Positivkontrolle, Q4-Lesart).
+
+**Was W-XI ist:** In Zeiten, in denen die Trendregel (50-T-Linie F2, 4-Wochen-Momentum F3, BTC-Zustand B2/B3) „draußen“ ist, steigt
+der Kurs im Saldo nicht; zufällig gelegte Draußen-Zeiten gleicher Länge verpassen dagegen die halbe Drift (Vorabf. Trendfilter §18.2).
+Das wäre eine **Bewertung** (über das, was kommt) — belegt ist es nur als **Hinweis**, nicht als Befund.
+
+**Wo es in der Landkarte (§10) sitzt:**
+
+| Zelle | Bezug |
+|---|---|
+| Spot Kern · Führung (BTC/ETH) | Hauptort: Anteil senken, wenn draußen, ohne die Drift zu verlieren |
+| Spot Alt · Führung (große Altcoins) | schwächer (Q4 F3 p ≈ 0,02, B3 p ≈ 0,10; „über Halten heißt hier vor allem: Halten fiel“, §18.5). Daneben trägt B4 — das misst den **Abstand zum Mittel der eigenen Klasse** (Querschnitt, ohne Marktdrift), W-XI die **absolute** Drift; eine Überlappung ist nirgends gemessen |
+| Hebel | **nicht belegt, nicht ausgeschlossen** (§7: „nur eine Frage“). Nahe dran: 2.599 marktweit, `btc_trend` H6/H24 H0 nicht widerlegt, aber stärkstes echtes Merkmal (Hinweis); M-C gepoolt ohne Asset-Mittel TN (E-182), widerlegt W-XI aber nicht; `schnitt50` nur als Ersatz für `schnitt` gefallen, Zustand offen |
+
+**Was dafür spricht:** geeicht gegen Welten ohne Trend (BTC/ETH 1.000, Q4 200 Welten; Mittel 0,48–0,50), Rang BTC 0,999, ETH 0,983–0,996;
+Vorsprung aus dem Mittelwert-Teil (Rang 0,98–1,00), nicht aus der Schwankung; robust gegen 1–5 Tage Verspätung; gegengeprüft.
+F1 (= E-126 R2) zeigt dieselbe Richtung schwächer (Teil B 1,40 × Halten, draußen kumuliert −29 %, nicht trennbar, Spot §60.7).
+
+**Was dagegen spricht:**
+1. **Im Messfokus ab 2023 bei BTC nicht sichtbar:** Endvermögen ÷ Halten ab 2023 0,94 / 0,73 (Rang 0,94 / 0,81), ab 2024 1,16 / 0,74
+   (Rang 0,86 / 0,44). BTC ist der Hauptteil des Spot-Bestands.
+2. ETH bleibt ab 2023/2024 über Halten (1,35–2,72), aber Rang nur 0,74–0,98; bei den großen Altcoins fällt der Rang mit späterem
+   Eintritt (ab 2024 0,58 / 0,46).
+3. **Effektive Stichprobe klein:** BTC zu 57–58 % aus drei Jahren (2011, 2013, 2021); unabhängige Verschiebungen ≈ 5–10 statt 94
+   (Spot §60.7) — das relativiert einen Rang 0,999. Das Endvermögen springt je Tag Verzögerung um Faktor 2–4; nur Rang bzw.
+   Mittelwert-Teil taugen als Größe.
+4. Zielgröße nachträglich gewählt, Daten gesehen, mehrere Blickwinkel; familienweit bis ~40 % Chance auf einen Scheinbefund (§9 dort).
+5. Die **Tiefe** senkt der Filter nicht besser als der Zufall (§17). Der Nutzen wäre „Ertrag wie Halten bei weniger Zeit im Markt“,
+   nicht „weniger Absturz als Zufall“. Netto (Fakt, nicht Urteil): BTC F2 2,17 / 1,49, ETH F2 0,80 × Halten.
+6. **Eine Positivkontrolle für den Rang des Endvermögens gibt es für keinen Teil** — §18.1 ist nur die Fehlalarm-Eichung.
+
+**Der Kern: ein unabhängiger Prüfweg (Vorbedingung jeder Messung, §7 Punkt 1; E-183 hat die Messung ohne ihn verworfen):**
+
+| Weg | ungesehen? | Größe | Haken |
+|---|---|---|---|
+| **a) Q5 je Wert** (506 übrige Altcoins, mit eingestellten) | je Wert ja; als Bestand über Q6 teilweise gesehen | groß | neue Assets, **keine neuen Jahre** (gleicher Markt wie BTC/ETH); Positivkontrolle der Tiefe versagte dort (Orakel p 0,089–0,100), eine für das Endvermögen ist erst zu bauen |
+| **b) SOL · Q4 F2/B2** | ja | klein (1 Wert; F2/B2 auf denselben Werten wie F3/B3 → stark gekoppelt) | schwach unabhängig |
+| **c) vorwärts am NB** | ja, echt | ab heute | Jahre bis zu einer Aussage |
+| **d) andere Anlageklassen** | ja | groß | prüft den Mechanismus, nicht Krypto; Strang 3 offen |
+
+⚠️ Die gesperrte Reserve (SOL, Q4 F2/B2, Q5 je Wert) ist **nur einmal** verwendbar.
+
+**Aussicht ehrlich:** Für BTC, den Hauptteil, spricht der Messfokus ab 2023 eher dagegen; für ETH und die Altcoins ist es offen. Ein
+Signal (Spot-Führung „Anteil senken“) wäre frühestens nach einem bestandenen unabhängigen Weg begründet — und für den Hebel ist es eine
+eigene, nie gestellte Frage.
+
+**P3, Frage (25.11. vorgelegt):** wie W-XI in den Grundsatz-Durchgang geht — 1 mit festgelegtem Prüfweg (a: Q5 je Wert, vorher
+Positivkontrolle für das Endvermögen, ab 2023 gesondert) · 2 nur vorwärts am NB (Reserve bleibt unangetastet) · 3 zurückstellen.
+
+**Entschieden E-193** (Nutzer 25.11.: *„1 Prüfweg Q5 festlegen“*): W-XI geht als **messbare Option** in den Grundsatz-Durchgang,
+Prüfweg a) Q5 je Wert mit vorheriger Positivkontrolle für das Endvermögen, ab 2023 gesondert; Reserve bleibt dafür gesperrt. Nichts
+gemessen. Nächster Punkt **P4 W-VII**.
+
+## 15. P4 — W-VII Stufe 5 (2025 auf gpt-oss) auch für das Nicht-Trennbare, im Detail (25.11.2026)
+
+**Weg:** eigene Durchsicht (Vorabf. Scheideweg Ende November §1.4, §3, §4.1; G7-Messplan §3, §4, G7-4, G7-6, §7.4, §9.3; §1, §5, §6, §8
+hier; E-173–E-178, E-185) · **Gegenprüfung:** zweite Instanz, 8 Behauptungen → 6 bestätigt, 2 teilweise (U7 „einziger Weg“ zu stark;
+Wissensstand gpt-oss **ungeprüft**), drei Ergänzungen an der Quelle nachgesehen und übernommen (Pooling, L-C2, Aufwand ohne A4).
+
+**Was W-VII ist:** die G7-Messungen, die nicht trennten (S1, S7, Stufe 3), ein zweites Mal auf **2025** mit **Groq gpt-oss-120b** — „um aus
+‚nicht trennbar‘ eine Aussage zu machen“ (§4.1). Im Messplan war Stufe 5 dagegen nur der **zweite Weg für das, was trug** (und für H 7/10
+bei S2/S4), wegen des Aufwands.
+
+**Landkarte (§10):** Hebel Long · Einstieg · gepoolt (REGEL0 + LLM-Urteil). Nichts für Spot, nichts je Klasse.
+
+**Was dafür spricht:**
+- Es ist der vorgesehene Weg zu **U7** (Zeitraum/Regime) für G7 — G7 lief nur Dez. 2025 – Okt. 2026 (M1 dagegen 2024-01 bis 2026-08).
+- gpt-oss liegt nach Angabe vor 2025 (06/2024, eher 09/2023) — 2025 wäre kontaminationsfrei, **falls** die Positivkontrolle das bestätigt.
+- U4 (Modell zu schwach, flash-lite) würde mitgeprüft.
+
+**Was dagegen spricht:**
+1. **Kein Mehr an Blöcken, sondern eine zweite Messung.** Zwei Modelle, zwei Zeiträume werden getrennt ausgewiesen, kein gleiches Ergebnis
+   erwartet (Messplan §3; Vorabf. §1.4 „ein Modell, ein Zeitraum“). Die Auflösung von 2026 wird dadurch **nicht** feiner; es entsteht eine
+   eigene Messung mit eigener, kleinerer Stichprobe (Stufe 3 nur 3 Einstiege je Tag; Volllauf 4.466 Einstiege ≈ 78 Tage Groq, „nicht machbar“).
+2. **Die Ursachen sprechen gegen den Nutzen** (§5.1): das finale LLM begründet mit Marktsichten (S1 76 je 100), ein Drittel ist
+   Tagesstimmung (U3), S1 verkehrt **auch ohne LLM**; Engpass ist **Information über das Asset und Rolle**, nicht Stichprobe oder Zeitraum.
+   Ein anderes Modell mit denselben Eingaben bekommt dieselbe Information. Und die freie Asset-Information ist erschöpft (§8, W-II).
+3. Große Wirkungen sind schon ausgeschlossen: ab ≈ 0,94 % je Handel (b, Handelsarm 98 %); offen bleibt nur ≈ 0,5 %.
+4. Mit gpt-oss schon gemessen: **L-C2** auf 497 Tagen trägt nicht (Lift 0,88 [0,19–1,71]).
+5. **Wissensstand gpt-oss-120b nicht geprüft** (G7-Messplan §7.4, §9.3; E-178) — Pflicht vor jedem Lauf, und die Probe prüft Kurs-,
+   nicht Ereigniswissen.
+6. **Aufwand:** ohne A4 (ruht, E-176) grob **37–50 Tage** Groq (Sichten 10–20, Nachrichten 2025 13–16, finales LLM 14); 200.000 Token/Tag.
+   Lange Läufe nur nach Vorprüfung mit Abbruchregel (E-174). Prompts und Eingaben bleiben eingefroren.
+
+**Möglichkeiten:**
+
+| | Was | Auswirkung |
+|---|---|---|
+| **1** | W-VII **entfällt als eigener Weg**; 2025 auf gpt-oss bleibt als **zweiter Weg reserviert** für eine Rolle, die auf 2026 etwas zeigt (Messplan-Absicht) | keine Groq-Wochen jetzt; U4/U7 bleiben offen (als Fakt vermerkt); eine Option weniger im Grundsatz |
+| **2** | enge **Modellprobe (U4)**: finales LLM mit gpt-oss auf **denselben** Einstiegen Dez. 2025 – Okt. 2026, gleiche Eingaben, nach Positivkontrolle und Vorprüfung; ≈ 3 je Tag ≈ 960 Aufrufe ≈ 2,5 Wochen Groq | klärt nur, ob ein anderes Modell mit derselben Information anders urteilt; Aussicht gering (U2); gröbere Auflösung als 0,94 % |
+| **3** | W-VII **wie in §4.1**: S1, S7, Stufe 3 auf 2025 mit gpt-oss als eigene Messung | ≈ 37–50 Tage Groq, Ergebnis frühestens Januar/Februar; beantwortet U7, Aussicht gering |
+
+**P4, Frage (25.11. vorgelegt):** 1 entfällt, als zweiter Weg reserviert · 2 enge Modellprobe · 3 wie geplant.
+
+**Entschieden E-194** (Nutzer 25.11.: *„der lange LLM prüfeitraum schreckt mich ab“* → *„Ja, Möglichkeit 1 eintragen“*): **W-VII
+entfällt als eigener Weg**; 2025 auf gpt-oss bleibt als **zweiter Weg reserviert** für eine künftige Rolle, die auf 2026 etwas zeigt
+(eigene Vorabfestlegung, Wissensprobe, Vorprüfung, eigenes Ja). U4/U7 offen vermerkt, nicht widerlegt. Kein Groq-Lauf. Nächster Punkt
+**P5 W-VI**.

@@ -2663,3 +2663,50 @@ Nutzer 24.11.: *„ja bitte vormerken“* · Anlass: Scheideweg-Voranalyse §12 
 - Bedingungen für eine spätere Messung (aus §12): Klasse aus **zeitrichtigem** CMC-Rang (E-151), dreifaches Testen vorab festlegen,
   2024–26 ist gepoolt gesehen (eher Beschreibung). Messbar: Top 30 allein 1.466 Einstiege, MDE 24 h 0,60 Pp.
 - Nicht gewählt: sofort Voranalyse; zurückstellen wie Short.
+
+# E-192 · Scheideweg P2: L4 Ereignis-Ausstieg als W-XV vorgemerkt (24.11.2026)
+
+Nutzer 24.11.: *„Als W-XV vormerken“* · Anlass: Scheideweg-Voranalyse §13 (L4), Empfehlung 1.
+
+**Entschieden (1 von 3):**
+- **W-XV „Ereignis-Ausstieg“** wird vorgemerkt und im Grundsatz-Durchgang mit allen anderen Wegen gewichtet; keine Messung, keine
+  Vorabfestlegung jetzt. Inhalt (§13, alle nie gemessen, mit freien Daten messbar): (1) Delisting-/Monitoring-Ankündigung → gehaltenen
+  Coin verkaufen; (2) Futures-Start als Spot-Ausstieg über 30 T auf den ungesehenen Jahren 2020–2023 (R-R11); (3) B3 außerhalb der
+  Stichprobe (Upbit ab 10/2017); (4) Hebel: offene Position vor CPI/FOMC schließen oder verkleinern, gemessen gegen das Risiko (nahe E-178).
+- B3 (E-103) läuft unverändert weiter; Punkt 3 prüft nur nach.
+- Ehrlich vorab: 1 und 3 sind Schutz des Bestands, nicht Potential; 4 dient dem Risiko.
+- Damit ist **P2 (Signal-Landkarte) abgeschlossen**: L1 W-XII, L2 zurückgestellt, L3 W-XIV, L4 W-XV, L5 W-XIII. Nächster Punkt P3 W-XI.
+- Nicht gewählt: sofort Voranalyse; zurückstellen.
+
+# E-193 · Scheideweg P3: W-XI geht mit festgelegtem Prüfweg Q5 je Wert in den Grundsatz-Durchgang (25.11.2026)
+
+Nutzer 25.11.: *„1 Prüfweg Q5 festlegen“* · Anlass: Scheideweg-Voranalyse §14 (P3 W-XI im Detail), Empfehlung 1.
+
+**Entschieden (1 von 3):**
+- **W-XI „Trendzustand als Drift-Information“** geht als **messbare Option** in den Grundsatz-Durchgang; keine Messung, keine
+  Vorabfestlegung jetzt.
+- **Prüfweg festgelegt:** (a) **Q5 je Wert** (506 übrige Altcoins inkl. eingestellter, Formen F2/F3/B2/B3 wie Vorabf. Trendfilter §4,
+  keine neue Form). Vorher **Positivkontrolle für den Rang des Endvermögens** bauen (gibt es bisher für keinen Teil); erreicht sie die
+  Stufe nicht, ist der Weg nicht entscheidbar und das echte Ergebnis wird nicht angesehen. Zielgröße vorab: Rang des Endvermögens bzw.
+  Mittelwert-Teil gegen Verschiebungen (Eichung `data/_trendfilter/ev_eichung_*`); Vergleich gegen Zufall **und** Halten/festen Anteil;
+  **ab 2023 gesondert** ausgewiesen.
+- Die gesperrte Reserve (SOL, Q4 F2/B2, Q5 je Wert) bleibt **für diesen Weg vorgesehen** und weiter gesperrt — nur einmal verwendbar.
+- Offen gelegt: neue Assets, keine neuen Jahre (gleicher Markt wie BTC/ETH); bei BTC spricht der Messfokus ab 2023 eher dagegen.
+  Der Hebel-Bezug bleibt eine eigene, nie gestellte Frage.
+- Nicht gewählt: 2) nur vorwärts am NB; 3) zurückstellen.
+
+# E-194 · Scheideweg P4: W-VII entfällt als eigener Weg, 2025 auf gpt-oss bleibt als zweiter Weg reserviert (25.11.2026)
+
+Nutzer 25.11.: *„was ist deine empfehllung -der lange LLM prüfeitraum schreckt mich ab“* → Empfehlung 1 → *„Ja, Möglichkeit 1
+eintragen prüfen gegenprüfen“* · Anlass: Scheideweg-Voranalyse §15 (P4 W-VII im Detail).
+
+**Entschieden (1 von 3):**
+- **W-VII** („Stufe 5 auch für das Nicht-Trennbare“) **entfällt als eigener Weg** — kein Groq-Lauf auf 2025 für S1, S7 oder Stufe 3,
+  keine Modellprobe. Gründe (§15): 2025 auf gpt-oss wäre eine **zweite Messung**, keine zusätzlichen Blöcke (Messplan §3, Vorabf. §1.4);
+  der Engpass ist Information über das Asset und Rolle (U2/U3), nicht Stichprobe oder Zeitraum — ein anderes Modell bekäme
+  dieselbe Information; ≈ 37–50 Tage Groq (ohne A4) bei geringer Aussicht.
+- **Reserviert:** 2025 auf gpt-oss bleibt der **zweite Weg** (Messplan-Absicht) für eine **künftige** Rolle, die auf 2026 etwas zeigt —
+  nur mit eigener Vorabfestlegung, vorheriger Positivkontrolle des Wissensstands (gpt-oss-120b bisher ungeprüft), Vorprüfung mit
+  Abbruchregel (E-174) und eigenem Ja.
+- **Offen vermerkt, nicht widerlegt:** U4 (Modell) und U7 (Zeitraum/Regime) für G7 bleiben ungeprüft.
+- Nicht gewählt: 2) enge Modellprobe U4 (≈ 960 Aufrufe, ≈ 2,5 Wochen Groq); 3) W-VII wie in Vorabf. §4.1 (≈ 37–50 Tage Groq).
