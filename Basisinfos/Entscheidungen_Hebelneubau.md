@@ -2672,7 +2672,7 @@ Nutzer 24.11.: *„Als W-XV vormerken“* · Anlass: Scheideweg-Voranalyse §13 
 - **W-XV „Ereignis-Ausstieg“** wird vorgemerkt und im Grundsatz-Durchgang mit allen anderen Wegen gewichtet; keine Messung, keine
   Vorabfestlegung jetzt. Inhalt (§13, alle nie gemessen, mit freien Daten messbar): (1) Delisting-/Monitoring-Ankündigung → gehaltenen
   Coin verkaufen; (2) Futures-Start als Spot-Ausstieg über 30 T auf den ungesehenen Jahren 2020–2023 (R-R11); (3) B3 außerhalb der
-  Stichprobe (Upbit ab 10/2017); (4) Hebel: offene Position vor CPI/FOMC schließen oder verkleinern, gemessen gegen das Risiko (nahe E-178).
+  Stichprobe (Upbit ab 10/2017); (4) Hebel: offene Position vor CPI/FOMC schließen oder verkleinern, gemessen gegen das Risiko (nahe E-178). *Nachtrag 26.11.: Punkt 4 geht in W-IV auf (E-196).*
 - B3 (E-103) läuft unverändert weiter; Punkt 3 prüft nur nach.
 - Ehrlich vorab: 1 und 3 sind Schutz des Bestands, nicht Potential; 4 dient dem Risiko.
 - Damit ist **P2 (Signal-Landkarte) abgeschlossen**: L1 W-XII, L2 zurückgestellt, L3 W-XIV, L4 W-XV, L5 W-XIII. Nächster Punkt P3 W-XI.
@@ -2732,3 +2732,27 @@ Vorlage mit Empfehlung 3 → Nutzer 26.11.: *„3 XVI + XVII“* · Anlass: Sche
 - Nicht gewählt: 1) nichts vormerken; 2) nur W-XVI.
 
 **Betrieb unverändert.** Nächster Punkt **P6 W-III/W-IV**.
+
+# E-196 · Scheideweg P6: W-III entfällt; W-IV als Risikoweg vorgemerkt, zusammengelegt mit W-XV Punkt 4 (26.11.2026)
+
+Nutzer 26.11.: *„W-III/W-IV vorlegen“* → Vorlage mit Empfehlung 2 → *„2 Risikoweg vormerken“* · Anlass: Scheideweg-Voranalyse §17
+(P6 W-III/W-IV im Detail, gegengeprüft: drei Schlüsse des ersten Entwurfs berichtigt).
+
+**Entschieden (2 von 3):**
+- **W-III** („wann überhaupt long“ aus der Marktlage) **entfällt**: im Hebel-Teil mit der langsamen Lage **nicht entscheidbar**
+  (E-133, E-147/E-151, E-136, 2.599 — Grenze ist die Zahl der Regimewechsel); im Spot-Teil **gemessen, nicht trennbar** (E-126 M-A
+  Teil B, Trendfilter 20.11. B2/B3), der Rest liegt in **W-XI**; die schnellen 0c-Zustände als absolutes Timing bleiben durch die
+  stehende Regel *nicht den Markt messen, sondern Beiträge je Asset* (Vorgabe 25.09.; M1-3/E-133) und F-B gesperrt. E-133 und F-B bleiben.
+- **W-IV „Risikobremse aus schnellen Zuständen und Terminen“ vorgemerkt** (abgegrenzt von O53 *Makro als Risiko-Bremse*, nicht belegt) — als **Risiko**frage, nicht als Ertragsfrage: Hebelstufe oder offene Position an Tagen mit
+  ungünstigem schnellem Marktzustand (Funding/Carry und weitere schnelle 0c-Zustände) **und** an Terminen (CPI/FOMC) senken bzw.
+  schließen. Zielgröße: Rückgang/Liquidationsnähe **nach Abzug der ATR-Fortschreibung** (wie O53). **W-XV Punkt 4** (Hebel vor
+  CPI/FOMC) geht darin auf; W-XV behält die Punkte 1–3.
+- **F-B bleibt unberührt**, bis ein Befund vorliegt. Eine **Messung** ist ohne Änderung von F-B zulässig (eigene Vorabfestlegung,
+  zweiseitig, Selbsttest, eigenes Ja) — das lockert Scheideweg §4.1 W-IV („nur, wenn F-B geändert wird“) für die Messung; die
+  **Anwendung** im Betrieb bräuchte weiter eine ausdrückliche Änderung von F-B. Nichts wird jetzt gemessen.
+- **Aussicht gemischt:** dagegen O53 (*„die ATR trägt das Makro schon mit“*), 2.681, S1 verkehrt auf `tief_s`, P-U5, Trendfilter
+  §17.2; dafür 0c-Funding (2 von 3 Epochen), O53-Tendenz „Gesamt kurz“ (p 0,013, ab 2024 nicht), E-158-Richtung (schwach: eigene ATR, nicht Markt), 2.681 offen
+  (3) Funding/Carry nie gemessen.
+- Nicht gewählt: 1) beide entfallen; 3) F-B jetzt öffnen und W-IV messen.
+
+**Betrieb unverändert.** Nächster Punkt **P7 W-V**.

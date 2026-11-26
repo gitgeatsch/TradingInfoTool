@@ -4,7 +4,7 @@
 > §3.2 Fall 4 · E-178 (S8, Fall 5 erledigt) · Nutzer 17.11.: *„ein Grundsatzentscheid erfolgt erst wenn wir alle Optionen geprüft
 > haben … auch neue Optionen und Möglichkeiten in die Diskussion bringen“*
 
-**Stand: gerechnet und gegengerechnet am 17.11. (§5); W-Wege einzeln §9–§16 bis 26.11. (E-187–E-195), Nutzer: *„ja alle Punkte mit P-U5“*.** Die Ursachenanalyse kommt vor den W-Wegen, weil eine
+**Stand: gerechnet und gegengerechnet am 17.11. (§5); W-Wege einzeln §9–§17 bis 26.11. (E-187–E-196), Nutzer: *„ja alle Punkte mit P-U5“*.** Die Ursachenanalyse kommt vor den W-Wegen, weil eine
 belegte Ursache den Kreis der sinnvollen Wege ändern kann (Vorabfestlegung §4.2). Ein Teil der Ursachen lässt sich mit den
 **vorhandenen Daten** prüfen, ohne LLM-Aufrufe und ohne neue Messung gegen eine registrierte Hypothese.
 
@@ -481,3 +481,60 @@ nicht vor Herbst 2027 — und nur für **ein** Regime (E-108: kein Urteil vor ei
 **Entschieden E-195** (Nutzer 26.11.: *„3 XVI + XVII“*): **W-VI entfällt**, die Regel *nur kostenfrei* bleibt. **W-XVI
 Vorwärtsprotokolle** (K4, Upbit-Warnmerkmale, K5, Börsenbestände-Stichtag) und **W-XVII Quellenprüfung** (Arctic Shift,
 DefiLlama-Adapter-Historie) vorgemerkt — nichts gebaut, nichts geladen; je eigenes Ja. Nächster Punkt **P6 W-III/W-IV**.
+
+## 17. P6 — W-III Marktzeitpunkt und W-IV Bremse aus Tageszuständen, im Detail (26.11.2026)
+
+**Weg:** eigene Durchsicht (Scheideweg §1.3/§3.2/§4.1/§4.2; E-124, E-126, E-133–E-136, E-147, E-151, E-158, E-170 F-B, E-173, E-182,
+E-192, E-193; O53 Schritt7 §23.56; 2.598, 2.599, 2.681; hier §1, §5.1, §10, §14) · **Gegenprüfung:** zweite Instanz, alle Zeilen an
+der Quelle → Zahlen stimmten, **drei Schlüsse nicht**: W-III pauschal „nicht beantwortbar“; M1 und St3 messen gegen Drift/Ertrag,
+W-IV ist eine **Risiko**frage; O53, Trendfilter 20.11. und die Belege **für** W-IV fehlten. Kernpunkte an der Quelle nachgelesen
+(O53, E-147, Fall 3, 2.681, 2.599) und eingearbeitet.
+
+**Die Wege (Scheideweg §4.1):** **W-III** die 0c-Hinweise oder die langsame Lage als Regel „wann überhaupt long“ — gesperrt durch
+E-133 und E-170 F-B (langsame Lage nur Information), Aufwand Wochen, *„würde den Markt messen, nicht das Asset (M1-3)“*. **W-IV** die
+0c-Hinweise als Bremse für die Hebelstufe — gesperrt durch F-B (*„kein Deckel aus Markt oder Makro“*, Schutz ist die eigene ATR,
+2.681), ≈ 2 Tage.
+
+**Was „0c-Hinweise“ sind:** der Vergleichsarm ohne LLM aus G7 Stufe 0 (1.458 Tests, 2021–26, 3 Epochen): **15 Hinweise** (Befunde nach Vorab-Regel, nicht registriert), vor allem
+auf **tiefere Rückgänge der Breite** (Funding ETH/BTC hoch, BTC/ETH und Aktien weit über dem 200-T-Schnitt, NFCI, GDELT-Ton Aktien
+gegenläufig); |ρ| 0,07–0,23; keine registrierten Kandidaten. Rund die Hälfte sind **langsame** Zustände; von den schnellen ist nur
+Funding gemessen (M1, gegen die Drift).
+
+**W-III nach Bereichen:**
+
+| Bereich | Stand |
+|---|---|
+| Hebel/REGEL0, langsame Lage | **nicht entscheidbar**: auf 2024–26 besteht selbst ein Orakel die Positivkontrolle nicht (E-133, Rang 0,92–0,94). Auf der langen Historie reicht die Auflösung (E-147, Orakel 1,000), aber Selbsttest/Fehlalarm halten nicht (E-151) und REGEL0 erzeugt 2020-07 bis 2022-12 keinen Einstieg (E-136). Grenze ist die Zahl der Regimewechsel (2.599; `btc_trend` dort *unentschieden*, nicht ausgeschlossen). ⚠️ die Marktfilter-Voranalyse zu E-133: *„ausdrücklich nicht ‚trägt nicht‘. Der Gesamtmarkt kann der Hebel sein“* |
+| Spot, lange Historie | **gemessen, nicht trennbar**: E-126 M-A Teil B (2017–26), Trendfilter 20.11. B2/B3 („BTC steuert alle“); der Rest liegt in **W-XI** (Führung, Prüfweg Q5). Season-Ampel läuft als Information/Mail, an zwei Zyklen geprüft, für den Hebel nicht messbar (E-124) |
+| schnelle 0c-Zustände als absolutes „wann long“ | **nie gemessen** — gesperrt durch **Entscheidung** und stehende Regel (*nicht den Markt messen, sondern Beiträge je Asset*, Vorgabe 25.09.; M1-3/E-133; F-B), nicht weil unmessbar |
+| Trendzustand für den Hebel | nie gestellt (E-193); hätte dieselbe Grenze der Regimewechsel |
+
+**W-IV ist eine Risikofrage** — Zielgröße wäre der Rückgang/die Liquidationsnähe **nach Abzug der ATR-Fortschreibung** (wie O53),
+nicht E[R].
+
+| spricht dagegen | spricht dafür |
+|---|---|
+| **O53** (15.10.): Makro als Risikobremse gegen die eigene 30-T-Schwankung — **nicht belegt**; *„die ATR trägt das Makro schon mit“*, übrig bleibt der Wechselmoment, davon zu wenige | 0c: Funding hoch → tieferer Rückgang der Breite (2 von 3 Epochen) |
+| **2.681**: Risikokurven (Volumenschub, OI-Änderung, EMA-Abstand) bringen nichts über die ATR | O53 „Gesamt kurz“: tiefster Stand +0,063 (p 0,013) — Tendenz, ab 2024 nicht |
+| **S1 verkehrt** (p 0,988, auch ohne LLM) auf `tief_s`: nach „auffälligen“ Tagen fiel die Breite **flacher** | **E-158**: Größe nach ATR — Richtung überall Bremse **ohne Ertragsverlust** (nach Plan nicht trennbar) |
+| **P-U5**: Bedenken sagen das Risiko b24 nicht voraus | 2.681 offen: **Funding/Carry als Risikomerkmal** und Stresstag-Deckel nie gemessen |
+| Trendfilter §17.2: ein Volatilitäts-/fester Anteil senkt die Tiefe besser als der Zeitpunkt | (schwach) K6/2.681: das „Wie“ trägt beim **Risiko** — aber über die eigene ATR; H-1: nicht beim Ertrag |
+
+⚠️ **W-XV Punkt 4** (Hebel vor CPI/FOMC schließen) hat **denselben F-B-Konflikt** (Scheideweg Fall 3: niedrigere Hebelstufe an
+Termintagen wäre ein Deckel aus Makro).
+
+**Möglichkeiten:**
+
+| | Was | Auswirkung |
+|---|---|---|
+| **1** | W-III und W-IV **entfallen**; E-133 und F-B bleiben | Marktlage bleibt Information, kein Deckel; die schnellen 0c-Hinweise bleiben ungemessen; W-XV Punkt 4 bleibt vorgemerkt, Konflikt mit F-B vermerkt |
+| **2** | W-III entfällt; **W-IV als Risikoweg vormerken**, zusammengelegt mit **W-XV Punkt 4** (schnelle Zustände wie Funding/Carry + Termine, Zielgröße Risiko nach ATR); F-B bleibt, bis ein Befund vorliegt | nichts wird jetzt gemessen; der Grundsatz sieht die eine offene Risikofrage; Messung nur mit Vorabfestlegung und eigenem Ja; Aussicht gemischt (O53/2.681 dagegen) |
+| **3** | W-III entfällt; **F-B jetzt öffnen** und W-IV einmal messen (≈ 2 Tage) | ändert eine abgestimmte Entscheidung vor dem Grundsatz; nur eine Messung, beide Richtungen |
+
+W-III als eigene Messung lege ich nicht vor: im Hebel-Teil ist sie nicht entscheidbar, im Spot-Teil gemessen (Rest in W-XI).
+
+**P6, Frage (26.11. vorgelegt):** 1 beide entfallen · 2 W-IV als Risikoweg vormerken (mit W-XV 4) · 3 F-B öffnen und messen.
+
+**Entschieden E-196** (Nutzer 26.11.: *„2 Risikoweg vormerken“*): **W-III entfällt**; **W-IV „Risikobremse aus schnellen Zuständen und Terminen“ vorgemerkt** (nicht O53) als
+Risikofrage (schnelle Zustände wie Funding/Carry und Termine CPI/FOMC, Zielgröße Risiko nach ATR), **W-XV Punkt 4 geht darin auf**.
+F-B bleibt bis zu einem Befund unberührt; nichts gemessen. Nächster Punkt **P7 W-V**.
