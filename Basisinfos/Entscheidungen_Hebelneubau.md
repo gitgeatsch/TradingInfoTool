@@ -2710,3 +2710,25 @@ eintragen prüfen gegenprüfen“* · Anlass: Scheideweg-Voranalyse §15 (P4 W-V
   Abbruchregel (E-174) und eigenem Ja.
 - **Offen vermerkt, nicht widerlegt:** U4 (Modell) und U7 (Zeitraum/Regime) für G7 bleiben ungeprüft.
 - Nicht gewählt: 2) enge Modellprobe U4 (≈ 960 Aufrufe, ≈ 2,5 Wochen Groq); 3) W-VII wie in Vorabf. §4.1 (≈ 37–50 Tage Groq).
+
+# E-195 · Scheideweg P5: W-VI entfällt, die Regel „nur kostenfrei“ bleibt; W-XVI Vorwärtsprotokolle und W-XVII Quellenprüfung vorgemerkt (26.11.2026)
+
+Nutzer 25.11.: *„Du kannst den punkt vorlegen - aber eine Grundregel des Projektes ist ohne konstenpflichtige Daten zu arbeiten.“* →
+Vorlage mit Empfehlung 3 → Nutzer 26.11.: *„3 XVI + XVII“* · Anlass: Scheideweg-Voranalyse §16 (P5 W-VI im Detail).
+
+**Entschieden (3 von 3):**
+- **W-VI** („bezahlte Daten zulassen“, E-155 c) **entfällt** — die Projektregel *nur kostenfrei* bleibt. Kostenpflichtige Quellen
+  (Freigabekalender, Liquidationshistorie, Börsenbestände, Social X) nur als *„existiert, entfällt (Regel)“*.
+- **W-XVI Vorwärtsprotokolle vorgemerkt:** K4 Liquidationen (Binance `!forceOrder@arr`), Upbit-Warnmerkmale, K5 Nachrichtenaufkommen
+  als Zahl, Börsenbestände (CoinMetrics Community) mit eigenen Stichtags-Abzügen. **Nichts wird jetzt gebaut**; Bau erst nach dem
+  Grundsatzentscheid, je Protokoll mit NB-Probe samt Lückenquote und eigenem Ja; Aussage nach Messnorm frühestens ≈ 300 Tage nach
+  Bau (nicht vor Herbst 2027), nur für ein Regime. K4 sitzt in einer TN-Zelle (Hebel Long · Einstieg) → nur mit Vorabfestlegung (E-155).
+- **W-XVII Quellenprüfung vorgemerkt:** Reddit über Arctic Shift und Freigaben aus der Git-Historie der offenen DefiLlama-Adapter —
+  laut Inventar frei (Arctic Shift [S], rückwirkend ab 2005, ohne Verfügbarkeitszusage; Adapter-Historie nur „ggf.“ [U]), **beide nie geprüft**. Erst Voranalyse (Verfügbarkeit, Abdeckung, Zeitrichtigkeit, ohne
+  Download); Messung nur mit eigener Vorabfestlegung und eigenem Ja. Literatur: Freigaben mittel (Meide-/Verkaufsseite),
+  Aufmerksamkeit gegenläufig.
+- **Vorbehalt vermerkt:** das W-II-Ergebnis *„keine freie, rückwirkend messbare Quelle mehr“* gilt bis zu W-XVII nur mit Vorbehalt.
+- **Unberührt:** E-108 Verwässerung läuft weiter (volle Messung ab 10/2027).
+- Nicht gewählt: 1) nichts vormerken; 2) nur W-XVI.
+
+**Betrieb unverändert.** Nächster Punkt **P6 W-III/W-IV**.

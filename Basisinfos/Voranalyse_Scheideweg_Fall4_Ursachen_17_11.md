@@ -4,7 +4,7 @@
 > §3.2 Fall 4 · E-178 (S8, Fall 5 erledigt) · Nutzer 17.11.: *„ein Grundsatzentscheid erfolgt erst wenn wir alle Optionen geprüft
 > haben … auch neue Optionen und Möglichkeiten in die Diskussion bringen“*
 
-**Stand: gerechnet und gegengerechnet am 17.11. (§5), Nutzer: *„ja alle Punkte mit P-U5“*.** Die Ursachenanalyse kommt vor den W-Wegen, weil eine
+**Stand: gerechnet und gegengerechnet am 17.11. (§5); W-Wege einzeln §9–§16 bis 26.11. (E-187–E-195), Nutzer: *„ja alle Punkte mit P-U5“*.** Die Ursachenanalyse kommt vor den W-Wegen, weil eine
 belegte Ursache den Kreis der sinnvollen Wege ändern kann (Vorabfestlegung §4.2). Ein Teil der Ursachen lässt sich mit den
 **vorhandenen Daten** prüfen, ohne LLM-Aufrufe und ohne neue Messung gegen eine registrierte Hypothese.
 
@@ -434,3 +434,50 @@ bei S2/S4), wegen des Aufwands.
 entfällt als eigener Weg**; 2025 auf gpt-oss bleibt als **zweiter Weg reserviert** für eine künftige Rolle, die auf 2026 etwas zeigt
 (eigene Vorabfestlegung, Wissensprobe, Vorprüfung, eigenes Ja). U4/U7 offen vermerkt, nicht widerlegt. Kein Groq-Lauf. Nächster Punkt
 **P5 W-VI**.
+
+## 16. P5 — W-VI Regel „nur kostenfrei“ ändern, im Detail (25.11.2026)
+
+**Weg:** eigene Durchsicht (E-155/E-156, E-108, Restquellen 26.10. §2/§3/§5, Schritt7-Betrieb K1–K5 mit Literatur, W-II-Voranalyse
+§0/§2, Dashboard-LLM-Inventar, Scheideweg §4.1, `messnorm`) · **Gegenprüfung:** zweite Instanz, alle Zeilen an der Quelle und an der
+Binance-Doku → 4 Fehler, 9 Ungenauigkeiten, 6 fehlende Punkte; Kernpunkte nachgelesen und eingearbeitet (u. a. „einziger Rest K4“
+falsch, Zelle W-XII/W-XIV falsch, E-108 und Arctic Shift fehlten, Stream meldet die *größte* statt die letzte Liquidation).
+
+**Nutzervorgabe 25.11.:** *„eine Grundregel des Projektes ist ohne konstenpflichtige Daten zu arbeiten“* — die Regel steht. **W-VI
+als Regeländerung ist damit keine Option.** Zu klären bleibt nur, was innerhalb der Regel noch offen ist.
+
+**Was W-VI geöffnet hätte** (nur als *„existiert, entfällt (Regel)“*): Freigabekalender (DefiLlama 402, Tokenomist/The Tie/Messari
+auf Anfrage), Liquidationshistorie (CoinGlass 29 $/Monat), Börsenbestände, Social X. Erwartung laut Literatur (Schritt7 Betrieb):
+**Freigaben mittel** (Keyrock, > 16.000 Ereignisse, 90 % drücken den Kurs, ab ≈ 30 T vorher — Meide-/Verkaufsseite) · Liquidationen
+**unklar** (keine Studie misst eine Umkehr außerhalb der Stichprobe) · Aufmerksamkeit **gegenläufig** (Fortsetzung, Gegenwind für REGEL0).
+
+**Was innerhalb der Regel noch offen ist — mehr als bisher geführt:**
+
+| Weg | frei? | rückwirkend? | Stand | Zelle |
+|---|---|---|---|---|
+| **E-108 Verwässerung** (Mengenänderung) | ✔ | Querschnitt 09/2025–09/2026 | Vorprüfung stark (−7,4 log-Pp/90 T, p 0,0005, 6/6 Monate); **läuft**, volle Messung ab 10/2027 | Spot Meiden/Führung |
+| **K4 Liquidationen** (Binance `!forceOrder@arr`) | ✔ ohne Schlüssel (Market-Stream) | ✘ nur vorwärts | **nie gebaut**; meldet je Symbol nur die **größte** Liquidation je 1.000 ms → Kaskaden untererfasst; seit 23.04.2026 Pfad `/market/` Pflicht, Verbindung 24 h; nur Binance-USDT-M | Hebel Long · Einstieg (innerhalb REGEL0, TN-Zelle → Mehrfachtesten, E-155) · Schutz nahe W-XV 4 |
+| **Upbit-Warnmerkmale** | ✔ | ✘ nur vorwärts | in W-II genannt, nie gebaut | Ereignis/Ausstieg (wie B3) |
+| **K5 Nachrichtenaufkommen** (Free Crypto News) | ✔ | ✘ nur letzte Wochen | nie gebaut, Lizenz offen | Einstieg, als Zahl ohne LLM |
+| **Börsenbestände** (CoinMetrics Community) | ✔ | ✘ nicht zeitrichtig (Neuberechnung 04/2026) | nur als Fakt eingebaut; vorwärts nur mit eigenen Stichtags-Abzügen; BTC-nah | Fakt |
+| **Reddit über Arctic Shift** | ✔ laut Inventar [S] | ✔ ab 2005 [S] | **nie geprüft**, keine Verfügbarkeitszusage; Widerspruch zum W-II-Inventar („X/Reddit kostenpflichtig oder keine Schnittstelle“) | Einstieg; Literatur gegenläufig |
+| **Freigaben über die Git-Historie der offenen DefiLlama-Adapter** | ✔ [U] | nur „ggf.“ [U] | **nie geprüft** | Spot Meiden (K3 frei) |
+| Santiment Social | ✔ | ◐ | 30 T Verzug → für den Betrieb unbrauchbar | – |
+
+⚠️ **Folgen für Bisheriges:** W-II (*„keine freie, rückwirkend messbare Quelle mehr“*) gilt nur mit Vorbehalt — Arctic Shift und die
+Adapter-Historie sind nie geprüft. Jeder Vorwärtsweg braucht vor dem Bau eine **NB-Probe mit Lückenquote** (Präzedenz: GDELT live
+31–38 % statt ≤ 10 %) und liefert nach Messnorm (Block 15 T, ≥ 20 Blöcke) frühestens **≈ 300 Tage** nach Bau eine Aussage, also
+nicht vor Herbst 2027 — und nur für **ein** Regime (E-108: kein Urteil vor einem zweiten).
+
+**Möglichkeiten:**
+
+| | Was | Auswirkung |
+|---|---|---|
+| **1** | W-VI **entfällt**, Regel bleibt; nichts vormerken | E-108 läuft ohnehin; die übrigen freien Wege stehen nur hier im Abschnitt, der Grundsatz sieht sie nicht als Option |
+| **2** | W-VI entfällt; die **Vorwärtsprotokolle** (K4, Upbit-Warnmerkmale, K5, Börsenbestände-Stichtag) als **W-XVI** vormerken | nichts wird gebaut; Bau erst nach dem Grundsatz, mit NB-Probe und eigenem Ja; Aussagen frühestens Herbst 2027 |
+| **3** | wie 2, dazu die **zwei rückwirkenden Ungeprüften** (Arctic Shift, Adapter-Historie) als **W-XVII Quellenprüfung** vormerken | wie 2; dazu ein Weg mit Aussicht **vor** 2027 — erst Verfügbarkeit, Abdeckung, Zeitrichtigkeit (Voranalyse, ohne Download), Messung nur mit eigener Vorabfestlegung; Risiko Mehrfachtesten (E-155), Literatur zu Social gegenläufig |
+
+**P5, Frage (25.11. vorgelegt):** 1 nichts vormerken · 2 W-XVI Vorwärtsprotokolle · 3 W-XVI + W-XVII Quellenprüfung.
+
+**Entschieden E-195** (Nutzer 26.11.: *„3 XVI + XVII“*): **W-VI entfällt**, die Regel *nur kostenfrei* bleibt. **W-XVI
+Vorwärtsprotokolle** (K4, Upbit-Warnmerkmale, K5, Börsenbestände-Stichtag) und **W-XVII Quellenprüfung** (Arctic Shift,
+DefiLlama-Adapter-Historie) vorgemerkt — nichts gebaut, nichts geladen; je eigenes Ja. Nächster Punkt **P6 W-III/W-IV**.
