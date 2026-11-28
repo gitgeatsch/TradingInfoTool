@@ -4,7 +4,7 @@
 > §3.2 Fall 4 · E-178 (S8, Fall 5 erledigt) · Nutzer 17.11.: *„ein Grundsatzentscheid erfolgt erst wenn wir alle Optionen geprüft
 > haben … auch neue Optionen und Möglichkeiten in die Diskussion bringen“*
 
-**Stand: gerechnet und gegengerechnet am 17.11. (§5); W-Wege einzeln §9–§17 bis 26.11. (E-187–E-196), Nutzer: *„ja alle Punkte mit P-U5“*.** Die Ursachenanalyse kommt vor den W-Wegen, weil eine
+**Stand: gerechnet und gegengerechnet am 17.11. (§5); W-Wege einzeln §9–§19 bis 28.11. (E-187–E-198), Katalog W-XVIII §20, Nutzer: *„ja alle Punkte mit P-U5“*.** Die Ursachenanalyse kommt vor den W-Wegen, weil eine
 belegte Ursache den Kreis der sinnvollen Wege ändern kann (Vorabfestlegung §4.2). Ein Teil der Ursachen lässt sich mit den
 **vorhandenen Daten** prüfen, ohne LLM-Aufrufe und ohne neue Messung gegen eine registrierte Hypothese.
 
@@ -538,3 +538,405 @@ W-III als eigene Messung lege ich nicht vor: im Hebel-Teil ist sie nicht entsche
 **Entschieden E-196** (Nutzer 26.11.: *„2 Risikoweg vormerken“*): **W-III entfällt**; **W-IV „Risikobremse aus schnellen Zuständen und Terminen“ vorgemerkt** (nicht O53) als
 Risikofrage (schnelle Zustände wie Funding/Carry und Termine CPI/FOMC, Zielgröße Risiko nach ATR), **W-XV Punkt 4 geht darin auf**.
 F-B bleibt bis zu einem Befund unberührt; nichts gemessen. Nächster Punkt **P7 W-V**.
+
+## 18. P7 — W-V einfrieren, im Detail (28.11.2026)
+
+**Weg:** eigene Durchsicht (Scheideweg §3/§4.1/§4.2/§7; Bilanz LLM §1–§2; Gesamtplan §1a, §2, §5.2, §6; hier §5, §9, §10, §13;
+E-108, E-136, E-169, E-178, E-183, E-187–E-196; Nutzer 18.10., 21.10., 25.10., 28.10., 17.11., 24.11.) · **Gegenprüfung:** zweite
+Instanz, jede Zeile an der Quelle → Zitate und Zahlen stimmten, **sechs Sachfehler**: „REGEL0 einziges Signal“ (B1, B3, B4, H15 lösen
+auch aus); die Zwei-Jahres-Regel falsch gelesen; W-XVI „kostet keine Arbeit“ (nicht gebaut, E-195); A1 bei W-XV ohne Beleg; der Satz
+vom 21.10. zu eng gelesen; W-I ist entschieden, nicht vorgemerkt, und der Arm E-178 fehlte. Dazu: Betriebsliste unvollständig,
+Landkartenzellen einseitig, eine naheliegende Option fehlte (Prüfblock aus der Mail). An der Quelle nachgelesen, alles eingearbeitet.
+
+**Warum ausführlich:** §9 sah für W-V nur eine kurze Vorlage vor. Die Vorgabe vom 17.11. (*neue Optionen einbringen*) und zwei neue
+Möglichkeiten (Haltepunkt, Prüfblock) rechtfertigen die Länge.
+
+**Der Weg (Scheideweg §4.1):** *„Betrieb auf das reduzieren, was schon läuft; keine Mess- und Bauarbeit mehr“* — Aufwand keiner,
+*„sinnvoll, wenn für dich nur Signale zählen“*. Grundlage ist der Satz vom 21.10.: *„Die LLM-Komponente sollte hier einen Mehrwert
+und Nutzen liefern – was wir offenbar nicht schaffen … Wenn sich das als Deadend herausstellt, brauchen wir das System so nicht
+weiterverfolgen.“* **Bedingung** war das LLM, die **Folge** das System — gelesen als Weggabelung *„Ende?“* (Gesamtplan §1a) und am
+28.10. mit Weg a beantwortet (Dashboard und Bewertung, *„Intelligenz in der Bewertung“*). Am 08.11. war W-V einer der zwei Wege, die
+*„ehrlich in Frage kommen“* (§4.2).
+
+**Was sich seither geändert hat:**
+
+| Datum | | Folge für W-V |
+|---|---|---|
+| 17.11. | Nutzer: Grundsatz erst nach **allen** Optionen, neue einbringen (Scheideweg §7) | „W-I oder W-V“ ist keine Vorauswahl mehr |
+| 24.11. | Nutzer: *„… kann ich nicht sagen das System wird ohne Signale auskommen“*; Signale bleiben Ziel, feiner geschnitten (§9) | W-V als Ende der Signalsuche passt nicht mehr — so in §9 vermerkt |
+| 24.–26.11. | W-I **entschieden** (gestuft A–B–C, E-187/E-188, hängt nicht am Grundsatz); **vorgemerkt** W-IV (E-196), W-XI (E-183, Prüfweg E-193), W-XII–W-XV (E-189–E-192), W-XVI/W-XVII (E-195); dazu Arm „Termin ≤ 1 T“ (E-178) | ein entschiedener Weg und acht vorgemerkte, kein leerer Tisch |
+
+**Was bei W-V liefe und was ruhte:**
+
+| liefe weiter (Gesamtplan §2) | ruhte |
+|---|---|
+| **REGEL0** mit Mails — ⚠️ Vorwärtsprotokoll **mit Vorbehalt** (E-136, hängt an der Datenlänge) | W-I Stufe A–C — Stufe A ist **noch nicht gebaut** (E-188); E-187/E-188 wären aufgehoben |
+| LLM-Prüfblock in der REGEL0-Mail, gemessen *„trennt nicht“* (N5) | G19-Unterbau bleibt mit Schalter aus — das Dashboard bleibt halbfertig (§4.1) |
+| H15 Hebelführung mit 24-h-/72-h-Erinnerung; Spot **B1** Mitnahme, **B3** Upbit-Listing, **B4** Abbau-Fünftel; Season-Ampel | W-IV, W-XI–W-XV ungemessen; Arm E-178 ungemessen |
+| Ankündigungen, Makro-Lage K1–K9, Lagebild L1–L7, DVOL, Termine, Verwässerung (E-108, volle Messung ab 10/2027) als Fakt; Statusseite | W-XVI nicht gebaut; W-XVII ungeprüft |
+
+⚠️ W-V hieße also **nicht** „ohne Signale“: Führung und Ausstieg laufen (B1 und B4 tragen, H15 ist Schutz). Aber **REGEL0 bliebe das
+einzige Einstiegssignal — und das ist das, dessen Vorsprung nicht belegt ist.**
+
+**Was für W-V spricht:**
+1. Die Bilanz ist ernst: Kein Einstieg trägt, in keiner Zelle (§10). Freie Asset-Information ist bis W-XVII erschöpft (W-II, E-185ff.).
+   Das LLM trennt nicht (N5, G7 Stufe 3); bei den Sichten trug keine — S1 sogar **verkehrt**, auch ohne LLM; S3, S8 KEIN BEFUND.
+2. Die eigene Diagnose: *„Die Information ist der Engpass, nicht die Rechnung“* (Gesamtplan §3). Die vorgemerkten Regelwege bringen
+   größtenteils **keine** neue Information.
+3. Kostet nichts, und alles ist dokumentiert; jeder Weg kann wieder aufgenommen werden.
+
+**Was dagegen spricht:**
+1. Die Vorgabe vom 24.11. (Signale bleiben Ziel) — W-V ist genau das, was sie ausschließt.
+2. Nutzer 25.10.: *„Bevor wir abbrechen muss es einen grund geben und wenn es diesen gibt immer eine Loesung suchen.“* Die Ursachen aus
+   Fall 4 sind gerechnet (§5); die vorgemerkten Wege **sind** die Lösungssuche. Vor ihnen einzufrieren hieße, sie nicht zu prüfen.
+3. Die nie gemessenen Zellen (§10) brauchen keine neue Quelle — aber ihre Aussicht ist **ehrlich gering**: L1 ein Ausstieg macht aus
+   einem Einstieg ohne Vorsprung keinen (§10, Punkt 3); L3 eher Beschreibung (§12); L4 Punkte 1 und 3 sind Schutz, nicht Potential
+   (§13); L5 offen (§11). L2 Short ist zurückgestellt (E-189). Das spricht gegen W-V nur so weit, wie diese Fragen nie gestellt wurden.
+4. Das Dashboard bliebe halbfertig, die entschiedene W-I-Stufung (E-187/E-188) wäre aufgehoben.
+
+**Neue Möglichkeit A — ein Haltepunkt, vorab festgelegt:** Was an W-V richtig ist, ist ein **Ende**, das nicht von selbst kommt. Der
+Scheideweg selbst war schon so ein Halt (§3 Fall 4 → Ursachenanalyse → W-Wege); neu wäre nur, ihn **vor** den nächsten Wegen
+festzulegen: im Grundsatzentscheid steht, **nach welchen** Wegen der nächste Halt kommt. ⚠️ Damit er keine verkappte Abbruchregel wird
+(25.10.), gilt am Halt die Reihenfolge **Ursachenanalyse → Lösung (Fassung n+1) → erst dann Einfrieren als Möglichkeit**, und du
+entscheidest. W-XVI, falls gebaut, liefe über einen Halt hinweg weiter; sein **Bau** kostet aber Arbeit (E-195: je Protokoll NB-Probe
+und eigenes Ja), und eine Aussage gibt es frühestens ≈ 300 Tage danach — das ist nach dem Nutzerwort vom 18.10. (*„eine 'Lösung'
+eines Problems in 2 Jahren ist keine“*) höchstens ein Nebenstrang, nie der Weg, an dem der Halt hängt.
+
+**Neue Möglichkeit B — der Prüfblock aus der REGEL0-Mail:** der einzige Teil der LLM-Komponente, der **heute im Betrieb** läuft, ist
+der Trader-Prüfblock, gemessen *„trennt nicht“*. Ihn herauszunehmen wäre das Einfrieren **genau dort, wofür der Satz vom 21.10. gesagt
+war**. Dafür: Nutzer 18.10. (eine Komponente, die nicht trägt, nicht beobachten, sondern die Aufgabe neu dimensionieren); die Mail
+wird kürzer und trägt keine ungemessene Stimme. Dagegen: Nutzer 28.10. *beide Blöcke, stufenweise Ablösung* — die Ablösung ist W-I
+Stufe C; der Block ist als *„trennt nicht“* gekennzeichnet und schadet nicht nachweislich. Eine Änderung am NB (Bündel, eigenes Ja).
+
+**Möglichkeiten:**
+
+| | Was | Auswirkung |
+|---|---|---|
+| **1** | W-V **entfällt** | der Grundsatzentscheid wählt aus den acht vorgemerkten Wegen (W-I läuft ohnehin); ein Ende ist nicht festgelegt |
+| **2** | W-V entfällt als Weg; **im Grundsatzentscheid wird ein Haltepunkt festgelegt** (nach welchen Wegen; dort Ursache → Lösung → erst dann Einfrieren, dein Entscheid) | Arbeit geht weiter, aber mit vorab gesetztem Halt; Einfrieren bleibt als Ausgang am Halt erhalten |
+| **3** | W-V entfällt als Weg; **der LLM-Prüfblock wird aus der REGEL0-Mail genommen**, sobald das nächste NB-Bündel geht | einziger heutiger Betriebsteil des LLM fällt weg; weicht von *„stufenweise Ablösung“* (28.10.) ab; ohne Haltepunkt |
+| **4** | W-V **jetzt** | Betrieb wie oben, REGEL0 bleibt einziges Einstiegssignal; acht Wege ruhen, E-187/E-188 aufgehoben, Dashboard halbfertig; widerspricht der Vorgabe vom 24.11. |
+
+**Empfehlung: 2.** Sie nimmt aus W-V das Richtige — einen Halt, der nicht von selbst kommt — und hält die Vorgaben vom 24.11. und
+25.10. ein. 1 lässt das Ende offen. 3 ist eine eigene Frage über die Mail (sie kann am Halt oder mit W-I Stufe C erneut kommen) und
+setzt keinen Halt. 4 widerspricht deiner Vorgabe.
+
+**P7, Frage (28.11. vorgelegt):** 1 entfällt · 2 entfällt + Haltepunkt im Grundsatz · 3 entfällt + Prüfblock aus der Mail · 4 jetzt einfrieren.
+
+**Entschieden E-197** (Nutzer 28.11.: *„einen guten haltepunkt zu finden ist ebenfalls sehr schwer - ja eher 2.“*): **W-V entfällt**,
+im Grundsatzentscheid wird ein **Haltepunkt** erarbeitet (Ursache → Lösung → erst dann Einfrieren). Dazu zwei Vorgaben: **P8 „eigene
+Strategien“** vor dem Grundsatz (*„unsere Möglichkeiten was Strategien betrifft sind noch nicht ausgereizt“*) und als **Mindestziel**
+das Dashboard als Funktion mit Mail-Information, mit und ohne LLM-Bewertung (= W-I, E-187/E-188). Nächster Punkt **P8**.
+
+## 19. P8 — Eigene Strategien erfinden: welche Möglichkeiten gibt es? (28.11.2026, nichts entschieden)
+
+**Weg:** Bestand aller gemessenen Strategiefamilien, erhoben von einer zweiten Instanz (REGISTER Kandidaten/Befunde/Fakten, Bilanz
+Gesamt, Bilanz LLM, Recherche 22.10./26.10., hier §10–§18), Kernstellen an der Quelle nachgelesen (Bauplan Hebel 27.09. Punkt 6,
+Recherche 26.10. §5.2, Bilanz Gesamt B.6) · **Gegenprüfung:** dritte Instanz, jede Zeile an der Quelle → **sechs Sachfehler**:
+`turnover` fehlte; „2020–23 unverbraucht“ zu breit (dort schon Messbasis, B4, E-126, 0c, A1 — und mir selbst bekannt); die Rotation
+stützte sich auf ein „oberes Fünftel“, das **nicht belegt** ist (E-107); DVOL ist gemessen (E-160); die Tageszeit wurde am 28.09.
+am Rand geprüft; das Spot-Gesamtsystem ist schon W-XIII. Dazu: B1/B4 sind Schadensbegrenzung, nicht Vorsprung; Grid nicht mit Kosten
+begründen (Regel 2); Fehlalarmquote zu niedrig angesetzt; Nein-Option und „nur Hebel“ fehlten. An der Quelle nachgelesen (E-107,
+E-160, K1-Wirkungskurven §11c, E-190), alles eingearbeitet.
+
+**Nutzervorgabe 28.11. (E-197):** *„Wir haben derzeit auf existierende Strategien und literatur aufgebaut ohne dein potential
+vollständig auszuschöpfen. 1. prüfen welche Möglichkeiten hast du „eigene Strategien“ zu erfinden.“*
+
+**Was hier „eigene Strategie“ heißt:** eine Regel, deren Begründung wir **selbst herleiten** — aus einem Mechanismus (wer muss wann
+handeln, und warum) oder aus einer Zusammensetzung, die es so nicht gibt — statt eine Regel aus der Literatur nachzumessen.
+
+### 19.1 Ausgangslage — was gemessen ist, nach Mechanismus
+
+| Familie | Ergebnis |
+|---|---|
+| Trend/Momentum je Asset (Zeitreihe), Trendfilter, Trendallokation | trägt nicht; Trendfilter nur Hinweis (→ W-XI) |
+| Mittelwertrückkehr (REGEL0 rsi-Ersteintritt, Grid) | REGEL0 nicht robust (E-136/E-139); Grid: brutto kaum Rückkehr zur Mitte (E-127) |
+| Terminmarkt (Funding, OI, Long-/Top-/Taker-Anteile), Wale | im Register „trägt“ nur auf dem H20-Querschnitt der Messbasis vor REGEL0: `funding` (an der Nachweisgrenze, kippt in 1 von 3 Saaten), `oi_aenderung`; ihr Einsatzort war die alte, stillgelegte Kette (E-164). Rest trägt nicht |
+| On-Chain/Umlauf | `turnover` im Register „trägt“ (H20-Querschnitt, 66 Symbole); übrige trägt nicht; `schnitt` offen (zu 4/5 Auswahlartefakt) |
+| Stablecoins, Makro, Sentiment/Nachrichten/GDELT, Angstmaße (DVOL, E-160: zu wenige unabhängige Angstphasen), LLM-Urteile | trägt nicht, nicht auflösbar oder nur Fakt |
+| Liquidität, Orderbuch, Preisabstand, Charttechnik | trägt nicht (W-VIII, W-II, Tor 1) |
+| Lead-Lag BTC → Altcoins (2.601) | widerlegt — ist Beta, umgekehrt Momentum |
+| Ereignisse (Upbit-Listing, Futures-Start, Delisting, Verwässerung) | gemischt: Upbit-Listing **schadet** → B3; Rest Auskunft/offen |
+| **Querschnitt und Ausstieg** | ✔ **B1** Mitnahme ×3, ✔ **B4** Abbau unteres Fünftel (das **obere** Fünftel: gleichgerichtet, **nicht belegt**, E-107), ✔ Watchlist-Ordnung (ordnet den Fortbestand, kein Kaufsignal), ✔ ATR (Schutz), Season-Ampel trägt auf dem Holdout (bleibt Fakt, E-124) |
+
+**Das Muster:** Was trägt, liegt im **Querschnitt** und auf der **Meide- und Ausstiegsseite** — als **Schadensbegrenzung**, nicht als
+Rendite-Vorsprung (Bilanz Gesamt B.3). Im **Zeitpunkt des Einstiegs** trägt nichts (§10 Punkt 1). Und fast alles Gemessene stammt
+aus der Literatur oder aus Lehrbuch-Indikatoren.
+
+**Nie oder nur in der Literatur geprüft** (Suche über alle Dokumente): Strukturbrüche · Optionsverfall **als Ereignis** und der
+DVOL-Skew (`optionsmarkt_dvol_skew` nie gemessen) · die Funding-Abrechnung alle 8 h · die **Spanne am 00:00-UTC-Anker** (Bauplan
+Hebel 27.09. Punkt 6: Nullband springt um 3,6 Pp, *„Effekt oder Artefakt der Tagesgrenze?“* — ungeklärt; die Tageszeit wurde am 28.09.
+nur am Rand geprüft: Uhrzeiteffekt klein, kein Artefakt der Ankeruhrzeit, keine Erklärung, K1-Wirkungskurven §11c; Kalender K5 am
+22.10. aus der Literatur verworfen) · ETF-Flüsse nur Machbarkeit (Fehlalarm 6 % > 5 %; Fassung 2 nie gemacht, E-158 „nur auf Wunsch“;
+dieselbe Grenze wie DVOL, E-160) · Paare/Spread (bräuchte Short) · Korrelations-/Dispersionsregime · Kandidaten ohne jede Messung:
+`stablecoin_kapital`, `referenz_spy`, `fundamental_wachstum`. Das **Spot-Gesamtsystem** 70/20/10 + B1 + B4 ist nie gemessen, aber
+**schon vorgemerkt** (W-XIII Punkt 2, E-190).
+
+### 19.2 Was ich beitragen kann — und wo die Grenze liegt
+
+| kann | Grenze |
+|---|---|
+| **Mechanismen herleiten**: Zwangsflüsse, Abrechnungs- und Verfallstermine, Regeln von Börsen und Produkten, Verhalten bestimmter Marktteilnehmer | ⚠️ **Ich kenne die Kursgeschichte bis etwa Mitte 2026** — auch 2020–23 (Saison 2021, Bär 2022). Eine „Erfindung“ kann unbewusst Rückschau sein; für mich als Erfinder ist kein Zeitraum davor ein Blindtest. Abhilfe: die Begründung muss aus dem Mechanismus kommen und **vor** jedem Blick in die Daten festgelegt sein. Ungesehen ist für mich erst die Zeit ab etwa Juli 2026 — ≈ 5 Monate, höchstens ≈ 10 Blöcke zu 15 T, also allein **kein Befund**; und auch diese Monate sind im Projekt teils schon gemessen (G7 bis Okt. 2026) |
+| **Übertragen** aus anderen Märkten und Fachgebieten | Was in Aktien trägt, kann in Krypto fehlen (Epochen, Marktstruktur) |
+| **Viele Varianten schnell bauen und prüfen** (Code, Selbsttest, Nullwelt) | ⚠️ **Jede weitere Idee auf denselben Daten erhöht die Fehlalarme**: gemessen ≈ 1–6 % je Test (Selbsttest 20.09. 1 %, W-II 23.11. ≈ 3–6 %), zweiseitig mehr — 40 Ideen liefern also mehrere Zufallstreffer. Pflicht: Familie vorab festlegen, Holm über die Familie, ein Prüfteil, den die Idee noch nicht gesehen hat |
+| **Kombinieren** (Nutzervorgabe 27.09.: *Einzelbeitrag schwach – die Kombination ist die Anwendung*) | Kombinationen sind der Ort der stärksten Überanpassung |
+
+**Unverbraucht ist wenig:** die Reserve (SOL, Q4 F2/B2, Q5 je Wert — **für W-XI** reserviert, nur einmal verwendbar); 2020–22/23 nur
+für **Familien, die dort noch nicht gemessen sind** (z. B. REGEL0 — dort keine Einstiege 2020-07 bis 2022-12, E-136 —, B1, Futures-
+Start); Messbasis, B4, Trendallokation (E-126), 0c-Tests und A1 haben diese Jahre schon benutzt. Datenreichweite: Stundenkurse aller
+Assets ab 2023, Funding ≈ 6,3 Jahre, Tageskurse der Altcoin-Breite ab 2019 (BTC ab 2010, ETH ab 2016). Dazu alles ab heute vorwärts.
+
+### 19.3 Die Wege, eigene Strategien zu finden
+
+| | Weg | Beispiele (nie gemessen) | Daten | Aussicht | Haken |
+|---|---|---|---|---|---|
+| **E1** | **Mechanismus zuerst** — *wer muss wann handeln?* | Funding-Abrechnung alle 8 h (Druck davor/danach); Optionsverfall (Freitag, Quartal) als Ereignis; die 00:00-UTC-Spanne (erst klären: Effekt oder Artefakt) | frei, vorhanden | mittel — strukturelle Flüsse sind der klassische Ort für Vorsprung; die großen sind aber bekannt und abgeschöpft; Ereignisse mit wenigen unabhängigen Fällen stoßen an dieselbe Grenze wie DVOL/ETF (E-160) | Regeln an einer **Uhrzeit** stehen nahe an Regel 1 (*der Takt ist nie Signalgeber*) — ob ein Abrechnungs- oder Verfallstermin ein **Ereignis** ist und kein Takt, entscheidest du |
+| **E2** | **Auf dem Getragenen aufbauen** (Meide-/Ausstiegsseite) | B4 weiterdenken: **wohin** das Abgebaute geht (Kern, Bargeld, Rest des Korbs) — ob gemessen, im Katalog zu prüfen; weitere Meide-Regeln nach demselben Muster (schwaches Fünftel früher erkennen) | vorhanden | am besten begründet, aber als **Schadensbegrenzung**, nicht als Einstieg; das obere Fünftel trägt nicht (E-107) | **Spot**: Umsetzung nach E-169 erst, wenn Hebel trägt (Messung nicht gesperrt). Beim **Hebel**: keine Auslösung oder Stufe aus einem Asset-Rang (Regel 3); Auswahl nach Rang ist gemessen und nicht belastbar (E-151/E-154) |
+| **E3** | **Kombination schwacher Teile**, maschinell gesucht (Regelbaum über Zustände: Terminmarkt, Richtung, Umlauf, Lage) | — | vorhanden | gering bis mittel: die Einzelzahlen tragen kaum (\|ρ\| ≤ 0,15) und wechseln mit dem Regime (Bilanz LLM Nr. 6); die alte Kette war eine feste Kombination und trug nicht | höchste Überanpassungsgefahr; braucht einen Prüfteil, den es kaum noch gibt — deshalb im Katalog nur **aufgeführt**, Messung nur mit eigener Voranalyse |
+| **E4** | **Übertragen** aus anderen Märkten | Drift nach Ereignissen (wie nach Quartalszahlen bei Aktien) nach Binance-Ankündigungen; Korrelations-/Dispersionsregime als Lage; Rebalancing-Prämie zwischen schwach korrelierten Werten | vorhanden | gering bis mittel | Rebalancing lebt von Rückkehr zur Mitte — die war beim Grid brutto kaum da (E-127), die Mehrrendite ist in der Literatur nicht belegt (Recherche 22.10. M3); Ereignis-Drift überschneidet W-XV |
+
+**Kein Weg:** das LLM selbst als Strategie-Erfinder im Rückspiel — gemessen trennt es nicht (G7), und es kennt die Geschichte
+(Kontamination). Als **Ideengeber vor dem Blick** (E1–E4) ist es genau das, was hier vorgeschlagen wird.
+
+### 19.4 Wie es ablaufen würde
+
+1. **Katalog, vorab und ohne Blick in die Daten:** 20–40 Ideen aus E1, E2, E4 (E3 nur aufgeführt) — je Idee Mechanismus, Zelle
+   (Strategie × Phase × Klasse), Daten und Zeitraum, Stand im Register (gemessen?), Prüfung gegen die vier Regeln, Aussicht. Dauer
+   ≈ 1–2 Tage, nichts gemessen.
+2. **Grundsatzentscheid** mit dem Katalog als einem der Wege (samt Haltepunkt, E-197).
+3. **Danach** je gewählter Idee Vorabfestlegung (zweiseitig), Selbsttest, **genau einmal** messen, Holm über die ganze Familie.
+4. **Parallel und unabhängig:** W-I Stufe A (Mindestziel Dashboard, E-197) ist seit P2 fällig und hängt nicht am Grundsatz (E-188).
+
+### 19.5 Möglichkeiten
+
+| | Was | Auswirkung |
+|---|---|---|
+| **1** | **W-XVIII „eigene Strategien“** vormerken, **Katalog für alle Stränge vor dem Grundsatzentscheid**; Messungen erst danach | der Grundsatz (samt Haltepunkt) sieht konkrete Ideen; er verschiebt sich um ≈ 1–2 Tage; nichts wird gemessen |
+| **2** | wie 1, aber **Katalog nur für Strang 1** (Hebel), Spot-Ideen später | folgt der Reihenfolge E-169; kürzer — aber E2 (das am besten Begründete) ist fast nur Spot und fiele heraus |
+| **3** | W-XVIII vormerken, Katalog **nach** dem Grundsatzentscheid | Grundsatz sofort; er entscheidet aber, ohne die Ideen zu kennen — der Haltepunkt müsste sie blind einplanen. E-197 (P8 vor dem Grundsatz) wäre mit dieser Voranalyse erfüllt, der Katalog selbst käme danach |
+| **4** | W-XVIII **nicht** vormerken, direkt zum Grundsatz | die Frage „eigene Strategien“ bliebe mit dieser Voranalyse beantwortet, aber ohne Ideen; widerspricht deiner Einschätzung *„noch nicht ausgereizt“* |
+
+**Empfehlung: 1.** Deine Regel vom 17.11. (Grundsatz erst nach allen Optionen) und der Haltepunkt hängen davon ab, wie viele und
+welche Ideen es gibt. Der Katalog kostet nur Durchsicht — keine Messung, keinen Prüfteil. W-I Stufe A kann unabhängig davon gebaut
+werden.
+
+**P8, Frage (28.11. vorgelegt):** 1 Katalog alle Stränge vor dem Grundsatz · 2 nur Hebel · 3 Katalog danach · 4 nicht vormerken.
+
+**Entschieden E-198** (Nutzer 28.11.: *„1 Katalog vor Grundsatz“*): **W-XVIII „eigene Strategien“ vorgemerkt**; der Katalog (E1, E2, E4;
+E3 nur aufgeführt) entsteht **vor** dem Grundsatzentscheid, ohne Blick in die Daten; gemessen wird erst danach. Katalog: §20.
+
+## 20. W-XVIII — Katalog eigener Strategien (28.11.2026, ohne Blick in die Daten, nichts gemessen)
+
+**Grundlage:** E-198. **Ohne Blick in die Daten** heißt: nur Tabellenstrukturen und Zählungen von Ankündigungstiteln angesehen,
+keine Kurse, keine Ergebnisse. **Gegenprüfung 1** (zweite Instanz, Stand je Idee an Register, Befunden, Voranalysen): **neun
+Sachfehler** — K2 ist die Stundenform des tragenden `oi_aenderung`; K1 ohne A2-Belege; K19 mit falscher Datenquelle (P22b ist keine
+Kursquelle, CoinGecko nur 365 T); K22 ging von B4 als Momentum aus — B4 ist **Tiefe unter dem Hoch, Tage seit dem Hoch, Alter**;
+K18/K22 sind Zustandsschalter ohne Umkehr (E-107: 0 von 24); K25 falsch bezogen; K13/K14 schon verworfen; K21 doppelt; §20.5 zitierte
+E-151/E-154 ungenau. Dazu fünf fehlende Ideen. Kernstellen an der Quelle nachgelesen (Spot-Neubau §43 B4-Regel, `oi_aenderung`, C2-c),
+alles eingearbeitet. **Nachgezogen** nach Nutzervorgabe 28.11.: E5 Marktphase über alle Assetklassen und die **Tiefe** je Idee.
+**Gegenprüfung 2** (dritte Instanz, Marktzahlen per Websuche): **sechs Sachfehler** — `referenz_spy` ist **gemessen** und trägt
+nicht (2.483-referenz; das Kandidatenblatt irrt, `bestand.py`); K29 hat einen bekannten Konstruktionshaken (die Zeit steckt nur im
+Vorzeichen des Treibers, 2.601); K29 berührt F-B und M; Brent-Hoch falsch datiert; im Phasenbild fehlte der Haupttreiber
+(Fed-Straffung, Dollar), „Entschuldung“ war ungedeckt; die Rangfolge widersprach E-169. Fed-Erhöhung 16.09. per Websuche
+nachgeprüft, `referenz_spy` und den Ankündigungszeitraum an der Quelle — alles eingearbeitet. **Nachgezogen** nach Nutzervorgabe
+28.11.: Liquidität (§20.3) und meine eigene Bewertung des Bedarfs (§20.6).
+
+**Nutzervorgabe 28.11.:** *„deine Erfindungen sollen nicht alles einfache 2 Minuten berechnungen sein sondern wenn ein Ansatz gute
+aussichten hat muss auch entsprechende recherche analyse und messung reinfließen. Vor allem die aktuellle Markphase ist intressant über
+alle Assetklassen. BTC, ALT sowie Makro, Politik, Edelmetalle - gold und silber hatten ATH, ÖL und Energie diese hängen zusammen und
+Tech ist durch die Zirkelfinanzierung der KI im Sinkflug.“*
+
+**Spalten:**
+
+| | |
+|---|---|
+| **Herkunft** | **H** selbst hergeleitet · **P** Trader-Praxis, ungemessen — ich kenne Anekdoten, *ob es funktioniert hat*: Rückschaugefahr hoch · **L** aus der Literatur anderer Märkte |
+| **Regeln** | R1 Takt nie Signalgeber · R2 brutto · R3 kein Asset-Rang beim Hebel (Schwellen selbstbezogen je Asset) · R4 Fakt ist keine Begründung · M *nicht den Markt messen, sondern je Asset* (25.09.) · F-B kein Deckel aus Markt/Makro (E-170) · Z *Zustandsschalter lohnt nur bei Umkehr* |
+| **Tiefe** | **S** Schnellprüfung: vorhandene Daten, eine Messung, Tage · **A** Analyse: Daten aufbereiten oder laden, Selbsttest, ≈ 1–2 Wochen · **F** Forschungsvorhaben: Recherche (Literatur, Mechanismus), neue Daten, Voranalyse, Vorabfestlegung, Messung, zweiter Weg — Wochen |
+| **Familie** | Ideen einer Familie werden **gemeinsam** vorab festgelegt und mit **einem** Holm geprüft — sonst zählt jeder Versuch doppelt |
+
+**Datenlage (Struktur angesehen):** Stundenkurse aller Assets mit Volumen ab 2023 · Käufervolumen und **Zahl der Abschlüsse**
+stündlich (2023-01 bis 2026-08; am NB nicht als Historie, live über Binance-Kerzen) · Premium und Markpreis stündlich · OI und
+Long-/Top-/Taker-Verhältnisse stündlich, 122 Symbole (Binance liefert OI nur ≈ 30 T rückwirkend — am NB nur live) · **Funding nur als
+Tageswert**; der Verlauf je Abrechnung liegt frei auf data.binance.vision (nicht geladen, Download nur auf Ja) · Binance-Ankündigungen
+ab 01/2023 (Titelzählung: Launchpool 48, HODLer 73, Megadrop 8, Seed Tag 71, Monitoring 28, Margin ≈ 1.056, Wallet/Token-Umstellung
+517, neue Listings 1.222; Katalog 48 *neue Listings* reicht in `_c2` bis 2017 zurück) · Upbit-Archiv ab 10/2017 · eingestellte Werte ·
+**Assetklassen schon im Projekt:** `_sichten/sichten.db` (S3 NDX, SOXX; S4 Dollar, Gold, Brent; 5-J-Fenster), Rohstoffe in `messdaten.db`
+(Gold, Silber, WTI, Brent — nur am Desktop), FRED in `makro_lage` (u. a. NASDAQCOM, DCOILBRENTEU, DTWEXBGS, VIXCLS, Netto-Liquidität);
+Gold, Silber und SOX frei nur über Yahoo.
+
+### 20.1 Die aktuelle Marktphase über alle Assetklassen (Recherche 28.11.)
+
+Nachrichtenquellen, Zahlen **gerundet und uneinheitlich**, keine geprüften Marktdaten:
+
+| | Ende November 2026 |
+|---|---|
+| Gold | Rekord ≈ 5.590–5.600 USD am 28./29.01.2026; Tief ≈ 3.520 am 20.11. (≈ −37 %, 12- bis 15-Monats-Tief, Quellen uneins); 27.11. ≈ 3.640 |
+| Silber | Rekord Januar 2026 (≈ 115–122, Quellen uneins); Tief ≈ 41 am 24.11., heute ≈ 41–44 (≈ −64 %) |
+| Öl | Brent-Jahreshoch ≈ 126 (im Handel) am 30.04. im US-Iran-Krieg mit Störung bei Hormus; 30.10. ≈ 112; Ende Nov. ≈ 92–95, −15 % im Monat, ≈ +50 % zum Vorjahr; Gespräche USA–Iran |
+| Tech/KI | Nasdaq 100 in der Korrektur (≈ −10 % Anfang Nov.; Angaben bis −20 % nicht belegt), **Halbleiter (SOX) im Bärenmarkt** (≈ −24 %); Zweifel an der Finanzierung des KI-Ausbaus, die Kreisgeschäfte um Nvidia lösen sich (Bloomberg 25.11.) |
+| **Zins, Dollar, Politik** | Fed erhöhte am **16.09.** erstmals seit 2023 auf 3,75–4,00 %, eine weitere Erhöhung 2026 projiziert (FOMC 08./09.12.); neue US-Zölle, heiße Inflationszahl; laut Gegenprüfung (nicht nachgeprüft): Dollar auf 19-Monats-Hoch, 10-J-Rendite 4,9–5,3 %, systematischer Risikoabbau (Volatilitäts-Steuerung, Trendfonds) |
+| BTC | ≈ 59.000, bisheriges Tief ≈ 55.100–55.700 am 21.11., ≈ −53 % vom Rekord (≈ 126.000, Okt. 2025), November ≈ −23 % |
+| Altcoins | fallen stärker (ETH ≈ 1.640, SOL ≈ 68); BTC-Dominanz ≈ 58 %; Abflüsse aus BTC- und ETH-ETFs |
+| Termine | 30.11. MSCI streicht **Strategy und Metaplanet** aus den Indizes (Prüfung „nicht operativ“, veröffentlicht 11.11.), Monatsschluss · 08./09.12. FOMC |
+
+⚠️ **Berichtigung:** Gold und Silber **hatten** ihre Rekorde im **Januar** — heute stehen sie weit darunter. **Lesart:** eine
+**Straffung** (die Fed erhöht wieder, Inflation durch Öl und Zölle) mit starkem Dollar und **systematischem Risikoabbau**. Der Fall ist
+**gestaffelt** — BTC fällt seit Oktober 2025, Edelmetalle seit Ende Januar, Tech seit dem Oktober-Rekord —, erst im **November** fällt
+fast alles **gemeinsam**. BTC hatte sich 2026 vom Nasdaq gelöst (E-135 T4).
+
+**Was gemessen ist und wo die Grenze liegt:** Makro-Umfeld 0 von 60 (O49, 14.10.) — wegen der **Auflösung** (BTC ≈ drei Zyklen in
+13 Jahren; *„mehr Kanäle helfen nicht, nur mehr Zeit“*); Gold K10: Bezug zum Realzins seit 2022 gebrochen (E-106). Die heutige Phase
+ist **ein** Fall. ➤ Als **Zeitpunkt des ganzen Marktes** ist sie nicht messbar (M, E-160, 2.599). **Messbar** wird sie, wenn die
+Frage **je Asset** gestellt wird: viele Kryptowerte reagieren **verschieden stark** auf denselben Treiber — das gibt Auflösung aus dem
+**Querschnitt**. Neu ist das für **Aktien, Gold, Öl, Zins und Liquidität**: je Asset gemessen ist bisher nur das **Beta zu BTC**
+(Spot-Neubau U5, Nachzieher); `referenz_spy` ist gemessen und **trägt nicht**, weil relative Stärke den Markt am selben Tag für alle
+Werte wegkürzt (2.483-referenz) — eine **Empfindlichkeit** kürzt sich nicht weg.
+
+⚠️ **Der Haken, den das Projekt schon kennt (2.601):** Treiberbewegung × Empfindlichkeit ist an einem Tag für alle Werte *Konstante ×
+Empfindlichkeit* — der **Rang** kommt aus dem Querschnitt, die **Zeit** aber nur aus dem **Vorzeichen des Treibers**. Drei Fälle:
+gleichzeitiger Treiber → keine Vorhersage (man müsste den Nasdaq vorhersagen); Treiber als Phase → wenige Episoden, dieselbe Grenze wie
+E-104/E-160; Treiber mit Vorlauf → marktweit keiner gefunden (E-135). ➤ **Als Signal** ist F1 deshalb schwach; **als Information** —
+*wie stark hängen meine Werte an dem, was gerade fällt* — und als **Risiko** ist sie wertvoll. Pflicht in jeder Messung: Empfindlichkeit
+**nach Abzug des BTC-Betas** (sonst misst sie Schwankung, 2.601) und ein **Versatz** zwischen Aktienschluss (16:00 ET) und Krypto-Anker
+(00:00 UTC), dazu die Wochenenden (Vorgriff, Regel *Tageswert an Stundenanker*).
+
+### 20.2 Die Familien
+
+| Fam. | Nr | Idee | Mechanismus | Herk. | Zelle | Daten | Regeln | Stand (Gegenprüfung 1) | Aussicht | Tiefe |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **F1 Marktphase je Asset** | K29 | **Treiber-Empfindlichkeit je Asset** | jeder Kryptowert hängt verschieden stark an Tech/Halbleitern, Gold, Öl, Dollar; gemessen wird, ob die **vorher** geschätzte Empfindlichkeit die **spätere** Bewegung ordnet, wenn der Treiber sich bewegt | H/L | Spot Alt · Führung/Meide · **Dashboard/Risiko** | im Projekt (sichten.db, messdaten, FRED); Treiber **vorab fest**: Tech/SOX, Gold, Öl, Dollar, Zins 2 J, VIX | ⚠️ F-B, M; Z formal erfüllt; Hebel nur Information (R3) | nie gegen Aktien/Gold/Öl je Asset; nur BTC-Beta; `referenz_spy` trägt nicht (2.483) | als **Signal gering–mittel** (Zeit nur aus dem Treiber); als **Information/Risiko hoch** | **F** |
+| | K30 | **KI-Sektor in Krypto** | KI-Token und Rechenzentrums-Werte hängen an derselben Erzählung wie Nvidia; löst sich die KI-Finanzierung, trifft es sie zuerst | H | Spot Alt · Meide | Sektorzuordnung (CoinGecko-Kategorien frei) — ⚠️ nur in **heutiger** Fassung, rückblickend Auslese | wie K29 | nie gemessen | gering, wenige Werte | in K29 |
+| | K40 | **Liquiditäts-Empfindlichkeit je Asset** | der beste Makro-Kanal (Netto-Liquidität K2) wirkt nicht auf alle Werte gleich (§20.3) | H/L | Spot Alt · Führung/Meide · Dashboard | FRED WALCL, WTREGEN, RRPONTSYD (frei, Schlüssel am NB) | wie K29 | nie (K2 nur als Marktzeitpunkt) | wie K29; stärkster Makro-Kanal | in F1 |
+| | K42 | **Reaktion je Asset an FOMC- und CPI-Tagen** | die frühere Reaktion eines Werts auf Zinstermine sagt seine nächste **Stärke** voraus (die Richtung hängt an der Überraschung) | H | Hebel/Spot · **Risiko** | Termine (`agent/cycles`, FRED), Kurse ✓; ≈ 60–70 Termine seit 2023 | Ereignis, nicht Takt (O52, E-178) | nie je Asset; Überschneidung **W-IV** | mittel als Risiko | in F1, mit W-IV |
+| | K32 | **Energie → Mining** | teure Energie und fallender Kurs drücken den Minerertrag → Verkäufe, Abschalten | P | BTC · Spot Kern | Hashrate frei (blockchain.com, mempool), Energie FRED | ✓ | nie | gering — wenige Zyklen, Folklore | A |
+| | K34 | **Treasury-Firmen und Indizes** | fällt der Börsenwert von BTC-Haltern unter den Bestand, kaufen sie nicht mehr oder verkaufen; **am 30.11. streicht MSCI Strategy und Metaplanet** | H | BTC · Risiko/Fakt | Bestände öffentlich — freie Quelle zu prüfen | ⚠️ M | nie | gering, wenige Ereignisse | Recherche zuerst |
+| **F2 Börsen-Ereignisse je Asset** | K8 | **Launchpool/HODLer/Megadrop** | Empfänger verkaufen nach Verteilung und Listing → Angebotsdruck in den ersten Wochen | P/H | Spot Einstieg · Hebel Long · **Meide** | Ankündigungen ✓; Blindteil nur **vor 2024** (Katalog ab 11/2019, Tageskurse ab 2019) | ✓ | verwandt, **gesehen**: C2-c Binance-Listing Median −16,9 % (ab 2024), junge Werte −73 % auf 365 T, Alter F8 in B4, Reife E-139; Launchpool eigens nie | gering–mittel — Folklore, fast Teilmenge von C2-c: gemessen wird nur der **Zuwachs über C2-c** | **F** |
+| | K36 | **Upbit-Warnhinweis** (유의종목) | koreanische Kleinanleger verkaufen, oft folgt das Delisting | H/P | Spot · Ausstieg/Meide | Upbit-Archiv ✓ | ✓ | nie (gemessen nur Upbit-**Listings**, B3) | **mittel** | in F2 |
+| | K37 | **Liquiditätsschwund vor Monitoring** | Binance prüft die Liquidität; fällt der Umsatz dauerhaft unter die eigene Gewohnheit, droht Monitoring/Delisting | H | Spot · Ausstieg/Meide (Frühstufe vor W-XV) | Stundenkurse, eingestellte Werte, Ankündigungen ✓ | ✓ selbstbezogen | nie; Gegenpol 2.704 (geringe Liquidität war bei REGEL0 günstig) | mittel | in F2 |
+| | K9 | **Margin-Aufnahme/-Entfernung** | Margin erlaubt Leerverkauf und Hebel → Druck; Entfernung oft Vorstufe zum Delisting | H | Spot · Ausstieg/Meide | Ankündigungen ✓ | ✓ | nie (Margin-Delisting in Katalog 161, E-1, W-XV) | gering–mittel | in F2 |
+| | K10 | **Seed Tag gesetzt/entfernt, Drift danach** | Kennzeichen „hohes Risiko“; der Markt verarbeitet es langsam | H/L | Spot · Führung | Ankündigungen ✓ | ✓ | nie; Monitoring-Drift ist W-XV | gering | in F2 |
+| | K11 | **Wallet-Sperre** | Ein-/Auszahlung gestoppt → Abgleich zwischen Börsen gesperrt → Überdehnung | P | Hebel · Einstieg/Ausstieg | Ankündigungen ✓ | ✓ | nie; verwandt W-II Preisabstand (trägt nicht) | gering | in F2 |
+| | K19 | **Binance-Listing eines gehaltenen Werts** | wie B3 (Upbit-Listing schadet) | P/L | Spot · Ausstieg | ⚠️ Kurse **vor** dem Listing fehlen (CoinGecko frei nur 365 T) → andere Börsen, **W-XVII** | ✓ | verwandt B3 E-103, C2-c (danach) | mittel, aber Daten fehlen | erst W-XVII |
+| | K43 | **Spot-ETF-Antrag oder -Start je Altcoin** | neue Nachfrage über Fonds; der Antrag als Erwartung, der Start als „verkaufe die Nachricht“ | P | Spot · Führung · Ereignis | SEC EDGAR (`api/sec_edgar.py`) frei | ✓ | nie | gering, wenige Fälle | in F2 |
+| **F3 Hebel-Aufbau stündlich** | K1 | **OI-Einbruch mit Kursrutsch** | Zwangsschließungen → Überschießen → Rückkehr | P | Hebel · Einstieg Long | OI + Stundenkurse ✓ (Messung); am NB live | ✓ selbstbezogen | verwandt: A2 (OI 24 h, Fall 6/24 h, Kapitulation — nicht gewählt); Liquidationen geben laut Literatur kein Vorlaufsignal | gering–mittel | **A** |
+| | K2 | **OI-Aufbau mit Kurs und hohem Premium** | gehebelte Longs gestapelt → anfällig | P | Hebel · Meide/Ausstieg | ✓ | ✓ | **Stundenform von `oi_aenderung`** (trägt als Sperre H20, nicht H5), 2.665, 2.660, 2.675 — gesehen | gering | in F3 |
+| | K38 | **die übrigen Quadranten** Kurs × OI | Kurs steigt bei fallendem OI (Shorts decken ein, schwache Fortsetzung) · Kurs fällt bei steigendem OI (neue Shorts, Treibstoff für einen Squeeze) | P | Hebel · Einstieg/Meide | ✓ | ✓ | nie als Quadranten | gering–mittel | in F3 |
+| | K39 | **Bargeld- oder Hebel-getriebener Anstieg** | steigt der Kurs bei niedrigem Premium, kaufen Bargeldkäufer; bei hohem Premium und OI-Aufbau kauft Hebel, der wieder abgebaut werden muss | P/H | Hebel · Einstieg/Meide | Premium, OI, Käufervolumen ✓ | ✓ | verwandt 2.665 (Premium), A2 N-a (Premium trägt nicht) | gering–mittel | in F3 |
+| **F4 Funding-Mechanik** | K3 | **Funding am Deckel** | Ausgleich über Funding endet, Premium läuft frei | H | Hebel · Meide/Ausstieg | Abrechnungsverlauf (Download); Deckel nur aktuell frei | ✓ | verwandt: `funding` (trägt, Nachweisgrenze), 2.665 (Funding Vortag ≥ P95 als Sperre hält), 2.666, `funding_extrem`, A2 N-f | gering | **A** |
+| | K4 | **Funding-Intervall umgestellt** | die Börse verkürzt das Intervall, wenn Funding am Deckel klebt → meldet selbst Überfüllung | H | Hebel · Meide/Ausstieg | aus den Abrechnungszeitstempeln ablesbar (Download) | ✓ | nie | unbekannt, wenige Fälle | in F4 |
+| | K5 | **Funding-Abrechnungsstunde** | bei hohem Funding schließen Longs vor der Abrechnung | P | Hebel · Ausstieg | Download | R1: wie CPI/FOMC (O52, E-178) ist die Stunde **Ausführungszeit**, das Signal die Funding-Höhe | nie; Sessionseffekte am 26.10. aus der Literatur verworfen | gering | in F4 |
+| **F5 Fluss-Struktur** | K6 | **Absorption** | starker Verkaufsüberhang der Taker, der Kurs fällt nicht → passive Käufer nehmen auf | P | Hebel/Spot · Einstieg | Käufervolumen ✓ | ✓ | verwandt 2.665 (Käuferanteil 1/6/24 h begleitet die Bewegung, U-förmig), A2 N-g | gering | **A** |
+| | K7 | **Größe je Abschluss** | große Abschlüsse = große Akteure; viele kleine bei fallender Größe = später Zulauf der Kleinanleger (Meide) — nur mit Käuferanteil zusammen | P/H | Spot/Hebel · Einstieg/Meide | `fluss.trades` ✓ | ✓ | nie (Wale G16 mit Sweeps: auf Altcoins nicht trennbar; `volumenschub`) | gering | in F5 |
+| **F6 Meideseite Spot** | K16 | **wohin das B4-Abgebaute geht** | Kern, Bargeld oder Rest des Korbs | H | Spot Alt · Führung | ✓ | ✓ | nie — aber durch die Drift vorgezeichnet (Altcoins verlieren gegen BTC in jeder Epoche außer E1, E-107) | gering | **S** |
+| | K17 | **B4 früher erkennen** | Abrutschen laufend statt am Stichtag → Kaufsperre | H | Spot Alt · Meide | ✓ | ✓ | nie — B4-Merkmale ändern sich langsam; A3 kauft ohnehin nur oben (E-102) | gering | S |
+| | K18 | **Geltung nach Streuung** | Querschnittsregeln wirken nur, wenn Altcoins auseinanderlaufen | L | Spot Alt · Führung | ✓ | ⚠️ Z: Zustandsschalter ohne Umkehr (E-107: 0 von 24) | nie | gering | S |
+| **Einzeln** | K23 | **Long-only-Paarrückkehr** | ein Wert fällt ohne Nachricht stark gegen seine Gruppe | L | Hebel · Einstieg | ✓ | ✓ | verwandt: ohne Short bleibt nur Rotation = Querschnittsauswahl (gemessen, 26.10.), 2.601 | gering | A |
+| | K24 | **Kern-Rebalancing im Band** | BTC/ETH zurück auf Zielanteil, wenn die Abweichung ein Band verlässt | L | Spot Kern · Führung | ✓ | ✓ | vorgesehen, nie gemessen (Konzept 27.10.); Mehrrendite in der Literatur nicht belegt (Recherche 22.10. M3); Grid brutto kaum Rückkehr (E-127) | gering | S |
+| | K33 | **Wochenend-Schocks** | Krypto ist am Wochenende der **einzige offene Markt** — politische Schocks (Zölle) werden zuerst dort gehandelt; Montag bestätigt oder korrigiert der Aktienmarkt | H | Hebel · je Asset | Ereigniszeiten (GDELT erst nach dem Scheideweg, E-177; Nachrichten 2025–26 ✓) | Ereignis, nicht Takt | nie | gering–mittel | F |
+| | K15 | **00:00-UTC-Spanne klären** | Effekt oder Artefakt? Kandidat für das Artefakt: Tagesmerkmale wechseln um 00:00 UTC und binden Episoden an diese Stunde (2.666) | H | Prüfidee | ✓ | — | offen (2.635, K1-Wirkungskurven §11c) | Klärung | S |
+
+**Weitergereicht:** K20 B1-Mitnahme auf den Hebel → **W-XII** · K26 Gleichlauf-Sprung und K31 Entschuldungsphase als Risiko →
+**W-IV** · K35 „Gold führt BTC“ → nur **Dashboard-Fakt** (K10-Vorprüfung: Bezug gebrochen, ein Zyklus) · K21 Drift nach Ankündigungen
+→ in K10 und W-XV · K27 Jahresend-Verkäufe: nicht messbar (≈ 7 Jahreswechsel ab 2019).
+
+**E3 nur aufgeführt:** K28 Regelbaum über Zustände, maschinell — nur mit eigener Voranalyse (Prüfteil, Zahl der Versuche vorab
+begrenzt).
+
+### 20.3 Liquidität (Nutzervorgabe 28.11.)
+
+**Nutzer 28.11.:** *„bitte die Liquidität nicht vergessen aktuell haben wir ein Liquditätsproblem - also du musst auch selbst bewerten
+was wir benötigen nicht nur meine Vorgaben für die Planung heranziehen.“*
+
+**Zwei Bedeutungen, die das Projekt getrennt hält:**
+
+| | was | gemessen |
+|---|---|---|
+| **Geld-Liquidität** (Makro) | Netto-Liquidität der Fed (Bilanz − Treasury-Konto − Reverse Repo, K2), Geldmenge M2 (K1), Finanzierungsbedingungen NFCI (K7) | Makro-Umfeld 14.10.: **Netto-Liquidität kurz war der beste Kanal** — BTC 90 T +28 % (p 0,006), Altkorb gegen BTC +23 % (p 0,010), als **einziger** Kanal mit gleichem Vorzeichen in allen Zielen und Epochen; trotzdem **nicht entscheidbar** (Auflösung: ≈ drei Zyklen). Nachmessung ab 10/2027 vorgemerkt. Läuft als **Fakt** (K2 auf der Statusseite) |
+| **Markt-Liquidität** (je Asset) | Umsatz, Orderbuchtiefe, Spanne | `amihud` trägt nicht; W-VIII Auswahl nach Liquidität je Tag trägt nicht (E-184); W-II Orderbuch trägt nicht; 2.704: geringe Liquidität war bei REGEL0 sogar günstig |
+
+**Die Lage heute** (Recherche 28.11., nur Sekundärquellen, ungeprüft gegen H.4.1): Bankreserven ≈ 3,0 Bio. USD, Repo-Aufschläge zuletzt
+enger, die Fed hat ihre reserve-erhöhenden Käufe vom 16.11. bis 11.12. **ausgesetzt**, Abflüsse ins Treasury-Konto an Abrechnungstagen;
+die Repo-Fazilität kaum genutzt. ➤ Im **Geldmarkt** ist akuter Stress damit nicht belegt; die Knappheit zeigt sich in den
+**Risikomärkten** — Zinserhöhung, starker Dollar, ETF-Abflüsse, Risikoabbau über alle Assetklassen (§20.1). Den eigenen Stand von K2
+zeigt die Statusseite am NB; am Desktop fehlt der FRED-Schlüssel (Probelauf 28.11. mit Wegwerfpfad, kein Seiteneffekt).
+
+| Fam. | Nr | Idee | Mechanismus | Herk. | Zelle | Daten | Regeln | Stand | Aussicht | Tiefe |
+|---|---|---|---|---|---|---|---|---|---|---|
+| F1 | K40 | **Liquiditäts-Empfindlichkeit je Asset** (Zeile in §20.2) | ob die **vorher** geschätzte Empfindlichkeit je Asset die **spätere** Bewegung ordnet, wenn K2 dreht | H/L | Spot Alt · Führung/Meide · Dashboard | FRED (frei, Schlüssel am NB) | ⚠️ F-B, M (wie K29) | nie | als Signal gering–mittel (wenige K2-Wenden), als Information hoch | **F** |
+| F6 | K41 | **Stress-Liquidität je Asset** | in einer Abwärtsphase fallen Werte mit dünnem Handel stärker und erholen sich langsamer | L | Spot Alt · Meide/Führung | Umsatz, Spanne ✓ | ⚠️ Z: bedingt auf eine Stressphase = Zustandsschalter, lohnt nur bei **Umkehr** | verwandt `amihud`, W-VIII, 2.704 (dort umgekehrt) | gering–mittel | A |
+
+### 20.4 Erwogen und nicht aufgenommen
+
+| Idee | Grund |
+|---|---|
+| K13 Wochenend-Rückkehr, K14 CME-Lücke | am 22.10./26.10. verworfen (Literatur widersprüchlich, „ohne seriöse Methode“, R1) |
+| K22 Momentum-Absturz als B4-Pause | falsche Annahme: B4 ist kein Momentum (Tiefe, Tage seit dem Hoch, Alter) |
+| K25 Strukturbruch je Asset | nur Fakt (R4), kein Mechanismus für eine Richtung |
+| Watchlist-Ordnung als Filter für REGEL0-Einstiege | R3: beim Hebel keine Auswahl aus einem Asset-Rang |
+| Halving, Zyklusphase als Auslöser | R1, E-132 |
+| Short-Strategien | L2 zurückgestellt (E-189) |
+| Alpha-Aufnahme vor dem Binance-Listing | vor dem Listing keine Kurse |
+| bezahlte Quellen | Regel *nur kostenfrei* (E-195) |
+| das LLM als Erfinder im Rückspiel | gemessen trennt es nicht (G7), kontaminiert |
+
+### 20.5 Lesart — wo Recherche, Analyse und Messung sich lohnen
+
+Gemessen werden darf alles; die **Umsetzung** bleibt an E-169 gebunden (Spot erst, wenn der Hebel trägt). Deshalb je Strang:
+
+| Strang | Rang | Familie | Warum | Tiefe |
+|---|---|---|---|---|
+| **1 Hebel** | 1 | **F3 Hebel-Aufbau stündlich** | Vorrang des Strangs; eigene Mechanismen (Quadranten, Bargeld- oder Hebel-Anstieg); aber die Tagesform ist gesehen, die Literatur gibt Liquidationen kein Vorlaufsignal | A |
+| | 2 | **K42 + K31 als Risiko**, zusammen mit **W-IV** | die Frage, die die heutige Phase stellt: Risiko an Zinsterminen und in einer gemeinsamen Abwärtsbewegung | A |
+| | 3 | F4 Funding-Mechanik, F5 Fluss-Struktur | eigen, aber nahe an Gemessenem, das nicht trug | A |
+| **2 Spot** | 1 | **F2 Börsen-Ereignisse** (vor allem K36 Upbit-Warnhinweis, K37 Liquiditätsschwund vor Monitoring) | Mechanismen mit **Zwangs- oder Strukturverkäufern**, viele Ereignisse je Asset, **Meideseite** — dort trägt bisher etwas (B3 ist ein Ereignis dieser Art); nie gemessen | **F** |
+| | 2 | **F1 Marktphase je Asset** (K29, K40, K30) | als **Signal** schwach (Zeit nur aus dem Treiber), als **Information und Risiko** stark — und genau das braucht das Mindestziel | **F** |
+| | 3 | F6, Einzelne | Aussicht gering; als Schnellprüfung möglich | S/A |
+
+⚠️ **Ehrlich:** Keine Idee hat eine **belegte** gute Aussicht. Am besten begründet sind **Meide- und Ausstiegsregeln** (F2) und
+**Information über das Risiko** (F1, K42) — nicht ein neuer Einstieg. Die Aussicht ist meine Einschätzung **vor** jedem Datenblick; bei
+P-Ideen ist sie durch mein Vorwissen gefärbt.
+
+**Für das Mindestziel (E-197):** Das **Phasenbild über alle Assetklassen** (Treiber, Liquidität, Gleichlauf, Empfindlichkeit der
+gehaltenen Werte) ist als **Fakt** sofort ein Baustein für W-I Stufe A/B, als LLM-Aufbereitung für Stufe C — ohne Messung. Signale
+**für Gold, Öl oder Tech selbst** wären Strang 3 (offen bis Krypto trägt, E-169).
+
+### 20.6 Was wir aus meiner Sicht brauchen — über die Vorgaben hinaus
+
+| # | Bedarf | Warum | Folge für den Plan |
+|---|---|---|---|
+| **1** | **Das Mindestziel zuerst liefern** | W-I Stufe A ist seit 24.11. fällig und ungebaut. In einer Phase, in der fast alles gemeinsam fällt, ist ein **Phasenbild** — Liquidität, Treiber, Gleichlauf, Empfindlichkeit der gehaltenen Werte — das Nützlichste, was das System kurzfristig geben kann, und es braucht **keine** Messung | Stufe A **parallel** zu W-XVIII, nicht danach |
+| **2** | **Eine versiegelte Prüfzeit ab jetzt** | Alles bis heute ist gesehen — vom Projekt und von mir. Ohne eine Zeit, die **niemand** für Ideen oder Feinschliff benutzt, bleibt jeder W-XVIII-Befund Rückschau. Vorschlag: Daten ab einem Stichtag (z. B. 01.12.2026) nur für den **einen** bestätigenden Test, technisch wie eine Sperrdatei | kostet nur Disziplin; eine Aussage nach Messnorm frühestens nach ≈ 300 Tagen — als **Bestätigung**, nicht als Lösung (Nutzer 18.10.) |
+| **3** | **Jetzt sammeln, was rückwärts verschwindet** | Binance liefert OI und Long-/Short-Verhältnisse nur ≈ 30 Tage rückwirkend; Käufervolumen und Abschlüsse liegen am NB nicht als Historie. Jeder Monat ohne Sammlung ist **für immer** weg — für F3/F5, für die versiegelte Prüfzeit und für W-XVI | ein Sammler am NB (eigenes Ja, NB-Bündel), unabhängig vom Grundsatz |
+| **4** | **Risiko vor Ertrag in dieser Phase** | REGEL0 löst Long-Einstiege in einem Markt aus, der gemeinsam fällt; der Schutz ist die ATR. W-IV (Risikobremse), K42 und K31 beantworten genau die Frage, die die Phase stellt | W-IV im Grundsatz **hoch** gewichten |
+| **5** | **Fokus: höchstens zwei Forschungsvorhaben gleichzeitig** | jede Idee kostet Holm-Spielraum und Aufmerksamkeit; dreißig halb geprüfte Ideen sind schlechter als zwei gründlich geprüfte | je Strang die Nr. 1 zuerst (F3 Hebel, F2 Spot), F1 als Information ins Mindestziel |
+| **6** | **Ein Kandidat für den Haltepunkt** (E-197) | ein Halt, der an Ergebnissen hängt statt an einem Datum: *nach den beiden ersten Vorhaben (F3, F2) auf der versiegelten Prüfzeit* — trägt keines, folgt die Ursachenanalyse | zur Erarbeitung im Grundsatz, nicht festgelegt |
+
+⚠️ Bedarf 2 und 3 verlangen **Geduld**: ein bestätigender Test auf der versiegelten Zeit ist frühestens im Herbst 2027 möglich. Das ist
+nach deinem Wort vom 18.10. **keine Lösung** — es ist die **Absicherung**, dass das, was wir vorher auf gesehenen Daten finden, nicht
+Rückschau ist.
+
+**Quellen der Recherche 28.11.:** [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/why-is-silver-going-down-november-2026) ·
+[Rio Times](https://www.riotimesonline.com/gold-silver-precious-metals-friday-november-27-2026/) ·
+[originalpricing](https://originalpricing.com/gold-price-november-2026/) ·
+[Bloomberg](https://www.bloomberg.com/news/newsletters/2026-11-25/the-us-stock-selloff-is-unravelling-the-ai-trade-s-circular-deals) ·
+[Schwab](https://www.schwab.com/learn/story/market-volatility) ·
+[Business Recorder](https://www.brecorder.com/news/40450784/nasdaq-sinks-as-ai-rout-fresh-trump-tariffs-spook-wall-st) ·
+[CNBC](https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html) ·
+[crypto.news](https://crypto.news/altcoins-lose-408b-memecoins-bitcoin-price-decline/) ·
+[FinScans](https://finscans.com/news/2026/11/25/bitcoin-slips-below-59000-as-altcoins-lead-8-market-decline) ·
+[cryptonews.net](https://cryptonews.net/news/analytics/33792714/) ·
+[Trading Economics Brent](https://tradingeconomics.com/commodity/brent-crude-oil) ·
+[FRED DCOILBRENTEU](https://fred.stlouisfed.org/series/DCOILBRENTEU) ·
+[Kotak Neo](https://www.kotakneo.com/news/commodities/oil-price-today-24-november-2026-brent-falls-below-90-us-iran-talks-supply-risks/) ·
+[Euronews 30.04.](https://www.euronews.com/business/2026/04/30/oil-temporarily-surges-above-126-per-barrel-as-us-iran-conflict-seemingly-intensifies) ·
+[Webull SOX](https://www.webull.com/news/15939186383319040) ·
+[247wallst](https://247wallst.com/investing/2026/11/03/the-nasdaq-100-is-now-officially-in-a-correction/) ·
+[The Block MSCI](https://theblock.co/news/markets/2026-11-11-strategy-metaplanet-lose-msci-index-membership-november-reshuffle-438437) ·
+[Fox Business Fed 16.09.](https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-september-16-2026) ·
+[Federal Reserve 16.09.](https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm)
+
+**Quellen Liquidität:** [Market Architect](https://marketarchitectcapitalresearch.substack.com/p/the-next-repo-spike-wont-look-like) ·
+[Au79 14.11.](https://martyau79.substack.com/p/14nov2026-traditional-markets-and) ·
+[Au79 11.11.](https://martyau79.substack.com/p/11nov2026-traditional-markets-and) ·
+[Au79 07.11.](https://martyau79.substack.com/p/07nov2026-traditional-markets-and)

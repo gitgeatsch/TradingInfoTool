@@ -2756,3 +2756,42 @@ Nutzer 26.11.: *„W-III/W-IV vorlegen“* → Vorlage mit Empfehlung 2 → *„
 - Nicht gewählt: 1) beide entfallen; 3) F-B jetzt öffnen und W-IV messen.
 
 **Betrieb unverändert.** Nächster Punkt **P7 W-V**.
+
+# E-197 · Scheideweg P7: W-V entfällt, Haltepunkt im Grundsatzentscheid; neuer Punkt P8 „eigene Strategien“; Dashboard mit Mail als Mindestziel (28.11.2026)
+
+Nutzer 28.11.: *„einen guten haltepunkt zu finden ist ebenfalls sehr schwer - ja eher 2. und ich glaube unsere Möglichkeiten was Strategien betrifft sind noch nicht ausgereizt. Wir haben derzeit auf existierende Strategien und literatur aufgebaut ohne dein potential vollständig auszuschöpfen. 1. prüfen welche Möglichkeiten hast du „eigene Strategien“ zu erfinden. 2. Das Dashboard als Funktionalität und mit eMail Information und mit/ohne LLM Bewertung wäre das Minimum das wir schaffen sollten.“* · Anlass: Scheideweg-Voranalyse §18 (P7 W-V im Detail, gegengeprüft: sechs Sachfehler des
+ersten Entwurfs berichtigt).
+
+**Entschieden (2 von 4), dazu zwei Vorgaben:**
+- **W-V entfällt als Weg.** Im **Grundsatzentscheid** wird ein **Haltepunkt** festgelegt; am Halt gilt: Ursachenanalyse → Lösung
+  (Fassung n+1) → erst dann Einfrieren als Möglichkeit, Entscheid beim Nutzer (Vorgabe 25.10.: kein Abbruch ohne Ursache und
+  Lösungssuche). ⚠️ Nutzer: *ein guter Haltepunkt ist sehr schwer zu finden* — **wie** der Halt aussieht (nach welchen Wegen, woran
+  erkennbar), wird im Grundsatzentscheid erarbeitet und vorgelegt, nicht hier festgelegt.
+- **Neuer Punkt P8 „eigene Strategien“ vor dem Grundsatzentscheid** (Vorgabe 17.11.: alle Optionen, neue einbringen): Voranalyse,
+  welche Möglichkeiten es gibt, **eigene** Strategien zu erfinden, statt nur auf existierende Strategien und Literatur aufzubauen.
+  Nutzer: die Möglichkeiten sind nicht ausgereizt.
+- **Mindestziel Dashboard:** das Dashboard **als Funktion**, mit **Information per Mail** und **mit und ohne LLM-Bewertung**, ist
+  das Minimum, das erreicht werden soll — unabhängig vom Ausgang der Signalwege. Es ist W-I (E-187/E-188: A Befund-Karte, B
+  Rückblick-Statistik, C LLM-Aufbereitung); „ohne LLM“ heißt: A und B tragen das Dashboard allein, C kommt hinzu. Der Bauzeitpunkt
+  bleibt nach E-188 (Stufe A nach P2, NB erst mit Stufe B) — Stufe A ist seit P2 (24.11.) fällig und noch nicht gebaut.
+- Nicht gewählt: 1) W-V entfällt ohne Halt; 3) Prüfblock aus der REGEL0-Mail (bleibt als *„trennt nicht“* gekennzeichnet, Ablösung
+  stufenweise über W-I Stufe C, Nutzer 28.10.); 4) jetzt einfrieren.
+
+**Betrieb unverändert.** Nächster Punkt **P8 eigene Strategien**, danach der Grundsatzentscheid (mit Haltepunkt).
+
+# E-198 · Scheideweg P8: W-XVIII „eigene Strategien“ vorgemerkt, Ideenkatalog vor dem Grundsatzentscheid (28.11.2026)
+
+Nutzer 28.11.: *„1 Katalog vor Grundsatz“* · Anlass: Scheideweg-Voranalyse §19 (P8 im Detail, gegengeprüft: sechs Sachfehler des
+ersten Entwurfs berichtigt).
+
+**Entschieden (1 von 4):**
+- **W-XVIII „eigene Strategien“ vorgemerkt.** Vor dem Grundsatzentscheid entsteht ein **Katalog** von 20–40 Ideen aus E1 (Mechanismus
+  zuerst), E2 (auf dem Getragenen aufbauen), E4 (Übertragung); E3 (Kombination, maschinell) nur aufgeführt. Je Idee: Mechanismus,
+  Zelle (Strategie × Phase × Klasse), Daten und Zeitraum, Stand im Register, Prüfung gegen die vier Regeln, Aussicht.
+- **Ohne Blick in die Daten**, nichts gemessen. Der Katalog geht als ein Weg in den Grundsatzentscheid (samt Haltepunkt, E-197);
+  **gemessen wird erst danach**, je gewählter Idee mit Vorabfestlegung (zweiseitig), Selbsttest, genau einmal, Holm über die Familie.
+- Für alle Stränge (Hebel und Spot); die Umsetzung bleibt an E-169 gebunden.
+- W-I Stufe A (Mindestziel, E-197) hängt nicht daran und kann unabhängig gebaut werden (E-188).
+- Nicht gewählt: 2) Katalog nur Hebel; 3) Katalog nach dem Grundsatz; 4) nicht vormerken.
+
+**Betrieb unverändert.** Nächster Schritt: der Katalog (Scheideweg-Voranalyse §20), danach der Grundsatzentscheid.
