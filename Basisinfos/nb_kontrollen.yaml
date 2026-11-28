@@ -13,7 +13,7 @@
 #   3. kein Betriebs-Commit ohne Eintrag: die Suite verlangt, dass diese Datei nicht aelter ist als der juengste Commit an
 #      Betriebscode (agent/, scheduler/, importer/, remote/, ui/, database/, Basisinfos/regel0_*.yaml).
 #   4. eine Quelle: das Memory verweist nur noch hierher.
-stand: "2026-11-04"
+stand: "2026-11-28"
 kontrollen:
   # ---- offen ------------------------------------------------------------------------------------------------------------
   - id: K-ANK-1
@@ -661,7 +661,9 @@ kontrollen:
     zwischenstand_09_11: "Austauschordner 09.11. 04:05 MEZ (nur gelesen): 27 Runden, 197 Abrufe, 30 x 200, 167 x 429, letzter 200 am 08.11. 18:30 UTC. Nutzer 09.11.: *Weiterlaufen lassen* - Probe laeuft wie vorab festgelegt bis zum Selbstende 16.11. ~18:10 UTC (Zeile 'fertig'), wegen K2; K1 bleibt rot. Desktop fragt GDELT bis dahin nicht ab"
     urteil_16_11: "Zeile 'fertig' 16.11. 18:08:29 UTC (472 Zeilen). Auswertung 16.11. 19:27 UTC: 57/57 Runden, 412 Abrufe (80 x 200, 331 x 429, 1 Netzfehler), 1 Neustart, 0 kaputt, Quelltextgleichheit 9/9. K1 auf 13 Live-Tagen NICHT erfuellt: Luecken aktien 5 (38 %), fed 4 (31 %), konflikt 5 (38 %), krypto 5 (38 %); Ursachen gesperrt 10, Quelle fehlt 9, kein Abruf 0. K3 erfuellt. Fensterprobe 196 Werte 0 abweichend, Revision 48 Ton-Tage 0 geaendert. Gegenpruefung reines Python ohne Abweichung. URTEIL: HAELT NICHT -> c neu vorlegen (G7 §9.2), Ort G8b/Scheideweg. K2 nur Auskunft und nicht geholt: Rueckspiel vom Desktop 16.11. viermal 429 (19:2x, 19:58, 21:04, 22:11 UTC). Doku Voranalyse_Laufzeit §7.6"
     k2_17_11: "Rueckspiel je Ton am Desktop 17.11. nach 20 Versuchen aufgegeben (18 x 429): aktien + fed geholt, krypto + konflikt fehlen. K2 auf den zwei Toenen (gdelt_probe_k2_teil.py): niveau 19/24 (79 %), mittel7 22/24 (92 %) - verfehlt; alle 7 Abweichungen = live Vortageswert wegen K1-Luecke. Urteil unveraendert HAELT NICHT (K1)."
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-11-17"
+    beleg: "Nachgezogen 28.11.2026: die Kontrolle (Probe laufen lassen und auswerten) ist abgeschlossen - Selbstende 16.11. 18:08 UTC, Auswertung urteil_16_11, K2 k2_17_11. Ergebnis der Probe: HAELT NICHT (K1) -> Weg c im Scheideweg; GDELT-Rohdaten gesperrt bis nach dem Scheideweg (E-177)"
     teilbeleg_06_11: "Austauschordner 06.11. 08:09: gdelt_probe_T440.jsonl waechst (132 Zeilen, 16 Runden seit 02.11. 18:30, alle 6 h); 115 Abrufe, davon 21 x 200 und 94 x 429 (Sperre - genau das zaehlt die Probe, Urteil erst nach 14 Tagen); Desktop fragt GDELT nicht ab"
   - id: K-W3-S2
     titel: "W-3 S-2 (E-166): lebendigkeit, Backward-Tracking, 07:15 und die Start-Nachholer ueberspringen sich; Thesen/Marktscan im Zweifel AUS - erst mit dem NB-Buendel G8"
@@ -715,6 +717,24 @@ kontrollen:
     status: erfuellt
     erfuellt_am: "2026-11-04"
     beleg: "Kopie regel0_signale.db vom NB 04.11. 18:11 (Austauschordner, sha256 66667715..., integrity ok, mode=ro): 13 Zeilen nach dem Neustart 03.11. 22:53 (04.11. 10:09 bis 17:11, markt 2, trader 11), alle mit ergebnis und ungedeckt {fassung: 2, ...}, 12 mit leerer Liste; 97 aeltere Zeilen unveraendert (NULL, eine Liste); keine Entscheider-Zeile. NEBENBEFUND: NEAR 04.11. 14:00 ungedeckt [8.6] ist ein Fehlalarm - Eingabe -8,6 %, Antwort 'um 8,6 % gefallen'; Z-1 vergleicht mit Vorzeichen. Ohne Wirkung (Spalte liest niemand), Prueferfrage fuer G8b (Pruefer v2)"
+  - id: K-LLM-AUS-1
+    titel: "E-202: REGEL0-Pruefblock stillgelegt (regel0_llm.yaml mail_block + schatten false) - im Betrieb KEIN Gemini-Aufruf mehr"
+    seit: "2026-11-28"
+    paket: Regel0Betrieb
+    commit: ""
+    art: manuell
+    nachweis: "Nach dem Pull und Neustart, naechster NB-Export: llm_kontingent.heute_je_quelle ohne gemini-Zeile bzw. anzahl 0 an jedem Tag nach dem Pull; llm_aufrufe_heute gemini 0; naechste REGEL0-Signalmail OHNE Block PRUEFUNG DURCH DIE ROLLEN; Mail kommt weiter"
+    faellig_bis: "2026-12-20"
+    status: offen
+  - id: K-ANK-AUS-1
+    titel: "E-203: Binance-Ankuendigungen abgeschaltet (regel0_betrieb.yaml ankuendigung_aktiv false) - kein Abruf von binance.com/bapi mehr"
+    seit: "2026-11-28"
+    paket: Regel0Betrieb
+    commit: ""
+    art: manuell
+    nachweis: "Nach dem Pull, naechster NB-Export: Schalterstand ankuendigung_aktiv aus (Statusseite 'Binance-Ankuendigungen (O29)': aus); Teilexport BINANCE-ANKUENDIGUNGEN ohne neue Laeufe nach dem Pull (der Job kehrt bei Schalter aus STILL zurueck, ohne Logzeile); REGEL0-Signalmail ohne Ankuendigungszeile, Mail kommt weiter"
+    faellig_bis: "2026-12-20"
+    status: offen
   # ---- Historie (erfuellt / abgeloest), aus dem Memory uebernommen mit Beleg ---------------------------------------------
   - {id: K1-K14, titel: "Kontrollen nach den Pulls 15.-17.09. (Kursreihen-Job 05:30, Tageswert, Portfoliowert-Job, Schlusskurs-Rueckfall, Hebelstufen, Cash, ETF-Knoepfe, Gruppe)", seit: "2026-09-15", art: manuell, status: erfuellt, erfuellt_am: "2026-09-23", beleg: "Befunde 2.541-2.543; Memory 23.09.: 'Kontrollliste aus dem 15.09. vollstaendig abgearbeitet' (K6 nicht faellig geworden - kein Hebelsignal der alten Kette; abgeloest durch K-S7-4)"}
   - {id: K17-K18, titel: "Kontrollen 18.09.", seit: "2026-09-17", art: manuell, status: erfuellt, erfuellt_am: "2026-09-18", beleg: "Basisinfos: 'K17/K18 BESTAETIGT 18.09.'"}

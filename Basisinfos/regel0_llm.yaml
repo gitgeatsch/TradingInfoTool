@@ -13,8 +13,8 @@ fassung: "0.2-sofort"            # 0.2 (07.10., E-80): Trader bekommt die LAGE Z
 modell: "gemini-3.5-flash-lite"   # N-h: Messung und Betrieb auf demselben Modell (E1); 3.1 ist durch die Spot-Kette ausgelastet
 temperatur: 0.0
 stimmen: 5                        # 0.1e: Mehrheit aus FUENF Aufrufen (P1-c 3 Stimmen 83 %, 5 Stimmen 90 %), ohne Mehrheit *uneinig*
-mail_block: true                  # der Block PRUEFUNG in der Signalmail - EIN seit 0.1e (E-53, Nutzer 04.10.)
-schatten: true                    # Block wird je Signalmail BERECHNET und in der Ablage gespeichert, aber NICHT gemailt (Live-Urteile sammeln)
+mail_block: false                 # AUS seit 28.11.2026 (E-202, Nutzer: "wenn diese nicht traegt kannst du diese vorerst ebenfalls stillegen bis wir einen ersatz fuer die LLM Nutzung haben") - vorher EIN seit 0.1e (E-53)
+schatten: false                   # AUS seit 28.11.2026 (E-202) - mit mail_block false: KEIN Gemini-Aufruf mehr im Betrieb (background._regel0_mails -> pruefung=None)
 zeitgrenze_s: 120                 # je Signal; 0.1e: 5 Stimmen Trader im Mittel 27 s, hoechstens 52 s, dazu der erste Markt des Tages (~25 s)
 # KEIN RESSOURCEN- UND ABFRAGESTAU (Nutzer 03.10.; Lehren 2.454-gemini, G19, zweite_meinung AUSFALL_SCHWELLE):
 tageslimit_aufrufe: 150           # hoechstens so viele Aufrufe je Tag (Pazifik-Tag wie Googles Grenze), gezaehlt in der Ablage

@@ -385,8 +385,8 @@ dieselbe Datenbank — der Unterschied ist nur, ob du selbst klicken musst.
 | Job | Takt | Was | Quelle |
 |-----|------|-----|--------|
 | `refresh_prices` | alle 15 Min | Live-Preise für alle Krypto-Assets | CoinGecko |
-| `refresh_securities_prices` | alle 15 Min | Live-Preise für Aktien/ETF/Rohstoffe | yfinance |
-| `refresh_history` | alle 24 Std. | Tages-Historie (für Indikatoren wie EMA-200) | CoinGecko |
+| `refresh_securities_prices` | alle 15 Min | Live-Preise für Aktien/ETF/Rohstoffe | yfinance ⚠️ Bedingungen verbieten automatisierten Abruf (R-R15, G22) |
+| `refresh_history` | alle 24 Std. | Tages-Historie (für Indikatoren wie EMA-200) | CoinGecko ⚠️ § 6.2 Speichern nur als Caching (R-R15, G22) |
 | `refresh_ohlc` | alle 24 Std. | Echtes OHLC (für ATR/Swing-Highs-Lows) | Kraken |
 | `marktscan` | 2× täglich, fix 04:00 + 16:00 Uhr | Kompletter Marktscan-Lauf (Stufe A-D, Kap. 13) — rein deterministisch, **kein** Groq-Aufruf mehr direkt in diesem Job (seit Phase 5, siehe unten) | CoinGecko + Kraken |
 | `hebel_screening` (+ Budget-Allocator huckepack) | alle 15 Min | Hebel-Screening (Kap. 7) UND die zentrale Tagesbudget-Verteilung über drei Verbraucher: Hebel-Kandidaten (Tier 1), Marktscan-Kaufkandidaten-Begründung (Tier 2), Spot-Rotation für die am längsten überfälligen Krypto-Assets (Tier 3 — ersetzt seit 2026-07-14/Phase 5 den ehemaligen eigenen `signal_batch`-05:00-Cron) | Binance/Bybit/OKX/Kraken (Screening) + Groq→Mistral→Cerebras→Gemini (je Tier budget-limitiert, Cerebras nur bis 2026-08-16 siehe Kap. 14 Nachtrag) |
@@ -5337,8 +5337,9 @@ aus einer Messung eine **Hebelregel** wird, steht in:
 | **Datenquellen vor dem Bau** | 07.10.: *ohne Datenquellen und Abdeckungsprüfung bringt das System nichts* (E-75) | Inventar und Abdeckung je Bedarf, Nachweis am NB, vor jedem Bau (Voranalyse_Spot §27) |
 | **LLM-Block und -Stufe** | 07.10. (E-76, E-78 bis E-82) | keine Entscheidung über den Block jetzt; Ziel *besser als die Regel*, Minimum *gleich oder etwas darüber*; weitere Information nur statistisch und vorwärts bewertet; Fassung 0.2 rückblickend (N5); der Entscheider bleibt, braucht eigene Information |
 | **Reihenfolge Hebel vor Spot-Bau** | 07.10. (E-77) | Hebel A1/A2 zuerst, Spot-Bau O28 nach der Testwoche |
-| **Binance-Ankündigung als Fakt** | 07.10. (E-83, E-84) | als Fakt in die Signalmail, kein Auslöser; vorgebaut mit Schalter AUS |
+| **Binance-Ankündigung als Fakt** | 07.10. (E-83, E-84) · 28.11.: *„Ja, abschalten“* (E-203) | als Fakt in die Signalmail, kein Auslöser; eingeschaltet 10.10. (E-94), **abgeschaltet 28.11.** — robots.txt sperrt `*/bapi/` (R-R15) |
 | **Nur kostenfreie Quellen** | 08.10.: *Kostenpflichtiges gar nicht als Option vorlegen* | Projektregel für alle Daten und Dienste |
+| **Quellen nur im Rahmen ihrer Bedingungen** | 28.11.: *„wenn es kritisch sein sollte beenden wir alle Abfragen in der Produktion“* · *„Ja, abschalten“* (E-202, E-203) | vor jedem automatischen Abruf Bedingungen und robots.txt; ROT im Betrieb wird abgeschaltet oder abgelöst — **R-R15** |
 | **Spot: Einstieg UND Führung** | 08.10. (E-85): *„ein Newsletter ohne konkrete Handlungen ist nicht das eigentliche Ziel“* | je Asset ein Einstieg und je Bestand eine Führung; Spot misst mit Wahl 2023, Urteil ab 2024 |
 | **Spot: zwei Rollen** | 08.10. (E-86, E-87) | L Season-Option / K Ausbruch; Altbestand per Vorschlag; Season-Ampel kalibriert |
 | **H15 Warnung bei 15 %** | 09.10. (E-88): *„Ja H15 zuerst, Warnung bei 15 % Abstand“* | Hebelführung echter Positionen im Abgleich-Lauf, Stufen 15/10/5 %; Rangfolge Handlung vor Warnung (E-92, eigene) |
@@ -5384,3 +5385,35 @@ eine Messung einen Befund um, die ihn zuerst reproduziert (zuletzt 2.672,
 - Ein Zustand „oberes Fünftel des **wachsenden** Fensters“ auf einer Reihe, deren Niveau strukturell fällt (DVOL 89 → 40, BTC-Schwankung halbiert), ist nach einigen Jahren **nie mehr an**. Er misst dann den Anfang der Reihe, nicht die Lage.
 - **Vor jeder Messung den Anteil *an* je Jahr ausweisen.** Fällt er gegen null, ist der Zustand im rollenden Fenster zu bilden (oder die Wahl zu begründen).
 - Gleiches Muster: Klima q im ETF-Markt (E-69), DVOL D1/D2 (E-160).
+
+# ⚠️⚠️ R-R15 — DATENQUELLEN NUR IM RAHMEN IHRER BEDINGUNGEN (28.11.2026)
+
+**Nutzervorgaben 28.11.2026:** *„wenn es kritisch sein sollte beenden wir alle Abfragen in der Produktion“* · *„Ja, abschalten“*
+(E-203) · dazu die Projektregel *nur kostenfreie Quellen* (08.10.). Grundlage: Rechtslage-Dokument
+[`Rechtslage_KI_Dienste_YouTube_28_11.docx`](Rechtslage_KI_Dienste_YouTube_28_11.docx) Abschnitt 11,
+[`Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md`](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md) §24.10.
+
+## Die Regel
+
+| # | Regel |
+|---|---|
+| 1 | **Vor jedem automatischen Abruf** einer fremden Quelle (Job, Sammler, Messwerkzeug, GUI-Automatik): Bedingungen, Lizenz und robots.txt lesen und die Einstufung festhalten. Gelesen werden nur diese Seiten, keine Datenendpunkte; Cookie-Banner nur ablehnen |
+| 2 | **Welche Regel gilt:** bei einer **dokumentierten offiziellen API** deren API-Bedingungen (die robots.txt der API-Hosts richtet sich an Suchroboter); bei einer **undokumentierten Webseiten-Schnittstelle** die Webseiten-Bedingungen **und** die robots.txt voll |
+| 3 | **ROT im Betrieb** wird abgeschaltet oder durch eine zulässige Quelle abgelöst — nicht „weil es bisher lief“ weiterbetrieben. Bis zur Ablösung steht der Punkt offen im Plan (G22) |
+| 4 | **Speichern ist eine eigene Frage.** Viele Bedingungen erlauben den Abruf, aber nicht das Speichern über ein Caching hinaus (CoinGecko § 6.2, Tiingo-Gratisstufe § 1.6(a)). Eine Historie, die aus einer solchen Quelle wächst, ist ein Verstoß, auch wenn jeder einzelne Abruf erlaubt ist |
+| 5 | **Ein Schalter gehört zu jedem Abruf.** Ein Abruf, der sich nur per Codeänderung stoppen lässt, verzögert jede Abschaltung (Yahoo 28.11.: sieben Abrufe, keiner mit Schalter). Der Wert 0 für ein Intervall ist kein Aus |
+| 6 | **Folge abschätzen, nicht übertreiben:** die schärfste Folge ist fast überall eine Sperre (IP, Schlüssel, Lizenz); Ausnahme mit Vertragsstrafe: DefiLlama Ziffer 14. Kritisch im Sinne von Haftung oder Strafe war am 28.11. keine Quelle |
+| 7 | **Wiedereinschalten** einer abgeschalteten Quelle nur mit neuer Entscheidung; die Suite prüft den Stand (Paket Regel0Betrieb E-202/E-203, Paket Gesamtplan „abgeschaltet → false“) |
+
+## Stand 28.11.2026
+
+| Einstufung | Quellen |
+|---|---|
+| **ROT im Betrieb** | Yahoo/yfinance (offen, G22 Wege 2 und 3) · Binance-Ankündigungen `/bapi/` (**abgeschaltet**, E-203) |
+| ROT bis GELB | CoinGecko — Speichern über Caching hinaus (Desktop-Historie und Betrieb; G22 Weg 4) |
+| GELB bis ROT | FINRA ohne Konto (G22 Weg 5) |
+| GELB | Binance REST, Binance Vision im Betrieb, Kraken, Upbit, Bybit/Coinbase/Deribit (nicht prüfbar), FRED ICE-BofA, DefiLlama, blockchain.com, Eastmoney, Farside |
+| GRÜN | OKX, Bitpanda (eigener Schlüssel), FRED, EIA, CFTC, EZB, Bank of Japan, SEC (User-Agent-Pflicht), CoinMetrics Community, alternative.me, GDELT, Finnhub, mempool.space |
+
+➤ KI-Dienste und YouTube: dasselbe Dokument, Abschnitte 1–10; Prüfblock stillgelegt (E-202), YouTube-Sammler gesperrt (E-201).
+Verwandt: Memory-Regel „robots.txt vor jedem automatischen Abruf“ (nach dem Fehlgriff mit dem YouTube-RSS am 28.11.).

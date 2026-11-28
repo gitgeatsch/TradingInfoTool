@@ -4,7 +4,7 @@
 > §3.2 Fall 4 · E-178 (S8, Fall 5 erledigt) · Nutzer 17.11.: *„ein Grundsatzentscheid erfolgt erst wenn wir alle Optionen geprüft
 > haben … auch neue Optionen und Möglichkeiten in die Diskussion bringen“*
 
-**Stand: gerechnet und gegengerechnet am 17.11. (§5); W-Wege einzeln §9–§19 bis 28.11. (E-187–E-198), Katalog W-XVIII §20, Nutzer: *„ja alle Punkte mit P-U5“*.** Die Ursachenanalyse kommt vor den W-Wegen, weil eine
+**Stand: gerechnet und gegengerechnet am 17.11. (§5); W-Wege einzeln §9–§19 bis 28.11. (E-187–E-198), Katalog W-XVIII §20, REGEL0-Teilentscheid §21, Auftrag Marktlage §22, Prüfzeit §23, YouTube §24, Nutzer: *„ja alle Punkte mit P-U5“*.** Die Ursachenanalyse kommt vor den W-Wegen, weil eine
 belegte Ursache den Kreis der sinnvollen Wege ändern kann (Vorabfestlegung §4.2). Ein Teil der Ursachen lässt sich mit den
 **vorhandenen Daten** prüfen, ohne LLM-Aufrufe und ohne neue Messung gegen eine registrierte Hypothese.
 
@@ -907,10 +907,10 @@ gehaltenen Werte) ist als **Fakt** sofort ein Baustein für W-I Stufe A/B, als L
 |---|---|---|---|
 | **1** | **Das Mindestziel zuerst liefern** | W-I Stufe A ist seit 24.11. fällig und ungebaut. In einer Phase, in der fast alles gemeinsam fällt, ist ein **Phasenbild** — Liquidität, Treiber, Gleichlauf, Empfindlichkeit der gehaltenen Werte — das Nützlichste, was das System kurzfristig geben kann, und es braucht **keine** Messung | Stufe A **parallel** zu W-XVIII, nicht danach |
 | **2** | **Eine versiegelte Prüfzeit ab jetzt** | Alles bis heute ist gesehen — vom Projekt und von mir. Ohne eine Zeit, die **niemand** für Ideen oder Feinschliff benutzt, bleibt jeder W-XVIII-Befund Rückschau. Vorschlag: Daten ab einem Stichtag (z. B. 01.12.2026) nur für den **einen** bestätigenden Test, technisch wie eine Sperrdatei | kostet nur Disziplin; eine Aussage nach Messnorm frühestens nach ≈ 300 Tagen — als **Bestätigung**, nicht als Lösung (Nutzer 18.10.) |
-| **3** | **Jetzt sammeln, was rückwärts verschwindet** | Binance liefert OI und Long-/Short-Verhältnisse nur ≈ 30 Tage rückwirkend; Käufervolumen und Abschlüsse liegen am NB nicht als Historie. Jeder Monat ohne Sammlung ist **für immer** weg — für F3/F5, für die versiegelte Prüfzeit und für W-XVI | ein Sammler am NB (eigenes Ja, NB-Bündel), unabhängig vom Grundsatz |
+| **3** | ~~Jetzt sammeln, was rückwärts verschwindet~~ **berichtigt 28.11. (§23 Fakt 1): OI und Long/Short liegen im Binance-Archiv ab 2021 — die Begründung entfällt; rückwärts verschwinden nur Umlaufmenge (365 T), RSS, Liquidationen** | Binance liefert OI und Long-/Short-Verhältnisse nur ≈ 30 Tage rückwirkend; Käufervolumen und Abschlüsse liegen am NB nicht als Historie. Jeder Monat ohne Sammlung ist **für immer** weg — für F3/F5, für die versiegelte Prüfzeit und für W-XVI | ein Sammler am NB (eigenes Ja, NB-Bündel), unabhängig vom Grundsatz |
 | **4** | **Risiko vor Ertrag in dieser Phase** | REGEL0 löst Long-Einstiege in einem Markt aus, der gemeinsam fällt; der Schutz ist die ATR. W-IV (Risikobremse), K42 und K31 beantworten genau die Frage, die die Phase stellt | W-IV im Grundsatz **hoch** gewichten |
 | **5** | **Fokus: höchstens zwei Forschungsvorhaben gleichzeitig** | jede Idee kostet Holm-Spielraum und Aufmerksamkeit; dreißig halb geprüfte Ideen sind schlechter als zwei gründlich geprüfte | je Strang die Nr. 1 zuerst (F3 Hebel, F2 Spot), F1 als Information ins Mindestziel |
-| **6** | **Ein Kandidat für den Haltepunkt** (E-197) | ein Halt, der an Ergebnissen hängt statt an einem Datum: *nach den beiden ersten Vorhaben (F3, F2) auf der versiegelten Prüfzeit* — trägt keines, folgt die Ursachenanalyse | zur Erarbeitung im Grundsatz, nicht festgelegt |
+| **6** | **Ein Kandidat für den Haltepunkt** (E-197) — ⚠️ **berichtigt 28.11. (§23):** nicht „auf der versiegelten Prüfzeit“ (das wäre ein Tor ab Herbst 2027, Zwei-Jahres-Regel); Halt und Umsetzung hängen an Messungen auf vorhandenen Daten | ein Halt, der an Ergebnissen hängt statt an einem Datum: *nach den beiden ersten Vorhaben (F3, F2) auf der versiegelten Prüfzeit* — trägt keines, folgt die Ursachenanalyse | zur Erarbeitung im Grundsatz, nicht festgelegt |
 
 ⚠️ Bedarf 2 und 3 verlangen **Geduld**: ein bestätigender Test auf der versiegelten Zeit ist frühestens im Herbst 2027 möglich. Das ist
 nach deinem Wort vom 18.10. **keine Lösung** — es ist die **Absicherung**, dass das, was wir vorher auf gesehenen Daten finden, nicht
@@ -940,3 +940,439 @@ Rückschau ist.
 [Au79 14.11.](https://martyau79.substack.com/p/14nov2026-traditional-markets-and) ·
 [Au79 11.11.](https://martyau79.substack.com/p/11nov2026-traditional-markets-and) ·
 [Au79 07.11.](https://martyau79.substack.com/p/07nov2026-traditional-markets-and)
+
+## 21. Teilentscheid REGEL0 am Scheideweg (Vorabfestlegung §3.4), im Detail (28.11.2026, nichts entschieden)
+
+**Weg:** eigene Durchsicht (Vorabfestlegung Scheideweg §1, §3.2–§3.4; E-136, E-138, E-139, E-140, E-141, E-169, E-170 F-B, E-197;
+`Voranalyse_REGEL0_Robustheit_24_10.md`; `agent/regel0_mail.py`, `regel0_stundenlauf.py`, `hebelfuehrung.py`, `betriebslage.py`;
+`Basisinfos/regel0_betrieb.yaml`) · **Gegenprüfung:** zweite Instanz an Code und Quellen → **acht Sachfehler, die Empfehlung kippt**:
+(1) mein Bündel-Argument drehte E-138 um — das Plus der REGEL0 entsteht **gerade** an Tagen mit vielen Signalen; (2) *jede Mail eine
+Handlung* stützt R-a (Belegstufe offen nennen, trotzdem als Handlung); (3) R-b mit der Phase zu begründen wäre selbst ein Deckel aus
+der Marktlage (F-B); (4) bei R-b geht mehr verloren als gesagt; (5) die Zahl der Signale je Tag zeigt die Statusseite schon; (6) einen
+Schalter je Asset **gibt es** (GUI); (7) R-a+ ist großteils schon da und im Kern Option A von E-140; (8) die Regelfrage war zu eng
+gelesen. Kernstellen an der Quelle nachgelesen (Robustheit, Tabelle *Signale am Tag*, Memory *jede Mail eine Handlung*,
+`regel0_mail.versende`, `regel0_stundenlauf._hebel_schalter`), alles eingearbeitet.
+
+**Warum jetzt:** Die Vorabfestlegung legt fest: *„Vorschlag: R-a in Fall 1. In Fall 4 wird R-a gegen R-b neu vorgelegt.“* Fall 4 liegt
+seit 17.11. vor; vorgelegt wurde es noch nicht.
+
+**Was über REGEL0 feststeht:**
+
+| | |
+|---|---|
+| Messung | **kein belegter Vorsprung** (E-139): nicht robust gegen den Datenbeginn (0 von 6, aus der vorab festgelegten **Je-Tag**-Bedingung; je Handel wäre es 6 von 6, E-141); Geltungsbereich Menge *bestand*; das Plus entsteht allein aus der Reife-Regel; je Tag auch in der Referenz −0,24 %; 2020-07 bis 2022-12 kein Einstieg (E-136) |
+| Wann sie gewinnt | **nur an marktweiten Signaltagen**: 21–60 Signale +0,31 %, über 60 +0,76 % je Handel; an ruhigen Tagen −1,97 % (1–5) bzw. −0,50 % (6–20) (Robustheit, Tabelle *Signale am Tag*) |
+| Beiträge auf den Einstiegen | M1: 0 von 9 trägt (M1 §7); finales LLM trennt nicht (G7 Stufe 3); LLM-Prüfblock trennt nicht, eher verkehrt (N5) |
+| Betrieb | Oktober gegen die Drift −0,08 % (M0 D3, 29 Tage, Auskunft); Vorwärtszeile seit 25.10. ≈ 2 Blöcke, KEIN BEFUND |
+| Mail heute | Betreff *„REGEL0 Hebel LONG … Einstieg …“*; Vorbehalt *„NICHT robust …“* in der Zeile **Beleg** (seit 26.10.); LLM-Prüfblock; als Fakt Makro K1–K9, Lagebild mit Netto-Liquidität, Termine im Handelsfenster, Ankündigungen, Verwässerung |
+| Nutzer 25.10. (E-140) | *„also mit regel0 welche wir für hebel benötigen ist nicht geeignet und gemessen, hier bleibt nur vorerst alles so zu belassen“* — C (unverändert) statt A (Fakt-Zeile) oder B (Mails aus) |
+
+**Was seit dem 25.10. neu ist:** über **REGEL0 selbst** nichts außer M0 D3 (so schon §3.4). Neu ist **Fall 4**: auch alles, was sie
+verbessern sollte, trägt nicht (LLM, Sichten, Charttechnik, Trendfilter, Liquidität, Preisabstand, Orderbuch). Die **Marktphase**
+(§20.1) ist **kein** Argument in diesem Entscheid — weder dafür noch dagegen: sie als Grund zu nehmen wäre ein Deckel aus der Marktlage
+(F-B, E-170).
+
+**Was bei R-b verloren ginge und was bliebe** (Code nachgelesen):
+
+| verloren | bleibt |
+|---|---|
+| das Protokoll des **LLM-Prüfblocks** (läuft nur für gemailte Signale) — E-197 hat ihn gerade behalten, Ablösung stufenweise über W-I C | die Rechnung, `regel0_signale.db`, die Vorwärtszeile E-138 |
+| die M0-Arme „gemailt“ und „deine Hebel-Trades“, der Zuwachs der Menge a von M-St3 | H15 Hebelführung (`hebelfuehrung_aktiv`) |
+| Korrektur-, 24-h- und 72-h-Erinnerungsmails | Statusseite mit der Zahl der Signale je Tag (gibt es schon) |
+| die Fakten in der Mail (Makro, Termine, Ankündigungen, Verwässerung) zum Zeitpunkt des Signals | Ankündigungs-Protokoll (eigener Job), `asset_lage` |
+
+**Die Möglichkeiten:**
+
+| | Was | Auswirkung | Haken |
+|---|---|---|---|
+| **1** | **R-a, mit Wiedervorlage im Grundsatz**: unverändert, die Frage kommt im Grundsatzentscheid wieder, wenn feststeht, ob W-XII, W-XIV, W-XV auf REGEL0 aufbauen | Betrieb wie heute; Protokolle und Messarme laufen weiter; nichts zu bauen | ein Handlungsaufruf ohne belegten Vorsprung bleibt — mit offen genannter Belegstufe |
+| **2** | **R-a+**: der Vorbehalt rückt in den Betreff und an den Anfang; neu dazu nur die Phase über alle Assetklassen und der nächste Zinstermin außerhalb des Handelsfensters | du siehst beim Öffnen, was belegt ist | im Kern **Option A von E-140** (am 25.10. nicht gewählt); Makro, Lagebild und Termine stehen schon drin; Bau, Beispiel der Ausgabe vorab, Desktop-Nachweis, NB-Bündel |
+| **3** | **R-b**: Signalmails aus, Rechnung und Protokoll laufen weiter | kein Handlungsaufruf ohne Beleg | verliert, was oben steht; **Bau** (Schalter in `versende`, eigener Vermerk statt „verpasst“, Entscheid über den Prüfblock im Schatten, Prüfstand, NB-Kontrolle, NB-Bündel); ⚠️ **Regelfrage zuerst** (unten) |
+| **4** | **R-c**: REGEL0 ganz aus | Messstand und Vorwärtszeilen enden | nicht ohne Umbau: am Nachlader (stündlich, NB) hängen Kursdateien, `asset_lage`, Kursreaktion, Ereignisse, Indikator-Chart, Ankündigungen, Statusseite; die Hebelführung liest die Haltedauer |
+
+**Jederzeit möglich, ohne Bau:** der **Hebel-Schalter je Asset** in der GUI (`hebel_pruefung_erlaubt`) — Mails gehen nur für Assets mit
+Schalter an; sofort umkehrbar. Nebenwirkung: diese Assets fehlen in der Statusseiten-Liste und im M0-Arm „gemailt“. Das ist **deine**
+Bedienung, kein Systementscheid.
+
+**Die Regelfrage zu R-b** (nur, wenn du R-b willst — dann als **eigene** Entscheidung zuerst): Der Gesamtplan sagt *„eine Änderung an
+**Signalen** (z. B. REGEL0, Hebel, Spot) geht erst an den NB, wenn alles am Desktop gebaut und nachgewiesen ist“* (E-169). **Wörtlich**
+ist Abschalten eine Änderung → R-b erst nach der ganzen Kette. **Nach dem Zweck** (keine ungeprüften neuen Signale) fügt Abschalten
+keines hinzu → R-b nach Desktop-Nachweis des Schalters. §3.4 lässt das offen.
+
+**Empfehlung: 1 — R-a mit Wiedervorlage im Grundsatz.** Über REGEL0 selbst ist seit deinem Entscheid vom 25.10. nichts Neues bekannt;
+die Mail nennt die Belegstufe offen, wie es die Mail-Regel verlangt; R-b kostet Protokolle, die E-197 gerade behalten hat, und liefe
+nach dem Wortlaut der Regel erst nach der ganzen Kette. Ob REGEL0 bleibt, hängt sinnvoll am Grundsatz: W-XII (Ziel/Stop gepaart),
+W-XIV (je Klasse) und W-XV (Ereignis-Ausstieg) könnten auf ihr aufbauen. ⚠️ Das ist eine Entscheidung über den **Betrieb des
+Systems**, keine Anlageberatung; was du mit deinen Positionen tust, entscheidest du.
+
+**Teilentscheid, Frage (28.11. vorgelegt):** 1 R-a mit Wiedervorlage · 2 R-a+ · 3 R-b (Regelfrage zuerst) · 4 R-c.
+
+**Entschieden E-199** (Nutzer 28.11.: *„ok bin mir nihct sicher - also 1. Wiedervorlage“*): **R-a unverändert, Wiedervorlage im
+Grundsatzentscheid** — mit der Nutzermeinung: *ohne „REGEL0-Führung“ (wann anwenden) ist sie als Signal zu riskant bzw. wirkungslos;
+verbessern oder durch ein anderes System ersetzen.* Fakten zur Frage „wann“ in E-199 — **berichtigt 28.11.:** der Verlauf *je mehr Signale am Tag,
+desto besser* hält in **beiden** Fassungen, nur die absolute Höhe nicht; gegen die Drift ungemessen → offene, messbare Spur.
+
+## 22. Nutzervorgabe 28.11.: Marktlage außerhalb Krypto — Auftrag (nichts entschieden)
+
+**Nutzer 28.11.:** *„Warum nicht aus der Marktlage?- genau das ist m.E. der Fehler du musst die neue Information selbst suchen bzw.
+analysieren - ich verstehe hier unter Marklage nicht Krypto - sondern alles andere, was entzieht BTC liqudität und kursanstiege, was ist
+2025 und 2026 passiert dass der Markt heute so ist, welche politische, finanziellen, wirtschaftlichen Faktoren pushen Krypto und BTC und
+welche drücken und dies brauchen wir nicht nur für 24h sondern bei Hebel kurzfristig und bei spot über längere Zeitäume z.b. aktuell btc
+Bärenmarkt - wie lange kann man kaufen, wie weit fällt btc noch und wann und wie lange braucht btc bis zum nächsten ATH auf basis der
+aktuellen und zukünftigen Datenlage.“*
+
+**Gegenprüfung** (mit §23): drei Sachfehler im ersten Entwurf — nur die **Netto-Liquidität** (nicht auch der Dollar) hatte überall
+dasselbe Vorzeichen; der **Indikator-Atlas E-135** (23.10.) fehlte, obwohl du damals fast dasselbe verlangt hast; **E-133** fehlte als
+stärkster Beleg. Eingearbeitet.
+
+| | |
+|---|---|
+| **Was schon gemessen ist** | **Makro-Umfeld** (Spot §51, 14.10.): 0 von 60 — Grund **Auflösung** (≈ drei BTC-Zyklen; *„mehr Kanäle helfen nicht, nur mehr Zeit“*); einziger Kanal mit gleichem Vorzeichen in allen Zielen und Epochen: **Netto-Liquidität kurz**; Dollar kurz Zweitkandidat nur auf BTC 90 T. **Indikator-Atlas E-135** (23.10., dein Auftrag *Geldausweitung, Rezession, Dauer des Bullenmarkts, „aktuelle Lage gesondert messen und recherchieren“*): **kein Makrokanal läuft den BTC-Wenden voraus** (T1); T4 Recherche zur damaligen Lage. **E-133**: selbst ein **Orakel** (perfekte Kenntnis der langsamen Lage) bestand die Positivkontrolle nicht (Rang 0,92–0,94) — der stärkste Beleg, dass es an der **Auflösung** liegt, nicht an fehlender Wirkung. **E-134** Marktphasen (6 übergeordnete, 86 Wendepunkte) und **E-132 §6** Zyklus-Statistik — die vorhandene Basis für die Bärenmarkt-Fragen |
+| **Mein Fehler** | Ich habe F-B (E-170) und die Vorgabe vom 25.09. wie eine **Denksperre** benutzt. F-B sperrt die **Anwendung**, nicht die Messung (E-196), und ist selbst mit der Auflösung begründet (E-133/E-151). Die Vorgabe vom 25.09. weist den Marktzustand der Frage **„ob und wie viel“** zu — weil ein Marktzustand keine Assets **trennt** —, sie verbietet ihn nicht. Ein Auflösungsproblem ist ein **Lösungsproblem** |
+| **Der Auftrag** | (1) **Ursachen 2025/2026** selbst recherchieren und ordnen: was hat BTC Liquidität und Anstieg entzogen, was hat getrieben (Fed, Liquidität, Dollar, Politik/Zölle/Krieg, Energie, Aktien/KI, Edelmetalle, Fonds- und Treasury-Flüsse). (2) **je Horizont**: Hebel kurzfristig, Spot über Monate und Zyklus. (3) **Bärenmarkt**: wie lange, wie tief, wie lange bis zum nächsten Rekord — als Rückblick-Statistik und Szenario mit ehrlicher Fallzahl, auf Basis von E-132/E-134 |
+| **Was anders sein muss als E-135** | E-135 fragte nach **Vorlauf vor den Wenden** (wenige Fälle). Lösungswege: **Ereignisse** statt Phasen (FOMC/CPI, Liquiditätswenden — viele Fälle); **lange Historien und andere Assetklassen** (Gold, Nasdaq, Öl, Dollar seit Jahrzehnten) für den **Mechanismus**; **Querschnitt je Asset** (F1) für die Frage „welche“; **Szenarien** statt Punktprognose. `agent/krypto/makro_analog.py` (Analog-Monate seit 1946/1962, laufender Altbestands-Job, nie gemessen) liefert für BTC **bewusst kein Aggregat** — drei Zyklen wären „Pseudo-Statistik“; aggregiert wird nur der S&P 500 |
+| **Zu entscheiden** | F-B (E-170, *kein Deckel aus Markt oder Makro* — für die **Anwendung**) und E-132 (*Zyklus nie Auslöser*) gelten, bis du sie änderst. Die Voranalyse legt vor, welche Änderung nötig wäre und mit welcher Auswirkung — als eigene Entscheidung |
+| **Laufende Datenlage** | das **Phasenbild als Fakt** (Dashboard, Mail) nutzt die laufenden Daten — das ist Betrieb; **Regeln oder Szenario-Modelle aus Daten ab dem Stichtag zu entwickeln** wäre durch die Prüfzeit (§23) gesperrt |
+| **Keine Anlageberatung** | „wie lange kann man kaufen“ beantworte ich als **Statistik und Szenario**, nicht als Empfehlung; die Entscheidung bleibt bei dir |
+
+**Nachtrag 28.11. — Prüffrage des Nutzers:** *„hast du den Immobilienmarkt auch berücksichtigt?“* — **Nein.** Weder im Katalog §20
+noch hier. Mit ihm fehlten weitere Treiber, die je **Ereignis** (viele Fälle, Termine bekannt) statt je Phase messbar wären; sie gehören
+in die Voranalyse W-XIX:
+
+| Treiber | Mechanismus zu Krypto | freie Daten (zu prüfen) |
+|---|---|---|
+| **Immobilien** | Hypothekenzins folgt der 10-J-Rendite; Gewerbeimmobilien-Kredite belasten Regionalbanken (Bankenstress 2023); Chinas Immobilienkrise → Stützung durch die PBoC → Liquidität | FRED: Case-Shiller, Baubeginne, 30-J-Hypothekenzins (wöchentlich), Kreditausfälle; REIT-Index (Yahoo); China 70-Städte-Preise (NBS) |
+| **Yen-Carry-Trade** | billiges Yen-Geld finanziert Risikoanlagen; steigt der Yen oder der BoJ-Zins, wird abgebaut — Krypto fällt mit (Beispiel August 2024) | USD/JPY, BoJ-Termine, Japan-Renditen |
+| **Treasury-Finanzierung** | Quartals-Refinanzierung (QRA), Steuertermine (April), Treasury-Konto → Bankreserven → Liquidität | Treasury/FRED (WTREGEN schon in K2), Termine öffentlich |
+| **Bankenstress** | Einlagenabfluss, Notfazilitäten → BTC als Gegenpol oder mit abgestraft | FRED (Fed-Fazilitäten), Bankindex (Yahoo) |
+| **Stablecoins als T-Bill-Nachfrager** | Stablecoin-Wachstum = Nachfrage nach kurzen US-Anleihen und Krypto-Liquidität zugleich | Stablecoin-Reihen (vorhanden, lückig) |
+
+Selbstkritik zur Rückmeldung *„fast nichts Neues“*: Der Katalog §20 ordnete überwiegend **bekannte** Mechanismen; die
+assetklassen-übergreifenden Ketten (Immobilien → Banken → Liquidität, Yen → Carry → Krypto, Treasury → Reserven) fehlten. Die
+Voranalyse W-XIX setzt dort an — je **Ereignis** messbar, nicht je Zyklus.
+
+**Einordnung:** neuer Weg **W-XIX „Marktlage außerhalb Krypto“**; die Voranalyse (Recherche 2025/2026, Zyklus-Statistik auf E-132/E-134,
+Lösungswege, F-B-Frage) kommt **vor** dem Grundsatz und stützt zugleich das Mindestziel (Phasenbild).
+
+## 23. Versiegelte Prüfzeit (§20.6 Bedarf 2), im Detail (28.11.2026, nichts entschieden)
+
+**Weg:** eigene Durchsicht (§19.2, §20.6; `messnorm.py` Block max(15 T, 3 × H), Blöcke = Tage ÷ Block, < 20 kein Befund; R-R11;
+CLAUDE.md *Prüfungen ohne Seiteneffekt, Bedingung im Helfer, Aufzählung veraltet*; Befund 2.528 *Riegel nur am Messleser*; Memory
+*ein Schutz, den niemand ausführt, ist keiner*, *2-Jahres-Lösung keine Option*, *bestehendes Schema zuerst*) · **Gegenprüfung:** zweite
+Instanz, Datenbanken nur Schema/Höchstdatum gelesen → **acht Sachfehler**: OI und Long/Short **verschwinden nicht** (Archiv ab 2021,
+`hole_terminmarkt_historie.py`); am Desktop liegen Daten **bis 02.11.** (G7-Kurskopie), nicht nur bis 01.10.; W-II reichte nur bis
+29.10.; „Querschnitt hilft“ widerspricht der Messnorm (Blöcke zählen Tage, nicht Assets); der Riegel an Hole-Funktionen hätte den
+**Betrieb stillgelegt** (2.528); „≈ 1 Tag“ und „am Desktop heute nichts“ nicht haltbar — Daten nach dem Stichtag kommen regelmäßig
+herüber (NB-Kopien für M0, NB-Export, G7-Kurskopien). Dazu laufende Vorwärtsmessungen, R-R11, die Zwei-Jahres-Regel beim Haltepunkt,
+fehlende Möglichkeiten. Kernstellen nachgeprüft (`hole_terminmarkt_historie.py`, 2.528, G7-Kurskopie bis 2026-11-02 06:00), alles
+eingearbeitet.
+
+**Wozu:** Alles bis heute ist gesehen — vom Projekt und von mir (Wissensstand bis etwa Mitte 2026, Recherche 28.11. über den November).
+Eine Regel, die auf gesehenen Daten entsteht und dort geprüft wird, bleibt **Rückschau**. Die Prüfzeit ist ein Zeitraum, den **niemand**
+zum Erfinden, Einstellen oder Auswählen benutzt — nur für den **einen** bestätigenden Test einer vorab festgelegten Regel.
+
+**Was „versiegelt“ heißt — und was nicht:**
+
+| erlaubt | nicht erlaubt |
+|---|---|
+| Betrieb mit allen neuen Daten (REGEL0, Spot B1/B3/B4, Hebelführung, Mails, Statusseite, Dashboard, Phasenbild) | eine **neue** Regel oder ein Szenario-Modell auf Daten ab Stichtag entwickeln, einstellen oder auswählen |
+| du und ich sehen den Markt, lesen Nachrichten | ein Messleser lädt Daten ab Stichtag **ohne** committete Vorabfestlegung |
+| eine vor ihrem Test committete Regel **einmal** auf der Prüfzeit messen (Holm über alle Prüfzeit-Tests) | dieselbe Regel nachstellen und erneut messen |
+| Messungen auf gesehenen Daten gehen weiter — mit Rückschau-Vorbehalt | — |
+
+**Die Fakten, die die Form bestimmen:**
+
+1. **Fast alles lässt sich später holen.** Kerzen (REST gilt, Archiv teils abgeschnitten) und **OI samt Long/Short-Verhältnissen** liegen
+   im Binance-Archiv rückwirkend ab 2021 (5 Minuten). **Rückwärts verschwinden** nur: CoinGecko-Umlaufmenge (365 T, E-108),
+   RSS-Meldungen, Liquidationen (nur Websocket); DefiLlama und FRED werden **nachträglich revidiert** (FRED-Stände nur über ALFRED). ➤ Die
+   Prüfzeit muss also fast nichts sammeln, nur **nicht ansehen**. ⚠️ Damit **entfällt** die Begründung des Sammlers in §20.6 Bedarf 3
+   (*„OI nur 30 Tage“* war falsch — der Fehler steht auch in §20 Datenlage und W8).
+2. **Daten nach dem Stichtag kommen regelmäßig auf den Desktop**: NB-Kopie `regel0_signale.db` für M0, NB-Export, G7-Kurskopien (die
+   jüngste reicht bis 02.11.). Ein Riegel ist also **bald** nötig, nicht erst „irgendwann“.
+3. **Die Zeit bis zur Aussage hängt allein an den Tagen**: Blöcke = Tage ÷ max(15 T, 3 × H) — **mehr Assets bringen keine Blöcke**.
+   Hebel (H ≤ 5 T): ≥ 300 Tage → frühestens **Herbst 2027**. Spot-Einstieg H = 20 T: Block 60 T → ≈ **3,3 Jahre**. Spot H = 90 T: ≈ **15
+   Jahre**. ➤ Für Spot ist die Prüfzeit **keine** praktikable Bestätigung.
+4. **Laufende Vorwärtsmessungen kollidieren:** M0/F-A zeigt REGEL0-Ergebnisse täglich in der Mail; dazu E-108 Verwässerung (10/2027),
+   Makro-Nachmessung (10/2027), K-1/A4-Schatten, W-XVI. ➤ **REGEL0-nahe Regeln** (E-199 Äste a/b, K-b marktweite Tage) sind auf der
+   Prüfzeit **nicht blind**. Je Messung vorab: ausgenommen oder Freigabe.
+5. **Horizont am Rand:** ein Einstieg vor dem Stichtag braucht Daten bis Anker + H → getrennt festlegen: **Anker** vor dem Stichtag
+   gehören zur alten Zeit, **Kurse danach** dürfen nur für deren Ausgang gelesen werden.
+
+**Was ein Fehlschlag bedeutet (R-R11):** Die Prüfzeit ist eine **andere Epoche**. Ein Fehlschlag dort **widerruft** keinen registrierten
+Befund, er begrenzt seinen **Geltungsbereich** — vorab so festzulegen. Grundgesamtheit wie in der Messbasis: Archiv plus REST,
+**einschließlich eingestellter Paare** — nie die NB-Betriebskopie (398 statt 517 Symbole). Die **W-XI-Reserve** (SOL, Q4 F2/B2, Q5 je Wert)
+endet an einem festen Datum vor dem Stichtag und wird nicht doppelt verbraucht.
+
+**Zwei-Jahres-Regel (Nutzer 18.10.):** Die Prüfzeit ist **Absicherung, keine Lösung** — aber nur, solange **nichts auf sie wartet**.
+⚠️ Mein Haltepunkt-Kandidat in §20.6 Bedarf 6 (*„auf der versiegelten Prüfzeit“*) hätte genau das getan: ein Tor ab Herbst 2027. **Berichtigt:**
+Haltepunkt und Umsetzung hängen an den Messungen auf den vorhandenen Daten; die Prüfzeit bestätigt später.
+
+**Der Stichtag — warum nicht früher:** Der Oktober ist gemessen (M0 D3 bis 31.10., G7 Stufe 1 bis Oktober), der November teilweise
+(M0 D1 mit Kopie vom 07.11., G7-Kurskopie bis 02.11.) und von mir am 28.11. recherchiert. **01.12.2026 00:00 UTC** ist der früheste
+saubere Stichtag.
+
+**Der Riegel — auf der Datenebene, nach bestehendem Muster:**
+
+| Teil | Muster | Aufwand |
+|---|---|---|
+| **Inventur-Prüfung**: ein Suite-Paket **durchsucht** alle `*.db` am Desktop nach Höchstdatum ≥ Stichtag ohne Marke → rot (sucht statt aufzuzählen, Prüfregel 4) | wie die Standard-DB-Prüfung | Stunden |
+| **Datenmarke** `_pruefzeit`: Daten ab Stichtag nur in markierten Dateien; die **Messleser** brechen darauf ab, außer eine Freigabe nennt Regel und Commit der Vorabfestlegung | `_nur_betrieb` / `_nur_messbasis` (Riegel nur am Messleser, 2.528) | Tage — `lade_reihen_aus_db` in 35 Dateien, 169 Skripte öffnen SQLite direkt |
+| **Genau einmal** je Regel | `MESSUNG_GELAUFEN.txt` (Tor 1), Sperrdatei `w2_quelle.py` | gering |
+| **nie** an Hole-Wegen oder am NB | 2.528: ein Riegel an beiden legte den Betrieb still | — |
+
+**Möglichkeiten:**
+
+| | Was | Auswirkung |
+|---|---|---|
+| **1** | **Stichtag 01.12.2026 für alle Stränge jetzt festlegen** (Commit vor dem Stichtag) **und die Inventur-Prüfung sofort bauen**; Datenmarke und Leser-Riegel vor der ersten Messung auf der Prüfzeit | die Prüfzeit beginnt sauber und ist vom ersten Tag an **überwacht** (die Suite meldet jede unmarkierte Datei danach); Bau: Stunden, eigenes Ja |
+| **2** | wie 1, aber **nur für den Hebel** | ehrlich zu Fakt 3 (Spot bräuchte Jahre); Spot-Regeln bleiben Rückschau oder brauchen einen anderen Prüfteil (unbenutzte Familien auf 2020–23) |
+| **3** | **rollierend je Regel**: jede Regel prüft auf der Zeit **ab dem Commit ihrer eigenen** Vorabfestlegung; kein gemeinsamer Stichtag | einfacher (kein Siegel über Monate), aber jede Regel verliert die Zeit zwischen heute und ihrem Commit |
+| **4** | Stichtag nur als **Vereinbarung** (Commit), kein Bau | billig, aber Daten nach dem Stichtag kommen ohnehin auf den Desktop — *ein Schutz, den niemand ausführt, ist keiner* |
+| **5** | **keine** Prüfzeit | jeder neue Befund bleibt Rückschau, auch aus W-XVIII und W-XIX |
+
+**Empfehlung: 1.** Der Stichtag ist in drei Tagen nicht mehr sauber zu setzen; die Inventur kostet Stunden und macht ihn prüfbar; die
+Datenmarke braucht es erst vor der ersten Messung. Für **Spot** ist die Prüfzeit nach Fakt 3 eine Ergänzung, keine Bestätigung — das
+spricht für **2**, wenn du den Aufwand auf den Hebel begrenzen willst.
+
+**Prüfzeit, Frage (28.11. vorgelegt):** 1 Stichtag für alle + Inventur jetzt · 2 nur Hebel · 3 rollierend je Regel · 4 nur Vereinbarung · 5 keine.
+
+**Entschieden E-200** (Nutzer 28.11.: *„ja 1.“*, nach Klärung A/B *„Ja, so eintragen“*): **Stichtag 01.12.2026 für alle Stränge**,
+**Inventur sofort**, Datenmarke und Leser-Riegel vor der ersten Messung; **A** Entwicklung auf verblindeten Daten mit Kontaminationsprobe;
+**B** Bewährung im Betrieb (Erwartungsband, Stoppkriterium, monatliche Zwischenstände, Zwischenbilanz Mitte 2027) statt Wartefrist.
+
+## 24. W-XVII erweitert: YouTube-Transkripte ausgewählter Kanäle — Weg über Google, kostenfrei, erprobt (28.11.2026, nichts entschieden)
+
+**Nutzer 28.11.:** *„youtube vorerst selektive Kanäle mit dem Vorteil dass mehrere Informatinen gesammelt vorhanden sind sowie prüfe ob
+wir wenn wir ab sofort sammeln (Welcher kostenfreier weg?) diese einfach historisieren am Notebook (text, speicherplatz?) bzw. die Frage ist
+ob wir die quelldaten noch benötigen?“* — und: *„der RSS ohne Inhalt ist m.E. kein Wert also brauchen wir Transkripte den Inhalt. Was ist
+das problem und wie können wir es legal umschiffen damit es stabil funktioniert - u.U. recherchieren? ALSO folgende Kanäle sehe ich in der
+engeren Wahl - Benjamin Cowen (btc) dann Finanzmarktwelt.de , Balthasar Becker.“* (Becker: *„https://www.youtube.com/@balthasarbecker“*)
+
+**Weg:** Recherche (Gemini-Dokumentation und -Bedingungen, YouTube-Bedingungen und Data API, Berichte 2025/26) und **Proben am Desktop**
+(28.11., Schlüssel 2; nichts im Projekt geschrieben; YouTube-Einwilligung im eingebauten Browser **abgelehnt**, nur die Kanal-ID gelesen)
+· **Gegenprüfung:** zweite Instanz an offiziellen Quellen und den Probedateien → **sechs Sachfehler**: Bedingungen verharmlost, RSS als
+„offiziell“ und als Archivweg falsch, Kontingent nicht belegt, Wortzahlen uneinheitlich, 98,5 % überdeutet, `captions.download` ungenau.
+Dazu belegte Gemini-Ausfälle 2025/26, `finishReason`, Dauer vorab, Shorts/Livestreams, Siegelzeit am Desktop. Alles eingearbeitet.
+
+### 24.1 Das Problem
+
+| | |
+|---|---|
+| YouTube Data API, Untertitel | `captions.download` verlangt das **Recht, das Video zu bearbeiten** (OAuth) — für fremde Kanäle kein offizieller Transkript-Abruf |
+| Inoffizielle Bibliotheken (`youtube-transcript-api`, `yt-dlp`) | die YouTube-Nutzungsbedingungen **untersagen ausdrücklich** den Zugriff mit automatisierten Mitteln (Roboter, Scraper) und das Herunterladen, außer mit schriftlicher Erlaubnis oder soweit das Gesetz es erlaubt. Technisch an Rechenzentrums-Adressen 2026 oft gesperrt; am Heimanschluss liefe es eher — **der tragende Grund dagegen sind die Bedingungen**, nicht die Technik |
+| Ton laden und selbst transkribieren | dasselbe Verbot (Herunterladen), dazu am NB zu langsam |
+| RSS des Kanals (`feeds/videos.xml`) | von YouTube ausgeliefert, aber **nicht dokumentiert, ohne Zusicherung** (zeitweise 404 seit 12/2025 gemeldet); nur die **letzten 15 Videos** (Becker: 5 Tage); Beschreibung bei Cowen eine Vorlage (immer 1.083 Zeichen) — **kein Inhalt, kein Archiv** |
+
+### 24.2 Der Weg über Google: Video-Funktion der Gemini-API + YouTube Data API
+
+- **Gemini-API, YouTube-Link als Eingabe** — eine Funktion von Google selbst („Video understanding“), Stand **Vorschau**, kostenlos;
+  im kostenlosen Kontingent **höchstens 8 Stunden YouTube-Video je Tag**, nur **öffentliche** Videos. Bei niedriger Auflösung ≈ 100 Token
+  je Sekunde; Obergrenze je Anfrage ≈ 3 Stunden (1 Mio. Token). Die Gemini-Zusatzbedingungen beschränken das Speichern eigener Ausgaben
+  nicht; bei kostenloser Nutzung darf Google Ein- und Ausgaben verwenden (bei öffentlichen Videos unkritisch).
+- **YouTube Data API** (offiziell, kostenloser API-Schlüssel, Tageskontingent in Einheiten): `playlistItems.list` liefert die **vollständige**
+  Video-Liste eines Kanals (Archiv, keine Lücke bei mehr als 15 Videos), `videos.list` die **Dauer** und ob es ein **Livestream** ist — erst
+  damit greift ein Tagesdeckel. Den Schlüssel müsstest **du** in deinem Google-Konto anlegen (Konto-Sache, nicht meine).
+
+**Proben 28.11. (Desktop, Schlüssel 2):**
+
+| Probe | Ergebnis |
+|---|---|
+| Cowen *„Bitcoin: Dubious Speculation“* (27.11.), `gemini-3.5-flash-lite`, niedrige Auflösung | 3.132 Wörter (nach Leerzeichen), 19 s, ≈ 102.000 Token Eingang ≈ 17 Minuten Video; Anfang und Ende vollständig |
+| dasselbe Video mit `gemini-3.5-flash` | 3.138 Wörter (gleich gezählt); **Wortfolge zu 98,5 % gleich** — das belegt **Wiederholbarkeit in derselben Modellfamilie**, nicht **Treue**: gemeinsame Hörfehler oder Auslassungen fielen nicht auf |
+| Finanzmarktwelt *„Fed, Zinsen, Kredit …“* (27.11., deutsch) | 3.963 Wörter, 45 s, wörtlich bis zu „äh“ |
+| Kanäle | Cowen `UCRvqjQPSeaWn-uEx-w0XOIg` (15 Videos in 16 Tagen) · Finanzmarktwelt `UCsekpwdMv9PBCOftuuKncfw` (15 in 9 Tagen) · Becker `UC0J2k12Zbs_tf-f7WxVhYZg` (15 in 5 Tagen — Shorts zu prüfen) |
+
+**Treue unabhängig prüfen** (vor dem Bau): an einer Stichprobe drei zufällige Minuten **selbst anhören** oder mit dem auf YouTube
+angezeigten Transkript von Hand vergleichen — das ist ein Blick von dir, kein automatischer Abruf.
+
+**Last:** ≈ 5,6 Videos je Tag; bei ≈ 20 Minuten ≈ 1,9 Stunden Video — unter 8 Stunden. ⚠️ **Nicht belegt** ist das Kontingent am
+**Schlüssel 1** (NB): Google wendet Grenzen je Projekt **und** Modell an und veröffentlicht für `flash-lite` keine Werte; je Video fallen
+100.000–360.000 Token an — Token je Minute und die Zählung der 8 Stunden sind **vor** dem Bau am Schlüssel zu belegen (Regel *Kontingent je
+Modell belegen*). Belegt ist nur: `flash-lite` ≥ 480 Aufrufe/Tag am Schlüssel 2.
+
+### 24.3 Am NB sammeln und historisieren — Speicher und Quelldaten
+
+| | |
+|---|---|
+| Speicher | Proben 16–25 KB Text je Video → ≈ 6 Videos/Tag ≈ 45 MB im Jahr, komprimiert ≈ 15 MB — vernachlässigbar |
+| Quelldaten behalten? | **Ja.** (1) **Nachrechenbarkeit** (R-R11): Auswertungen ändern sich mit Prompt und Modell; (2) **Stand zum Zeitpunkt**: Videos werden gelöscht oder geändert — nur die eigene Sammlung zeigt, was damals gesagt wurde; (3) die versiegelte Prüfzeit (E-200) braucht genau diese Daten unberührt |
+| Form | eigene Datei (nie die Produktions-DB): je Video Kanal, Titel, **veröffentlicht** (UTC, aus `published`, nicht `updated`), **geholt**, Dauer, Livestream ja/nein, Transkript (komprimiert), Modell, Prompt-Prüfsumme, Token, `finishReason` |
+| Archiv | über die Data API vollständig auflistbar und mit Gemini nachholbar (Cowen seit 2019, Wochen bei 8 Stunden/Tag). ⚠️ **Überlebensverzerrt**: gelöschte Videos fehlen — genau der Mangel, den die laufende Sammlung vermeidet. Transkribieren ist von der Kontamination nicht betroffen, das **Auswerten** schon |
+
+### 24.4 Was der Sammler können muss (Belege 2025/26)
+
+- **Fremd-Transkript erkennen:** Von 12/2025 bis etwa 08/2026 waren junge Videos über die Gemini-API teils nicht abrufbar, mit leeren
+  Antworten und **teils Transkripten eines fremden Videos** → prüfen, ob Titel und Inhalt zusammenpassen; bei Fehlern später wiederholen.
+- **`finishReason` auswerten:** `MAX_TOKENS` = abgeschnitten (lange deutsche Videos, ≈ 200 Wörter/Minute), `RECITATION` = blockiert.
+- **Vorher filtern** (Data API): Dauer, Livestreams (laufend/angekündigt), Shorts, Mitgliedervideos (nicht öffentlich → schlagen fehl).
+- **Tagesdeckel** und nächtlicher Lauf — der Schlüssel teilt sich den Topf mit dem LLM-Prüfblock am NB.
+
+### 24.5 Grenzen
+
+- **Vorschau-Funktion:** Google kann sie ändern; fällt sie weg, bleibt die Liste (Data API), Transkripte lassen sich nachholen, solange die
+  Videos online sind. Ein bezahlter Weg bleibt ausgeschlossen (Regel *nur kostenfrei*).
+- **„Legal“ heißt hier:** der Weg über Googles eigene Schnittstellen statt Umgehung der YouTube-Bedingungen. Speichern ist eine
+  Vervielfältigung; für die **eigene, nicht kommerzielle Auswertung** kommen in Österreich vermutlich eigener Gebrauch (§ 42 UrhG) und
+  Text- und Data-Mining (§ 42h UrhG) in Frage — das ist **keine Rechtsprüfung**. Nie veröffentlichen oder weitergeben.
+- **Wert:** Nachrichten und LLM-Urteile darüber trugen bisher nicht (E-125, L-C, G7). YouTube ist zuerst **Information** für das
+  Phasenbild (Mindestziel) und eine **neue Quelle** — Meinungen bestimmter Analysten, rückwirkend messbar —, erst nach Messung ein Beitrag.
+- **Siegelzeit (E-200):** am NB Betrieb; jede Datei am Desktop mit Daten ab 01.12. braucht die Marke `_siegelzeit` (auch eine, die der
+  Desktop selbst anlegt).
+
+### 24.6 Möglichkeiten
+
+| | Was | Auswirkung |
+|---|---|---|
+| **1** | **Sammler bauen**: Data API (dein kostenloser Schlüssel) für Liste, Dauer, Filter + Gemini-Transkript + Prüfungen (Fremd-Transkript, `finishReason`), eigene Datei, Tagesdeckel. Vorher: **Kontingent am NB-Schlüssel belegen**, **Treue-Stichprobe** (du hörst drei Minuten an). Desktop zuerst, Prüfstand, dann NB-Bündel mit eigenem Ja; **Archiv** später mit eigener Entscheidung | ab Bau jeden Tag Transkripte der drei Kanäle, historisiert, vollständig gelistet |
+| **2** | wie 1, aber **ohne Data-API-Schlüssel** (nur RSS) | kein Konto-Schritt für dich; aber keine Dauer vorab (Deckel nur nachträglich), kein Archiv, Lücke, wenn der Feed ausfällt |
+| **3** | wie 1, aber **zuerst nur am Desktop** sammeln | kein NB-Eingriff; Lücken, wenn der Desktop aus ist (über die Data API nachholbar); Datei braucht die Siegelzeit-Marke |
+| **4** | zurückstellen bis nach dem Grundsatz | nichts zu bauen; gelöschte Videos gehen verloren |
+
+**Empfehlung: 1.** Der Weg geht über Googles eigene Schnittstellen, ist kostenfrei und erprobt; ohne die Data API fehlen Dauer und Archiv.
+Die zwei Vorbedingungen (Kontingent belegt, Treue-Stichprobe) kosten wenig und verhindern, dass wir etwas Unbelegtes in Betrieb nehmen.
+
+**Quellen:** [Gemini Video understanding](https://ai.google.dev/gemini-api/docs/video-understanding) ·
+[Gemini Additional Terms](https://ai.google.dev/gemini-api/terms) · [Gemini Rate limits](https://ai.google.dev/gemini-api/docs/rate-limits) ·
+[YouTube Nutzungsbedingungen](https://www.youtube.com/t/terms) ·
+[captions.download](https://developers.google.com/youtube/v3/docs/captions/download) ·
+[Gemini-Forum: junge YouTube-Videos nicht abrufbar](https://discuss.ai.google.dev/t/recent-youtube-videos-inaccessible-via-gemini-3-flash-preview-api/114076) ·
+[Gemini-Forum: RSS 404](https://discuss.ai.google.dev/t/youtube-rss-feed-endpoint-returns-404-errors/113379) ·
+[Gemini-Forum: RECITATION](https://discuss.ai.google.dev/t/recitation-error-issue-w-audio/57825) ·
+[youtube-transcript-api Issue 593](https://github.com/jdepoix/youtube-transcript-api/issues/593)
+
+### 24.7 Nachtrag 28.11. — Schlüssel, Kontingent und Rechtslage (Nutzer: *„ok 1 - den schlüssel und das kontingent solltest du kennen afaik. Das mit der Rechtsprüfung bzw. inhaltlichen Prüfung macht mich unsicher. Das sollte vollständig klar sein bevor wir etwas bauen oder messen. Die Transkripte sind nur für meine Verwendung und sind doch öffenlich für alle nutzer verwendbar das ist mir auch nicht klar wo die abgrenzung hier ist.“*)
+
+**Schlüssel:** Der Gemini-Schlüssel öffnet die YouTube Data API **nicht** (Probe: *„API keys are not supported by this API“*); ein
+YouTube-Schlüssel ist im Projekt nicht vorhanden — er wäre in der Google Cloud Console anzulegen (Konto-Schritt des Nutzers).
+**Kontingent:** belegt ist `flash-lite` am Desktop-Schlüssel (≥ 480 Aufrufe/Tag; am 28.11. drei Video-Aufrufe mit 102.000–145.000 Token
+ohne Abweisung); am **NB-Schlüssel** sind Token je Minute und die Zählung der 8 Stunden **nicht** belegt — der Schlüssel ist dort Betrieb
+und am Desktop tabu.
+
+**Die Abgrenzung „öffentlich“ gegen „verwendbar“:**
+
+| | |
+|---|---|
+| **Öffentlich** heißt | jeder darf das Video **ansehen und anhören** — für den persönlichen, nicht kommerziellen Gebrauch (YouTube-Bedingungen). Das ist eine Erlaubnis zum **Schauen**, nicht zum **Kopieren** |
+| **Frei** ist, was du **daraus weißt** | Fakten, Kursziele, Meinungen, Ideen sind nicht geschützt — eine Anlageentscheidung nach einem Video ist völlig frei |
+| **Geschützt** ist die **Form** | der **Wortlaut** eines längeren Kommentars ist ein Sprachwerk; ein gespeichertes **Volltranskript** ist eine **Vervielfältigung** und braucht eine Erlaubnis — vom Gesetz oder vom Rechteinhaber |
+
+**Die vier Ebenen** (Recherche an Primärquellen und Gegenprüfung, 28.11.; **keine Rechtsberatung**):
+
+| Ebene | trägt | kritisch | offen |
+|---|---|---|---|
+| **Urheberrecht AT** | **§ 42h Abs. 6 UrhG**: *jedermann* darf zum **eigenen Gebrauch** vervielfältigen, um automatisiert auszuwerten — ohne Bedingung „nicht kommerziell“ —, bei rechtmäßigem Zugang, solange kein **maschinenlesbarer** Vorbehalt besteht; aufbewahren, solange für die Auswertung nötig. YouTube-robots.txt: kein Vorbehalt | nie weitergeben oder veröffentlichen | ein Vorbehalt der **Kanalbetreiber** selbst; Volltext gegen bloß extrahierte Aussagen; § 42 Abs. 4 („mittelbar kommerziell“) ist die schwächere Stütze; keine österreichische Rechtsprechung (DE: OLG Hamburg 10.12.2025 zu § 44b, nicht rechtskräftig) |
+| **YouTube-Bedingungen** | kein eigener Zugriff auf YouTube — **Google** verarbeitet das Video über die Gemini-API | eigenes Scrapen/Herunterladen verboten | ob das Speichern eines von Google erzeugten Transkripts erfasst ist; Reichweite von „soweit gesetzlich zulässig“ |
+| **YouTube Data API** | Videoliste, Dauer | Titel, Beschreibungen u. ä. höchstens **30 Tage** speichern (Developer Policies III.E.4), dann auffrischen oder löschen | ob die Pflichten für einen Ein-Personen-Client gelten |
+| **Gemini-Bedingungen** | YouTube-Link-Eingabe für öffentliche Videos; Ausgaben gehören dem Nutzer | Fassung 12/2025: *„not for consumer use“*; im EWR *„only Paid Services when making API Clients available to users“* | ⚠️ **betrifft das ganze Projekt**, nicht nur YouTube — Gemini läuft seit Wochen kostenlos (Prüfblock, G7, A1). Ob ein Privatnutzer, der niemandem einen Client bereitstellt, darunter fällt, ist Auslegung; ob die aktuelle Fassung (23.03.2026) beide Sätze wörtlich weiterführt, ist nur von einer Instanz gelesen |
+
+**Was die Unsicherheit beseitigen würde:** (a) **schriftliche Erlaubnis** der drei Kanalbetreiber (Entwurf von mir, senden würdest du);
+(b) kurze **anwaltliche Prüfung** (Urheber- und IT-Recht); (c) **Gestaltung**: Data-API-Metadaten nicht dauerhaft speichern, Transkripte nur
+intern und zweckgebunden. Ein bezahlter Gemini-Tarif bleibt ausgeschlossen (Regel *nur kostenfrei*).
+
+**Entschieden E-201** (siehe Entscheidungen): Weg 1, aber **kein Bau und keine Messung**, bevor Rechtslage und Treue geklärt sind.
+
+### 24.8 Klärung der vier Ebenen (28.11.2026; Nutzer: *„OK das waren nun mehrere Ebenen und überall offene Fragen - also zu 1. prüfe zuerst ob und wie wir die Verarbeitung unkritisch als lesen oder hören durchführen können. 2. das solltest du prüfen 3. nicht ganz greifbar aber offenbar lösbar 4. Das ist mir nun absolut unklar - bitte erklären bzw. klarstellen - gemini kann doch frei von allen nutzern bzw. konsumenten genutzt werden. Wenn ich das in meiner Lösung nutze bin ich auch einfacher Konsument oder wie ist das zu verstehen - bitte klären.“*)
+
+**Weg:** zwei Recherchen an Primärquellen (RIS/OGH, YouTube-Bedingungen, `robots.txt`, Developer Policies, Gemini-Zusatzbedingungen
+samt Archivfassungen, Billing-FAQ, Google-Forum), Kernaussagen selbst gegengeprüft (`robots.txt` abgerufen; Billing-FAQ; Archivfassung
+12/2025). **Keine Rechtsberatung.**
+
+⚠️ **Eigener Fehler:** YouTubes `robots.txt` sperrt **`/feeds/videos.xml` für alle Programme** (`User-agent: *`). Meine RSS-Proben am
+28.11. (rund ein Dutzend Abrufe) liefen gegen diese Vorgabe; ebenso drei automatische Abrufe der Kanalseiten. Ab sofort **kein RSS** und
+kein eigener Abruf von YouTube-Seiten. Lehre: vor jedem automatischen Abruf einer fremden Seite `robots.txt` und Bedingungen prüfen.
+
+| | Frage | Ergebnis |
+|---|---|---|
+| **1** | Geht es „wie Lesen oder Hören“? | **Ja, mit einer Gestaltung.** Gemini (Google) verarbeitet das Video; zurück kommen **nur Aussagen in eigenen Worten** (Prognose, Begründung, Stimmung, Horizont, Asset) — **kein Wortlaut, kein Ton, kein Bild**. Inhalt, Fakten, Meinungen und Ideen sind **nicht geschützt**, nur die Form (OGH 4 Ob 112/23h „Yesterday“, RS0076830; DE: BGH „Perlentaucher“ I ZR 12/08 — Zusammenfassung in eigenen Worten ist freie Benutzung). Damit **urheberrechtlich klar unkritisch**, solange keine prägenden Formulierungen übernommen werden → Regel im Prompt: keine wörtlichen Zitate über wenige Wörter. **Preis:** kein Volltext zum Nachrechnen — dafür Prompt, Modell und Prüfsumme speichern; neu auswerten lässt sich, solange das Video online ist |
+| **2** | YouTube-Bedingungen | Sie verbieten eigenes Kopieren, Herunterladen und **automatisierten Zugriff**; ein Verbot, **Informationen** aus Videos zu speichern oder auszuwerten, steht nicht darin. Über Gemini ruft **Google** das Video ab, nicht du — ein eigener automatisierter Zugriff liegt nicht vor (Auslegung). „Persönlicher, nicht kommerzieller Gebrauch“ ist nicht definiert; private Geldanlage ohne Weitergabe ist eher persönlich (Auslegung). **Die Videoliste** darf nicht per RSS oder Seitenabruf entstehen (`robots.txt`) → nur über die **Data API** |
+| **3** | Data API | **Lösbar:** Liste und Dauer über die API; Video-IDs und Titel aus der API **höchstens 30 Tage**, dann **auffrischen** (`videos.list`, 1 Einheit je 50 IDs — prüft zugleich, ob das Video noch online ist) oder löschen (Developer Policies III.E.4.d). Eigene Aussagen aus Gemini sind **keine** API-Daten. Formal verlangt: kurze eigene Nutzungsbedingungen und Datenschutzerklärung (III.A), Audit-Vorbehalt (III.H) — auch für einen Ein-Personen-Client keine Ausnahme. YouTube-Schlüssel: Konto-Schritt des Nutzers |
+| **4** | Gemini: Konsument oder Entwickler? | siehe unten — **unklar, betrifft das ganze Projekt** |
+
+**Zu 4, in einfachen Worten:**
+
+| | |
+|---|---|
+| Zwei Produkte | Die **Gemini-App** (gemini.google.com) ist das **Verbraucherprodukt** — frei für alle, eigene Bedingungen. Die **Gemini-API** mit Schlüssel aus AI Studio ist das **Entwicklerprodukt** — beim Anlegen des Schlüssels gelten die Google-APIs-Bedingungen und die Gemini-Zusatzbedingungen. Wer die API in einem eigenen Programm nutzt, ist vertraglich **Entwickler**, nicht „einfacher Konsument“ |
+| Die Klausel seit 18.12.2025 | Die API ist für Entwickler *„for professional or business purposes, not for consumer use“* — **„consumer“ ist nicht definiert**. Ein Programm nur für die **eigene** Geldanlage hat einen **privaten** Zweck — genau das könnte als „consumer use“ gelten. **Unklar, eher heikel** |
+| Die EWR-Klausel seit 14.05.2024 | nur bezahlte Dienste, *„when making API Clients available to users“* in EWR/CH/UK — **„users“ ist nicht definiert**; trifft eher den, der sein Programm **anderen** anbietet → bei reiner Eigennutzung **eher nicht** (Auslegung) |
+| Was dafür spricht | Google bejaht in der Billing-FAQ ausdrücklich die **kostenlose Nutzung im EWR**; Österreich steht auf der Liste der Regionen; im EWR gelten für das Gratiskontingent die Datenregeln der bezahlten Dienste |
+| Was es nicht löst | ein bezahlter Tarif (≥ 10 USD Vorauszahlung) — verstößt gegen *nur kostenfrei* und klärt die Zweck-Frage nicht; Forenantworten — Google gibt dort ausdrücklich keine Rechtsauskunft (Anfrage vom 03.11.2026 ohne Klärung) |
+| Reichweite | **alle** kostenlosen Gemini-Nutzungen des Projekts seit Wochen (LLM-Prüfblock am NB, G7, A1) — nicht nur YouTube |
+| Klarheit schaffen könnten | eine **schriftliche Anfrage an Google** (Antwort ungewiss) oder eine **anwaltliche Prüfung**; sonst bleibt es eine **bewusste Entscheidung** des Nutzers |
+
+**Quellen:** [RIS UrhG](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001848) ·
+[OGH 4 Ob 112/23h](https://www.ris.bka.gv.at/Dokumente/Justiz/JJT_20231219_OGH0002_0040OB00112_23H0000_000/JJT_20231219_OGH0002_0040OB00112_23H0000_000.html) ·
+[Perlentaucher](https://www.rechtslupe.de/wirtschaftsrecht/perlentaucher-abstracts-auf-der-website-324261) ·
+[YouTube-Bedingungen](https://www.youtube.com/t/terms?gl=AT&hl=de) · [YouTube robots.txt](https://www.youtube.com/robots.txt) ·
+[Developer Policies](https://developers.google.com/youtube/terms/developer-policies) ·
+[Gemini-Zusatzbedingungen](https://aistudio.google.com/docs/terms) ·
+[Archiv 12/2025](https://ai.google.dev/gemini-api/terms-archive/terms_12_18_25) ·
+[Billing-FAQ](https://ai.google.dev/gemini-api/docs/billing) · [Regionen](https://aistudio.google.com/docs/available-regions) ·
+[Google APIs Terms](https://developers.google.com/terms) ·
+[Forum 03.11.2026](https://discuss.ai.google.dev/t/request-for-clarification-does-the-not-for-consumer-use-restriction-in-the-gemini-api-terms-prohibit-a-single-individuals-personal-non-commercial-ai-orchestration-tool/197973)
+
+### 24.9 Detailrecherche und Stand schriftlich (28.11.2026; Nutzer: *„ja wie gehen wir damit um - gute Frage aber nur aus meiner Intuition wie kann es sein, dass KI und alles herum durch jeden genutzt wird aber so essentielle Fragestellungen nicht auffindbar sind - gehe zu allen offenen Punkten in die Detailrecherche zur Klärung wenn alle Punkte geklärt sind halte den Stand zu den Wichtigen Punkten schriftlich in einem eigenen Word file fest. Jetzt über einzelanfragen welche u.U. keine Antwort erwarten lassen z.B. an google bringen wenig finde ich - wenn es kritisch sein sollte beenden wir alle Abfragen in der Produktion.“ — dazu: *„bereite gleicheitig deine empfehlungen vor und lösungswege welche keinen aufwand erzeugen“**)
+
+Drei Recherchen an Primärquellen (Gemini-Bedingungen samt Archiv und Recht AT/EU; YouTube-Bedingungen, Data API, robots.txt; die
+übrigen KI-Anbieter), Zusammenführung, **unabhängige Gegenprüfung** an den Primärquellen (alle tragenden Aussagen bestätigt; vier
+Korrekturen: § 42h deckt nur eine **vorübergehende** Kopie und ist vertraglich nicht geschützt → Volltranskript ROT bis GELB; OpenRouter
+schwächer formuliert; ein Zitat belegt; Datenschutz, Altersgrenzen, III.A präzisiert). **Stand schriftlich:**
+[`Rechtslage_KI_Dienste_YouTube_28_11.docx`](Rechtslage_KI_Dienste_YouTube_28_11.docx) (6 Seiten: Ampel, YouTube/Urheberrecht,
+robots.txt, Data API, Gemini Entwickler/Konsument, Nutzung im Projekt, offene Punkte, Entscheidungen, **Empfehlungen ohne Aufwand**,
+Quellen).
+
+**Kern:** kritisch im Sinn von Haftung oder Strafe ist nichts — die schärfste Folge ist eine Sperre des Schlüssels; **klar außerhalb**
+der Bedingungen sind **Mistral** (APIs nur für Geschäftskunden) und **xAI**; **Gemini und Groq** („not for consumer use“) bleiben
+**unklar**; **Z.ai und OpenRouter** sehen Privatpersonen vor. Geprüft: fällt Gemini aus, läuft die REGEL0-Mail weiter („PRÜFUNG …
+nicht verfügbar“). YouTube: Googles Verbraucher-App Gemini fasst Videos offiziell zusammen — der aufwandslose, rechtlich klarste Weg.
+
+### 24.10 Groq, YouTube ohne Data API, Datenquellen (28.11.2026; Nutzer: *„fast - also zuerst die rechtlichen punkte. Der punkt groq betrifft uns doch nicht mehr oder ? 2. laufend die Erneuerung ist mühsam, gibt es brauchbare und nutzbare alternativen dazu also zu dieser api? offenbar ist das ein punkt der zu etwaigen Verpflichtungen führt. Ich als Privatperson habe nicht die Möglichkeiten einer Firma. JA die Datenquellen sollen auch geprüft werden, wir hatten das Thema bereits zu den LLMs und Datenquellen aber nicht so komprimiert.“ — dazu: *„auch gleich deine Empfehlung und Lösungen berücksichtigen“**)
+
+**Groq:** weder im Betrieb noch in laufenden Messungen genutzt; nur als zweiter Weg reserviert (2025 auf gpt-oss, E-194) — betrifft uns
+erst, wenn dieser Weg genutzt wird.
+
+**YouTube ohne Data API:** kein sauberer Weg. Podcast-Feed zu Cowen inoffiziell, Feed von finanzmarktwelt.de per robots.txt gesperrt,
+YouTube verschickt seit 2020 keine Benachrichtigungs-Mails, Grounding mit Google Search verbietet das Auswerten. Ergänzend: die
+Gratis-Newsletter von Becker und Finanzmarktwelt im eigenen Postfach. Bei der Data API läuft die 30-Tage-Auffrischung **automatisch im
+Programm**; die einzige Pflicht ist **einmalig** eine kurze öffentliche Seite (Datenschutz, Nutzungsbedingungen). Bau bleibt gesperrt (E-201).
+
+**Datenquellen** (Bedingungen, Lizenzen, robots.txt von ~30 Quellen; Datenendpunkte nicht abgerufen; Gegenprüfung an den
+Primärquellen). Regel: dokumentierte offizielle API → deren Bedingungen; undokumentierte Webseiten-Schnittstelle → Webseiten-Bedingungen
+und robots.txt. Folge fast überall nur Sperre (Ausnahme DefiLlama Ziffer 14, bis 100.000 USD je Verstoß — regelkonform genutzt).
+
+| Einstufung | Quellen |
+|---|---|
+| **ROT im Betrieb** | **Yahoo/yfinance** (automatisierter Abruf verboten, robots.txt der Abruf-Hosts sperrt alles) · **Binance-Ankündigungen** `/bapi/` (robots.txt) |
+| ROT bis GELB | **CoinGecko** § 6.2 (Speichern/Ableiten verboten außer Caching § 6.1) — betrifft Desktop-Historie **und Betrieb** |
+| GELB bis ROT | **FINRA** (ohne Konto über die Webseiten-Schnittstelle) |
+| GELB | Binance REST, Binance Vision im Betrieb, Kraken § 11.5, Upbit, Bybit/Coinbase/Deribit (nicht prüfbar), FRED ICE-BofA, DefiLlama, blockchain.com, Eastmoney, Farside |
+| GRÜN | OKX § 9.4, Bitpanda (eigener Schlüssel), FRED, EIA, CFTC, EZB, BoJ, SEC (User-Agent-Pflicht), CoinMetrics Community, alternative.me, GDELT, Finnhub, mempool |
+
+**Yahoo im Betrieb** (Code gelesen, Gegenprüfung mit drei Korrekturen eingearbeitet): Momentkurse der 17 Wertpapiere (15 min),
+Tageskerzen + Referenzreihen + Kurslücken + Ticker-Gültigkeit (05:30), Fundamentaldaten + ETF-Anteile (06:35), S&P-500-Historie in
+makro_analog (06:30), **Zinskurve ^TNX/^IRX in lagebild_reihen (06:40)**, Portfoliowert-Nachladen (bedingt), Screener-Automatik im
+NB-GUI (Start + 60 min; **Wert 0 ist eine Dauerschleife, kein Aus**). **Kein Abruf hat einen Schalter.** Die REGEL0-Mail hängt erst
+**nach dem E-202-Pull** nicht mehr an Yahoo (bis dahin Leitmärkte, Zinskurve, S&P-Monatsreihe in der Markt-Rolle). Fällt Yahoo nur
+weg → tägliche Datenfrische-Alarme (Kursreihe, yfinance, Zinskurve, lange Sicht).
+
+**Ersatz für Wertpapierkurse** (Bedingungen gelesen): Bitpanda eigenes Konto GRÜN (nur gehaltene Titel; Abruf läuft alle 30 min,
+Speicherung als Kurs fehlt); Twelve Data Basic GELB eher grün (800/Tag, 3 Märkte, Speichern für interne Nutzung § 2.2(a),
+Speicherdauer offen, keine Fundamentaldaten); Tiingo-Gratisstufe ROT (§ 1.6(a) Speicherverbot); Alpha Vantage GELB (25/Tag); Stooq ROT
+(robots.txt); FMP/Finnhub-Kurse nicht bewertbar.
+
+**CoinGecko — Korrektur:** der Betrieb hält **nicht** nur 14 Tage. Die NB-Kopie der Umlaufmenge wächst täglich ohne Kürzung (seit 22.09.),
+neue Zusatz-Coins mit 365 Tagen (`umlauf_zusatz`), und `refresh_history` legt die CoinGecko-Kurshistorie in der Produktions-DB ab.
+
+**Lösungswege (Empfehlung):**
+
+| # | Punkt | Lösungsweg | Aufwand |
+|---|---|---|---|
+| 1 | Binance-Ankündigungen | `regel0_betrieb.yaml` `ankuendigung_aktiv: false` (Schalter vorhanden, Job ruft dann nichts ab). Folge: Delisting-Fakt in der Mail und das Vorwärtsprotokoll je Signal (Grundlage W-XV) enden | eine Zeile |
+| 2 | Yahoo Stufe 1 | Fundamentaldaten, ETF-Anteile, Screener-Automatik einstellen (Leser ruhen); Zinskurve auf FRED DGS10/T10Y3M (im Code schon angebunden); S&P-500-Historie nach E-202 einstellen; Datenfrische-Grenzen mitziehen | klein (Code) |
+| 3 | Yahoo Stufe 2 | Kurse gehaltener Titel aus Bitpanda `/portfolio`, Tageswert fortschreiben; Indizes über FRED; nicht gehaltene Titel über Twelve Data Basic oder nur bei Bestand | mittel (Voranalyse, Bau) |
+| 4 | CoinGecko | Aufbewahrung auf ein kurzes Fenster begrenzen (was § 6.1 zulässt, klären), Historie aus CoinMetrics Community bzw. Binance — Voranalyse mit Abdeckungsmessung | mittel |
+| 5 | FINRA | abschalten (kleine Codeänderung; liest nur die ruhende Rolle G) oder eigenes Gratiskonto | klein |
+| 6/7 | SEC, übrige GELB | unverändert, Limits einhalten, nichts weitergeben | keiner |
+
+1, 2 und 5 passen mit E-202 in **einen** NB-Pull; 3 und 4 je eine Voranalyse. ➤ **Lösungsweg 1 entschieden 28.11. (E-203, Nutzer: *„Ja, abschalten“*).** Stand schriftlich: Rechtslage-Dokument Abschnitte 10–12
+(10 Seiten). **Nichts entschieden, nichts gebaut.**

@@ -2795,3 +2795,156 @@ ersten Entwurfs berichtigt).
 - Nicht gewählt: 2) Katalog nur Hebel; 3) Katalog nach dem Grundsatz; 4) nicht vormerken.
 
 **Betrieb unverändert.** Nächster Schritt: der Katalog (Scheideweg-Voranalyse §20), danach der Grundsatzentscheid.
+
+# E-199 · Scheideweg, Teilentscheid REGEL0 (§3.4): R-a unverändert mit Wiedervorlage im Grundsatzentscheid (28.11.2026)
+
+Nutzer 28.11.: *„ok bin mir nihct sicher - also 1. Wiedervorlage - nur meine Meinung dazu ohne „REGEL0 Führung also wann macht diese sinn anzuwenden“ ist diese als Signal zu riskant bzw. wirkungslos, u.U: kann man diese Verbessern oder die Signale und Regel0 werden durch ein anderes System ersetzt.“* · Anlass: Vorabfestlegung Scheideweg §3.4 (*„In Fall 4 wird R-a gegen R-b neu vorgelegt“*),
+Scheideweg-Voranalyse §21 (gegengeprüft: acht Sachfehler, Empfehlung von R-b auf R-a gekippt).
+
+**Entschieden (1 von 4):**
+- **REGEL0 läuft unverändert** (Mails mit offen genannter Belegstufe, LLM-Prüfblock, Protokolle, Messarme, Erinnerungen).
+- **Wiedervorlage im Grundsatzentscheid.** Dort wird mit der **Nutzermeinung** vorgelegt: *ohne „REGEL0-Führung“ — wann sie
+  anzuwenden ist — ist sie als Signal zu riskant bzw. wirkungslos*; drei Äste: (a) **Führung/Anwendungsbedingung** („wann“),
+  (b) **verbessern** (W-XII Ziel/Stop gepaart, W-XIV je Klasse, W-XV Ereignis-Ausstieg, W-XVIII F3), (c) **ersetzen** durch ein
+  anderes System. Das entspricht der Kernaussage vom 06.11. (*mehrere Regeln je Lage statt einer starren*, Zielbild G18, E-169/E-170).
+- **Fakten zur Frage „wann“, für die Wiedervorlage festgehalten:** In der Referenz gewinnt REGEL0 **nur an marktweiten Signaltagen**
+  (21–60 Signale +0,31 %, über 60 +0,76 % je Handel; an ruhigen Tagen −1,97 % bzw. −0,50 %) — aber in der **langen** Fassung (Historie
+  ab 2019) liegt die Höhe tiefer (21–60 −0,31 %, über 60 +0,08 %, netto; *Verlauf hält — siehe Berichtigung unten*; `Voranalyse_REGEL0_Robustheit_24_10.md`, Tabelle *Signale am Tag*). Die
+  Spur **K-b marktweite Tage** (Bilanz Gesamt B.6) verlangt einen Test nur auf 2020–23 und eine Definition des „breiten Tags“, die
+  **nicht** aus REGEL0 kommt. Eine Anwendungsbedingung aus der **Marktlage** bleibt durch F-B gesperrt; F-B erlaubt die Wahl aus
+  **neuer** Information (Tageszustand der Sichten, Ereignisse je Asset, E-170) — die in G7/M1 bisher nicht trug.
+- Der **Hebel-Schalter je Asset** in der GUI bleibt dem Nutzer jederzeit (ohne Bau, umkehrbar).
+- Nicht gewählt: 2) R-a+ (Vorbehalt in den Betreff, im Kern Option A von E-140); 3) R-b Mails aus (Regelfrage *Signale erst nach
+  der ganzen Kette* wäre zuerst zu klären gewesen); 4) R-c ganz aus (nicht ohne Umbau).
+
+**Berichtigung 28.11. (Nutzer: *„finde deine Bewertung mit den Signalen 60 trägt ab 2019 nicht - das ist der falsche Schluss, warum
+trägt dieser nihct mehr?“*):** Der Schluss oben *„in der langen Fassung hält das nicht“* war **falsch**, zweifach:
+- **Der Verlauf hält in beiden Fassungen:** je mehr Signale am Tag, desto besser — Referenz −1,97 / −0,50 / +0,31 / +0,76 %, lang
+  −1,60 / −0,57 / −0,31 / +0,08 % (1–5 / 6–20 / 21–60 / über 60 Signale). Nicht gehalten hat nur die **absolute Höhe** der Referenz.
+- **Die Zahlen sind netto nach 0,48 % Kosten** (Robustheit §3.4) — die Bewertung ist nach Regel 2 **brutto**: lang dann −1,12 / −0,09 /
+  +0,17 / +0,56 %.
+- **Warum die Höhe abweicht** (E-138/E-139): an denselben Tagen nimmt die Referenz **andere Coins** — die Reife-Regel ab dem Beginn der
+  Terminmarktdaten bestimmt den Querschnitt; die Tage selbst sind dieselben.
+- **Offen und messbar:** der Verlauf ist absolut, nicht gegen die **Drift** derselben Tage (marktweite Signaltage folgen auf breite
+  Rückgänge) und nicht nach Tagesblöcken (46 Tage über 60 Signale, geballt). Die „REGEL0-Führung — wann anwenden“ ist damit eine
+  **offene, messbare Spur**, nicht widerlegt (dazu K-b marktweite Tage, Bilanz Gesamt B.6).
+
+**Betrieb unverändert.** Nächster Schritt: die Rahmenentscheidungen vor dem Grundsatz (versiegelte Prüfzeit, Sammler; §20.6), dann
+die Grundsatz-Vorlage (Gesamtübersicht der Wege, Haltepunkt, Wiedervorlage REGEL0).
+
+# E-200 · Versiegelte Prüfzeit ab 01.12.2026 für alle Stränge; Inventur sofort; Entwicklung verblindet (A); Bewährung im Betrieb statt Wartefrist (B) (28.11.2026)
+
+Nutzer 28.11.: *„ja 1. - können wir machen, vorher muss ich mit dir klären wie wir vorgehen sollen da DU offenbar die Daten kennst
+A) warum kannst du die bereits gemessenen Daten nicht „blind“ neu verwenden und messen? B) Die Bestätigung im Betrieb können oder
+müssen wir anders anlegen 15 Jahre oder sogar 1 Jahr macht keinen sinn aktuell. Du hast schon die korrekte Einstellung - absichern ja
+aber keine Wartefristen u.U. kann man an der Entwicklung schon mitte 2027 etwas bewerten.“* → Klärung A/B → *„Ja, so eintragen“* ·
+Anlass: Scheideweg-Voranalyse §23 (gegengeprüft: acht Sachfehler berichtigt).
+
+**Entschieden (1 von 5), mit Klärung A und B:**
+- **Stichtag 01.12.2026 00:00 UTC, für alle Stränge.** Daten ab Stichtag dienen **nicht** zum Erfinden, Einstellen oder Auswählen neuer
+  Regeln oder Szenario-Modelle; nur zum **einen** bestätigenden Test einer vorab committeten Regel (Holm über alle Prüfzeit-Tests).
+  Betrieb, Mails, Statusseite, Dashboard und Phasenbild nutzen die neuen Daten unverändert. Anker vor dem Stichtag gehören zur alten
+  Zeit; ihre Ausgänge danach dürfen gelesen werden. Ein Fehlschlag auf der Prüfzeit **begrenzt den Geltungsbereich**, er widerruft
+  keinen registrierten Befund (R-R11, andere Epoche). Grundgesamtheit wie die Messbasis (Archiv + REST, eingestellte Paare), nie die
+  NB-Betriebskopie. Die W-XI-Reserve endet vor dem Stichtag und wird nicht doppelt verbraucht. Laufende Vorwärtsmessungen (M0/F-A,
+  E-108, Makro 10/2027, K-1/A4-Schatten, W-XVI) werden je Messung vorab als ausgenommen oder freigegeben geführt; **REGEL0-nahe Regeln
+  sind auf der Prüfzeit nicht blind** (M0 zeigt REGEL0 täglich).
+- **Inventur-Prüfung sofort:** ein Suite-Paket durchsucht alle Datenbanken am Desktop nach Daten ab Stichtag ohne Marke `_pruefzeit`
+  und meldet sie (sucht statt aufzuzählen). **Datenmarke und Leser-Riegel** (Muster `_nur_betrieb`, Riegel **nur am Messleser**, 2.528,
+  nie an Hole-Wegen oder am NB) folgen **vor der ersten Messung** auf der Prüfzeit, mit eigenem Ja.
+- **A — Entwicklung verblindet:** Grund: verbraucht wird nicht das Datum, sondern die **Unabhängigkeit** zwischen Erfinder und Prüfdaten
+  — mein Vorwissen (Kursgeschichte bis ≈ Mitte 2026) hängt an **Namen und Kalenderdaten**, das Projekt-Vorwissen an der Zahl der
+  Versuche. Neue Regeln werden deshalb auf **verblindeten** Daten entwickelt (Kennungen statt Namen, relative Zeit statt Datum,
+  Renditen statt Kurse, Zeitblöcke gemischt), dann committet und **einmal** auf den echten Daten gemessen (Selbsttest, Holm). Mit
+  **Kontaminationsprobe** nach dem Muster N4/P-A (erkenne ich Asset oder Zeitraum aus der verblindeten Eingabe → Verblindung gebrochen).
+  Grenze: Ideen, deren Kern ein Kalenderdatum ist (Marktlage, Termine), sind nicht verblindbar → andere Assetklassen, Ereignisse,
+  Prüfzeit. Bau mit eigener Voranalyse und eigenem Ja.
+- **B — Bewährung statt Wartefrist:** Die Umsetzung **wartet nicht** auf die Prüfzeit; sie hängt am Befund (verblindet entwickelt) und am
+  Desktop-Nachweis der ganzen Kette. Im Betrieb gilt eine **Bewährung**: vorab ein **Erwartungsband** aus der Messung (Trefferquote,
+  mittleres Ergebnis, Rückgang), ein **Stoppkriterium** (klar unter dem Band nach festgelegten Blöcken → abschalten oder zurückstufen),
+  **monatliche Zwischenstände** auf der Statusseite und eine **Zwischenbilanz Mitte 2027** (Hebel ≈ 14 Blöcke): „im erwarteten Band“
+  oder „klar darunter“ — früh **widerlegen** ja, früh **beweisen** nein. Der volle Befund nach Messnorm folgt, wenn die Blöcke reichen;
+  bis dahin heißt eine Regel „im Betrieb bewährt bis …“. Für Spot mit langen Horizonten kürzere Zwischengrößen (z. B. 20 T gegen gleich
+  große Zufallsauswahl). Damit ist die Zwei-Jahres-Regel (Nutzer 18.10.) eingehalten.
+- Nicht gewählt: 2) nur Hebel; 3) rollierend je Regel; 4) nur Vereinbarung; 5) keine Prüfzeit.
+
+**Gebaut 28.11. (Nutzer: *„prüfen und gegenprüfen“*):** `siegelzeit.py` + Suite-Paket **`Siegelzeit`**. ⚠️ **Name:** im Text bleibt
+„versiegelte Prüfzeit“, im Code **Siegelzeit** (Marke **`_siegelzeit`**), weil „Prüfzeit“ im Befundregister schon den zurückgehaltenen
+Zeitraum früherer Messungen bezeichnet (2.675). Die Inventur **durchsucht** das Projekt nach SQLite-Dateien (am Dateikopf erkannt, nicht an
+der Endung) und meldet jede mit Werten ab dem Stichtag ohne Marke; gezählt werden nur Werte bis **heute** (eine Beobachtung liegt nie in
+der Zukunft), Plan-/Zielspalten nie, `bekannt_ab` (auf den Abrufzeitpunkt begrenzt) vor dem Datum, Abrufzeiten nur bei Momentaufnahmen.
+Erste Inventur fand fünf **Fehlalarme** (Halte-Zieldatum, Terminkalender bis 2027) → Regeln oben. **Gegenprüfung** (zweite Instanz, ≈ 40
+Gegenbeispiele an Wegwerf-DBs): vier Muss-Punkte — `immutable` liest kein `-wal` (→ Datei gilt dann als **unvollständig**), englische
+und weitere Zeitspalten fehlten, Suche nur nach `*.db`, zwei Selbsttests waren **immer grün** — alle behoben; dazu Preis-Spalten,
+µs/ns, `DD.MM.YYYY`, Epoche als Text, `try` je Tabelle, `markiere()` mit Schutz. **Nachprüfung** derselben Instanz (Mutationstests):
+drei neue Muss-Punkte — meine Textbedingung hob die Grenze „bis heute“ auf und **verdeckte** echte Beobachtungen bei gemischten Werten
+(jetzt je Textform eine eigene Abfrage; Mutationstest belegt die Grenze), die Desktop-Betriebs-DB wäre ab 01.12. dauerhaft rot gewesen
+(jetzt **Auskunft**, nie markierbar), `--voll` lieferte ein falsches Grün — alle behoben; dazu Abrufspalte nur als Zeitpunkt, `markiere()`
+nur auf bestehende SQLite-Dateien. **Paket: 40 Prüfungen grün**, mit Gegenproben (-wal, Kürzung/Volllauf, Betriebs-DB, Seiteneffekt über
+dieselbe Vergleichsfunktion, Generalprobe auf echten Daten mit Probe-Stichtag heute − 40 T: 19 Dateien gemeldet). Durchsucht: 109 SQLite-Dateien in ≈ 13 s;
+Befund heute: **keine** Datei mit Daten ab dem Stichtag; Hinweis: vier liegengebliebene Rollback-Journale in `data/_teile/`.
+**Grenzen** (im Modulkopf): nur SQLite (Rohdateien unter `data/` als Auskunft), Austauschordner nicht durchsucht (Streaming; NB-Kopien
+tragen dort zu Recht Betriebsdaten), große Tabellen nur die jüngsten 200.000 Zeilen (`--voll` liest alles, ≈ 3 min). **Wird die Suite
+nach dem 01.12. rot:** Messkopie → `markiere(pfad, grund)` (nie Produktions-DB, nie NB), sonst die Daten nicht laden.
+
+**Betrieb unverändert.** Nächster Schritt: Commit vor dem Stichtag, dann die Voranalyse W-XIX (Marktlage außerhalb Krypto, §22), dann der
+Grundsatz.
+
+# E-201 · YouTube-Transkripte: Weg 1 (Data API + Gemini) gewählt, Bau und Messung gesperrt bis Rechtslage und Treue geklärt sind (28.11.2026)
+
+Nutzer 28.11.: *„ok 1 - den schlüssel und das kontingent solltest du kennen afaik. Das mit der Rechtsprüfung bzw. inhaltlichen Prüfung macht mich unsicher. Das sollte vollständig klar sein bevor wir etwas bauen oder messen. Die Transkripte sind nur für meine Verwendung und sind doch öffenlich für alle nutzer verwendbar das ist mir auch nicht klar wo die abgrenzung hier ist.“* · Anlass: Scheideweg-Voranalyse §24 (Weg, Proben, Gegenprüfung) und §24.7 (Schlüssel, Kontingent, Rechtslage).
+
+**Entschieden:**
+- **Weg 1**: Sammler mit YouTube Data API (Liste, Dauer, Filter) und Gemini-API (Transkript per YouTube-Link) für Benjamin Cowen
+  (`UCRvqjQPSeaWn-uEx-w0XOIg`), Finanzmarktwelt (`UCsekpwdMv9PBCOftuuKncfw`), Balthasar Becker (`UC0J2k12Zbs_tf-f7WxVhYZg`).
+- **Gesperrt, bis vollständig geklärt** (Nutzer: *„Das sollte vollständig klar sein bevor wir etwas bauen oder messen“*):
+  (1) **Rechtslage** — Urheberrecht (§ 42h Abs. 6 UrhG trägt am besten), YouTube-Bedingungen, Data-API-Regeln (30 Tage), Gemini-Bedingungen;
+  (2) **inhaltliche Treue** — Stichprobe durch den Nutzer (drei Minuten anhören oder mit dem YouTube-Transkript vergleichen);
+  (3) **Kontingent am NB-Schlüssel** belegt; (4) **YouTube-Schlüssel** angelegt (Konto-Schritt des Nutzers; der Gemini-Schlüssel öffnet die
+  Data API nicht).
+- **Fund mit Projektweite:** die Gemini-Zusatzbedingungen (Fassung 12/2025) nennen *„not for consumer use“* und für den EWR *„only Paid
+  Services when making API Clients available to users“* — das betrifft **alle** kostenlosen Gemini-Nutzungen des Projekts, nicht nur
+  YouTube; zur eigenen Klärung vorgemerkt.
+- Nicht gewählt: 2) nur RSS; 3) nur Desktop; 4) zurückstellen.
+
+**Betrieb unverändert.** Nächster Schritt: Weg der Klärung festlegen (Erlaubnis der Kanalbetreiber, anwaltliche Prüfung, Gestaltung).
+
+# E-202 · LLM-Prüfblock der REGEL0-Mail stillgelegt bis zu einem Ersatz der LLM-Nutzung (28.11.2026)
+
+Nutzer 28.11.: *„ich kann fast alle Punkte nachvollziehen und finde diese ok; Wenn rechtlich keine Probleme zu erwarten sind wäre der Gemini Weg somit defakto legal wenn es keine Regelung gibt und jene Regeln die gelten sprechen nicht gegen das vorhaben - wenn ich das so richtig verstanden habe ? oder? 1. Was bedeutet gemini aus Regel0 - wenn diese nicht trägt kannst du diese vorerst ebenfalls stillegen bis wir einen ersatz für die LLM Nutzung haben z.B. YT. 2. Ein manueller Aufruf von Gemini kommt nicht in Frage dazu zahle ich nicht 100€ pro monat für Claude also deine Leistung. Die YT Transkription soll keinen Text zusammenfassen sondern aus den Videos lernen und seine Analysen und bewertungen durchführen 3. Gibt es noch rechtlich kritische Dinge oder ist alles geklärt für unsere Nutzung, was ist offen?“ — dazu: *„guter punkt - prüfe auch die LLM Fallbacks und modelle ZAI etc.“** · Anlass: Rechtslage-Dokument `Rechtslage_KI_Dienste_YouTube_28_11.docx` (Gemini-Klausel „not for consumer
+use“ unklar), Prüfblock gemessen „trennt nicht“ (N5).
+
+**Entschieden:**
+- **Prüfblock aus:** `Basisinfos/regel0_llm.yaml` `mail_block: false` und `schatten: false` → `background._regel0_mails` übergibt
+  `pruefung=None`; im REGEL0-Betrieb wird **Gemini nicht mehr gefragt**, die Signalmail kommt ohne Block. Wirkt mit dem **nächsten
+  NB-Pull** (NB-Kontrolle **K-LLM-AUS-1**). Die Suite prüft den Zustand (Paket Regel0Betrieb, 86 grün).
+- **Bis zu einem Ersatz** der LLM-Nutzung (z. B. YouTube-Wissen, E-201) — E-197 („Prüfblock bleibt, stufenweise Ablösung über W-I C“)
+  ist damit für den Prüfblock überholt.
+- **Ausweichwege geprüft** (Code + NB-Export 19.11.): im Betrieb ruft seit Ende Oktober **nur** der Prüfblock ein LLM auf
+  (`gemini-3.5-flash-lite`); Z.ai, Mistral, OpenRouter, Groq stehen seit Anfang Oktober auf 0. Die Ausweichkette der alten Kette
+  (`rollen_job.KETTE`: Gemini 3.1 → Gemini 3.5 → OpenRouter → Groq) ist durch `ALTE_KETTE_STILLGELEGT = True` (Code-Konstante, E-164/E-166)
+  gesperrt; Kategorie-Synthese/-Vorschläge ruhen mit `thesen_pausiert`; Marktscan hängt an `config.yaml marktscan.aktiv` (am NB laut Export
+  ohne Aufrufe); Mistral ist aus Marktscan und Synthese seit 08/2026 entfernt. ➤ Nach dem Pull ruft der NB **kein** LLM mehr auf.
+- **Mistral und xAI** nicht mehr verwenden (Rechtslage ROT); ihre Schlüssel liegen noch in `.env` (Nutzer-Sache, Claude ändert `.env` nicht).
+- **Desktop-Messungen** (Gemini Schlüssel 2, Groq) bleiben wie bisher; die Frage „Produktion beenden“ betraf den Betrieb.
+- Klarstellung zur Frage „de facto legal“: **gesetzlich** (Urheberrecht, Strafe, Haftung) ist nichts zu erwarten; **vertraglich** spricht
+  der Wortlaut der Gemini-Klausel eher gegen private Zwecke — Folge wäre die Sperre des Schlüssels, keine Rechtsfolge darüber hinaus.
+
+**Betrieb:** ändert sich mit dem nächsten NB-Pull (Prüfblock weg). Nichts committet.
+
+# E-203 · Binance-Ankündigungen (O29) im Betrieb abgeschaltet (28.11.2026)
+
+Nutzer 28.11.: *„Ja, abschalten“* — auf die Vorlage Lösungsweg 1 (Voranalyse §24.10, Rechtslage-Dokument Abschnitt 11): die
+robots.txt von binance.com sperrt `*/bapi/` für alle Roboter; die Ankündigungen kommen aus dieser undokumentierten
+Webseiten-Schnittstelle, die offizielle Alternative (CMS-WebSocket) braucht ein Binance-Konto.
+
+**Entschieden:**
+- `Basisinfos/regel0_betrieb.yaml` `ankuendigung_aktiv: false` → `binance_ankuendigungen_job` kehrt still zurück, `lauf` ruft nichts
+  ab, `mailteile_aus_ablage` liefert keine Mailzeile. Wirkt mit dem **nächsten NB-Pull** (je Lauf gelesen, kein Neustart nötig);
+  NB-Kontrolle **K-ANK-AUS-1**.
+- **Folge:** der Delisting-/Monitoring-Fakt fehlt in der REGEL0-Signalmail; das Vorwärtsprotokoll je Signal endet (Grundlage für W-XV
+  Ereignis-Ausstieg, E-192) — die bisherige Ablage bleibt erhalten; auf der Statusseite steht der Schalter auf „aus“.
+- **Wiedereinschalten nur mit neuer Entscheidung** und einer zulässigen Quelle; die Suite prüft den Stand (Paket Regel0Betrieb, E-203).
+- E-83/E-84/E-94 (Bau, Regel, Einschalten 10.10.) sind damit für den Betrieb überholt; der Code bleibt.
+
+**Betrieb:** ändert sich mit dem nächsten NB-Pull. Nichts committet.

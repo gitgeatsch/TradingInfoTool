@@ -33366,6 +33366,11 @@ def paket_regel0_betrieb() -> None:
                _G29.VORGABE.get("ankuendigung_aktiv") is False
                and (not _w29.get("ankuendigung_aktiv") or _w29.get("testwoche_freigegeben") is True),
                "ankuendigung_aktiv %s · testwoche_freigegeben %s" % (_w29.get("ankuendigung_aktiv"), _w29.get("testwoche_freigegeben")))
+        # E-203 (28.11.2026, Nutzer "Ja, abschalten"): robots.txt von binance.com sperrt */bapi/ - der Abruf bleibt AUS, bis eine
+        # zulaessige Quelle gebaut ist. Diese Pruefung verlangt den Stand bewusst: Wiedereinschalten braucht eine neue Entscheidung
+        # (dann diese Zeile mit ihr aendern), kein stilles Umlegen des Schalters.
+        pruefe(P, "E-203: Binance-Ankuendigungen AUS (robots.txt sperrt */bapi/) - Wiedereinschalten nur mit neuer Entscheidung",
+               _w29.get("ankuendigung_aktiv") is False, "ankuendigung_aktiv %s" % _w29.get("ankuendigung_aktiv"))
         if os.path.exists(_O29.E1):
             _orig29 = _BA.aktiv
             try:
@@ -33522,8 +33527,16 @@ def paket_regel0_betrieb() -> None:
                _gesehen.get("tag") == "2026-09-13"
                and sorted((_gesehen.get("mk") or {}).get("monatsreihen", {}).get("spx_trend_deviation_std", {})) == ["2026-08"],
                str(_gesehen)[:160])
-        pruefe(P, "E-53 (0.1e): Betrieb mit 5 Stimmen, OHNE Entscheider, Block IN der Mail - der Entscheider bleibt pruefbar (s. o.)",
-               _k.get("stimmen") == 5 and _k["rollen"]["entscheider"]["an"] is False and _k.get("mail_block") is True, str(_k)[:160])
+        pruefe(P, "E-53 (0.1e): 5 Stimmen, OHNE Entscheider - der Entscheider bleibt pruefbar (s. o.)",
+               _k.get("stimmen") == 5 and _k["rollen"]["entscheider"]["an"] is False, str(_k)[:160])
+        # E-202 (28.11.2026, Nutzer: *"wenn diese nicht traegt kannst du diese vorerst ebenfalls stillegen bis wir einen ersatz fuer
+        # die LLM Nutzung haben"*): Pruefblock AUS - mail_block UND schatten false; dann uebergibt background._regel0_mails
+        # `pruefung=None`, und im Betrieb wird Gemini nicht mehr gefragt (Rechtslage §24.9, Gemini-Klausel unklar).
+        pruefe(P, "⚠️ E-202: Pruefblock stillgelegt - mail_block und schatten false, kein Gemini-Aufruf im REGEL0-Betrieb",
+               _k.get("mail_block") is False and _k.get("schatten") is False
+               and 'if _kat.get("mail_block") else' in io.open(os.path.join("scheduler", "background.py"), encoding="utf-8").read()
+               and 'if _kat.get("schatten") else None)' in io.open(os.path.join("scheduler", "background.py"), encoding="utf-8").read(),
+               "mail_block %s · schatten %s" % (_k.get("mail_block"), _k.get("schatten")))
         # R-4 AM SEITENEFFEKT (04.10.): hebel_screening_job mit Platzhaltern - im UNTERPROZESS, weil die Probe Modulwerte
         # ersetzt, die in diesem Lauf nicht in andere Pakete durchsickern duerfen. Kein Netz, keine Datei, keine Mail.
         import subprocess as _sp4
@@ -35129,15 +35142,201 @@ def paket_gesamtplan() -> None:
     alt = [k for k in genannt if stand[k] != "gilt"]
     pruefe(P, "jeder im Plan genannte REGISTRIERTE Befund gilt (%d genannt)" % len(genannt), not alt, ", ".join(alt))
     sch = _y.safe_load(open(_os.path.join("Basisinfos", "regel0_betrieb.yaml"), encoding="utf-8")) or {}
-    laufend = _re.findall(r"`(\w+_aktiv)`", text)
-    aus = [k for k in set(laufend) if k in sch and sch.get(k) is not True]
-    unbekannt = [k for k in set(laufend) if k not in sch and k != "spot_*_aktiv"]
+    # E-203 (28.11.2026): eine Planzeile, die ihren Schalter als ABGESCHALTET/STILLGELEGT nennt, ist kein "laufend" - fuer sie gilt
+    # die Gegenrichtung (Schalter muss false sein). Vorher galt jeder genannte Schalter als laufend; das Abschalten machte die
+    # Pruefung rot, obwohl Plan und Datei uebereinstimmten.
+    _abgesch = _re.compile(r"abgeschaltet|stillgelegt", _re.IGNORECASE)
+    laufend, ausgewiesen = set(), set()
+    for _z in text.splitlines():
+        for _k in _re.findall(r"`(\w+_aktiv)`", _z):
+            (ausgewiesen if _abgesch.search(_z) else laufend).add(_k)
+    laufend -= ausgewiesen
+    aus = [k for k in laufend if k in sch and sch.get(k) is not True]
+    unbekannt = [k for k in laufend | ausgewiesen if k not in sch and k != "spot_*_aktiv"]
     pruefe(P, "⚠️ jeder im Plan als laufend genannte Schalter steht in regel0_betrieb.yaml auf true", not aus and not unbekannt,
-           "aus: %s · unbekannt: %s" % (", ".join(aus) or "-", ", ".join(unbekannt) or "-"))
+           "aus: %s · unbekannt: %s" % (", ".join(sorted(aus)) or "-", ", ".join(sorted(unbekannt)) or "-"))
+    an = [k for k in ausgewiesen if k in sch and sch.get(k) is not False]
+    pruefe(P, "⚠️ jeder im Plan als abgeschaltet genannte Schalter steht in regel0_betrieb.yaml auf false (%d genannt)" % len(ausgewiesen),
+           not an, "an: %s" % (", ".join(sorted(an)) or "-"))
     for k in ("spot_mitnahme_aktiv", "spot_upbit_aktiv", "spot_abbau_aktiv"):
         pruefe(P, "Spot-Schalter %s steht auf true (Plan §2: B1/B3/B4 laufen)" % k, sch.get(k) is True)
     pruefe(P, "⛔ die alte Kette ist stillgelegt, wie Plan §2 sagt (rollen_job.ALTE_KETTE_STILLGELEGT)", _RJ.ALTE_KETTE_STILLGELEGT is True)
 
+
+def paket_siegelzeit() -> None:
+    """28.11.2026 (E-200): VERSIEGELTE PRUEFZEIT ("Siegelzeit") AB 01.12.2026 - die Inventur (``siegelzeit.py``).
+
+    ⚠️⚠️ Daten AB dem Stichtag dienen nur dem EINEN bestaetigenden Test einer vorab committeten Regel. Die Inventur DURCHSUCHT das
+    Projekt nach SQLite-Dateien (am Dateikopf erkannt) und meldet jede mit Werten ab dem Stichtag OHNE Marke ``_siegelzeit``.
+    Geprueft wird am SEITENEFFEKT, mit bekannter Wahrheit UND Gegenproben (Gegenpruefung 28.11.: zwei Pruefungen der ersten Fassung
+    waren immer gruen): Wegwerf-Datenbanken je Fall, eine -wal-Datenbank, die als UNVOLLSTAENDIG gelten muss, eine Generalprobe auf
+    den echten Daten mit Probe-Stichtag (muss melden), eine Seiteneffekt-Pruefung mit Gegenprobe (muss eine Aenderung erkennen)."""
+    P = "Siegelzeit"
+    import os as _os
+    import sqlite3 as _sq
+    import tempfile as _tf
+    from datetime import datetime as _dt, timedelta as _td, timezone as _tz
+
+    import siegelzeit as _SZ
+    import wegwerf as _W
+
+    pruefe(P, "Stichtag ist 01.12.2026 00:00 UTC (E-200), Marke _siegelzeit", _SZ.STICHTAG == "2026-12-01"
+           and _SZ.STICHTAG_MS == int(_dt(2026, 12, 1, tzinfo=_tz.utc).timestamp()) * 1000 and _SZ.MARKE == "_siegelzeit",
+           _SZ.STICHTAG)
+    _spaet = _dt(2027, 6, 1, tzinfo=_tz.utc)                  # ein Heute NACH dem Stichtag, damit die Faelle greifen koennen
+    _ms = _SZ.STICHTAG_MS + 3600000
+    _t = _tf.mkdtemp(prefix="siegelzeit_probe_")
+    _wal = None
+    try:
+        def _db(name: str, sql: list) -> str:
+            p = _os.path.join(_t, name)
+            c = _sq.connect(p)
+            for s in sql:
+                c.execute(s)
+            c.commit()
+            c.close()
+            return p
+        _faelle = {   # Datei: (SQL, soll gemeldet werden?)
+            "a_text_danach.db": (["CREATE TABLE k (symbol, stunde, close)", "INSERT INTO k VALUES ('X','2026-12-01 05:00',1)"], True),
+            "b_text_davor.db": (["CREATE TABLE k (symbol, stunde, close)", "INSERT INTO k VALUES ('X','2026-11-30 23:00',1)"], False),
+            "c_markiert.db": (["CREATE TABLE k (symbol, stunde, close)", "INSERT INTO k VALUES ('X','2026-12-02 00:00',1)",
+                               "CREATE TABLE _siegelzeit (hinweis)"], False),
+            "d_ms.db": (["CREATE TABLE m (code, release_ms)", "INSERT INTO m VALUES ('a', %d)" % _ms], True),
+            "e_sekunden.db": (["CREATE TABLE m (code, zeit)", "INSERT INTO m VALUES ('a', %d)" % (_SZ.STICHTAG_S + 60)], True),
+            "f_monat.db": (["CREATE TABLE u (symbol, monat, wert)", "INSERT INTO u VALUES ('X','2026-12',1)"], True),
+            "g_nur_abruf_neben_datum.db": (["CREATE TABLE k (symbol, datum, wert, geholt_am)",
+                                            "INSERT INTO k VALUES ('X','2026-10-01',1,'2026-12-05')"], False),
+            "h_plan.db": (["CREATE TABLE s (symbol, halte_kriterium_ziel_datum)", "INSERT INTO s VALUES ('X','2027-01-15')"], False),
+            "i_zukunft.db": (["CREATE TABLE s (symbol, datum)", "INSERT INTO s VALUES ('X','2030-01-01')"], False),
+            "j_termin_vorab.db": (["CREATE TABLE reihe (quelle, datum, bekannt_ab, geholt)",
+                                   "INSERT INTO reihe VALUES ('termin','2027-03-17','2027-01-01','2026-11-01')"], False),
+            "k_termin_neu.db": (["CREATE TABLE reihe (quelle, datum, bekannt_ab, geholt)",
+                                 "INSERT INTO reihe VALUES ('termin','2027-03-17','2026-12-10','2026-12-12')"], True),
+            "l_gross.db": (["CREATE TABLE k (symbol, stunde, close)",
+                            "WITH RECURSIVE n(i) AS (SELECT 1 UNION ALL SELECT i+1 FROM n WHERE i<3000) "
+                            "INSERT INTO k SELECT 'X', '2026-01-01 00:00', i FROM n",
+                            "INSERT INTO k VALUES ('X','2027-02-01 00:00',0)"], True),
+            "m_momentaufnahme.db": (["CREATE TABLE price_cache (symbol, price, fetched_at)",
+                                     "INSERT INTO price_cache VALUES ('X',1,'2026-12-03T10:00:00Z')"], True),
+            "n_bekannt_leer.db": (["CREATE TABLE reihe (quelle, datum, bekannt_ab, geholt)",
+                                   "INSERT INTO reihe VALUES ('kurs','2026-12-04',NULL,'2026-12-05')"], True),
+            "o_punktdatum.db": (["CREATE TABLE r (symbol, datum)", "INSERT INTO r VALUES ('X','05.12.2026')"], True),
+            "p_ziffern_text.db": (["CREATE TABLE r (symbol, zeit TEXT)", "INSERT INTO r VALUES ('X','%d')" % _ms], True),
+            "q_mikrosekunden.db": (["CREATE TABLE r (symbol, ts)", "INSERT INTO r VALUES ('X', %d)" % (_ms * 1000)], True),
+            "r_preis_wie_zeit.db": (["CREATE TABLE p (symbol, einstieg_preis, datum)",
+                                     "INSERT INTO p VALUES ('X', %d, '2026-10-01')" % (_SZ.STICHTAG_S + 99)], False),
+            "s_englisch.db": (["CREATE TABLE r (symbol, pub_utc)", "INSERT INTO r VALUES ('X','2026-12-06T08:00:00Z')"], True),
+            "t_ohne_endung": (["CREATE TABLE k (symbol, stunde)", "INSERT INTO k VALUES ('X','2026-12-07 00:00')"], True),
+            # gemischte Werte in EINER Spalte (Nachpruefung 28.11.: ein gemeinsames max() verdeckte die echte Beobachtung)
+            "u_iso_neben_plan.db": (["CREATE TABLE r (symbol, datum)",
+                                     "INSERT INTO r VALUES ('X','2026-12-05'), ('Y','2030-01-01')"], True),
+            "v_punkt_gemischt.db": (["CREATE TABLE r (symbol, datum)",
+                                     "INSERT INTO r VALUES ('X','05.12.2026'), ('Y','30.11.2026')"], True),
+            "w_ziffern_neben_zukunft.db": (["CREATE TABLE r (symbol, zeit TEXT)", "INSERT INTO r VALUES ('X','%d'), ('Y','%d')"
+                                            % (_ms, int(_dt(2030, 1, 1, tzinfo=_tz.utc).timestamp()) * 1000)], True),
+            "x_zaehltext_neben_iso.db": (["CREATE TABLE r (symbol, datum)",
+                                          "INSERT INTO r VALUES ('X','2026-12-05'), ('Y','99')"], True),
+            "y_abrufstatus_kein_zeitpunkt.db": (["CREATE TABLE reihe (quelle, datum, bekannt_ab, geholt, abruf_status)",
+                                                  "INSERT INTO reihe VALUES ('termin','2027-03-17','2027-01-01','2026-11-01','ok')"],
+                                                 False),
+        }
+        for _n, (_sql, _soll) in _faelle.items():
+            _p = _db(_n, _sql)
+            _d = _SZ.pruefe_datei(_p, gross_zeilen=1000, ende_zeilen=100, heute=_spaet)
+            _ist = bool(_d["treffer"]) and not _d["markiert"]
+            pruefe(P, "Selbsttest %s: %s" % (_n, "gemeldet" if _soll else "nicht gemeldet"), _ist == _soll,
+                   "Treffer %s · Marke %s" % (_d["treffer"][:2], _d["markiert"]))
+        _e = _SZ.inventur(_t, gross_zeilen=1000, ende_zeilen=100, heute=_spaet)
+        _gem = sorted(_os.path.basename(p) for p, _x in _e["unmarkiert"])
+        _soll_ges = sorted(n for n, (_s, v) in _faelle.items() if v)
+        pruefe(P, "⚠️ Inventur ueber den Ordner meldet GENAU die Faelle mit Daten ab dem Stichtag ohne Marke (auch ohne Endung .db)",
+               _gem == _soll_ges and _e["markiert"] == [_os.path.join(_t, "c_markiert.db")],
+               "gemeldet %s · soll %s" % (_gem, _soll_ges))
+        # -wal: ein Wert, der nur dort steht, ist fuer immutable unsichtbar -> die Datei muss als UNVOLLSTAENDIG gelten
+        _pw = _os.path.join(_t, "w_wal.db")
+        _wal = _sq.connect(_pw)
+        _wal.execute("PRAGMA journal_mode=WAL")
+        _wal.execute("PRAGMA wal_autocheckpoint=0")
+        _wal.execute("CREATE TABLE k (symbol, stunde)")
+        _wal.execute("INSERT INTO k VALUES ('X','2026-12-08 00:00')")
+        _wal.commit()
+        _dw = _SZ.pruefe_datei(_pw, heute=_spaet)
+        pruefe(P, "⚠️⚠️ Gegenprobe -wal: Daten nur im -wal → Datei gilt als UNVOLLSTAENDIG (Fehler), nicht als sauber",
+               bool(_dw["fehler"]) and "wal" in _dw["fehler"], str(_dw["fehler"]))
+        _wal.close()
+        _wal = None
+        # Grosse Tabellen: die Kuerzung auf die juengsten Zeilen ist AKTIV (ein Wert ganz vorn wird nicht gesehen), der Volllauf
+        # sieht ihn (Nachpruefung 28.11.: ohne Kuerzung blieb der Selbsttest gruen)
+        _pv = _db("l2_gross_vorne.db", ["CREATE TABLE k (symbol, stunde, close)", "INSERT INTO k VALUES ('X','2027-02-01 00:00',0)",
+                                        "WITH RECURSIVE n(i) AS (SELECT 1 UNION ALL SELECT i+1 FROM n WHERE i<3000) "
+                                        "INSERT INTO k SELECT 'X', '2026-01-01 00:00', i FROM n"])
+        pruefe(P, "grosse Tabelle: die Kuerzung ist aktiv (Wert ganz vorn ungesehen) - der Volllauf (--voll) sieht ihn",
+               not _SZ.pruefe_datei(_pv, gross_zeilen=1000, ende_zeilen=100, heute=_spaet)["treffer"]
+               and bool(_SZ.pruefe_datei(_pv, gross_zeilen=1000, ende_zeilen=100, heute=_spaet, voll=True)["treffer"]))
+        _os.remove(_pv)
+        # Betriebs-DB: traegt neue Werte zwangslaeufig -> nur Auskunft, nie rot, nie markierbar
+        _os.makedirs(_os.path.join(_t, "betrieb"))
+        _pb = _db(_os.path.join("betrieb", "tradinginfotool.db"),
+                  ["CREATE TABLE api_health_status (quelle, last_error_at)", "CREATE TABLE price_history (symbol, date, close)",
+                   "INSERT INTO price_history VALUES ('X','2026-12-03',1)"])
+        _eb = _SZ.inventur(_os.path.join(_t, "betrieb"), heute=_spaet)
+        pruefe(P, "Betriebs-DB (tradinginfotool.db) mit Daten ab dem Stichtag: Auskunft, nicht unmarkiert",
+               [p for p, _x in _eb["betrieb"]] == [_pb] and not _eb["unmarkiert"], str(_eb["betrieb"])[:120])
+        # Seiteneffekt-Gegenprobe: DIESELBE Vergleichsfunktion wie unten fuer das Projekt muss eine echte Aenderung erkennen
+        _pa = _os.path.join(_t, "a_text_danach.db")
+        _v = _SZ.stand([_pa])
+        _c = _sq.connect(_pa)
+        _c.execute("INSERT INTO k VALUES ('Y','2026-12-09 00:00',2)")
+        _c.commit()
+        _c.close()
+        pruefe(P, "Gegenprobe Seiteneffekt: siegelzeit.veraendert() erkennt eine echte Aenderung",
+               _SZ.veraendert(_v) == [_pa], str(_SZ.veraendert(_v)))
+        pruefe(P, "Schutz: markiere() verweigert die Betriebs-DB, eine Marke ohne Grund und einen Pfad ohne SQLite-Datei",
+               _siegel_verweigert(lambda: _SZ.markiere(_pb, "x"))
+               and _siegel_verweigert(lambda: _SZ.markiere(_pa, "  "))
+               and _siegel_verweigert(lambda: _SZ.markiere(_os.path.join(_t, "tippfehler.db"), "x"))
+               and not _os.path.exists(_os.path.join(_t, "tippfehler.db")))
+        _SZ.markiere(_pa, "Selbsttest")
+        pruefe(P, "markiere() setzt die Marke auf einer Messkopie - danach nicht mehr gemeldet",
+               not _SZ.pruefe_datei(_pa, heute=_spaet)["treffer"] or _SZ.pruefe_datei(_pa, heute=_spaet)["markiert"])
+    finally:
+        if _wal is not None:
+            _wal.close()
+        _W.aufraeumen(_t)
+
+    _wurzel = _os.path.dirname(_os.path.abspath(__file__))
+    _vorher = _SZ.stand(_SZ.datenbanken(_wurzel))
+    _neben = lambda: {f for p in _vorher for f in (p + "-wal", p + "-shm", p + "-journal") if _os.path.exists(f)}
+    _neben_vorher = _neben()
+    _e = _SZ.inventur(_wurzel)
+    _probe = (_dt.now(_tz.utc) - _td(days=40)).strftime("%Y-%m-%d")
+    _g = _SZ.inventur(_wurzel, stichtag=_probe)
+    _geaendert = _SZ.veraendert(_vorher)
+    pruefe(P, "⚠️⚠️ ohne Seiteneffekt: keine Datenbank geaendert, keine -wal/-shm/-journal neu angelegt (zwei Inventurlaeufe)",
+           not _geaendert and _neben() <= _neben_vorher, "%d Dateien · geaendert %s · neu %s"
+           % (len(_vorher), _geaendert[:3], sorted(_neben() - _neben_vorher)[:3]))
+    pruefe(P, "⚠️⚠️ Generalprobe auf den echten Daten: mit Probe-Stichtag (heute - 40 T) meldet die Inventur Dateien",
+           len(_g["unmarkiert"]) + len(_g["markiert"]) > 0, "Probe-Stichtag %s · %d gemeldet, z. B. %s" % (
+               _probe, len(_g["unmarkiert"]), ", ".join(_os.path.relpath(p, _wurzel) for p, _x in _g["unmarkiert"][:3])))
+    pruefe(P, "⚠️⚠️⚠️ keine Datei im Projekt traegt Daten ab dem Stichtag OHNE Marke _siegelzeit (E-200)",
+           not _e["unmarkiert"], "%d SQLite-Dateien durchsucht · %s · Hinweise: %s" % (
+               _e["dateien"], "; ".join("%s %s" % (_os.path.relpath(p, _wurzel), t[:2]) for p, t in _e["unmarkiert"][:5]) or "-",
+               "; ".join("%s: %s" % (_os.path.relpath(p, _wurzel), h) for p, h in _e["hinweise"][:5]) or "-"))
+    pruefe(P, "jede SQLite-Datei im Projekt ist vollstaendig lesbar (sonst sieht die Inventur sie nicht ganz)", not _e["fehler"],
+           "; ".join("%s: %s" % (_os.path.relpath(p, _wurzel), f) for p, f in _e["fehler"][:5]) or "-")
+    pruefe(P, "Auskunft: die Betriebs-DB traegt Daten ab dem Stichtag (erwartet; Messleser schneiden dort in Stufe 2 ab)", True,
+           "; ".join("%s %s" % (_os.path.relpath(p, _wurzel), t[:2]) for p, t in _e["betrieb"]) or "-")
+    _roh = _SZ.rohdateien_nach(_wurzel)
+    pruefe(P, "Auskunft: Rohdateien unter data/ (zip, json, csv, pkl), nach dem Stichtag geaendert - sie tragen keine Marke",
+           True, "%d · %s" % (len(_roh), ", ".join(_os.path.relpath(p, _wurzel) for p in _roh[:5]) or "-"))
+
+
+def _siegel_verweigert(f) -> bool:
+    try:
+        f()
+        return False
+    except ValueError:
+        return True
 
 PAKETE = {"0": paket_0, "1": lambda: (paket_1(), paket_1_schema()),
           "2": paket_2, "3": paket_3, "4": paket_4, "5": paket_5,
@@ -35250,7 +35449,8 @@ PAKETE = {"0": paket_0, "1": lambda: (paket_1(), paket_1_schema()),
           "Messbasen": paket_messbasen,
           "Betriebsreihen": paket_betriebsreihen,
           "Hochrechnung": paket_hochrechnung,
-          "Messstandard": paket_messstandard}
+          "Messstandard": paket_messstandard,
+          "Siegelzeit": paket_siegelzeit}
 
 
 class _Mitschnitt:
