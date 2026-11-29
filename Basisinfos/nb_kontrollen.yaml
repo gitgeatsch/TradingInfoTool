@@ -758,7 +758,7 @@ kontrollen:
     titel: "E-207 K1-K3: Momentkurse aller Klassen von Bitpanda (neue Schnittstelle), Rueckfall OKX/CoinGecko nur fuer Krypto"
     seit: "2026-11-29"
     paket: Kursquelle
-    commit: ""
+    commit: 545d2d50
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log je 15 min 'Bitpanda-Kurse: N zugeordnet, N mit Kurs, 0 ohne Zuordnung ... USD je EUR 1,0x' (Desktop-Probe 64/64); keine Zeile 'Kurs-Rueckfall' im Normalbetrieb; price_cache juengste Zeile je Symbol mit quelle=bitpanda (Krypto UND Wertpapiere); Statusseite Kurse frisch (< 30 min); Hebelfuehrung/Liquidationsabstand laeuft weiter; Laufzeit des Kursjobs < 3 min"
     faellig_bis: "2026-12-06"
@@ -767,7 +767,7 @@ kontrollen:
     titel: "E-207: Yahoo holt nur noch Wertpapiere ohne frischen Bitpanda-Kurs (Vorstufe zu K4 'Yahoo-Momentkurse aus')"
     seit: "2026-11-29"
     paket: Kursquelle
-    commit: ""
+    commit: 545d2d50
     art: manuell
     nachweis: "Log 'Wertpapier-Preis-Refresh: alle Wertpapierkurse frisch von Bitpanda - kein Yahoo-Abruf' bzw. 'Kursjob laeuft gerade (Bitpanda) - dieser Takt entfaellt'; kein Yahoo-Kurs (quelle=yahoo) juenger als der Bitpanda-Kurs desselben Symbols; Portfoliowert unveraendert plausibel. Danach Vorlage K4 an den Nutzer"
     faellig_bis: "2026-12-06"
@@ -776,7 +776,7 @@ kontrollen:
     titel: "E-207 K6/K7: REGEL0-Mail und Bitpanda-Katalog ohne die alte Schnittstelle api.bitpanda.com (Abschaltung 31.01.2027)"
     seit: "2026-11-29"
     paket: Kursquelle
-    commit: ""
+    commit: 545d2d50
     art: manuell
     nachweis: "Naechste REGEL0-Signalmail: Zeile 'Bitpanda ... USD, Binance ... (Abweichung ...)' statt 'nicht gegengeprueft', Kurs jetzt EUR vorhanden; keine Logzeile 'REGEL0-Mail: Live-Kurse nicht abrufbar'; Ampel 'bitpanda' (alter Katalog) ohne neue Abrufe, Ampel 'bitpanda_public' gruen; hebel_screening_job ohne Stacktrace 'v3/assets'"
     faellig_bis: "2026-12-20"
@@ -785,7 +785,7 @@ kontrollen:
     titel: "E-207 K8: Ablaufdatum des Bitpanda-Hauptschluessels von Bitpanda gemerkt (einmal je Tag)"
     seit: "2026-11-29"
     paket: Kursquelle
-    commit: ""
+    commit: 545d2d50
     art: manuell
     nachweis: "meta schluessel_bitpanda_ablauf_api_stand vom Tag des Neustarts; Wert leer, solange der Schluessel kein Ablaufdatum hat (Desktop-Probe 29.11.: null); keine Logzeile 'Ablaufdatum des BITPANDA_API_KEY nicht abrufbar'"
     faellig_bis: "2026-12-06"
