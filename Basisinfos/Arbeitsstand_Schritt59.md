@@ -1023,6 +1023,29 @@ Behoben am 26.10.: Wegwerf (`p82_gegenprobe`), Kontrollen (K-SP-6 neu befristet,
 - **29.11. Zinskurve vorgelegt und Altcode vermessen** (Nutzer: *„erst zinskurve“*, Umbau oder Neubau mit Dashboard nach den Datenquellen, *„prüfe im Detail ob das erforderlich ist und wie hoch der Aufwand ist“*): Voranalyse §24.12 — ^TNX/^IRX ohne laufenden Leser, FRED liefert dieselben Größen in `makro_lage`, Empfehlung abschalten; Nebenbefund Fail-open in `regel0_llm.lade()`. §25 — 405.733 Zeilen: Betrieb lebend 27 %, gesperrt 4 %, Suite 22 %, von nichts erreicht 46 %; Mess- und Betriebscode verflochten (REGEL0-Rechnung importiert `messe_*`); Wege A–E mit Aufwand, Empfehlung jetzt höchstens B, Rest mit dem Grundsatz. Drei Wege (eigener Graph, unabhängige Gegenprüfung, `zeige_modulkarte --tot`), Zahlen übereinstimmend. Nichts entschieden, nichts gebaut.
 - **29.11. E-205 Zinskurve abgeschaltet** (Nutzer: *„Weg 1 abschalten“*): siebter Schalter `yahoo_zinskurve` in `quellen_schalter.yaml` — `lagebild_reihen`, `hole_zinsen` (auch von Hand) und `get_zinskurve` rufen nichts mehr ab, Datenfrische „aus“; Nebenbefund behoben: `regel0_llm.VORGABE` fail-closed (`mail_block`/`schatten` False). Gegenprüfung: kein Fehler, zwei Risiken behoben (Kopplung Prüfblock ↔ Zinskurvenquelle; Suite-Test ohne Attrappe → Attrappe und `_ohne_statusbuchung`). Paket Quellenschalter 30 grün. Wirkt nach NB-Pull **und Neustart** (K-ZINS-AUS-1). Nichts committet.
 
+### Stand 29.11.2026 — Neuordnung in drei Phasen (E-206)
+
+- Nutzer 29.11.: *„ok das ganze ist nun etwas chaotisch - bringen wir das in struktur …“* (1. beenden, 2. Wege/Messungen für den
+  Grundsatz, 3. Umbau oder Neubau); Einschätzung: Reihenfolge richtig, P2 mit Frist und fester Liste, Kriterien für P3 vorab;
+  fachliche Neigung Neubau des Rahmens mit Übernahme, nicht entschieden. Nutzer: *„Ja, eintragen“* → **E-206**.
+- Gesamtplan §5: Absatz „Reihenfolge ab 29.11.2026“, je Zeile die Phase; **G23** Kleinpunkte neu (Z-3-Mail, doppeltes
+  `paket_haltedauer`, `referenz_spy`, drei rote Prüfungen). Plan 24.990 → 24.978 Zeichen.
+- **Gekürzt, alte Fassung hier festgehalten:**
+  - **G18** Nächstes war: ✔ Voranalyse 06.11. E-170 · ✔ M0 Drift −0,08 % · ✔ M1 E-173 0/9 trägt · Scheideweg: S8 E-178 · Ursachen:
+    LLM urteilt über Markt; Tor 1, W-VIII, W-II tragen nicht → Asset-Info bis W-XVII erschöpft; A4 E-176, _gdelt_roh E-177 ·
+    E-187–E-198: W-IV/XI–XVIII vorgemerkt, W-III/V/VI/VII entfallen; Katalog §20; REGEL0 E-199; Prüfzeit ab 01.12. E-200; offen
+    W-XIX Marktlage, dann Grundsatz Umbau oder Neubau (Altcode §25).
+  - **G19** Stand war zusätzlich: Befund-Karte B1 und Anzeige B5/Mail erst mit B3 nach G7 Stufe 2; NB: K-AL-2 nach Einschalten.
+  - **G7** war: Stufe 1 (05.–10.11.), Prompts eingefroren 06.11.; Nächstes: je Hauptsicht einmal messen (Stufe 2), Tageskontingent
+    über das Anfragebuch `data/_g7/anfragen.csv`.
+  - **G8** war: Ablauf eines Pulls Voranalyse G8 §5 · G8b = Bau B1–B6 + Ebenen 2/3 (Unterbau → G19), Mail mit beiden Blöcken
+    (Bauplan A3/A4); Prüfer v2 ersetzt Z-1; GDELT-Abruf am NB mit zwei Wochen Nachweis (Laufzeit §7, vorher klären: kurzes Fenster
+    = Viertelstundenwerte?, §7.4; sonst c neu vorlegen, G7 §9.2); S7 live mit Beständen (G7 §9.1); Wal-Fünftel als Fakt (G16);
+    G8b nach G7 und G18, eigene Abstimmung.
+  - **G4** Nächstes war: NB-Einbau mit G8b · für S5/S6 später: JGB 10J, Kimchi-Prämie, ECOS (G5) · bei häufiger GDELT-Sperre im
+    Betrieb: GKG-Rohdateien; Abrufer „für Historie und laufend (Einbinden A)“.
+  - **G6** war: „Suche läuft weiter“ — jetzt ruht sie bis P3.
+
 ## Feste Regeln für die Zusammenarbeit (Kurzform)
 
 - Schritt für Schritt: Voranalyse → Abstimmung → bauen → prüfen → gegenprüfen → Doku → Commit nur auf Ja → NB-Kontrolle

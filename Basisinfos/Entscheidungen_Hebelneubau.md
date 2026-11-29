@@ -3009,3 +3009,44 @@ Nutzer 29.11.: *„Weg 1 abschalten“* — auf die Vorlage Voranalyse §24.12 (
 
 **Betrieb:** wirkt mit dem **nächsten NB-Pull und einem Neustart der App** (zusammen mit E-202 bis E-204); NB-Kontrolle
 **K-ZINS-AUS-1**. Nichts committet.
+
+
+# E-206 · Neuordnung in drei Phasen: Abschließen → Grundlagen für den Grundsatz → Umbau oder Neubau (29.11.2026)
+
+Nutzer 29.11.: *„ok das ganze ist nun etwas chaotisch - bringen wir das in struktur. 1. Alles nicht relevante bzw. kritische Punkte
+beenden. Alternativen suchen und bewerten optional. 2. Wege und Messungen für Grundsatzentscheidungen 3. Entscheidung ob Umbau oder
+Neubau. wie siehst du das als Experte?“* — auf die Einschätzung (Reihenfolge richtig, mit Frist für P2 und Kriterien vorab):
+*„Ja, eintragen“*.
+
+**Entschieden — die Reihenfolge im Gesamtplan §5 gilt ab jetzt in drei Phasen:**
+
+- **P1 Abschließen** (kurz, keine Messung). Grundsatz: **stilllegen statt ersetzen** — ein Ersatz wird nur gesucht und bewertet,
+  wo ein laufender Leser die Daten braucht (Muster E-204/E-205). Inhalt:
+  - NB-Pull + Neustart für E-202 bis E-205, dann die Kontrollen K-LLM-AUS-1, K-ANK-AUS-1, K-QUELLEN-AUS-1, K-ZINS-AUS-1;
+    dazu die G8a-Kontrollen K-W3-S2, K-G14-1 und der NB-Export für G11.
+  - G22 Weg 3 (Wertpapierkurse; einziger laufender Leser: Portfoliowert) und Weg 4 (CoinGecko-Historie) — je eine Vorlage.
+  - G7 abschließen (Stufen 4/5 laufen nur bei Befund in Stufe 2/3; es gab keinen).
+  - G23 Kleinpunkte: Mail „Z-3 AUSGELOEST“ täglich am NB, doppeltes `paket_haltedauer`, `referenz_spy` in `bestand.py`, drei
+    bekannte rote Suite-Prüfungen — je beheben oder als bekannt führen.
+  - **Kein Altcode-Aufräumen vor P3**, auch nicht Weg B (Voranalyse §25): bei einem Neubau wäre die Arbeit verloren.
+- **P2 Grundlagen für den Grundsatz.** Nur was die Antwort auf „Umbau oder Neubau, mit welchem Ziel“ ändern kann. **Liste und Frist
+  werden vor Beginn festgelegt** (eigene Vorlage); was bis zur Frist nicht trägt, gilt als „trägt nicht“. Kandidaten:
+  - W-XIX Marktlage außerhalb Krypto (Fed, Liquidität, Aktien/KI, Energie, Edelmetalle; je Horizont);
+  - was heute trägt: REGEL0-Wiedervorlage (E-199), W-XI mit Q5 je Wert;
+  - Zielbild: Ideenkatalog §20, W-XVIII eigene Strategien, Mindestziel Dashboard mit Mail (E-197), Eckpunkte G20/G21.
+  - **In den Rückstand des künftigen Systems**, nicht in den Grundsatz: W-IV, W-XII bis W-XVII.
+  - Prüfzeit ab 01.12. (E-200): entwickelt wird nur auf Daten davor.
+- **P3 Umbau oder Neubau.** Die Kriterien stehen am Ende von P2 fest, bevor entschieden wird: Zielbild erfüllt (Signale je
+  Strategie × Marktphase × Assetklasse, E-197) · Übernahmeanteil (27 % des Codes lebt, REGEL0-Rechnung bitgleich) · Verflechtung
+  Mess-/Betriebscode (Altcode §25) · Aufwand · Risiko für den laufenden Betrieb. Dorthin auch G4, G5, G6, G8b, G10, G15 und B1/B3/B5
+  aus G19.
+
+**Fachliche Neigung (keine Entscheidung):** neuer, sauber gegliederter Rahmen (Daten · Bewertung · Signale · Dashboard/Mail), in
+den die bewährten Teile übernommen werden (Datenabrufe, REGEL0-Rechnung, Bestand, Messnorm, Prüfmethodik); Parallelbetrieb am NB,
+bis das Neue sich bewährt hat — kein großer Wurf auf einmal. Endgültig erst nach P2 (Regel: Grundsatz erst nach allen Optionen).
+
+**Warnung, die zur Phase P2 gehört:** das Projekt hat sich bisher in Messungen verloren (*„wir scheitern am Potential, weil wir nur
+messen“*). Darum Frist und feste Liste — sonst wird P2 zur Endlosschleife.
+
+**Gesamtplan:** Absatz „Reihenfolge ab 29.11.2026“ über §5.1, Spalte „Nächstes“ je Zeile mit der Phase; G23 neu; G4, G7, G8, G18
+gekürzt (alte Fassungen im Arbeitsstand, Stand 29.11.). Nichts committet.
