@@ -1046,6 +1046,8 @@ Behoben am 26.10.: Wegwerf (`p82_gegenprobe`), Kontrollen (K-SP-6 neu befristet,
     Betrieb: GKG-Rohdateien; Abrufer „für Historie und laufend (Einbinden A)“.
   - **G6** war: „Suche läuft weiter“ — jetzt ruht sie bis P3.
 
+- **29.11. P1 begonnen — NB-Pull vorbereitet** (Nutzer: *„Starte mit P1 – NB-Pull vorbereiten“*; Hinweis Neudesign, Nutzung und Oberfläche abstimmen, Dashboard künftig als Mobile-App am Handy → in E-206 als Eingang für P2). NB steht auf `100b8696` (17.11.); der Pull bringt 13 Commits bis `ef01b274`, Betriebscode in 17 Dateien. Geprüft: 16 geänderte Betriebsdateien kompilieren, Import der Betriebsmodule ohne Fehler und ohne Schreibzugriff auf die Standard-DB, Schalterstand 6 aus / Kurse an, Prüfblock aus. **Gegenprüfung** (unabhängig, nur lesend): nichts Schweres — kein neuer Job, keine neue Abhängigkeit, `finales_llm`/`siegelzeit` ohne Importweg aus dem Betrieb; leicht: zwischen Pull und Neustart gemischter Stand (entfällt, weil die App vor dem Pull beendet wird), `asset_lage.lauf` ohne ALTER für `datei_kb` (am NB keine Datei), andere LLM-Wege ungeprüft → Nachweis K-ZINS-AUS-1 präzisiert. `nb_kontrollen.yaml`: Commits für K-LLM-AUS-1/K-ANK-AUS-1 (`cb3b5184`) und K-QUELLEN-AUS-1/K-ZINS-AUS-1 (`92784d6c`). Anleitung `NB_Pull_29_11.txt` im Austauschordner. Am 30.11. fällig: K-SP-5, K-W1-MAIL, K-AL-2.
+
 ## Feste Regeln für die Zusammenarbeit (Kurzform)
 
 - Schritt für Schritt: Voranalyse → Abstimmung → bauen → prüfen → gegenprüfen → Doku → Commit nur auf Ja → NB-Kontrolle

@@ -13,7 +13,7 @@
 #   3. kein Betriebs-Commit ohne Eintrag: die Suite verlangt, dass diese Datei nicht aelter ist als der juengste Commit an
 #      Betriebscode (agent/, scheduler/, importer/, remote/, ui/, database/, Basisinfos/regel0_*.yaml).
 #   4. eine Quelle: das Memory verweist nur noch hierher.
-stand: "2026-11-28"
+stand: "2026-11-29"
 kontrollen:
   # ---- offen ------------------------------------------------------------------------------------------------------------
   - id: K-ANK-1
@@ -721,7 +721,7 @@ kontrollen:
     titel: "E-202: REGEL0-Pruefblock stillgelegt (regel0_llm.yaml mail_block + schatten false) - im Betrieb KEIN Gemini-Aufruf mehr"
     seit: "2026-11-28"
     paket: Regel0Betrieb
-    commit: ""
+    commit: cb3b5184
     art: manuell
     nachweis: "Nach dem Pull und Neustart, naechster NB-Export: llm_kontingent.heute_je_quelle ohne gemini-Zeile bzw. anzahl 0 an jedem Tag nach dem Pull; llm_aufrufe_heute gemini 0; naechste REGEL0-Signalmail OHNE Block PRUEFUNG DURCH DIE ROLLEN; Mail kommt weiter"
     faellig_bis: "2026-12-20"
@@ -730,7 +730,7 @@ kontrollen:
     titel: "E-203: Binance-Ankuendigungen abgeschaltet (regel0_betrieb.yaml ankuendigung_aktiv false) - kein Abruf von binance.com/bapi mehr"
     seit: "2026-11-28"
     paket: Regel0Betrieb
-    commit: ""
+    commit: cb3b5184
     art: manuell
     nachweis: "Nach dem Pull, naechster NB-Export: Schalterstand ankuendigung_aktiv aus (Statusseite 'Binance-Ankuendigungen (O29)': aus); Teilexport BINANCE-ANKUENDIGUNGEN ohne neue Laeufe nach dem Pull (der Job kehrt bei Schalter aus STILL zurueck, ohne Logzeile); REGEL0-Signalmail ohne Ankuendigungszeile, Mail kommt weiter"
     faellig_bis: "2026-12-20"
@@ -739,7 +739,7 @@ kontrollen:
     titel: "E-204: Yahoo ETF-Stueckzahl, Fundamentaldaten, S&P-Historie, Screener-Automatik und FINRA abgeschaltet (Basisinfos/quellen_schalter.yaml)"
     seit: "2026-11-29"
     paket: Quellenschalter
-    commit: ""
+    commit: 92784d6c
     art: manuell
     nachweis: "Nach Pull UND Neustart der App, naechster NB-Export: Statusseite zeigt die fuenf Quellen-Schalter 'aus' und yahoo_wertpapierkurse 'an'; Datenfrische fuehrt etf_bestand, finra, yfinance mit Urteil 'aus' (keine Mail 'JOB externe_reihen'); Log zeigt je Lauf 'Quelle aus (quellen_schalter ...)' fuer ETF-Bestaende, Leerverkaufspositionen, Fundamentaldaten, SPX-Historie; Screener-Tab ohne automatischen Scan; Statusseite 'Schalterdatei quellen_schalter.yaml: in Ordnung'; Export-Abschnitt externe_reihen fuehrt etf_bestand/finra/yfinance unter 'abgeschaltet', nicht 'veraltet'; Wertpapierkurse und Portfoliowert laufen weiter"
     faellig_bis: "2026-12-20"
@@ -748,9 +748,9 @@ kontrollen:
     titel: "E-205: Zinskurve ^TNX/^IRX abgeschaltet (quellen_schalter yahoo_zinskurve), LLM-Pruefblock fail-closed"
     seit: "2026-11-29"
     paket: Quellenschalter
-    commit: ""
+    commit: 92784d6c
     art: manuell
-    nachweis: "Nach Pull UND Neustart der App, naechster NB-Export: Statusseite zeigt quelle_yahoo_zinskurve 'aus'; Datenfrische fuehrt zinskurve mit Urteil 'aus' (keine Mail); Log zeigt in lagebild_reihen 'Zinskurve: Quelle aus (quellen_schalter yahoo_zinskurve, E-205)'; Netto-Liquiditaet und Fear & Greed weiter frisch; llm_aufrufe_heute im Betrieb 0"
+    nachweis: "Nach Pull UND Neustart der App, naechster NB-Export: Statusseite zeigt quelle_yahoo_zinskurve 'aus'; Datenfrische fuehrt zinskurve mit Urteil 'aus' (keine Mail); Log zeigt in lagebild_reihen 'Zinskurve: Quelle aus (quellen_schalter yahoo_zinskurve, E-205)'; Netto-Liquiditaet und Fear & Greed weiter frisch; llm_aufrufe_heute im Betrieb 0 (sonst Herkunft je Weg klaeren - z. B. Marktscan-Erfolgsmessung, background.py ~1335; nicht E-205, Gegenpruefung 29.11.)"
     faellig_bis: "2026-12-20"
     status: offen
   # ---- Historie (erfuellt / abgeloest), aus dem Memory uebernommen mit Beleg ---------------------------------------------

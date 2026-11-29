@@ -3048,5 +3048,7 @@ bis das Neue sich bewährt hat — kein großer Wurf auf einmal. Endgültig erst
 **Warnung, die zur Phase P2 gehört:** das Projekt hat sich bisher in Messungen verloren (*„wir scheitern am Potential, weil wir nur
 messen“*). Darum Frist und feste Liste — sonst wird P2 zur Endlosschleife.
 
+**Nutzerhinweis beim Start von P1 (29.11., Eingang für das Zielbild in P2, keine Entscheidung):** *„Ob die aktuelle Software weiterläuft hängt vom Ergebnis ab aber aktuell bin ich der Meinung es muss neu designt werden. Vor allem die Nutzung also was leistet das System und die Oberfläche müssen wir abstimmen - das Dashboard wäre nach meinen Vorstellungen zukünftig als Mobile app am handy die bessere Lösung für mich (nur ein Hinweis von mir).“* → in P2 zuerst **Nutzung** (was leistet das System) und **Oberfläche** abstimmen, die Variante **Dashboard am Handy** beim Grundsatz ausdrücklich vorlegen (nur kostenfreie Wege).
+
 **Gesamtplan:** Absatz „Reihenfolge ab 29.11.2026“ über §5.1, Spalte „Nächstes“ je Zeile mit der Phase; G23 neu; G4, G7, G8, G18
 gekürzt (alte Fassungen im Arbeitsstand, Stand 29.11.). Nichts committet.
