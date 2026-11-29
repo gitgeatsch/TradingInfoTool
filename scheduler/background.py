@@ -236,7 +236,7 @@ def refresh_prices_job(client, conn_factory, watchlist_provider) -> bool:
     _job_started_at["refresh_prices"] = time.monotonic()
     conn = conn_factory()
     try:
-        snapshots = client.fetch_price_snapshots(watchlist)
+        snapshots = _kurse_holen(client, conn, watchlist)
         # ⚠️ JE COIN FEHLERTOLERANT (15.09.2026, Befund 2.455-preis-ueberlauf):
         # ein einziger nicht speicherbarer Wert (ETH-Volumen ueber 2^63) riss
         # ab 07:49 den GANZEN Abruf mit - alle Kryptopreise blieben stehen.
@@ -256,6 +256,12 @@ def refresh_prices_job(client, conn_factory, watchlist_provider) -> bool:
         logger.info("Preis-Refresh: %d/%d Assets aktualisiert",
                     len(snapshots) - len(verworfen), len(watchlist))
         _record_job_success_for_backoff("refresh_prices")
+        # K5 (E-207): price_cache auf 24 h kuerzen - nur am Betriebsgeraet, hoechstens alle 20 h.
+        try:
+            import api.bitpanda_kurse as _BK
+            _BK.kuerze_price_cache(conn)
+        except Exception:                                  # noqa: BLE001
+            logger.exception("price_cache kuerzen fehlgeschlagen")
     except Exception as exc:
         logger.exception("Preis-Refresh fehlgeschlagen")
         _notify_job_failure("refresh_prices", f"Preis-Refresh fehlgeschlagen: {exc}")
@@ -265,6 +271,46 @@ def refresh_prices_job(client, conn_factory, watchlist_provider) -> bool:
         refresh_prices_lock.release()
         _job_started_at.pop("refresh_prices", None)
     return True
+
+
+def _kurse_holen(client, conn, watchlist) -> list:
+    """E-207 (29.11.2026, G22 Weg 4 A2): die Kurskette je Asset.
+
+        1  Bitpanda `/v1/tickers/{assetId}` - ALLE Klassen, in EUR, der Handelskurs
+        2  OKX <SYMBOL>-USDT - nur Krypto ohne Bitpanda-Kurs (Nutzer 29.11.: OKX als Rueckfall)
+        3  CoinGecko `/simple/price` - nur Krypto, die danach noch fehlt
+    Wertpapiere ohne Bitpanda-Kurs holt weiter der Yahoo-Job (bis K4) - sonst bleiben sie
+    sichtbar veraltet. Ohne `BITPANDA_API_KEY` laeuft es wie vor E-207 (OKX braucht den
+    USD-Kurs aus Bitpanda und faellt dann aus): alles Krypto von CoinGecko."""
+    import os
+    import api.bitpanda_kurse as BK
+
+    bp, bericht = [], None
+    api_key = os.environ.get("BITPANDA_API_KEY")
+    if api_key:
+        try:
+            bp, bericht = BK.hole_snapshots(watchlist, conn, api_key)
+            _neu = BK.merke_ohne_zuordnung(conn, bericht)
+            logger.info(bericht.zeile())
+            if bericht.fehler:
+                logger.warning("Bitpanda-Kurse: %s - Rueckfall OKX/CoinGecko fuer Krypto", bericht.fehler)
+            if bericht.ohne_zuordnung and _neu:
+                logger.warning("Bitpanda-Kurse ohne eindeutige Zuordnung: %s",
+                               "; ".join("%s (%s)" % kv for kv in sorted(bericht.ohne_zuordnung.items())))
+        except Exception:                                  # noqa: BLE001
+            logger.exception("Bitpanda-Kurse fehlgeschlagen - Rueckfall OKX/CoinGecko fuer Krypto")
+            bp, bericht = [], None
+    hat = {s.symbol for s in bp}
+    rest = [a for a in watchlist if getattr(a, "symbol", None) not in hat]
+    okx = BK.okx_rueckfall(rest, bericht.usd_je_eur if bericht else None) if rest else []
+    hat |= {s.symbol for s in okx}
+    rest_krypto = [a for a in rest if BK.ist_krypto(a) and getattr(a, "symbol", None) not in hat]
+    cg = client.fetch_price_snapshots(rest_krypto) if rest_krypto else []
+    if okx or cg:
+        logger.info("Kurs-Rueckfall: %d von OKX (%s), %d von CoinGecko (%s)",
+                    len(okx), ", ".join(sorted(s.symbol for s in okx)) or "-",
+                    len(cg), ", ".join(sorted(s.symbol for s in cg)) or "-")
+    return bp + okx + cg
 
 
 def refresh_securities_prices_job(client, conn_factory, watchlist_provider) -> bool:
@@ -282,6 +328,11 @@ def refresh_securities_prices_job(client, conn_factory, watchlist_provider) -> b
         logger.info("Wertpapier-Preis-Refresh: Quelle aus (quellen_schalter "
                     "yahoo_wertpapierkurse) - kein Abruf.")
         return False
+    # E-207 (Gegenpruefung 29.11.): laeuft gerade der Kursjob (Bitpanda fuer alle Klassen), wartet Yahoo
+    # einen Takt - sonst ueberschriebe ein spaeterer Yahoo-Zeitstempel den Handelskurs (Neustart: 5 s Versatz).
+    if refresh_prices_lock.locked():
+        logger.info("Wertpapier-Preis-Refresh: Kursjob laeuft gerade (Bitpanda) - dieser Takt entfaellt")
+        return False
     if not refresh_securities_lock.acquire(blocking=False):
         logger.info("Wertpapier-Preis-Refresh: bereits in Ausführung - übersprungen")
         return False
@@ -294,7 +345,17 @@ def refresh_securities_prices_job(client, conn_factory, watchlist_provider) -> b
         # EURCV-Peg-Trick wie agent/krypto/risk_gate.py::pre_check() (1 EURCV ~= 1 EUR,
         # A-5) - kein zusaetzlicher Wechselkurs-Call noetig, echter Marktkurs statt
         # geratener Zahl. Fehlt der EURCV-Snapshot, bleibt eur_usd_fx_rate None (P-10).
-        eurcv_snap = db.get_latest_prices(conn).get("EURCV")
+        # E-207: was Bitpanda frisch liefert, holt Yahoo nicht mehr (sonst ueberschriebe der
+        # spaetere Yahoo-Kurs den Handelskurs). Bis K4 bleibt Yahoo Rueckfall fuer Wertpapiere.
+        _preise = db.get_latest_prices(conn)
+        _frisch_bp = {s for s, p in _preise.items()
+                      if getattr(p, "quelle", None) == "bitpanda" and not staleness.is_price_stale(p.fetched_at)}
+        watchlist = [a for a in watchlist if a.symbol not in _frisch_bp]
+        if not any((getattr(a, "assetklasse", "krypto") or "krypto") != "krypto" for a in watchlist):
+            logger.info("Wertpapier-Preis-Refresh: alle Wertpapierkurse frisch von Bitpanda - kein Yahoo-Abruf")
+            _record_job_success_for_backoff("refresh_securities_prices")
+            return True
+        eurcv_snap = _preise.get("EURCV")
         eur_usd_fx_rate = (
             eurcv_snap.price_usd / eurcv_snap.price_eur
             if eurcv_snap and eurcv_snap.price_usd and eurcv_snap.price_eur
@@ -2715,7 +2776,7 @@ def refresh_bitpanda_holdings_job(api_key, conn_factory) -> bool:
             )
         _record_job_success_for_backoff("bitpanda_holdings")
         # 1.7 (G2/G4): Entwarnung nach einer Ablehnung, Ablauf-Erinnerung
-        _schluessel_nach_abgleich(conn, ok=True)
+        _schluessel_nach_abgleich(conn, ok=True, api_key=api_key)
     except Exception as exc:
         logger.exception("Bitpanda-Bestandsabgleich fehlgeschlagen")
         if getattr(exc, "schluessel_abgelehnt", False):
@@ -2731,13 +2792,16 @@ def refresh_bitpanda_holdings_job(api_key, conn_factory) -> bool:
     return True
 
 
-def _schluessel_nach_abgleich(conn, ok: bool) -> None:
+def _schluessel_nach_abgleich(conn, ok: bool, api_key: str | None = None) -> None:
     """Schritt 61 Stufe 1.7 - fail-soft, der Abgleich geht vor."""
     try:
         import config as config_module
         from agent import schluessel_wache as SW
         if ok:
             SW.wieder_in_ordnung(conn, "bitpanda")
+            # E-207 K8: Ablaufdatum des Hauptschluessels von Bitpanda (einmal je Tag) - mit dem
+            # Schluessel DIESES Jobs, nicht aus der Umgebung
+            SW.bitpanda_ablauf_aktualisieren(conn, api_key)
             SW.pruefe_ablauf(conn, config_module.load_config())
         else:
             SW.abgelehnt(conn, "bitpanda")
@@ -5523,8 +5587,16 @@ def _preis_daten_veraltet(conn, watchlist) -> tuple[int, int]:
     try:
         preise = db.get_latest_prices(conn)
         veraltet = gesamt = 0
+        # E-207: ein WERTPAPIER ohne eindeutige Bitpanda-Zuordnung bekommt aus dem Kursjob nie
+        # einen Kurs (dort gibt es fuer Wertpapiere keinen Rueckfall) - ein Neustoss aendert nichts.
+        # Krypto bleibt gezaehlt: fuer sie liefern OKX/CoinGecko, ein Neustoss kann helfen.
+        import api.bitpanda_kurse as _BK
+        _bekannt = _BK.ohne_zuordnung(conn)
         for asset in watchlist:
             schnappschuss = preise.get(asset.symbol)
+            if (asset.symbol in _bekannt and not _BK.ist_krypto(asset)
+                    and (schnappschuss is None or staleness.is_price_stale(schnappschuss.fetched_at))):
+                continue
             gesamt += 1
             if schnappschuss is None or staleness.is_price_stale(schnappschuss.fetched_at):
                 veraltet += 1

@@ -18,6 +18,7 @@ dieser Fassung. D4: bis ``testwoche_bis`` (regel0_betrieb.yaml) tragen Betreff u
 """
 from __future__ import annotations
 
+import logging
 from datetime import datetime, timedelta, timezone
 
 import agent.regel0_ablage as AB
@@ -76,12 +77,30 @@ def _vermerke(r: dict) -> list:
 
 
 def kurse_live() -> tuple:
-    """-> ({Bitpanda-Symbol: USD}, {Binance-Paar: Kurs}, {Bitpanda-Symbol: EUR}) - oeffentliche Ticker, zum selben Moment.
-    Wirft bei Netzfehlern. Der EUR-Kurs (04.10.2026) ist der Kurs, zu dem bei Bitpanda gehandelt wird."""
+    """-> ({Bitpanda-Symbol: USD}, {Binance-Paar: Kurs}, {Bitpanda-Symbol: EUR}) - zum selben Moment.
+    Wirft bei Netzfehlern. Der EUR-Kurs (04.10.2026) ist der Kurs, zu dem bei Bitpanda gehandelt wird.
+
+    ⚠️ E-207 (29.11.2026, K6): bis hier der alte Ticker `api.bitpanda.com/v1/ticker` - die alte Schnittstelle wird am
+    31.01.2027 abgeschaltet, danach waeren alle Mails ohne Zuordnungspruefung und ohne EUR-Kurs rausgegangen. Jetzt die
+    neue Schnittstelle (`api.bitpanda_kurse.SymbolKurse`): Kurse je Symbol erst beim Zugriff, `.get` wie vorher."""
+    import os
+
     import requests
-    bp = requests.get("https://api.bitpanda.com/v1/ticker", timeout=20).json()
-    bpu = {k: float(v["USD"]) for k, v in bp.items() if isinstance(v, dict) and v.get("USD")}
-    bpe = {k: float(v["EUR"]) for k, v in bp.items() if isinstance(v, dict) and v.get("EUR")}
+
+    import api.bitpanda_kurse as BK
+    import api.bitpanda_public as BP
+    import database.db as db
+
+    schluessel = os.environ.get("BITPANDA_API_KEY")
+    if not schluessel:
+        raise RuntimeError("BITPANDA_API_KEY fehlt - keine Bitpanda-Kurse")
+    c = db.get_connection()
+    try:
+        kat = BP.katalog(c, schluessel)
+    finally:
+        c.close()
+    kern = BK.SymbolKurse(schluessel, kat)
+    bpu, bpe = kern.usd, kern.eur
     bn = {x["symbol"]: float(x["price"]) for x in requests.get("https://api.binance.com/api/v3/ticker/price", timeout=20).json()}
     for x in requests.get("https://fapi.binance.com/fapi/v1/ticker/price", timeout=20).json():
         bn.setdefault(x["symbol"], float(x["price"]))
@@ -399,7 +418,10 @@ def versende(ordner_ablage: str, senden, jetzt: datetime | None = None, werte: d
         if "v" not in _kurse:
             try:
                 _kurse["v"] = (kurse or kurse_live)()
-            except Exception:                                   # noqa: BLE001
+            except Exception as exc:                            # noqa: BLE001
+                # E-207 K6: nicht mehr still - die Mail geht dann *nicht gegengeprueft* raus.
+                logging.getLogger(__name__).warning(
+                    "REGEL0-Mail: Live-Kurse nicht abrufbar (%s) - Zuordnungspruefung entfaellt", exc)
                 _kurse["v"] = (None, None)
         return _kurse["v"]
     c = AB.oeffne(ordner_ablage)

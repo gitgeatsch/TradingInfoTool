@@ -357,6 +357,7 @@ class CoinGeckoClient:
                     volume_24h_usd=volumen,
                     change_24h_pct=_zahl(data.get("usd_24h_change")),
                     fetched_at=fetched_at,
+                    quelle="coingecko",
                 )
             )
         return snapshots

@@ -1439,6 +1439,104 @@ zurück (`regel0_llm.py:44`) — **fail-open**: der stillgelegte Prüfblock lief
 selben Zug schließen: fehlende Datei → Prüfblock aus. ➤ **Entschieden 29.11. (E-205, Nutzer: *„Weg 1 abschalten“*)** — Schalter
 `yahoo_zinskurve`, Fail-open geschlossen, Prüfblock nur mit Zinskurvenquelle wieder an; Paket Quellenschalter 30 Prüfungen.
 
+### 24.13 Weg 4: CoinGecko — was der Betrieb holt, speichert und wofür (29.11.2026; Nutzer: *„Ja, Weg 4“*)
+
+**Rechtslage** (API Terms, Stand 05.09.2025, gelesen 29.11.; eigene Lesart, keine Rechtsberatung): § 6.2 verbietet, Daten zu
+speichern, zu kopieren oder *„derive from“*, außer wie ausdrücklich erlaubt. Erlaubt ist nur Caching nach § 6.1 mit der Auflage,
+den Cache **mindestens alle 24 Stunden** zu erneuern; CoinGecko rät generell davon ab. Die Regeln gelten **unabhängig vom Plan**
+(4.1.1), also auch für den kostenfreien Demo-Schlüssel. Pflicht ist die Nennung *„Powered by CoinGecko“* (4.1.3) — sie fehlt heute
+in Mail und Statusseite. Eine verbindliche Auskunft gibt nur CoinGecko selbst (Support-Anfrage, 14.10). Historische
+Umlaufmengen gibt es bei CoinGecko nur im Enterprise-Plan; wir sammeln sie deshalb selbst — genau das ist das Speichern nach § 6.2.
+
+**Bestand im laufenden Betrieb** (Code gelesen; unabhängig gegengeprüft, beide Wege gleich; Rolle S = entscheidet über eine
+Handlungsmail, F = Faktzeile, A = Anzeige):
+
+| # | Datenstrom | Abruf | Speicher | Leser live | Rolle |
+|---|---|---|---|---|---|
+| A | Momentkurse USD/EUR (`/simple/price`) | `refresh_prices_job`, alle 15 min | `price_cache`, **nie gekürzt** (10.10.: 428.505 Zeilen) | Hebelführung H15: Liquidationsabstand und Warnmail (`positionsfuehrung.kurs_mit_stand`) · B3/B4-Mail Wert in EUR · Statusseite, GUI | **S** · F · A |
+| B | Tageshistorie (`market_chart`, 365 T) | `refresh_history_job`, 24 h | `price_history`, **nie gekürzt** | Portfoliowert/Z-3 nur für Lücken — die Börsen-OHLC deckt 41 von 42 Symbolen | S (nur der Rest) |
+| C | Freier Umlauf (`/coins/markets`) | `externe_reihen` 06:35, `hole_umlaufmenge_cg.taeglich` | `umlaufmenge_cg.db`, je Tag +1 Punkt, **nie gekürzt** | **Spot B4**: Klassen H/M/S nach Marktwert = Umlauf × Kurs an t, t−1M, t−2M · Verwässerung (90 T) in REGEL0-, B1-, B3-, B4-Mail · Season-Ampel | **S** · F · A |
+| C2 | Umlauf-Zusatz (Coins außerhalb Binance) | im selben Job, 365 T beim Erstabruf | `umlaufmenge_zusatz` | nur Verwässerung | F |
+| – | BTC-Dominanz, Markets/Trending/ATH/OHLC | alte Kette, Marktscan | — | ruhen | – |
+| I | `/search` (ID-Zuordnung) | GUI, Bitpanda-Import, Hebel-Positionsabgleich bei neuem Symbol | Watchlist `coingecko_id` | — | A |
+
+**Nicht betroffen:** die REGEL0-Rechnung (nur Binance-Stunden- und Markpreise); B1 und B3 lösen aus Börsen-OHLC bzw. Upbit aus.
+
+**Was davon gegen § 6 steht:** A und B nur, weil nie gekürzt wird — ein 24-h-Fenster wäre Caching. **C ist der eigentliche Fall:**
+B4 braucht den Umlauf von drei Monatsstichtagen, die Verwässerung 90 Tage. Das ist dauerhafte Speicherung und Ableitung.
+
+**Wege je Datenstrom:**
+
+| Strom | Weg | Auswirkung | Aufwand |
+|---|---|---|---|
+| A | **A1 Kürzen** auf 24 h (jüngster Wert je Symbol bleibt) | erfüllt § 6.1; alle Leser nehmen ohnehin den jüngsten Wert (geprüft: `positionsfuehrung`, `absicherung_fakten`, Statusseite) | klein |
+| A | **A2 Bitpanda-Ticker** (GRÜN, kein Schlüssel; REGEL0 nutzt ihn schon) für Kurse, CoinGecko nur noch für Werte ohne Bitpanda-Kurs, gekürzt wie A1 | Liquidationsabstand und Wert in EUR **zu dem Kurs, zu dem du handelst** — fachlich richtiger. Abdeckung der Watchlist am NB nachzuweisen | mittel |
+| B | **B1 Abschalten** und `price_history` löschen | Portfoliowert verliert die CoinGecko-Lückenfüllung (1 von 42 Symbolen) | klein |
+| B | **B2 Eigene Tagesreihe** aus dem Bitpanda-Kurs für Coins ohne Börsenpaar | die Lücke bleibt geschlossen, ab jetzt, ohne Rückwärtshistorie | klein bis mittel |
+| C | **C1 Anfrage an CoinGecko** (schreibst du; Entwurf von mir): private, nicht weitergegebene Speicherung der Umlaufmenge erlauben? Bis zur Antwort bleibt alles, mit Nennung „Powered by CoinGecko“ | löst alles, wenn ja; bis dahin bleibt das Risiko ROT bis GELB bestehen | klein |
+| C | **C2 Ersatzquelle** mit erlaubter Speicherung (freie Umlaufmenge) suchen, Bedingungen und Abdeckung am NB prüfen | gleichwertig nur, wenn sie den **freien** Umlauf liefert — CoinMetrics SplyCur ist die Gesamtausgabe (andere Größe, 66 Symbole) | mittel bis groß |
+| C | **C3 B4 ohne Umlauf**: Klassen nur nach Umsatz (die Ersatzregel steht schon im Code), Verwässerung entfällt | **Regeländerung an B4** — neu zu messen (R-R9); Verwässerung fällt als Fakt in fünf Mails weg | mittel + Messung |
+| C | **C4 Bis P3 lassen**, Risiko ausdrücklich tragen, mit Nennung | nichts bricht; die Frage geht in den Neubau | keiner |
+
+**Empfehlung:**
+- **A2**, mit A1 als Rückfall. Das Kürzen allein ist billig. Der Bitpanda-Kurs ist zusätzlich der richtigere für Hebel und Bestand.
+- **B1**. Die Lücke betrifft ein Symbol; B2 nur, wenn das Symbol gehalten wird.
+- **C1 jetzt**, dazu die Nennung. **C3 nicht jetzt:** eine Regeländerung an einem laufenden Signal ist Arbeit für P2/P3, nicht fürs
+  Abschließen. Kommt ein Nein oder keine Antwort, geht C mit C2/C3 in das Zielbild (P2) — nicht als Ad-hoc-Ersatz.
+
+Nichts entschieden, nichts gebaut.
+
+**Nachtrag 29.11. — welche Kursquelle für A2?** (Nutzer: *„grundsätzlich A2 aber warum Bitpanda … gibt es keine bessere und
+stabilere Lösung“*, *„du nanntest kurz OKX“*). Je ein Abruf am Desktop, Liste = `price_cache` der Desktop-DB (lesend), am NB nachzuweisen:
+
+| Quelle | Rechtsampel §24.11 | Krypto der Kursliste (42) | Bestand Krypto (24) | Eigenart |
+|---|---|---|---|---|
+| Bitpanda-Ticker `api.bitpanda.com/v1/ticker` (ohne Schlüssel) | **nicht eigens bewertet** (GRÜN gilt für „eigener Schlüssel“) | **41** (fehlt CANTON) | 23 | EUR direkt, Handelskurs; **alte, abgekündigte Schnittstelle** (2.455-cash-messbar, kein Datum); auf der neuen nicht vorhanden (Probe 401) |
+| Bitpanda-Konto `api.public.bitpanda.com/v1/portfolio` (eigener Schlüssel) | GRÜN | nur Gehaltenes | alle | EUR-Wert je Position **auch für Aktien, ETF, Metalle** (2.455) — deckt damit auch Weg 3 für den Portfoliowert |
+| OKX `/api/v5/market/tickers` | **GRÜN** (§ 9.4) | 29 | 17 | dokumentiert, schlüssellos, schon im Betrieb (Open Interest); meist USDT, 273 von 503 mit EUR-Paar; nicht der Handelskurs |
+| Binance `/api/v3/ticker/price` | GELB | 31 | 17 | USDT; trägt heute die REGEL0-Rechnung |
+
+Keine Börse liefert den freien Umlauf — Strom C bleibt C1/C2. **Folgerung:** Bitpanda in zwei Teilen (Konto für alles Gehaltene,
+Ticker für Watchlist und Hebel-Basiswert), **OKX als Rückfall**, CoinGecko nur noch 24-h-Zwischenspeicher für den Rest. Vor dem
+Bau zu klären: Bedingungen des schlüssellosen Tickers; ob die neue API einen Kurs-Endpunkt hat. Randbefund für P2: die
+REGEL0-Rechnung hängt an Binance REST (GELB); OKX wäre die einzige GRÜNE Börse.
+
+**A2 ausgearbeitet (29.11.; Nutzer: *„ja so ausarbeiten - wichtig ist das bitpanda alles liefert u.U. deckt dies nicht nur krypto
+sondern auch die anderen handelbaren assets ab“*).** Live geprüft mit eigenem Schlüssel (nur lesend, ohne Projekt-Import, kein
+Schreibzugriff); Bestandsaufnahme unabhängig gegengeprüft (Leser `price_cache`, Laufzeitnutzer der alten Schnittstelle, USD-Bedarf).
+
+- **Neue Schnittstelle liefert alles:** `GET /v1/tickers/{assetId}` (Doku, Stand 09.11.2026) — Kurs in EUR für **jede Klasse**:
+  41 von 41 gehaltenen Positionen (Krypto, Aktien, ETF, ETC, Metalle), Stichprobe nicht gehaltener Werte in allen 14 Katalog-Gruppen
+  ebenso. Gegenprobe Kurs gegen Positionswert/Menge: 40 von 41 innerhalb 0,1 %, **SPC −16 %** (vor dem Bau klären). Abrufgrenze 50/s
+  (Gruppe `read`); Bedarf ~62 Abrufe je 15 min. Zuordnung der Kursliste 55 von 55 (Alias CC, IS0C, VST-US; Mehrdeutige wie ALGO
+  Coin/Aktie über die Gruppe).
+- **Bedingungen** API Terms 1.2.1 (16.10.2026, gelesen): Marktdatenabruf ist Teil des Dienstes (§ 2.1); verboten nur Überschreiten
+  der Grenze, Missbrauch, Umgehen, **Dienste für Dritte** (§ 5.2) — kein Speicherverbot → **GRÜN** für private Nutzung.
+  ⚠️ **§ 3.3: jeder Schlüssel gilt höchstens ein Jahr** (bisher: „Hauptschlüssel ohne Ablauf“).
+- ⚠️⚠️ **Die alte Schnittstelle `api.bitpanda.com` wird am 31.01.2027 abgeschaltet** (Migrationsleitfaden). Aktiv genutzt:
+  REGEL0-Mail `kurse_live` `/v1/ticker` (fällt **still** durch: Mail ohne Zuordnungsprüfung, ohne Kurs EUR) · `hebel_screening_job`
+  `/v3/assets` alle 15 min (Neuaufnahme von Hebelsymbolen) · GUI. Nur Rückweg: `bestand_quelle: alt`, `_sync_alt`, Menü
+  „Einstandspreise berechnen“. Bestand und Hebel-Abgleich laufen schon über die neue.
+
+**Bauplan (ein Bündel, ein NB-Pull):**
+
+| # | Baustein | Inhalt |
+|---|---|---|
+| K1 | Abruf | `hole_ticker` in `api/bitpanda_public.py` (Schlüssel, 429, Ampel, Maskierung vorhanden) |
+| K2 | Zuordnung | Watchlist → `asset_id` über `bitpanda_katalog` (Tagespuffer), Gruppe nach Assetklasse, `SYMBOL_ALIAS`, bei Mehrdeutigkeit die gehaltene Position; sonst **kein Kurs + Meldung**, nie raten; der Wächter für veraltete Kurse kennt den Fall (kein 15-min-Neustoß) |
+| K3 | Kursjob | `refresh_prices_job` holt alle Klassen von Bitpanda; `price_usd` = EUR-Kurs × USD je EUR aus dem Bitpanda-Kurs von USDC; neue Spalte `quelle`. Rückfall Krypto: OKX, dann CoinGecko; Wertpapiere ohne Rückfall (Yahoo ROT) → „veraltet“ sichtbar. Knopf GUI und `/api/refresh-prices` mit |
+| K4 | Yahoo-Momentkurse aus | `yahoo_wertpapierkurse` aus, **nach** NB-Nachweis K3 (eigener kleiner Schritt); EURCV-Kopplung entfällt. Wertpapier-Tageskerzen bleiben Weg 3 |
+| K5 | Kürzen | `price_cache` auf 24 h, jüngster Wert je Symbol bleibt — **nur am NB** (Desktop-Messskripte lesen die Historie) |
+| K6 | REGEL0-Mail | `kurse_live` auf die neue Schnittstelle; Zuordnungsprüfung mit USD aus USDC; Ausfall **mit Logeintrag** statt still |
+| K7 | Katalog | `get_listed_assets` liest `bitpanda_katalog` statt `/v3/assets` — eine Stelle, Aufrufer unverändert |
+| K8 | Schlüsselablauf | Ablaufdatum aus `/v1/api-keys/current`, Erinnerung 30/7/1 Tag auch für `BITPANDA_API_KEY` |
+
+Nicht jetzt (P1: kein Aufräumen): Rückwege `alt` bleiben bis P3 stehen, ab 31.01.2027 tot. CoinGecko-Kurse danach nur Rückfall;
+Strom C (Umlauf) unverändert offen. Prüfung: Suite-Paket mit gestellten Antworten, Wegwerf-DB, Gegenproben je Prüfung; Live-Probe
+gegen Wegwerf-DB; NB-Kontrollen (Anteil `quelle=bitpanda`, Zeilenzahl, REGEL0-Abgleich, keine Yahoo-Kursabrufe nach K4).
+
+**Gebaut 29.11. (E-207; Nutzer: *„Ja, so bauen“*):** K1–K3, K6–K8 wie oben; K4 folgt nach dem NB-Nachweis; **K5 gebaut, steht AUS** — die Gegenprüfung fand, dass Messwerkzeuge die NB-Historie in `price_cache` über die NB-Sicherungen lesen; das Löschen ist eine eigene Nutzerentscheidung. Dazu aus der Gegenprüfung: Abbruch nach 3 Netzfehlern, Ersatz-Wechselkurs bis 72 h, Zeitstempel je Abruf, Yahoo wartet auf den laufenden Kursjob, Katalog mit Sperre und fester Reihenfolge. SPC −16 % war Rundung des Positionswerts (0,03 EUR).
+
 ## 25. Altcode-Bestandsaufnahme — und die Frage Umbau oder Neubau (29.11.2026)
 
 Nutzer 29.11.: *„nach dem Punkt Datenquellen abschalten sollten wir uns überlegen ob ein weiterer Umbau des Systems sinnvoll ist oder wir

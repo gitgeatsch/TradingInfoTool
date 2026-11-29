@@ -218,6 +218,7 @@ class YFinanceClient:
             volume_24h_usd=None,
             change_24h_pct=None,
             fetched_at=fetched_at,
+            quelle="yahoo",
         )
 
 

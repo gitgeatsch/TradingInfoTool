@@ -3052,3 +3052,58 @@ messen“*). Darum Frist und feste Liste — sonst wird P2 zur Endlosschleife.
 
 **Gesamtplan:** Absatz „Reihenfolge ab 29.11.2026“ über §5.1, Spalte „Nächstes“ je Zeile mit der Phase; G23 neu; G4, G7, G8, G18
 gekürzt (alte Fassungen im Arbeitsstand, Stand 29.11.). Nichts committet.
+
+
+# E-207 · Momentkurse aller Assetklassen von Bitpanda, alte Bitpanda-Schnittstelle abgelöst (29.11.2026)
+
+Nutzer 29.11. zu G22 Weg 4 (CoinGecko): *„ok - grundsätzlich A2 aber warum Bitpanda als Lösung gibt es keine bessere und
+stabilere Lösung die auch mehr probleme löst?“* → Vergleich Bitpanda/OKX/Binance (Voranalyse §24.13 Nachtrag) → *„ja so ausarbeiten -
+wichtig ist das bitpanda alles liefert u.U. deckt dies nicht nur krypto sondern auch die anderen handelbaren assets ab“* → Bauplan
+K1–K8 → *„Ja, so bauen“*.
+
+**Befunde, die die Entscheidung tragen** (live 29.11., eigener Schlüssel, nur lesend; Bestandsaufnahme unabhängig gegengeprüft):
+- Die neue Schnittstelle liefert über `GET /v1/tickers/{assetId}` einen Kurs in EUR für **jede Klasse** (Krypto, Aktien, ETF, ETC,
+  Metalle, Indizes), gehalten oder nicht: 41 von 41 Positionen; live mit der Watchlist **64 von 64**. Gegenprobe gegen Positionswert
+  40 von 41 ≤ 0,1 %; SPC −16 % ist Rundung des Positionswerts auf 0,03 EUR (alter Ticker 0,0040 = neuer).
+- Bitpanda API Terms 1.2.1 (16.10.2026): Marktdatenabruf Teil des Dienstes (§ 2.1), Verbote § 5.2 (Grenze, Missbrauch, Umgehen,
+  Dienste für Dritte) — kein Speicherverbot → **GRÜN** für private Nutzung. § 3.3: Schlüssel höchstens ein Jahr gültig.
+- **Die alte Schnittstelle `api.bitpanda.com` wird am 31.01.2027 abgeschaltet** (Migrationsleitfaden). Im Betrieb hingen daran die
+  REGEL0-Mail (`/v1/ticker`; Ausfall wäre still gewesen: Mail ohne Zuordnungsprüfung) und der Katalog (`/v3/assets`, alle 15 min).
+- Der Hauptschlüssel hat laut `/v1/api-keys/current` **kein** Ablaufdatum (angelegt 2024) und die Rechte trading/transaction/
+  balance — Hinweis an den Nutzer, nichts geändert.
+
+**Entschieden und gebaut (K1–K8):**
+- **K1/K2** `api/bitpanda_kurse.py`: Abruf je `asset_id`; Zuordnung Watchlist → `asset_id` über den Katalog-Tagespuffer, nur Gruppen
+  der eigenen Klasse, Aliasliste aus `importer/bitpanda_bestand.SYMBOL_ALIAS`, bei Mehrdeutigkeit die gehaltene Position, sonst die
+  neue Gruppe `equity_*` vor der alten (nur noch verkaufbar); bleibt es unklar: **kein Kurs, eine Meldung, nie raten**.
+- **K3** `refresh_prices_job` → `_kurse_holen`: Kette **Bitpanda → OKX** (nur Krypto, `<SYMBOL>-USDT`, Nutzer: OKX als Rückfall)
+  **→ CoinGecko** (nur Krypto, die danach fehlt). `price_usd` = EUR × USD je EUR aus dem Bitpanda-Kurs von USDC. Neue Spalte
+  `price_cache.quelle` (bitpanda/okx/coingecko/yahoo). Der Yahoo-Job holt nur noch Wertpapiere **ohne frischen Bitpanda-Kurs**.
+  Der Kurswächter stößt den Kursjob für bekannt nicht zuordenbare Assets nicht mehr alle 15 min neu an.
+- **K4** Yahoo-Momentkurse ganz aus (`yahoo_wertpapierkurse`) — **noch nicht**: erst nach dem NB-Nachweis von K3, eigener Schritt
+  mit Nutzer-Ja. Die Wertpapier-Tageskerzen bleiben G22 Weg 3.
+- **K5** `price_cache` auf 24 h, jüngster Wert je Symbol bleibt, höchstens alle 20 h, nur am Betriebsgerät (erkannt wie der
+  REGEL0-Nachlader an `terminmarkt_historie.db` = Symbolliste) — **gebaut, steht aber AUS** (`KUERZEN_AKTIV = False`): die
+  Gegenprüfung fand, dass Messwerkzeuge die NB-Historie (rund fünf Monate 15-min-Kurse) über die NB-Sicherungen lesen
+  (Takt, Verkaufsbasislinie, Anlass; 2.463). Löschen in der Produktion ist nicht umkehrbar → **eigene Nutzerentscheidung**.
+- **K6** REGEL0-Mail `kurse_live` über die neue Schnittstelle (`SymbolKurse`, Kurse je Symbol erst beim Zugriff, `.get` wie vorher);
+  ein Ausfall steht jetzt im Log.
+- **K7** `api/bitpanda.get_listed_assets` liest den Katalog der neuen Schnittstelle (Tagespuffer); alter Abruf nur noch ohne
+  Schlüssel oder bei Fehler, solange es ihn gibt. Gruppen `equity_*` zählen als Wertpapier.
+- **K8** Ablaufdatum des Hauptschlüssels einmal je Tag von Bitpanda (nur `expires_at`, der Kurz-Token wird nicht gespeichert),
+  Erinnerung 30/7/1 Tag wie beim Fusion-Schlüssel; mit dem Schlüssel des Bestandsjobs.
+
+**Nicht in diesem Bündel:** Rückwege der alten Schnittstelle (`bestand_quelle: alt`, `_sync_alt`, Menü „Einstandspreise
+berechnen“) bleiben bis P3 stehen und sind ab 31.01.2027 tot (E-206: kein Aufräumen in P1). Strom C (Umlaufmenge CoinGecko) offen.
+
+**Geprüft:** Paket `Kursquelle` 47 Prüfungen (kein Netz, Wegwerf-DBs, je Baustein Gegenprobe; sieben Mutationen, jede an ihrer Prüfung
+rot); beim Bau gefunden: der Ablaufabruf fragte im Paket `Schluesselwache` mit dem Prüfschlüssel echt bei Bitpanda und buchte die
+Ampel der Standard-DB — jetzt mit dem Job-Schlüssel, im Altpaket gestellt. Live-Probe gegen eine Wegwerf-Kopie der Desktop-DB:
+64/64 von Bitpanda, kein CoinGecko-Abruf, REGEL0-Abgleich BTC/SOL/CC ≤ 0,2 %, Standard-DB byteweise unverändert.
+**Unabhängige Gegenprüfung des Baus:** nichts Kritisches; eingearbeitet: K5 aus (s. o.) · Abbruch nach 3 Netzfehlern in Folge
+(sonst 64 × 20 s länger als der Takt) · letzter guter Wechselkurs bis 72 h, damit `price_usd` und der OKX-Rückfall im Ausfall
+nicht wegfallen · Zeitstempel je Abruf · Yahoo-Takt entfällt, solange der Kursjob läuft (Neustart) · Kurswächter blendet nur
+Wertpapiere aus · Katalog in fester Reihenfolge (kaufbare Gruppe zuerst) und mit Sperre · P9b-Wache mit `quelle` · Warnung nur bei
+Änderung. Bewusst nicht: leere Marktkapitalisierung/Volumen treffen nur die stillgelegte Rollen-Kette und `risk_gate` (alte Kette,
+E-164); GUI zeigt bei 24 h „-“. Im Katalog keine mehrdeutigen Krypto-Symbole (889, live). 
+Volle Suite 3.709 Prüfungen, 2 rot (vorbestehend: Anleitung-Rückverweis, O54 FRED-Revisionen).

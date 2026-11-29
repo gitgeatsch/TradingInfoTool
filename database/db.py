@@ -60,6 +60,7 @@ CREATE TABLE IF NOT EXISTS price_cache (
     volume_24h_usd  REAL,
     change_24h_pct  REAL,
     fetched_at      TEXT NOT NULL,
+    quelle          TEXT,
     PRIMARY KEY (symbol, fetched_at)
 );
 
@@ -1604,6 +1605,15 @@ def _migrate_price_cache_nullable_coingecko_id(conn: sqlite3.Connection) -> None
     conn.commit()
 
 
+def _migrate_price_cache_quelle(conn: sqlite3.Connection) -> None:
+    """Spalte `quelle` (E-207, 29.11.2026): woher der Kurs kommt - bitpanda, okx,
+    coingecko, yahoo. Additiv und wiederholbar; alte Zeilen bleiben NULL."""
+    spalten = {c[1] for c in conn.execute("PRAGMA table_info(price_cache)").fetchall()}
+    if "quelle" not in spalten:
+        conn.execute("ALTER TABLE price_cache ADD COLUMN quelle TEXT")
+        conn.commit()
+
+
 def init_db(conn: sqlite3.Connection) -> None:
     conn.executescript(_SCHEMA)
     conn.commit()
@@ -1612,6 +1622,7 @@ def init_db(conn: sqlite3.Connection) -> None:
     _migrate_signal_umsetzung_columns(conn)
     _migrate_signal_range_kriterium_columns(conn)
     _migrate_price_cache_nullable_coingecko_id(conn)
+    _migrate_price_cache_quelle(conn)
     _migrate_signal_outcome_columns(conn)
     _migrate_signal_instrument(conn)
     _migrate_holdings_avg_cost_columns(conn)
@@ -2262,21 +2273,14 @@ def set_hebel_positions_synced_at(conn: sqlite3.Connection, timestamp: str) -> N
 
 
 def insert_price_snapshot(conn: sqlite3.Connection, snap: PriceSnapshot) -> None:
-    conn.execute(
-        "INSERT INTO price_cache "
-        "(symbol, coingecko_id, price_usd, price_eur, market_cap_usd, volume_24h_usd, "
-        "change_24h_pct, fetched_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-        (
-            snap.symbol,
-            snap.coingecko_id,
-            snap.price_usd,
-            snap.price_eur,
-            snap.market_cap_usd,
-            snap.volume_24h_usd,
-            snap.change_24h_pct,
-            snap.fetched_at,
-        ),
-    )
+    werte = [snap.symbol, snap.coingecko_id, snap.price_usd, snap.price_eur, snap.market_cap_usd,
+             snap.volume_24h_usd, snap.change_24h_pct, snap.fetched_at]
+    spalten = "symbol, coingecko_id, price_usd, price_eur, market_cap_usd, volume_24h_usd, change_24h_pct, fetched_at"
+    # E-207: die Quelle nur schreiben, wo die Spalte existiert (Kopie ohne `init_db`).
+    if any(c[1] == "quelle" for c in conn.execute("PRAGMA table_info(price_cache)").fetchall()):
+        werte.append(getattr(snap, "quelle", None))
+        spalten += ", quelle"
+    conn.execute("INSERT INTO price_cache (%s) VALUES (%s)" % (spalten, ", ".join("?" * len(werte))), werte)
     conn.commit()
 
 
@@ -3822,6 +3826,10 @@ def get_latest_prices(conn: sqlite3.Connection) -> dict[str, PriceSnapshot]:
     BITGLEICH (Gegenprobe ``Basisinfos/Rechenkern_02_10/p9b_gegenprobe.py``,
     auch an Randfaellen). Symbol NULL oder fetched_at NULL fallen wie vorher
     heraus (Gleichheit mit NULL ist nie wahr)."""
+    # E-207: `quelle` nur lesen, wo die Spalte schon existiert - eine Kopie ohne
+    # `init_db` (Messskript, Pruefstand) darf daran nicht scheitern.
+    _q = ("p.quelle" if any(c[1] == "quelle" for c in conn.execute("PRAGMA table_info(price_cache)").fetchall())
+          else "NULL AS quelle")
     cur = conn.execute(
         """
         WITH RECURSIVE s(sym) AS (
@@ -3831,7 +3839,7 @@ def get_latest_prices(conn: sqlite3.Connection) -> dict[str, PriceSnapshot]:
             FROM s WHERE s.sym IS NOT NULL
         )
         SELECT p.symbol, p.coingecko_id, p.price_usd, p.price_eur, p.market_cap_usd,
-               p.volume_24h_usd, p.change_24h_pct, p.fetched_at
+               p.volume_24h_usd, p.change_24h_pct, p.fetched_at, """ + _q + """
         FROM s
         JOIN price_cache p
           ON p.symbol = s.sym

@@ -48,6 +48,9 @@ class PriceSnapshot:
     volume_24h_usd: float | None
     change_24h_pct: float | None
     fetched_at: str
+    # Woher der Kurs kommt (E-207, 29.11.2026): bitpanda | okx | coingecko | yahoo.
+    # None = vor E-207 geschrieben oder Quelle nicht gesetzt.
+    quelle: str | None = None
 
 
 @dataclass

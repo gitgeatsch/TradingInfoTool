@@ -40,6 +40,7 @@ zusaetzlich eine Gesamtfrist - ein haengender Abruf darf keinen Job blockieren
 from __future__ import annotations
 
 import logging
+import threading
 import time
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
@@ -195,8 +196,20 @@ def hole_katalog(api_key: str) -> list[KatalogEintrag]:
     return list(aus.values())
 
 
+_KATALOG_SPERRE = threading.Lock()
+
+
 def katalog(conn, api_key: str, jetzt: datetime | None = None,
             hoechstalter_stunden: float = KATALOG_HOECHSTALTER_STUNDEN) -> dict[str, KatalogEintrag]:
+    """Wie `_katalog`, aber hoechstens EIN Abruf gleichzeitig (E-207, Gegenpruefung 29.11.): seit der Kursjob,
+    die REGEL0-Mail und der Listungs-Check den Puffer lesen, wuerden sonst bei abgelaufenem Puffer mehrere
+    Jobs parallel 141 Seiten laden. Wer wartet, findet danach den frischen Puffer."""
+    with _KATALOG_SPERRE:
+        return _katalog(conn, api_key, jetzt, hoechstalter_stunden)
+
+
+def _katalog(conn, api_key: str, jetzt: datetime | None = None,
+             hoechstalter_stunden: float = KATALOG_HOECHSTALTER_STUNDEN) -> dict[str, KatalogEintrag]:
     """asset_id -> Eintrag, aus der Datenbank; aelter als einen Tag wird geholt.
 
     ⚠️ BEI EINEM FEHLSCHLAG GILT DER ALTE STAND WEITER (P-10): ein Katalog von

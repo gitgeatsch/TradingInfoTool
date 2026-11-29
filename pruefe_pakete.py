@@ -22242,6 +22242,10 @@ def paket_guikette() -> None:
         import database.db as _db9b
         _c9c = _ro9()
         try:
+            # E-207 (Gegenpruefung 29.11.): die neue Spalte `quelle` gehoert zum Ergebnis - sonst waere die alte Abfrage
+            # ungleich, sobald die Desktop-DB Kurse mit Quelle traegt
+            if any(c[1] == "quelle" for c in _c9c.execute("PRAGMA table_info(price_cache)").fetchall()):
+                _alt9b = _alt9b.replace("p.fetched_at FROM price_cache p", "p.fetched_at, p.quelle FROM price_cache p")
             _cur9b = _c9c.execute(_alt9b)
             _nm9b = [x[0] for x in _cur9b.description]
             _a9b = {r[0]: _db9b.PriceSnapshot(**dict(zip(_nm9b, tuple(r)))) for r in _cur9b.fetchall()}
@@ -31058,7 +31062,11 @@ def paket_schluesselwache() -> None:
             meldungen = []
             decreased_holdings_needs_confirmation = []
         post.clear()
+        _alt_ablauf = _SW.bitpanda_ablauf_aktualisieren
         try:
+            # E-207 K8: der Ablaufabruf ist eigens geprueft (Paket Kursquelle) - hier gestellt, sonst
+            # fragte der Job mit dem Pruefschluessel "x" echt bei Bitpanda und buchte die Ampel der Standard-DB
+            _SW.bitpanda_ablauf_aktualisieren = lambda *a, **k: None
             _BG._notify_job_failure = lambda job, text: benachrichtigt.append(job)
             _BBmod.bestandsabgleich = _wirft_abgelehnt
             _BG.refresh_bitpanda_holdings_job("x", _fabrik)
@@ -31071,6 +31079,7 @@ def paket_schluesselwache() -> None:
             nach_erfolg = (_SW.abgelehnt_seit(c4, "bitpanda"), [p[0] for p in post])
         finally:
             _BBmod.bestandsabgleich, _BG._notify_job_failure = alt_abgleich, alt_notify
+            _SW.bitpanda_ablauf_aktualisieren = _alt_ablauf
         pruefe(P, "⚠️⚠️ Bestandsjob: Ablehnung -> eigene Mail STATT ,Job fehlgeschlagen'; Netzfehler -> weiter die alte Meldung; Erfolg -> Entwarnung und Zustand geloescht",
                nach_ablehnung[0] == [] and nach_ablehnung[1] == 1 and nach_ablehnung[2]
                and nach_netz == ["bitpanda_holdings"]
@@ -35169,6 +35178,357 @@ def paket_gesamtplan() -> None:
     pruefe(P, "⛔ die alte Kette ist stillgelegt, wie Plan §2 sagt (rollen_job.ALTE_KETTE_STILLGELEGT)", _RJ.ALTE_KETTE_STILLGELEGT is True)
 
 
+def paket_kursquelle() -> None:
+    """29.11.2026 (E-207, G22 Weg 4 A2): MOMENTKURSE VON BITPANDA FUER ALLE KLASSEN (``api/bitpanda_kurse.py``).
+
+    Nutzer 29.11.: *"ja so ausarbeiten - wichtig ist das bitpanda alles liefert"*, *"Ja, so bauen"*. Bausteine K1-K8:
+    Abruf je asset_id, Zuordnung ohne Raten, Kette Bitpanda -> OKX -> CoinGecko, Yahoo nur noch fuer Wertpapiere ohne
+    frischen Bitpanda-Kurs, Kuerzen nur am Betriebsgeraet, REGEL0-Mail und Katalog ohne die alte Schnittstelle (Abschaltung
+    31.01.2027), Schluesselablauf von Bitpanda. ⚠️ Kein Netz (``requests.get`` ist gesperrt), nur Wegwerf-DBs; jede Pruefung
+    mit Gegenprobe, die rot werden kann."""
+    P = "Kursquelle"
+    import inspect as _in
+    import os as _os
+    import sqlite3 as _sq
+    import tempfile as _tf
+    import types as _ty
+    from datetime import datetime as _dt, timedelta as _td, timezone as _tz
+
+    import requests as _rq
+
+    import wegwerf as _W
+    import api.bitpanda as _BPA
+    import api.bitpanda_kurse as _BK
+    import api.bitpanda_public as _BP
+    import database.db as _DB
+    from agent import regel0_mail as _RM
+    from agent import schluessel_wache as _SW
+    from api.bitpanda_public import KatalogEintrag as _KE
+    from scheduler import background as _BG
+
+    _netz = {"n": 0}
+    _alt_get = _rq.get
+
+    def _kein_netz(*a, **k):
+        _netz["n"] += 1
+        raise RuntimeError("Pruefung: kein Netz")
+    _rq.get = _kein_netz
+    _t = _tf.mkdtemp(prefix="kursquelle_")
+    _alt_pfad = _DB.DB_PATH
+    _alt_env = _os.environ.get("BITPANDA_API_KEY")
+    try:
+        from pathlib import Path as _Pa
+        _DB.DB_PATH = _Pa(_t) / "wegwerf.db"
+        _c = _DB.get_connection()
+        _DB.init_db(_c)
+
+        def _a(sym, klasse="krypto", cg=None):
+            return _ty.SimpleNamespace(symbol=sym, assetklasse=klasse, coingecko_id=cg)
+
+        _kat = {k.asset_id: k for k in [
+            _KE("a-algo-c", "ALGO", "Algorand", "coin"), _KE("a-algo-s", "ALGO", "Algoma", "equity_stock"),
+            _KE("a-vst-alt", "VST", "Vistra", "stock"), _KE("a-vst-neu", "VST-US", "Vistra Corp", "equity_stock"),
+            _KE("a-pltr-alt", "PLTR", "Palantir", "stock"), _KE("a-pltr-neu", "PLTR", "Palantir Inc", "equity_stock"),
+            _KE("a-cc", "CC", "Canton", "token"), _KE("a-is0c", "IS0C", "iShares", "equity_etf"),
+            _KE("a-dop1", "DOPP", "Doppel 1", "equity_stock"), _KE("a-dop2", "DOPP", "Doppel 2", "equity_stock"),
+            _KE("a-usdc", "USDC", "USD Coin", "coin"), _KE("a-btc", "BTC", "Bitcoin", "coin")]}
+        _wl = [_a("ALGO"), _a("VST", "aktien"), _a("PLTR", "aktien"), _a("CANTON"), _a("ISOC", "etf"),
+               _a("DOPP", "aktien"), _a("FEHLT"), _a("BTC", cg="bitcoin")]
+
+        # K2 Zuordnung
+        _zu, _ohne = _BK.zuordnen(_wl, _kat, {"a-vst-neu"})
+        _soll = {"ALGO": "a-algo-c", "VST": "a-vst-neu", "PLTR": "a-pltr-neu", "CANTON": "a-cc", "ISOC": "a-is0c",
+                 "BTC": "a-btc"}
+        pruefe(P, "K2: Klasse trennt (ALGO Coin), Alias (CC, IS0C, VST-US), Gehaltene gewinnt (VST), neue Gruppe vor alter (PLTR)",
+               _zu == _soll, str(_zu))
+        pruefe(P, "K2: mehrdeutig ohne Vorrang und nicht im Katalog -> KEIN Kurs, mit Grund (nie raten)",
+               set(_ohne) == {"DOPP", "FEHLT"} and "mehrdeutig" in _ohne["DOPP"], str(_ohne))
+        _zu2, _ = _BK.zuordnen([_a("ALGO", "aktien")], _kat, set())
+        pruefe(P, "K2 Gegenprobe: dieselbe ALGO als Aktie -> die Aktie (die Klasse wirkt wirklich)", _zu2 == {"ALGO": "a-algo-s"}, str(_zu2))
+        _zu3, _ = _BK.zuordnen([_a("VST", "aktien")], _kat, set())
+        pruefe(P, "K2 Gegenprobe: VST ohne Gehaltene -> die neue Gruppe (VST-US), nicht die alte", _zu3 == {"VST": "a-vst-neu"}, str(_zu3))
+
+        # K1/K3 Snapshots
+        _preis = {"a-usdc": 0.9, "a-algo-c": 0.07, "a-vst-neu": 111.9, "a-pltr-neu": 157.2, "a-cc": 0.068,
+                  "a-is0c": 48.7, "a-btc": 54896.5}
+        _gerufen = []
+
+        def _ticker(aid):
+            _gerufen.append(aid)
+            return _preis.get(aid)
+        _snap, _ber = _BK.hole_snapshots(_wl, _c, "x", ticker=_ticker, katalog_holen=lambda: _kat,
+                                         gehalten_holen=lambda: {"a-vst-neu"})
+        _bs = {s.symbol: s for s in _snap}
+        pruefe(P, "K3: alle zugeordneten Klassen mit Kurs, Quelle bitpanda, EUR = Ticker",
+               set(_bs) == set(_soll) and all(s.quelle == "bitpanda" for s in _snap) and _bs["VST"].price_eur == 111.9,
+               str(sorted(_bs)))
+        pruefe(P, "K3: USD = EUR x (1 / EUR-Kurs USDC) aus demselben Lauf",
+               abs(_ber.usd_je_eur - 1 / 0.9) < 1e-12 and abs(_bs["BTC"].price_usd - 54896.5 / 0.9) < 1e-6,
+               "%s %s" % (_ber.usd_je_eur, _bs["BTC"].price_usd))
+        pruefe(P, "K3: nicht Zugeordnete werden NICHT abgefragt", not ({"a-dop1", "a-dop2"} & set(_gerufen)), str(_gerufen))
+
+        def _abgelehnt(aid):
+            _gerufen.append(aid)
+            e = _BP.BitpandaPublicFehler("401")
+            e.schluessel_abgelehnt = True
+            raise e
+        _gerufen.clear()
+        _snap2, _ber2 = _BK.hole_snapshots(_wl, _c, "x", ticker=_abgelehnt, katalog_holen=lambda: _kat,
+                                           gehalten_holen=lambda: set())
+        pruefe(P, "K3: abgelehnter Schluessel -> kein Kurs, Fehler benannt, hoechstens USDC + ein Asset gefragt (keine 60 Ablehnungen)",
+               _snap2 == [] and _ber2.fehler == "Schluessel abgelehnt" and len(_gerufen) <= 2, "%s %s" % (_ber2.fehler, _gerufen))
+
+        def _netzweg(aid):
+            _gerufen.append(aid)
+            raise _BP.BitpandaPublicFehler("/tickers nicht erreichbar: Zeitlimit")
+        _gerufen.clear()
+        _snap3, _ber3 = _BK.hole_snapshots(_wl, _c, "x", ticker=_netzweg, katalog_holen=lambda: _kat,
+                                           gehalten_holen=lambda: set())
+        pruefe(P, "K3 (Gegenpruefung): Netzausfall -> Abbruch nach 3 Fehlern in Folge (USDC + 3 Abrufe), nicht 64 x Zeitlimit",
+               _snap3 == [] and "abgebrochen" in (_ber3.fehler or "") and len(_gerufen) == 1 + _BK.NETZFEHLER_ABBRUCH,
+               "%s %s" % (_ber3.fehler, _gerufen))
+        pruefe(P, "K3 (Gegenpruefung): faellt nur USDC aus, traegt der letzte gute Wechselkurs (aus dem Lauf oben gemerkt)",
+               abs((_ber3.usd_je_eur or 0) - 1 / 0.9) < 1e-6, str(_ber3.usd_je_eur))
+        pruefe(P, "K3 Gegenprobe: ein gemerkter Wechselkurs aelter als 72 h gilt nicht",
+               _BK.letzter_usd_je_eur(_c, _dt.now(_tz.utc) + _td(hours=73)) is None
+               and _BK.letzter_usd_je_eur(_c, _dt.now(_tz.utc) + _td(hours=71)) is not None)
+        _zq = _in.getsource(_BK.hole_snapshots)
+        pruefe(P, "K3 Pfad (Gegenpruefung): Zeitstempel je Abruf, nicht der Jobbeginn",
+               "jetzt if jetzt_fest else datetime.now(timezone.utc)" in _zq)
+
+        # OKX-Rueckfall
+        _ok = _BK.okx_rueckfall([_a("SOL"), _a("CANTON"), _a("VST", "aktien")], 1.1, kurse={"SOL": 110.0, "CC": 0.07, "VST": 1.0})
+        _os_ = {s.symbol: s for s in _ok}
+        pruefe(P, "Rueckfall OKX: nur Krypto (VST nicht), Alias CC, EUR = USDT / USD je EUR, Quelle okx",
+               set(_os_) == {"SOL", "CANTON"} and abs(_os_["SOL"].price_eur - 100.0) < 1e-9 and _os_["SOL"].quelle == "okx",
+               str({k: v.price_eur for k, v in _os_.items()}))
+        pruefe(P, "Rueckfall OKX ohne USD je EUR: nichts (dann CoinGecko) - kein geratener Wechselkurs",
+               _BK.okx_rueckfall([_a("SOL")], None, kurse={"SOL": 110.0}) == [])
+
+        # Kette im Kursjob
+        def _kette(schluessel, bp_liefert):
+            gefragt = {"cg": []}
+            alt = (_BK.hole_snapshots, _BK._okx_usdt_kurse)
+
+            class _Cg:
+                def fetch_price_snapshots(self, assets):
+                    gefragt["cg"] = [a.symbol for a in assets]
+                    return []
+            try:
+                if schluessel:
+                    _os.environ["BITPANDA_API_KEY"] = "pruef"
+                else:
+                    _os.environ.pop("BITPANDA_API_KEY", None)
+                _BK.hole_snapshots = lambda wl, conn, key, **k: (
+                    [s for s in _snap if s.symbol in bp_liefert], _BK.Bericht(usd_je_eur=1.1))
+                _BK._okx_usdt_kurse = lambda session=None: {"SOL": 110.0}
+                aus = _BG._kurse_holen(_Cg(), _c, [_a("BTC", cg="bitcoin"), _a("SOL", cg="solana"), _a("ETH", cg="ethereum"),
+                                                   _a("VST", "aktien")])
+            finally:
+                _BK.hole_snapshots, _BK._okx_usdt_kurse = alt
+            return {s.symbol: s.quelle for s in aus}, gefragt["cg"]
+        _q, _cg = _kette(True, {"BTC", "VST"})
+        pruefe(P, "Kette: Bitpanda (BTC, VST) -> OKX (SOL) -> CoinGecko nur fuer den Rest (ETH)",
+               _q == {"BTC": "bitpanda", "VST": "bitpanda", "SOL": "okx"} and _cg == ["ETH"], "%s cg=%s" % (_q, _cg))
+        _q0, _cg0 = _kette(False, set())
+        pruefe(P, "Kette Gegenprobe ohne Schluessel: alles Krypto von CoinGecko, Wertpapier nie bei CoinGecko",
+               _q0 == {} and _cg0 == ["BTC", "SOL", "ETH"], "%s cg=%s" % (_q0, _cg0))
+
+        # DB: Spalte quelle
+        _sp = {r[1] for r in _c.execute("PRAGMA table_info(price_cache)")}
+        pruefe(P, "DB: init_db legt die Spalte quelle an", "quelle" in _sp, str(sorted(_sp)))
+        for s in _snap:
+            _DB.insert_price_snapshot(_c, s)
+        _lp = _DB.get_latest_prices(_c)
+        pruefe(P, "DB: Schreiben/Lesen traegt die Quelle", _lp["BTC"].quelle == "bitpanda" and _lp["VST"].price_eur == 111.9,
+               str(_lp.get("BTC")))
+        _alt = _sq.connect(_os.path.join(_t, "alt.db"))
+        _alt.execute("CREATE TABLE price_cache (symbol TEXT NOT NULL, coingecko_id TEXT, price_usd REAL, price_eur REAL, "
+                     "market_cap_usd REAL, volume_24h_usd REAL, change_24h_pct REAL, fetched_at TEXT NOT NULL, "
+                     "PRIMARY KEY (symbol, fetched_at))")
+        _DB.insert_price_snapshot(_alt, _snap[0])
+        _la = _DB.get_latest_prices(_alt)
+        pruefe(P, "DB: Kopie OHNE Spalte (kein init_db) - Schreiben und Lesen scheitern nicht, Quelle leer",
+               len(_la) == 1 and list(_la.values())[0].quelle is None, str(_la))
+        _DB._migrate_price_cache_quelle(_alt)
+        _DB._migrate_price_cache_quelle(_alt)
+        pruefe(P, "DB: Migration additiv und wiederholbar", "quelle" in {r[1] for r in _alt.execute("PRAGMA table_info(price_cache)")})
+        _alt.close()
+
+        # K5 Kuerzen
+        _jetzt = _dt(2026, 11, 29, 12, 0, tzinfo=_tz.utc)
+        _k = _sq.connect(_os.path.join(_t, "kuerzen.db"))
+        _k.execute("CREATE TABLE price_cache (symbol TEXT, fetched_at TEXT, price_eur REAL)")
+        _k.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT)")
+        for sym, h in (("A", 48), ("A", 30), ("A", 1), ("B", 72)):
+            _k.execute("INSERT INTO price_cache VALUES (?, ?, 1)", (sym, (_jetzt - _td(hours=h)).isoformat()))
+        pruefe(P, "⚠️⚠️ K5 STEHT AUS bis zum Nutzerentscheid (NB-Historie fuer Messwerkzeuge, nicht umkehrbar)",
+               _BK.KUERZEN_AKTIV is False and _BK.kuerze_price_cache(_k, _jetzt, betrieb=True) is None
+               and _k.execute("SELECT COUNT(*) FROM price_cache").fetchone()[0] == 4)
+        _n0 = _BK.kuerze_price_cache(_k, _jetzt, betrieb=False, aktiv=True)
+        pruefe(P, "K5 Gegenprobe: eingeschaltet, aber nicht am Betriebsgeraet -> nichts geloescht", _n0 is None and
+               _k.execute("SELECT COUNT(*) FROM price_cache").fetchone()[0] == 4)
+        _n1 = _BK.kuerze_price_cache(_k, _jetzt, betrieb=True, aktiv=True)
+        _rest = sorted(_k.execute("SELECT symbol, fetched_at FROM price_cache").fetchall())
+        pruefe(P, "K5: aelter als 24 h weg, JUENGSTER je Symbol bleibt (B 72 h bleibt, A 1 h bleibt)",
+               _n1 == 2 and [r[0] for r in _rest] == ["A", "B"], "%s %s" % (_n1, _rest))
+        pruefe(P, "K5: hoechstens alle 20 h", _BK.kuerze_price_cache(_k, _jetzt + _td(hours=5), betrieb=True, aktiv=True) is None)
+        _k.close()
+        _gm = _os.path.join(_t, "geraet")
+        _os.makedirs(_gm)
+        pruefe(P, "K5 Geraet: ohne terminmarkt_historie.db -> kein Betriebsgeraet", _BK.ist_betriebsgeraet(_gm) is False)
+        _tm = _sq.connect(_os.path.join(_gm, "terminmarkt_historie.db"))
+        _tm.execute("CREATE TABLE funding (x)")
+        _tm.commit()
+        _ohne_marke = _BK.ist_betriebsgeraet(_gm)
+        _tm.execute("CREATE TABLE _nur_symbolliste (x)")
+        _tm.commit()
+        _tm.close()
+        pruefe(P, "K5 Geraet: volle Datei (Desktop) NEIN, Marke _nur_symbolliste (NB) JA",
+               _ohne_marke is False and _BK.ist_betriebsgeraet(_gm) is True)
+        _jq = _in.getsource(_BG.refresh_prices_job)
+        pruefe(P, "K5 Pfad: der Kursjob ruft kuerze_price_cache und holt ueber _kurse_holen",
+               "kuerze_price_cache(conn)" in _jq and "_kurse_holen(client, conn, watchlist)" in _jq)
+
+        # Yahoo nur noch fuer Wertpapiere ohne frischen Bitpanda-Kurs
+        def _yahoo(quelle):
+            gefragt = []
+
+            class _Yc:
+                def fetch_price_snapshots(self, wl, eur_usd_fx_rate=None):
+                    gefragt.extend(a.symbol for a in wl)
+                    return []
+            cc = _sq.connect(_os.path.join(_t, "y_%s.db" % quelle))
+            cc.row_factory = _sq.Row
+            _DB.init_db(cc)
+            _DB.insert_price_snapshot(cc, _DB.PriceSnapshot("VST", None, 1.0, 1.0, None, None, None,
+                                                            _dt.now(_tz.utc).isoformat(), quelle))
+            cc.close()
+            _alt_nf = _BG._notify_job_failure
+            _BG._notify_job_failure = lambda *a, **k: gefragt.append("FEHLERMAIL")
+            try:
+                _BG.refresh_securities_prices_job(_Yc(), lambda: _sq.connect(_os.path.join(_t, "y_%s.db" % quelle)),
+                                                  lambda: [_a("VST", "aktien"), _a("BTC")])
+            finally:
+                _BG._notify_job_failure = _alt_nf
+            return gefragt
+        _y1, _y2 = _yahoo("bitpanda"), _yahoo("yahoo")
+        pruefe(P, "Yahoo: frischer Bitpanda-Kurs -> kein Yahoo-Abruf; Gegenprobe Yahoo-Kurs -> Yahoo fragt VST",
+               _y1 == [] and "VST" in _y2 and "FEHLERMAIL" not in _y2, "%s / %s" % (_y1, _y2))
+        _BG.refresh_prices_lock.acquire()
+        try:
+            _y3 = _yahoo("yahoo")
+        finally:
+            _BG.refresh_prices_lock.release()
+        pruefe(P, "Yahoo (Gegenpruefung): laeuft der Kursjob gerade, entfaellt der Yahoo-Takt (kein spaeterer Zeitstempel ueber Bitpanda)",
+               _y3 == [] and "VST" in _y2, "%s" % _y3)
+
+        # Kurswaechter
+        _w = _sq.connect(_os.path.join(_t, "waechter.db"))
+        _w.row_factory = _sq.Row
+        _DB.init_db(_w)
+        _g1 = _BK.merke_ohne_zuordnung(_w, _BK.Bericht(ohne_zuordnung={"DOPP": "mehrdeutig", "XKRY": "fehlt"}))
+        _g2 = _BK.merke_ohne_zuordnung(_w, _BK.Bericht(ohne_zuordnung={"DOPP": "mehrdeutig", "XKRY": "fehlt"}))
+        _v = _BG._preis_daten_veraltet(_w, [_a("DOPP", "aktien"), _a("XKRY"), _a("BTC")])
+        _BK.merke_ohne_zuordnung(_w, _BK.Bericht())
+        _v0 = _BG._preis_daten_veraltet(_w, [_a("DOPP", "aktien"), _a("XKRY"), _a("BTC")])
+        _w.close()
+        pruefe(P, "Waechter: ein nicht zuordenbares WERTPAPIER stoesst den Kursjob nicht an; Krypto zaehlt weiter (OKX/CoinGecko); Gegenprobe ohne Liste",
+               _v == (2, 2) and _v0 == (3, 3), "%s / %s" % (_v, _v0))
+        pruefe(P, "Log: die Liste ohne Zuordnung meldet nur eine AENDERUNG, nicht alle 15 min dieselbe", _g1 is True and _g2 is False)
+
+        # K6 REGEL0-Mail
+        _sk = _BK.SymbolKurse("x", _kat, ticker=lambda aid: _preis.get(aid))
+        pruefe(P, "K6: Kurse je Bitpanda-Symbol wie das alte Dict (.get), USD ueber USDC; Aktie ALGO zaehlt nicht",
+               _sk.eur.get("CC") == 0.068 and abs(_sk.usd.get("BTC") - 54896.5 / 0.9) < 1e-6 and _sk.eur.get("ALGO") == 0.07
+               and _sk.eur.get("GIBTESNICHT") is None and bool(_sk.eur))
+
+        def _wirft(aid):
+            raise RuntimeError("Netz weg")
+        _skw = _BK.SymbolKurse("x", _kat, ticker=_wirft)
+        pruefe(P, "K6: Abruffehler -> None, keine Ausnahme beim Aufrufer (Mailschleife laeuft weiter)",
+               _skw.eur.get("BTC") is None and _skw.usd.get("BTC") is None)
+        _ok_a, _txt = _RM.abgleich({"bitpanda": "BTC", "paar": "BTCUSDT", "faktor": 1}, _sk.usd, {"BTCUSDT": 54896.5 / 0.9})
+        pruefe(P, "K6: abgleich arbeitet mit der neuen Quelle (Abweichung 0 %)", _ok_a and "0,0 %" in _txt and "60.996 USD" in _txt, _txt)
+        _mq = _in.getsource(_RM)
+        pruefe(P, "K6 Pfad: REGEL0-Mail ohne alte Schnittstelle, Ausfall mit Logeintrag statt still",
+               "https://api.bitpanda.com" not in _mq and "Zuordnungspruefung entfaellt" in _mq and "SymbolKurse(" in _mq)
+        pruefe(P, "K1/K6: das Kursmodul nutzt die alte Schnittstelle nicht",
+               "https://api.bitpanda.com" not in _in.getsource(_BK) and "/tickers/" in _in.getsource(_BK))
+
+        # K7 Katalog
+        _z = {"neu": 0, "alt": 0}
+        _alt7 = (_BPA._aus_neuem_katalog, _BPA._fetch_all_bitpanda_assets_alt)
+        try:
+            _BPA._aus_neuem_katalog = lambda: _z.__setitem__("neu", _z["neu"] + 1) or [_BPA.BitpandaAsset("CC", "Canton", "token"),
+                                                                                       _BPA.BitpandaAsset("VST-US", "Vistra", "equity_stock")]
+            _BPA._fetch_all_bitpanda_assets_alt = lambda session=None: _z.__setitem__("alt", _z["alt"] + 1) or []
+            _kr = _BPA.get_listed_assets()
+            _nk = _BPA.get_listed_non_crypto_assets()
+            _z1 = dict(_z)
+            _BPA.get_listed_assets(session=object())
+        finally:
+            _BPA._aus_neuem_katalog, _BPA._fetch_all_bitpanda_assets_alt = _alt7
+        pruefe(P, "K7: Katalog aus der neuen Schnittstelle, alter Abruf NICHT gerufen; equity_stock zaehlt als Wertpapier",
+               _z1 == {"neu": 2, "alt": 0} and [a.symbol for a in _kr] == ["CC"] and [a.symbol for a in _nk] == ["VST-US"],
+               "%s %s %s" % (_z1, _kr, _nk))
+        pruefe(P, "K7 Gegenprobe: eine uebergebene Sitzung (Pruefstand) nimmt den alten Abruf", _z["alt"] == 1, str(_z))
+        _alt_kat = _BP.katalog
+        try:
+            _os.environ["BITPANDA_API_KEY"] = "pruef"
+            _BP.katalog = lambda conn, key, *a, **k: {e.asset_id: e for e in sorted(_kat.values(), key=lambda e: e.asset_id)}
+            _neu7 = _BPA._aus_neuem_katalog()
+        finally:
+            _BP.katalog = _alt_kat
+        _treffer = _BPA.find_listed_asset("PLTR", [a for a in _neu7 if a.group in _BPA.NON_CRYPTO_ASSET_GROUPS])
+        pruefe(P, "K7 (Gegenpruefung): feste Reihenfolge - bei doppeltem Symbol gewinnt die kaufbare neue Gruppe (PLTR equity_stock)",
+               _treffer is not None and _treffer.group == "equity_stock", str(_treffer))
+        _os.environ.pop("BITPANDA_API_KEY", None)
+        pruefe(P, "K7: ohne Schluessel kein neuer Katalog (dann der alte Abruf, solange es ihn gibt)",
+               _BPA._aus_neuem_katalog() is None)
+        pruefe(P, "Katalog: hoechstens EIN Abruf gleichzeitig (Sperre um den Tagespuffer)",
+               "_KATALOG_SPERRE" in _in.getsource(_BP.katalog))
+
+        # K8 Schluesselablauf
+        _s = _sq.connect(_os.path.join(_t, "schluessel.db"))
+        _s.row_factory = _sq.Row
+        _DB.init_db(_s)
+        _antwort = {"data": {"label": "x", "short_token": "GEHEIM42", "expires_at": "2027-03-01T00:00:00Z", "scopes": ["read"]}}
+        _gefragt8 = []
+        _ab = _SW.bitpanda_ablauf_aktualisieren(_s, None, jetzt=_jetzt, holen=lambda: _gefragt8.append(1) or _antwort)
+        _SW.bitpanda_ablauf_aktualisieren(_s, None, jetzt=_jetzt + _td(hours=3), holen=lambda: _gefragt8.append(1) or _antwort)
+        _meta = " ".join(str(r[0]) for r in _s.execute("SELECT value FROM meta"))
+        pruefe(P, "K8: Ablaufdatum von Bitpanda gemerkt, einmal je Tag gefragt, der Kurz-Token NICHT gespeichert",
+               _ab == "2027-03-01" and len(_gefragt8) == 1 and "GEHEIM42" not in _meta, "%s %s" % (_ab, _gefragt8))
+        _post = []
+        _SW.pruefe_ablauf(_s, {}, heute=_dt(2027, 2, 25).date(), senden=lambda b, t: _post.append(b) or True)
+        pruefe(P, "K8: Erinnerung kommt (7 Tage vorher) fuer den Hauptschluessel", any("Hauptschluessel" in b for b in _post), str(_post))
+        _s2 = _sq.connect(_os.path.join(_t, "schluessel2.db"))
+        _s2.row_factory = _sq.Row
+        _DB.init_db(_s2)
+        _SW.bitpanda_ablauf_aktualisieren(_s2, None, jetzt=_jetzt, holen=lambda: {"data": {"expires_at": None}})
+        _post2 = []
+        _SW.pruefe_ablauf(_s2, {}, heute=_dt(2027, 2, 25).date(), senden=lambda b, t: _post2.append(b) or True)
+        pruefe(P, "K8 Gegenprobe: Schluessel ohne Ablauf (null) -> keine Erinnerung fuer den Hauptschluessel",
+               not any("Hauptschluessel" in b for b in _post2), str(_post2))
+        _s.close()
+        _s2.close()
+        _sq_src = _in.getsource(_BG._schluessel_nach_abgleich)
+        pruefe(P, "K8 Pfad: der Bestandsjob fragt mit SEINEM Schluessel, nicht aus der Umgebung",
+               "bitpanda_ablauf_aktualisieren(conn, api_key)" in _sq_src and "environ" not in _sq_src
+               and "_schluessel_nach_abgleich(conn, ok=True, api_key=api_key)" in _in.getsource(_BG.refresh_bitpanda_holdings_job))
+        _c.close()
+        pruefe(P, "kein Netzabruf im ganzen Paket", _netz["n"] == 0, str(_netz))
+    finally:
+        _rq.get = _alt_get
+        _DB.DB_PATH = _alt_pfad
+        if _alt_env is None:
+            _os.environ.pop("BITPANDA_API_KEY", None)
+        else:
+            _os.environ["BITPANDA_API_KEY"] = _alt_env
+        _W.aufraeumen(_t)
+
+
 def paket_quellenschalter() -> None:
     """29.11.2026 (E-204, R-R15 Regel 5): DATENQUELLEN-SCHALTER (``quellen_schalter.py``, ``Basisinfos/quellen_schalter.yaml``).
 
@@ -35856,7 +36216,8 @@ PAKETE = {"0": paket_0, "1": lambda: (paket_1(), paket_1_schema()),
           "Hochrechnung": paket_hochrechnung,
           "Messstandard": paket_messstandard,
           "Siegelzeit": paket_siegelzeit,
-          "Quellenschalter": _ohne_statusbuchung(paket_quellenschalter)}
+          "Quellenschalter": _ohne_statusbuchung(paket_quellenschalter),
+          "Kursquelle": _ohne_statusbuchung(paket_kursquelle)}
 
 
 class _Mitschnitt:

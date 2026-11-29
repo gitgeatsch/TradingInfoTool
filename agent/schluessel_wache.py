@@ -187,8 +187,48 @@ def fehlende_beim_start(umgebung: dict, senden=None) -> list[str]:
     return fehlend
 
 
-def ablaufdaten(config: dict | None = None) -> dict:
+# E-207 K8 (29.11.2026): Bitpanda API Terms 1.2.1 § 3.3 - jeder Schluessel gilt
+# hoechstens ein Jahr. Das Ablaufdatum des Hauptschluessels kommt von Bitpanda selbst
+# (`GET /v1/api-keys/current`, Feld `expires_at`; Schluessel von 2024: null). Einmal je Tag
+# geholt, in `meta` gemerkt; config.yaml `bitpanda.schluessel_ablauf.bitpanda` geht vor.
+# ⚠️ Aus der Antwort wird NUR `expires_at` gelesen - sie traegt auch einen Kurz-Token.
+META_ABLAUF_API = "schluessel_bitpanda_ablauf_api"
+META_ABLAUF_API_STAND = "schluessel_bitpanda_ablauf_api_stand"
+
+
+def bitpanda_ablauf_aktualisieren(conn, api_key: str | None, jetzt: datetime | None = None, holen=None) -> str | None:
+    """-> das gemerkte Ablaufdatum (ISO) oder None. Fail-soft; `holen()` (Pruefstand) ersetzt den Abruf."""
+    jetzt = _jetzt(jetzt)
+    stand = _meta(conn, META_ABLAUF_API_STAND)
+    try:
+        frisch = stand and (jetzt - datetime.fromisoformat(stand)).total_seconds() < 24 * 3600
+    except ValueError:
+        frisch = False
+    if not frisch and (api_key or holen):
+        try:
+            if holen:
+                js = holen()
+            else:
+                import api.bitpanda_public as BP
+                js = BP._hole("/api-keys/current", api_key)
+            ablauf = (((js or {}).get("data") or {}).get("expires_at")) or ""
+            _setze(conn, META_ABLAUF_API, str(ablauf)[:10])
+            _setze(conn, META_ABLAUF_API_STAND, jetzt.isoformat())
+        except Exception as exc:                               # noqa: BLE001
+            logger.warning("Ablaufdatum des %s nicht abrufbar: %s", SCHLUESSEL["bitpanda"]["variable"],
+                           type(exc).__name__)
+    return _meta(conn, META_ABLAUF_API) or None
+
+
+def ablaufdaten(config: dict | None = None, conn=None) -> dict:
     aus = dict(SCHLUESSEL_ABLAUF_VORGABE)
+    if conn is not None:
+        try:
+            v = _meta(conn, META_ABLAUF_API)
+            if v:
+                aus["bitpanda"] = v
+        except Exception:                                      # noqa: BLE001
+            pass
     try:
         eigene = (((config or {}).get("bitpanda") or {}).get("schluessel_ablauf") or {})
         for k, v in eigene.items():
@@ -206,7 +246,7 @@ def pruefe_ablauf(conn, config: dict | None = None, heute: date | None = None, s
     senden = senden or _sende
     heute = heute or datetime.now(timezone.utc).date()
     gemailt = []
-    for k, datum in ablaufdaten(config).items():
+    for k, datum in ablaufdaten(config, conn).items():
         try:
             ablauf = date.fromisoformat(str(datum)[:10])
         except ValueError:

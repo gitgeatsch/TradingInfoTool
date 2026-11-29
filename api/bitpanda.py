@@ -45,7 +45,10 @@ CRYPTO_ASSET_GROUPS = {"coin", "token", "leveraged_token", "index"}
 # obwohl Bitpanda auch Aktien/ETFs/Rohstoffe fuehrt, siehe importer/bitpanda_sync.py) -
 # live per Gruppen-Auszaehlung desselben /v3/assets-Feeds ermittelt (PLTR/VST als
 # 'stock' bestaetigt gefunden, kein Zusatz-Call noetig).
-NON_CRYPTO_ASSET_GROUPS = {"stock", "etf", "etc", "metal", "security_token"}
+NON_CRYPTO_ASSET_GROUPS = {"stock", "etf", "etc", "metal", "security_token",
+                           # E-207 (29.11.2026): die Gruppen des NEUEN Katalogs - dort liegen die kaufbaren
+                           # Wertpapiere; die alten Gruppen stock/etf/etc sind nur noch verkaufbar.
+                           "equity_stock", "equity_etf", "equity_complex_etc", "equity_complex_etf"}
 
 # Bekannte Abweichungen zwischen dem internen config.yaml-Symbol und dem am Markt
 # tatsächlich verwendeten Ticker (siehe Modul-Docstring) - dient nur noch als
@@ -63,8 +66,48 @@ class BitpandaAsset:
     group: str
 
 
-@track_api_health("bitpanda")
 def _fetch_all_bitpanda_assets(session: requests.Session | None = None) -> list[BitpandaAsset]:
+    """E-207 K7 (29.11.2026): zuerst der Katalog der NEUEN Schnittstelle (Tagespuffer
+    `bitpanda_katalog`, `api.bitpanda_public.katalog`) - die alte `api.bitpanda.com/v3/assets`
+    wird am 31.01.2027 abgeschaltet und lief bis hier alle 15 min aus dem `hebel_screening_job`.
+    Ohne Schluessel oder bei einem Fehler des neuen Wegs: der alte Abruf, solange es ihn gibt.
+    Rueckgabe wie bisher: je (Symbol, Gruppe) ein Eintrag. Eine uebergebene `session`
+    (Pruefstand mit gestellten Antworten) meint ausdruecklich den alten Abruf."""
+    if session is None:
+        neu = _aus_neuem_katalog()
+        if neu:
+            return neu
+    return _fetch_all_bitpanda_assets_alt(session)
+
+
+def _aus_neuem_katalog() -> list[BitpandaAsset] | None:
+    import os
+    schluessel = os.environ.get("BITPANDA_API_KEY")
+    if not schluessel:
+        return None
+    try:
+        import api.bitpanda_public as BP
+        import database.db as db
+        c = db.get_connection()
+        try:
+            kat = BP.katalog(c, schluessel)
+        finally:
+            c.close()
+    except Exception as exc:                                   # noqa: BLE001
+        import logging
+        logging.getLogger(__name__).warning("Bitpanda-Katalog (neu) nicht verfuegbar (%s) - alter Abruf", exc)
+        return None
+    # Reihenfolge FEST (Gegenpruefung 29.11.): `find_listed_asset` nimmt das erste Vorkommen eines Symbols -
+    # zuerst die kaufbaren neuen Gruppen, die alten (stock/etf/etc, nur noch verkaufbar) zuletzt.
+    alt = {"stock", "etf", "etc"}
+    aus: dict[tuple[str, str], BitpandaAsset] = {}
+    for e in sorted(kat.values(), key=lambda e: (e.gruppe in alt, e.symbol, e.gruppe, e.asset_id)):
+        aus.setdefault((e.symbol, e.gruppe), BitpandaAsset(symbol=e.symbol, name=e.name, group=e.gruppe))
+    return list(aus.values()) or None
+
+
+@track_api_health("bitpanda")
+def _fetch_all_bitpanda_assets_alt(session: requests.Session | None = None) -> list[BitpandaAsset]:
     """Alle Bitpanda-Assets ueber ALLE Anlageklassen, paginiert abgerufen (2026-07-16,
     aus get_listed_assets() extrahiert) - get_listed_assets()/get_listed_non_crypto_
     assets() filtern beide aus demselben Abruf, kein doppelter Netzwerk-Call noetig,
