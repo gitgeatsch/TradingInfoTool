@@ -5401,7 +5401,7 @@ eine Messung einen Befund um, die ihn zuerst reproduziert (zuletzt 2.672,
 | 2 | **Welche Regel gilt:** bei einer **dokumentierten offiziellen API** deren API-Bedingungen (die robots.txt der API-Hosts richtet sich an Suchroboter); bei einer **undokumentierten Webseiten-Schnittstelle** die Webseiten-Bedingungen **und** die robots.txt voll |
 | 3 | **ROT im Betrieb** wird abgeschaltet oder durch eine zulässige Quelle abgelöst — nicht „weil es bisher lief“ weiterbetrieben. Bis zur Ablösung steht der Punkt offen im Plan (G22) |
 | 4 | **Speichern ist eine eigene Frage.** Viele Bedingungen erlauben den Abruf, aber nicht das Speichern über ein Caching hinaus (CoinGecko § 6.2, Tiingo-Gratisstufe § 1.6(a)). Eine Historie, die aus einer solchen Quelle wächst, ist ein Verstoß, auch wenn jeder einzelne Abruf erlaubt ist |
-| 5 | **Ein Schalter gehört zu jedem Abruf.** Ein Abruf, der sich nur per Codeänderung stoppen lässt, verzögert jede Abschaltung (Yahoo 28.11.: sieben Abrufe, keiner mit Schalter). Der Wert 0 für ein Intervall ist kein Aus |
+| 5 | **Ein Schalter gehört zu jedem Abruf** — Datenquellen in `Basisinfos/quellen_schalter.yaml` (je Aufruf gelesen, E-204), REGEL0-Abrufe in `regel0_betrieb.yaml`. Ein Abruf, der sich nur per Codeänderung stoppen lässt, verzögert jede Abschaltung (Yahoo 28.11.: sieben Abrufe, keiner mit Schalter). Der Wert 0 für ein Intervall ist kein Aus |
 | 6 | **Folge abschätzen, nicht übertreiben:** die schärfste Folge ist fast überall eine Sperre (IP, Schlüssel, Lizenz); Ausnahme mit Vertragsstrafe: DefiLlama Ziffer 14. Kritisch im Sinne von Haftung oder Strafe war am 28.11. keine Quelle |
 | 7 | **Wiedereinschalten** einer abgeschalteten Quelle nur mit neuer Entscheidung; die Suite prüft den Stand (Paket Regel0Betrieb E-202/E-203, Paket Gesamtplan „abgeschaltet → false“) |
 
@@ -5409,9 +5409,9 @@ eine Messung einen Befund um, die ihn zuerst reproduziert (zuletzt 2.672,
 
 | Einstufung | Quellen |
 |---|---|
-| **ROT im Betrieb** | Yahoo/yfinance (offen, G22 Wege 2 und 3) · Binance-Ankündigungen `/bapi/` (**abgeschaltet**, E-203) |
+| **ROT im Betrieb** | Yahoo/yfinance — ETF-Stückzahl, Fundamentaldaten, S&P-Historie, Screener-Automatik **abgeschaltet** (E-204), Zinskurve **abgeschaltet** (E-205); offen Kurse (G22 Weg 3) · Binance-Ankündigungen `/bapi/` (**abgeschaltet**, E-203) |
 | ROT bis GELB | CoinGecko — Speichern über Caching hinaus (Desktop-Historie und Betrieb; G22 Weg 4) |
-| GELB bis ROT | FINRA ohne Konto (G22 Weg 5) |
+| GELB bis ROT | FINRA ohne Konto (**abgeschaltet**, E-204) |
 | GELB | Binance REST, Binance Vision im Betrieb, Kraken, Upbit, Bybit/Coinbase/Deribit (nicht prüfbar), FRED ICE-BofA, DefiLlama, blockchain.com, Eastmoney, Farside |
 | GRÜN | OKX, Bitpanda (eigener Schlüssel), FRED, EIA, CFTC, EZB, Bank of Japan, SEC (User-Agent-Pflicht), CoinMetrics Community, alternative.me, GDELT, Finnhub, mempool.space |
 

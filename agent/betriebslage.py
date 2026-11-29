@@ -436,6 +436,15 @@ def schalter() -> dict:
     aus = {"alte_kette_stillgelegt": RJ.alte_kette_stillgelegt()}        # W-3 S-1 (E-164): fest im Code, nicht in der Datei
     w = G.lade()
     aus.update({k: w.get(k) for k in SCHALTER})
+    # Datenquellen-Schalter (E-204, R-R15 Regel 5) aus Basisinfos/quellen_schalter.yaml - je Lauf gelesen wie oben.
+    try:
+        import quellen_schalter as QS
+
+        aus.update({"quelle_" + k: v for k, v in QS.stand().items()})
+        _m = QS.maengel()
+        aus["quelle_datei_in_ordnung"] = True if not _m else "; ".join(_m)
+    except Exception as exc:                                               # noqa: BLE001
+        aus["quelle_datei_in_ordnung"] = "nicht pruefbar: %s" % exc
     return aus
 
 

@@ -45,13 +45,29 @@ class ShortInterestReading:
     change_percent: float | None  # Aenderung ggue. der VORHERIGEN Meldung
 
 
-@track_api_health("finra")
 def get_short_interest_history(
     symbol: str, n_periods: int = 6, session: requests.Session | None = None,
 ) -> list[ShortInterestReading]:
     """Letzte `n_periods` Meldeperioden (aufsteigend sortiert) fuer ein
     NYSE/Nasdaq-Symbol. Leere Liste, wenn FINRA das Symbol nicht fuehrt (z.B.
-    OTC-only oder unbekannt) - kein Fehler (P-8)."""
+    OTC-only oder unbekannt) - kein Fehler (P-8).
+
+    ⚠️⚠️ SCHALTER (E-204, 29.11.2026, R-R15): `finra_leerverkauf` in
+    Basisinfos/quellen_schalter.yaml. Aus -> `QuelleAus`, KEIN Netzaufruf.
+    Hier und nicht nur im Job, weil `positionierung._gepflegte_reihe` bei
+    veralteter DB-Reihe selbst holt (Gegenpruefung 29.11.). Ausserhalb von
+    `track_api_health`, damit ein abgeschalteter Abruf nicht als Ausfall
+    der Quelle gezaehlt wird."""
+    import quellen_schalter as _QS
+
+    _QS.sichere("finra_leerverkauf")
+    return _short_interest_abruf(symbol, n_periods, session)
+
+
+@track_api_health("finra")
+def _short_interest_abruf(symbol: str, n_periods: int = 6,
+                          session: requests.Session | None = None) -> list[ShortInterestReading]:
+    """Der eigentliche Abruf - nur ueber `get_short_interest_history`."""
     session = session or requests.Session()
     response = session.post(
         FINRA_SHORT_INTEREST_URL,

@@ -273,6 +273,15 @@ def refresh_securities_prices_job(client, conn_factory, watchlist_provider) -> b
     assetklasse == 'krypto' werden von YFinanceClient.fetch_price_snapshots() selbst
     uebersprungen, kein Vorfiltern hier noetig. Rueckgabewert wie refresh_prices_job().
     `watchlist_provider` siehe refresh_prices_job()-Docstring (2026-07-23)."""
+    # ⚠️ SCHALTER (E-204, 29.11.2026, R-R15 Regel 5): steht vorerst AN - die
+    # Kurse tragen Portfoliowert und Kapital; abgeloest wird ueber G22 Weg 3.
+    # Deckt auch den Server-Knopf `/api/refresh-prices` ab (ruft diese Funktion).
+    import quellen_schalter as _QS
+
+    if not _QS.aktiv("yahoo_wertpapierkurse"):
+        logger.info("Wertpapier-Preis-Refresh: Quelle aus (quellen_schalter "
+                    "yahoo_wertpapierkurse) - kein Abruf.")
+        return False
     if not refresh_securities_lock.acquire(blocking=False):
         logger.info("Wertpapier-Preis-Refresh: bereits in Ausführung - übersprungen")
         return False
@@ -524,7 +533,16 @@ def _lade_wertpapier_kursreihen(conn, watchlist) -> None:
     """Der eigentliche Ladeweg - Aktien voll, die uebrigen Klassen ueber ihre
     Pipelines (Staleness-Wache dort), danach der Schlusskurs-Rueckfall fuer
     Reihen, denen der letzte Handelstag noch fehlt. OHNE Lock: den nimmt der
-    Aufrufer."""
+    Aufrufer.
+
+    ⚠️ SCHALTER (E-204, 29.11.2026): `yahoo_wertpapierkurse`, vorerst AN. Hier
+    und nicht im Job, weil auch `portfolio_wert` diesen Weg zum Nachladen nimmt."""
+    import quellen_schalter as _QS
+
+    if not _QS.aktiv("yahoo_wertpapierkurse"):
+        logger.info("Wertpapier-Kursreihen: Quelle aus (quellen_schalter "
+                    "yahoo_wertpapierkurse) - kein Abruf.")
+        return
     from agent import kursluecke as KL
 
     try:
@@ -690,6 +708,12 @@ def _tageswert_mit_eingabepruefung(conn, watchlist, nachladen=None, abfrage=None
     # dem Bezugstag, war dort Feiertag oder kein Umsatz. Das ist ein Grund, keine
     # Stoerung - die Fortschreibung ist dann richtig.
     from api.yfinance_history import letzter_handel
+    import quellen_schalter as _QS
+
+    if abfrage is None and not _QS.aktiv("yahoo_wertpapierkurse"):
+        # Schalter aus (E-204): keine Handelsplatz-Abfrage - jeder Rest gilt
+        # als ,gestoert' und wird laut gemeldet, nicht still fortgeschrieben.
+        abfrage = lambda _ticker: None                       # noqa: E731
     abfrage = abfrage or letzter_handel
     ticker = {a.symbol: getattr(a, "yfinance_symbol", None) for a in watchlist or []}
     kein_handel, gestoert = [], []
@@ -1382,6 +1406,38 @@ ROHSTOFF_ZU_ETF = {
 }
 
 
+def _etf_bestaende(conn, heute: str, ticker=None) -> int:
+    """Stueckzahl der physisch hinterlegten ETF (GLD/SLV/UNG) -> `externe_reihe`.
+
+    ⚠️⚠️ SCHALTER (E-204, 29.11.2026, R-R15): Yahoo verbietet den
+    automatisierten Abruf; die Reihe hat keinen laufenden Leser (Rolle G
+    ruht). Aus -> kein Abruf, die gespeicherte Reihe bleibt stehen.
+    Ausgelagert aus `externe_reihen_job`, damit die Suite den Schalter am
+    SEITENEFFEKT prueft (`ticker` = Ersatz fuer `yfinance.Ticker`)."""
+    import quellen_schalter as _QS
+    from database import db as DB
+
+    if not _QS.aktiv("yahoo_etf_bestand"):
+        logger.info("ETF-Bestaende: Quelle aus (quellen_schalter "
+                    "yahoo_etf_bestand, E-204) - kein Abruf.")
+        return 0
+    geschrieben = 0
+    try:
+        if ticker is None:
+            import yfinance as _yf
+
+            ticker = _yf.Ticker
+        for stoff, etf in ROHSTOFF_ZU_ETF.items():
+            stueck = (ticker(etf).info or {}).get("sharesOutstanding")
+            if stueck:
+                geschrieben += DB.schreibe_externe_reihe(
+                    conn, "etf_bestand", f"{stoff}_stueckzahl",
+                    [(heute, float(stueck))])
+    except Exception as exc:                                 # noqa: BLE001
+        logger.info("ETF-Bestaende nicht auffrischbar: %s", exc)
+    return geschrieben
+
+
 def _aktien_symbole() -> list:
     """Die Aktien der Watchlist - aus der Konfiguration, nicht aus einer Liste.
 
@@ -1424,15 +1480,30 @@ def _aktien_reihen(conn) -> int:
     )
     from database import db as DB
 
+    import quellen_schalter as _QS
+
     heute = datetime.now(timezone.utc).date().isoformat()
     geschrieben = 0
+    # ⚠️⚠️ SCHALTER (E-204, 29.11.2026, R-R15): FINRA ohne Konto und Yahoo-
+    # Fundamentaldaten haben keinen laufenden Leser (Rollen G/BC ruhen).
+    # Einmal je Lauf gelesen, nicht je Symbol - ein Lauf soll nicht halb
+    # an, halb aus sein. Der SEC-Teil laeuft unveraendert weiter.
+    _finra_an = _QS.aktiv("finra_leerverkauf")
+    _fund_an = _QS.aktiv("yahoo_fundamentaldaten")
+    if not _finra_an:
+        logger.info("Leerverkaufspositionen: Quelle aus (quellen_schalter "
+                    "finra_leerverkauf, E-204) - kein Abruf.")
+    if not _fund_an:
+        logger.info("Fundamentaldaten: Quelle aus (quellen_schalter "
+                    "yahoo_fundamentaldaten, E-204) - kein Abruf.")
     for sym in _aktien_symbole():
-        try:
-            geschrieben += DB.schreibe_externe_reihe(
-                conn, "finra", f"{sym}_days_to_cover",
-                get_days_to_cover_history(sym))
-        except Exception as exc:                             # noqa: BLE001
-            logger.info("Leerverkaufsposition %s nicht auffrischbar: %s", sym, exc)
+        if _finra_an:
+            try:
+                geschrieben += DB.schreibe_externe_reihe(
+                    conn, "finra", f"{sym}_days_to_cover",
+                    get_days_to_cover_history(sym))
+            except Exception as exc:                         # noqa: BLE001
+                logger.info("Leerverkaufsposition %s nicht auffrischbar: %s", sym, exc)
         # FUNDAMENTALDATEN (17.08.2026). Sie gehen an Rolle BC, nicht an G -
         # der erste Fakt der entscheidenden Rolle, der nicht aus der
         # Kerzenreihe stammt. Als ZEITREIHE abgelegt, obwohl heute nur der
@@ -1440,18 +1511,19 @@ def _aktien_reihen(conn) -> int:
         # auf, die ein spaeteres Perzentil braucht - und ein Wachstum gegen
         # die eigene Vergangenheit ist eine bessere Aussage als eines gegen
         # nichts.
-        try:
-            from api.yfinance_client import fetch_fundamentals
+        if _fund_an:
+            try:
+                from api.yfinance_client import fetch_fundamentals
 
-            f = fetch_fundamentals(sym, sym)
-            for feld in ("gewinnwachstum_pct", "umsatzwachstum_pct"):
-                wert = getattr(f, feld, None)
-                if wert is not None:
-                    geschrieben += DB.schreibe_externe_reihe(
-                        conn, "yfinance", f"{sym}_{feld}",
-                        [(heute, float(wert))])
-        except Exception as exc:                             # noqa: BLE001
-            logger.info("Fundamentaldaten %s nicht auffrischbar: %s", sym, exc)
+                f = fetch_fundamentals(sym, sym)
+                for feld in ("gewinnwachstum_pct", "umsatzwachstum_pct"):
+                    wert = getattr(f, feld, None)
+                    if wert is not None:
+                        geschrieben += DB.schreibe_externe_reihe(
+                            conn, "yfinance", f"{sym}_{feld}",
+                            [(heute, float(wert))])
+            except Exception as exc:                         # noqa: BLE001
+                logger.info("Fundamentaldaten %s nicht auffrischbar: %s", sym, exc)
         try:
             tr = get_recent_insider_transactions(sym, max_filings=40,
                                                  lookback_tage=90)
@@ -2066,17 +2138,8 @@ def externe_reihen_job(conn_factory) -> None:
         # ⚠️ KUPFER FEHLT. Live geprueft: CPER liefert keine
         # `sharesOutstanding`. Drei von vier ist trotzdem deutlich mehr
         # als EIA, das nur Erdgas deckt und einen Schluessel braucht.
-        try:
-            import yfinance as _yf
-
-            for stoff, etf in ROHSTOFF_ZU_ETF.items():
-                stueck = (_yf.Ticker(etf).info or {}).get("sharesOutstanding")
-                if stueck:
-                    geschrieben += DB.schreibe_externe_reihe(
-                        conn, "etf_bestand", f"{stoff}_stueckzahl",
-                        [(heute, float(stueck))])
-        except Exception as exc:                             # noqa: BLE001
-            logger.info("ETF-Bestaende nicht auffrischbar: %s", exc)
+        # ⚠️⚠️ SCHALTER (E-204, 29.11.2026, R-R15) - in `_etf_bestaende`.
+        geschrieben += _etf_bestaende(conn, heute)
 
         geschrieben += _aktien_reihen(conn)
         # SICH SELBST BUCHEN. Ohne diese Zeile fehlte der Job im
@@ -2168,12 +2231,20 @@ def lagebild_reihen_job(conn_factory, fred_api_key) -> None:
             # Aussagen der Rolle A.
             logger.warning("Lagebild-Reihen: FRED_API_KEY fehlt - die "
                            "Netto-Liquiditaet bleibt stehen.")
-        try:
-            from lade_makro_historie_nach import hole_zinsen
+        # E-205 (29.11.2026): Zinskurve ^TNX/^IRX per Schalter - aus heisst
+        # KEIN Abruf, die Liquiditaet (FRED) laeuft weiter.
+        import quellen_schalter as _QSz
 
-            zins = hole_zinsen(fenster)
-        except Exception as exc:                             # noqa: BLE001
-            logger.info("Zinskurve nicht auffrischbar: %s", exc)
+        if not _QSz.aktiv("yahoo_zinskurve"):
+            logger.info("Zinskurve: Quelle aus (quellen_schalter "
+                        "yahoo_zinskurve, E-205) - kein Abruf.")
+        else:
+            try:
+                from lade_makro_historie_nach import hole_zinsen
+
+                zins = hole_zinsen(fenster)
+            except Exception as exc:                         # noqa: BLE001
+                logger.info("Zinskurve nicht auffrischbar: %s", exc)
 
         if liq or zins:
             zeilen = [(t, liq.get(t), (zins.get(t) or (None, None))[0],

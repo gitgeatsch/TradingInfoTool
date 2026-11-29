@@ -115,7 +115,15 @@ def hole_zinsen(start: str = START) -> dict[str, tuple[float, float]]:
     """^TNX (10 Jahre) und ^IRX (13 Wochen), je Tag mit beiden Werten.
 
     `start` aus demselben Grund wie oben: der Tagesjob holt ein kurzes
-    Fenster, das Nachladen neun Jahre."""
+    Fenster, das Nachladen neun Jahre.
+
+    ⚠️⚠️ SCHALTER (E-205, 29.11.2026, R-R15): `yahoo_zinskurve` in
+    Basisinfos/quellen_schalter.yaml. Aus -> `QuelleAus`, KEIN Abruf -
+    hier und nicht nur im Job, damit auch das Nachladen von Hand den
+    Schalter nicht umgeht."""
+    import quellen_schalter as _QS
+
+    _QS.sichere("yahoo_zinskurve")
     import warnings
 
     import yfinance as yf
@@ -148,7 +156,14 @@ def main() -> int:
     print(f"   {len(liq)} Wochenwerte  {min(liq)} .. {max(liq)}"
           if liq else "   nichts erhalten")
     print("Abruf   yfinance (^TNX, ^IRX) ...")
-    zins = hole_zinsen()
+    import quellen_schalter as _QS
+
+    try:
+        zins = hole_zinsen()
+    except _QS.QuelleAus as exc:
+        # E-205: kein Traceback - das Skript verlangt beide Reihen und endet sauber
+        print(f"[AUS] {exc} - Nachladen abgebrochen (dieselben Groessen liefert FRED in agent/makro_lage).")
+        return 1
     print(f"   {len(zins)} Tageswerte  {min(zins)} .. {max(zins)}"
           if zins else "   nichts erhalten")
     if not liq or not zins:

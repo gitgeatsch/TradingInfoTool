@@ -115,6 +115,12 @@ class Quelle:
     vermerk_tabellen: tuple = ()
     # Spalten, wenn die Tabelle keine `quelle`-Spalte hat: (Datum, Abruf).
     spalten: tuple = ()
+    # ⚠️⚠️ DATENQUELLEN-SCHALTER (E-204, 29.11.2026, R-R15). Name in
+    # `quellen_schalter.VORGABE`; steht er aus, lautet das Urteil ,aus' -
+    # ein abgesprochener Zustand, kein Ausfall (dieselbe Klasse wie
+    # ,liste' und `stillgelegt_hinweis`). Ohne das Feld meldete die Mail
+    # ab dem dritten Tag einen Jobausfall von `externe_reihen`.
+    schalter: str = ""
 
 
 # DIE REGISTRATUR. Je Zeile eine Quelle, die ein Modell tatsaechlich liest.
@@ -139,7 +145,8 @@ REGISTRATUR: tuple[Quelle, ...] = (
     Quelle("netto_liquiditaet", "A", "macro_snapshot", 21,
            "lagebild_reihen", "Geld im US-Finanzsystem"),
     Quelle("zinskurve", "A", "macro_snapshot", 6,
-           "lagebild_reihen", "10 Jahre gegen kurzfristig"),
+           "lagebild_reihen", "10 Jahre gegen kurzfristig",
+           schalter="yahoo_zinskurve"),                     # E-205
     Quelle("fear_greed", "A", "macro_snapshot", 4,
            "lagebild_reihen", "Stimmung"),
     Quelle("lange_sicht", "A", "makro_historie_monat", 95,
@@ -159,13 +166,16 @@ REGISTRATUR: tuple[Quelle, ...] = (
     Quelle("cftc_cot", "G", "externe_reihe", 21,
            "externe_reihen", "Terminmarkt-Positionierung Rohstoffe"),
     Quelle("etf_bestand", "G", "externe_reihe", 6,
-           "externe_reihen", "hinterlegte Metallmenge"),
+           "externe_reihen", "hinterlegte Metallmenge",
+           schalter="yahoo_etf_bestand"),
     Quelle("finra", "G", "externe_reihe", 35,
-           "externe_reihen", "Leerverkaufsposition Aktien"),
+           "externe_reihen", "Leerverkaufsposition Aktien",
+           schalter="finra_leerverkauf"),
     Quelle("sec_edgar", "G", "externe_reihe", 21,
            "externe_reihen", "Insidergeschaefte Aktien"),
     Quelle("yfinance", "BC", "externe_reihe", 120,
-           "externe_reihen", "Gewinn- und Umsatzwachstum"),
+           "externe_reihen", "Gewinn- und Umsatzwachstum",
+           schalter="yahoo_fundamentaldaten"),
     # DIE DREI, DIE NICHT IN `externe_reihe` STEHEN - und die groessten.
     #
     # Der Terminmarkt traegt Rolle G bei 43 Kryptowerten, also bei 93 %
@@ -663,7 +673,8 @@ def _stand_hebel_abgleich(conn) -> tuple[str | None, str | None, int]:
 
 
 def pruefe(conn, heute: date | None = None,
-           mit_dateien: bool = True, watchlist=None) -> list[dict]:
+           mit_dateien: bool = True, watchlist=None,
+           schalter: dict | None = None) -> list[dict]:
     """Eine Zeile je Quelle - Stand, Alter, Urteil.
 
     `urteil` ist eines von vier Woertern, und die Reihenfolge ist die der
@@ -677,11 +688,18 @@ def pruefe(conn, heute: date | None = None,
                      seiner eigenen Taktzeit nichts. Kann echt sein
                      (Feiertagswoche), kann eine tote Reihe sein.
         "frisch"     alles in Ordnung.
+        "aus"        die Quelle ist per Datenquellen-Schalter abgeschaltet
+                     (E-204) - kein Abruf, kein Ausfall, nicht gemeldet.
+                     `schalter` (Name -> bool) ersetzt die Datei - fuer
+                     Pruefungen der Frischelogik; fehlt ein Name, gilt an.
 
     FAIL-SOFT, ABER NICHT STILL: faellt eine einzelne Abfrage aus, steht
     "fehlt" in der Zeile - nicht nichts. Eine Pruefung, die bei einem
     Fehler ein leeres Ergebnis liefert, meldet "alles frisch"."""
     heute = heute or datetime.now(timezone.utc).date()
+    import quellen_schalter as _QS
+
+    _schalter = _QS.stand() if schalter is None else schalter
     aus: list[dict] = []
     for q in REGISTRATUR:
         # ⚠️⚠️ DATEIQUELLEN LESEN AN `conn` VORBEI (11.09.2026, von der
@@ -740,6 +758,8 @@ def pruefe(conn, heute: date | None = None,
             urteil = "daten"
         else:
             urteil = "frisch"
+        if q.schalter and not _schalter.get(q.schalter, True):
+            urteil = "aus"
         zeile = {
             "quelle": q.name, "rolle": q.rolle, "job": q.job,
             "zweck": q.zweck, "zeilen": anzahl,
@@ -799,7 +819,7 @@ def auffaellig(zeilen: list[dict]) -> list[dict]:
 
     ⚠️ ,liste' ist nicht auffaellig: am Notebook ist die Symbolliste der
     Sollzustand der Messbasis (Gegenpruefung S-1, 11.09.2026)."""
-    return [z for z in zeilen if z.get("urteil") not in ("frisch", "liste")]
+    return [z for z in zeilen if z.get("urteil") not in ("frisch", "liste", "aus")]
 
 
 def als_text(zeilen: list[dict]) -> list[str]:

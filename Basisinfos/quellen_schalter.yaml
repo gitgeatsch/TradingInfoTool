@@ -1,0 +1,22 @@
+# Datenquellen-Schalter (R-R15 Regel 5, E-204, 29.11.2026)
+#
+# Je automatischem Abruf einer fremden Quelle ein Schalter. Gelesen JE LAUF
+# (quellen_schalter.py) - eine Aenderung wirkt ohne Neustart der App.
+# Wiedereinschalten einer abgeschalteten Quelle nur mit neuer Entscheidung
+# (R-R15 Regel 7); die Suite prueft den Stand (Paket Quellenschalter).
+#
+# Fehlt diese Datei oder ein Schluessel, gilt die Vorgabe in
+# quellen_schalter.VORGABE: ROT-Quellen AUS, Kursabrufe (Weg 3) AN.
+
+# --- E-204: Yahoo/FINRA ohne laufenden fachlichen Leser -> AUS ---------------
+yahoo_etf_bestand: false        # externe_reihen 06:35, sharesOutstanding GLD/SLV/UNG (Rolle G, ruht)
+yahoo_fundamentaldaten: false   # externe_reihen 06:35, Gewinn-/Umsatzwachstum der Aktien (Rolle BC, ruht)
+finra_leerverkauf: false        # externe_reihen 06:35, Days to Cover der Aktien (Rolle G, ruht) - G22 Weg 5
+yahoo_spx_historie: false       # makro_analog 06:30, ^GSPC-Vollhistorie (nur Pruefblock E-202 las sie); FRED-Teil laeuft weiter
+yahoo_screener_automatik: false # GUI-Screener: Scan beim Start und alle N Minuten; der Knopf "Scannen" bleibt
+
+# --- E-205: Zinskurve ohne laufenden fachlichen Leser -> AUS -----------------
+yahoo_zinskurve: false          # lagebild_reihen 06:40, ^TNX/^IRX (Rolle A und Pruefblock ruhen); FRED DGS10/T10Y3M in makro_lage
+
+# --- G22 Weg 3 (offen): Kurse der Wertpapiere, Leser Portfoliowert/Kapital -> vorerst AN ---
+yahoo_wertpapierkurse: true     # refresh_securities_prices (15 min), refresh_aktien_ohlc (05:30), Nachladen in portfolio_wert, Server-Knopf

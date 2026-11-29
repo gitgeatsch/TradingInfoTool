@@ -1376,3 +1376,137 @@ neue Zusatz-Coins mit 365 Tagen (`umlauf_zusatz`), und `refresh_history` legt di
 
 1, 2 und 5 passen mit E-202 in **einen** NB-Pull; 3 und 4 je eine Voranalyse. ➤ **Lösungsweg 1 entschieden 28.11. (E-203, Nutzer: *„Ja, abschalten“*).** Stand schriftlich: Rechtslage-Dokument Abschnitte 10–12
 (10 Seiten). **Nichts entschieden, nichts gebaut.**
+
+### 24.11 Vorbereitung Wege 2 und 5 — Bestand je Abruf (28.11.2026; Nutzer: *„Ja, vorbereiten“*)
+
+Code gelesen, Gegenprüfung durch eine zweite, unabhängige Instanz (Datei:Zeile belegt), nichts ausgeführt. **Korrektur zu §24.10:**
+„7 Abrufe“ sind **7 Einstiege** mit **mindestens 13 Abrufarten** (allein `refresh_aktien_ohlc` 7). **Keiner** hat einen Schalter
+(`jit_historie_refresh_aktiv` wirkt nur auf die stillgelegten Pipelines).
+
+| Einstieg | Abruf | laufender fachlicher Leser | Weg |
+|---|---|---|---|
+| `externe_reihen` 06:35 | ETF-Stückzahl GLD/SLV/UNG (`.info`) | **keiner** (Rolle G, Rollen-Kette aus) | 2 |
+| `externe_reihen` 06:35 | Fundamentaldaten 5 Aktien (`.info`, `.calendar`) | **keiner** (Rolle BC, aus) | 2 |
+| `externe_reihen` 06:35 | FINRA Leerverkauf 5 Aktien (`api.finra.org`) | **keiner** (Rolle G, aus) | 5 |
+| `makro_analog` 06:30 | ^GSPC Vollhistorie → `makro_historie_monat.spx_*` | **keiner** (nur Prüfblock E-202 und Rollen-Kette); FRED-Teil läuft weiter | 2 |
+| `lagebild_reihen` 06:40 | ^TNX/^IRX → `macro_snapshot` | **keiner** (nur Prüfblock); dieselben Größen holt `makro_lage` schon von FRED (DGS10, T10Y3M) | 2 |
+| GUI-Screener Start + 60 min | `yf.screen` (3 Listen), dazu je nach Thesen Zinskurve/DXY/Indizes/FINRA | nur die GUI-Liste | 2 |
+| `refresh_securities_prices` 15 min | Momentkurs 17 Wertpapiere | **ja**: Portfoliowert/Kapital (Rolle K), Bestand-Tab, Statusseite | 3 |
+| `refresh_aktien_ohlc` 05:30 | Tageskerzen, SPY, Futures, Hedge-Indizes, Währung, Kurslücken, Ticker-Gültigkeit | **ja** (Portfoliowert); SPY/Futures nur Prüfblock | 3 |
+| `portfolio_wert` 06:30 | Nachladen bei fehlendem Tageskurs | **ja** | 3 |
+| Server `POST /api/refresh-prices` | wie Momentkurs, nur von Hand | — | 3 |
+
+Nicht im Betrieb (gesperrt): `multi_asset_batch`, Rollen-Umlauf, Marktscan, Kategorie-Jobs, `sichten_quellen`, `lade_messreihen`
+(nur Krypto), Krypto-Ersatzweg über yfinance (nicht verdrahtet), `asset_quality` (GUI-Knopf).
+
+**Nebenbefunde:** (1) `yfinance` wird in fünf Modulen beim Laden importiert — eine Deinstallation bricht den App-Start, abgeschaltet wird
+an den Aufrufstellen. (2) Die Zinskurve kann still sterben: die Liquiditätszeilen frischen `fetched_at` mit auf, nach 6 Tagen entsteht
+nur ein Log-Urteil, keine Mail. (3) Veraltete Wertpapierkurse lösen keine Mail aus (Totalausfall verlangt alle Kurse veraltet) — für
+Weg 3 wichtig. (4) `track_api_health("yfinance")` erfasst nicht alle Abrufe; die Statusseite zeigt nur einen Teil.
+
+**Ersatz Zinskurve:** FRED DGS10 entspricht ^TNX, DTB3 (Diskontbasis) liegt näher an ^IRX als DGS3MO; FRED ist rund einen Handelstag
+später. Der Upsert überschreibt nur das 120-Tage-Fenster — ohne Vollersatz entstünde ein Quellenbruch in derselben Reihe (R-R11).
+
+**Vorlage:** Bündel „ohne laufenden Leser“ (ETF-Stückzahl, Fundamentaldaten, FINRA, S&P-Historie, Screener-Automatik) je mit
+eigenem Schalter aus, Datenfrische und Statusseite zeigen „aus“ statt Alarm; danach die Zinskurve als eigene Entscheidung; Stufe 2
+(Kurse) bleibt Weg 3. ➤ **Entschieden 29.11. (E-204, Nutzer: *„Ja, alle fünf aus“*)** — gebaut mit Schalterdatei
+`quellen_schalter.yaml`, Paket Quellenschalter; offen: Zinskurve, Weg 3, Weg 4.
+
+### 24.12 Zinskurve ^TNX/^IRX — Leser und Ersatz (29.11.2026; Nutzer: *„erst zinskurve“*)
+
+Code gelesen, Gegenprüfung durch eine zweite, unabhängige Instanz (Datei:Zeile), nichts ausgeführt.
+
+| | Befund |
+|---|---|
+| **Abruf** | `lagebild_reihen` 06:40 und beim Start → `lade_makro_historie_nach.hole_zinsen` (120 Tage, Yahoo) → `macro_snapshot.rendite_10j_pct/rendite_kurz_pct`; ohne Schalter. Dazu live `api/macro.get_zinskurve` nur für Kategorie-Thesen „Finanzen“ |
+| **Leser** | `rollen_eingabe.lade_makro` → Rolle A (Rollen-Kette, aus: `spot_kette_angehalten`) und `regel0_llm.markt_eingabe` (Prüfblock, aus seit E-202: `mail_block`/`schatten` false). `get_zinskurve`: Kategorie-Jobs ruhen (`thesen_pausiert`), offen nur der Screener-Knopf. **Kein laufender fachlicher Leser** |
+| **Einzig aktiv** | Datenfrische (Quelle `zinskurve`, 6 Tage) — Überwachung, kein Leser; wer abschaltet, muss sie mitnehmen (sonst Veraltet-Meldung) |
+| **Gleiche Größen von FRED** | `makro_lage` holt täglich (06:35) DGS10, T10Y3M, T10Y2Y, DGS2 — Grundlage der Rezessionsampel in der REGEL0-Mail. Gleichwertig, nicht bitgleich (^IRX = 13-Wochen-Satz, T10Y3M = konstante 3 Monate) |
+
+**Nebenbefunde:** (1) `regel0_llm.lade()` fällt bei fehlender oder unlesbarer `regel0_llm.yaml` auf `mail_block: True, schatten: True`
+zurück (`regel0_llm.py:44`) — **fail-open**: der stillgelegte Prüfblock liefe dann still wieder an. (2) Beschriftung „10J minus 2J“
+(`thesen_view.py:40`, `kategorie_vorschlaege.py:185`), gerechnet wird 10J minus 13W.
+
+**Möglichkeiten:**
+
+| # | Weg | Auswirkung | Aufwand |
+|---|---|---|---|
+| **1** | **abschalten** (Schalter `yahoo_zinskurve` aus, auch in `get_zinskurve`; Datenfrische „aus“) | Reihe steht ab dem Pull still; kein laufender Leser verliert etwas; kommt ein Leser zurück, nimmt er FRED | klein, Muster E-204 |
+| 2 | FRED nur ab jetzt in dieselbe Spalte | Quellenbruch in einer Reihe (R-R11), für keinen Leser | klein bis mittel |
+| 3 | FRED ab 2017 voll ersetzen | saubere Reihe, für keinen Leser; Abgleich ^TNX/DGS10, ^IRX/DTB3 nötig | mittel |
+
+**Empfehlung 1** (Kriterium „ohne Aufwand“, kein Leser; vor dem Grundsatz §25 nichts für ruhende Leser bauen). Den Fail-open (1) im
+selben Zug schließen: fehlende Datei → Prüfblock aus. ➤ **Entschieden 29.11. (E-205, Nutzer: *„Weg 1 abschalten“*)** — Schalter
+`yahoo_zinskurve`, Fail-open geschlossen, Prüfblock nur mit Zinskurvenquelle wieder an; Paket Quellenschalter 30 Prüfungen.
+
+## 25. Altcode-Bestandsaufnahme — und die Frage Umbau oder Neubau (29.11.2026)
+
+Nutzer 29.11.: *„nach dem Punkt Datenquellen abschalten sollten wir uns überlegen ob ein weiterer Umbau des Systems sinnvoll ist oder wir
+eine vollständig neue Entwicklung in eine neue Zielrichtung mit einem echten Dashboard bauen sollten. Neuer Punkt: Mittlerweile haben wir
+mehr altcode als funktionalität, prüfe im Detail ob das erforderlich ist und wie hoch der Aufwand ist.“*
+
+**Verfahren:** drei Wege, nur gelesen. (1) eigener Import-Graph (`ast`, auch Importe in Funktionen und `__import__`) ab `main.py`,
+`monitor/watchdog.py`, `extract_notebook_diagnose.py`; (2) **unabhängige Gegenprüfung** mit eigenem Graphen plus Text-, Start- und
+Lesekanten (`subprocess`, `spec_from_file_location`, Dateinamen als Text, Globs) und Wortsuche je unerreichtem Modul; (3) das vorhandene
+`zeige_modulkarte.py --tot`. Dazu je Job die Sperren und ihr Wert am NB (Export 19.11., Log 72 h). (1) und (2) stimmen überein
+(237 Betriebsmodule, 128.396 bzw. 128.137 Zeilen — die Differenz ist eine Datei mit Kontaktangabe, die (2) nicht geöffnet hat).
+(3) nennt dieselben toten Paketmodule; `remote/server` meldet sie fälschlich (bedingter Import in `main.py:406`).
+
+### 25.1 Bestand: 1.373 Python-Dateien, 405.733 Zeilen
+
+| Schicht | Module | Zeilen | Anteil |
+|---|---|---|---|
+| **Betrieb, lebend** (ohne gesperrte Zweige, Modulebene) | 204 | 110.966 | 27 % |
+| Betrieb, nur über **gesperrte** Zweige erreichbar | 33 | 17.430 | 4 % |
+| **nur Prüfsuite** (Import) | 70 | 73.112 | 18 % — davon `pruefe_pakete.py` 35.901 |
+| nur von der Suite **gestartet oder als Text gelesen** | 71 | ~17.900 | 4 % |
+| **von nichts erreicht** | 995 | 186.367 | **46 %** — Wurzel 557 (124.783), Basisinfos 427 (59.298), Pakete 11 (2.286) |
+
+⚠️ „Lebend“ ist eine **Obergrenze**: tote Funktionen in lebenden Modulen sind nicht gezählt (z. B. `backward_tracking.py` 6.129 Zeilen,
+nur noch von `hebelfuehrung` teilweise benutzt; in `background.py` die Mailhelfer der alten Kette). Die Wurzel hat **688 Dateien** in
+einem Ordner (messe_ 217, pruefe_ 154, phase4_ 53, teste_ 44).
+
+### 25.2 Was der Betrieb am NB heute wirklich tut
+
+**Arbeiten:** Kurse (CoinGecko, Kraken/Binance-Kerzen, Wertpapiere), Bitpanda-Bestand und Hebel-Positionsabgleich mit H15-Führung,
+Terminmarkt, Betriebsreihen, Makro-Lage und Season-Ampel, Spot-Mitnahme/Upbit/Abbau, REGEL0 stündlich mit Mail (Rechnung als eigener
+Prozess), Portfoliowert, Datenfrische, Statusseite, NB-Export. **Leerlauf** (läuft an, kehrt zurück): `multi_asset_batch`,
+`lebendigkeit`, `marktscan`, `marktscan_backward_tracking`, `ausstiegs_empfehlungen`, `backward_tracking`, `asset_lage(_signal)`,
+`kategorie_vorschlaege`, `kategorie_synthese`; `hebel_screening` nur noch Abgleich. **Läuft, niemand liest:** `makro_analog`, Teile von
+`externe_reihen`. GUI: Signale, Marktscan, Schwerpunkte zeigen nur alte Daten, Regime eingefroren (14.08.).
+
+Nebenbefund aus dem Export 19.11.: am NB geht täglich die Mail „Z-3 AUSGELOEST“ (Portfoliowert) — eine Handlung, die niemand abruft?
+Zu klären beim nächsten NB-Export.
+
+### 25.3 Ist der Altcode erforderlich?
+
+| Teil | erforderlich? | Grund |
+|---|---|---|
+| Betrieb, lebend | ja | trägt REGEL0, Spot-Jobs, Bestand, Mail |
+| gesperrte Zweige (alte Kette, Rollen, Marktscan, Kategorie) | **nein für den Betrieb** — nur, wenn E-164/E-166 je zurückgenommen würden | Sperren stehen seit Oktober/November |
+| registrierte Messwerkzeuge (316 unerreichte im `REGISTER_Werkzeuge`, 291 Befundquellen in `bestand.py`) | **nur für die Reproduktion (R-R11)** — nicht im Arbeitsbaum, ein Git-Stand genügt | ein Befund muss nachrechenbar bleiben |
+| 116 Wurzelskripte weder im Register noch in `bestand.py` (23.223 Zeilen: teste_ 44, phase4_ 9 …) | **nein** | Einmalproben |
+| 11 tote Paketmodule (Szenario-Stufe, Ausschuss-Suche, zwei Fallbacks, `marktbreite`) und `ui/hebel_view.py` (von keiner GUI eingebunden) | **nein** | ohne Aufrufer, zwei laut Kopf „abgelöst 12.08.“ |
+
+⚠️ **Strukturbefund — Mess- und Betriebscode sind verflochten:** der stündliche REGEL0-Lauf importiert auf Modulebene
+`messe_e2_beitraege`, `messe_k1_schritt2b_kombination`, `messe_e3_vorwaerts`, `messe_losfahren`, `messe_k6_hebelstufe`
+(`agent/regel0_rechnung.py:36–41, 290`), transitiv `hebel_neubau`; `betriebslage` zieht `messnorm`. 13 der 28 Wurzelmodule im Betrieb
+sind Messskripte. Ein Aufräumen, das nach Präfix verschiebt, bricht den Betrieb.
+
+### 25.4 Aufwand je Weg (Schätzung in Sitzungen zu einigen Stunden)
+
+| # | Weg | Auswirkung | Aufwand | Risiko |
+|---|---|---|---|---|
+| A | nichts tun | Suite (163 Pakete, 3.656 Prüfungen) und 688-Dateien-Wurzel bleiben; jede Suche trifft Altbestand | 0 | Fehlgriffe wie am 06.09. (falsche Basis) bleiben wahrscheinlich |
+| B | **Einmalproben entfernen** (116 Skripte und 12 tote Module), Git-Marke davor | Wurzel −17 %, nichts Registriertes betroffen | **klein** (½ Sitzung; Suite muss grün bleiben, 4 Querimporte prüfen) | gering |
+| C | **Messwerkzeuge archivieren** (Wurzel und Basisinfos nach `archiv/`, Git-Marke) | Arbeitsbaum rund −45 %; `scanne_werkzeuge`, Pakete Abbildung/Register, 40 Textpfade und 26 Starts der Suite, CLAUDE.md-Zahlen nachziehen; 93 Skripte mit `__file__`-Pfaden und 142 mit relativen Pfaden laufen nur noch aus der Marke | **mittel** (2–3 Sitzungen) | R-R11 nur noch über die Marke; Suite-Prüfungen werden still schwächer (dynamische Importe liefern `None`) |
+| D | **gesperrte Betriebszweige entfernen** (33 Module, Jobs, Mailhelfer, 3–4 GUI-Tabs, zugehörige Suite-Pakete) | Betrieb rund −15 bis −25 %, Statusseite und Export ohne Leerlauf-Jobs | **groß** (4–6 Sitzungen; je Teil Rücksprache vor dem Entfernen) | eine Grundfunktion bricht leicht (Querverweise, Export-Abschnitte); NB-Pull und Kontrolle je Schritt |
+| E | **entflechten** Mess- und Betriebscode (REGEL0-Rechnung als eigenes Modul, ohne `messe_*`) | Voraussetzung für C ohne Bruch | **mittel** (2 Sitzungen; Bitgleichheit der REGEL0-Rechnung nachweisen) | die Signale dürfen sich nicht ändern |
+
+### 25.5 Bezug zur Grundsatzfrage Umbau oder Neubau
+
+Bei einem **Neubau** (neue Zielrichtung, echtes Dashboard) entfallen D und E weitgehend: der Neubau übernimmt nur, was er braucht
+(REGEL0-Rechnung, Datenabrufe, Bestand), der Altbestand bleibt über die Marke lesbar. Bei einem **Umbau** sind E, dann D, dann C der Weg.
+**Empfehlung:** jetzt höchstens **B** (klein, unabhängig vom Grundsatz); C, D und E erst **mit** dem Grundsatz entscheiden. Reihenfolge
+laut Nutzer: Zinskurve → Datenquellen Wege 3/4 → W-XIX → **Grundsatz Umbau oder Neubau** (mit diesem Befund als Grundlage).
+**Nichts entschieden, nichts gebaut.**

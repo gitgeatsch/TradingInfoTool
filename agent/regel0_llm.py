@@ -40,8 +40,10 @@ import agent.regel0_ablage as AB
 
 HIER = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KATALOG = os.path.join(HIER, "Basisinfos", "regel0_llm.yaml")
+# ⚠️⚠️ mail_block/schatten FAIL-CLOSED (E-205, 29.11.2026, Voranalyse §24.12 Nebenbefund): fehlt `regel0_llm.yaml`, ist sie unlesbar
+# oder fehlt der Schluessel, bleibt der Pruefblock AUS - vorher `True`: der seit E-202 stillgelegte Gemini-Aufruf liefe dann still wieder an.
 VORGABE = {
-    "fassung": "0.2-sofort", "modell": "gemini-3.5-flash-lite", "temperatur": 0.0, "mail_block": True, "schatten": True,
+    "fassung": "0.2-sofort", "modell": "gemini-3.5-flash-lite", "temperatur": 0.0, "mail_block": False, "schatten": False,
     "zeitgrenze_s": 120,
     "stimmen": 5,
     "tageslimit_aufrufe": 150, "max_signale_je_lauf": 6, "lauf_zeitgrenze_s": 600, "ausfall_schwelle": 3,
@@ -73,6 +75,10 @@ def lade(pfad: str | None = None) -> dict:
                     w["rollen"][rolle].update(eig)
         elif k in w:
             w[k] = v
+    # E-205 (Gegenpruefung): nur ein echter Wahrheitswert schaltet den Pruefblock EIN - `"false"` oder `ja` als Text waere sonst wahr
+    for k in ("mail_block", "schatten"):
+        if not isinstance(w[k], bool):
+            w[k] = False
     return w
 
 

@@ -114,7 +114,32 @@ class ScreenerView(ttk.Frame):
         self._build_layout()
         # Erster Scan kurz nach dem Aufbau (Fenster soll erst rendern), danach
         # uebernimmt _on_scan_done() das selbstverlaengernde Nachplanen.
-        self.after(500, self._on_scan_clicked)
+        # ⚠️⚠️ SEIT 29.11.2026 UEBER DEN TAKT `_auto_scan_tick` (E-204): er
+        # fragt JE TAKT den Schalter `yahoo_screener_automatik` - steht er aus,
+        # wird nicht gescannt, nur weiter nachgesehen (eine Dateilesung je Takt).
+        self.after(500, self._auto_scan_tick)
+
+    @staticmethod
+    def _automatik_an() -> bool:
+        """Darf der Screener von selbst scannen? (R-R15, E-204 - Yahoo verbietet
+        den automatisierten Abruf; der Knopf "Jetzt scannen" bleibt.)"""
+        import quellen_schalter
+
+        return quellen_schalter.aktiv("yahoo_screener_automatik")
+
+    def _naechster_scan_text(self) -> str:
+        if self._automatik_an():
+            return f"Naechster automatischer Scan in {self._auto_scan_intervall_ms // 60000} Minuten."
+        return "Automatischer Scan aus (Schalter yahoo_screener_automatik, E-204) - \"Jetzt scannen\" startet von Hand."
+
+    def _auto_scan_tick(self) -> None:
+        """Ein Takt der Automatik: scannt nur bei eingeschaltetem Schalter,
+        plant sonst nur den naechsten Takt (damit ein spaeteres Einschalten
+        ohne Neustart wirkt)."""
+        if self._automatik_an():
+            self._on_scan_clicked()
+        else:
+            self._schedule_next_auto_scan()
 
     def _build_layout(self) -> None:
         toolbar = ttk.Frame(self)
@@ -124,9 +149,9 @@ class ScreenerView(ttk.Frame):
         add_widget_tooltip(
             self.scan_button,
             "Sucht sofort neu nach Kandidaten (3 Yahoo-Finance-Screens fuer Aktien + "
-            "Bitpandas eigener ETF/ETC-Katalog), zusaetzlich zum automatischen Scan alle "
-            f"{self._auto_scan_intervall_ms // 60000} Minuten. Uebernimmt NICHTS "
-            "automatisch in die Watchlist.",
+            "Bitpandas eigener ETF/ETC-Katalog). Der automatische Scan haengt am "
+            "Schalter yahoo_screener_automatik (Basisinfos/quellen_schalter.yaml, E-204). "
+            "Uebernimmt NICHTS automatisch in die Watchlist.",
         )
         self.watchlist_button = ttk.Button(
             toolbar, text="In Watchlist übernehmen", command=self._on_adopt_clicked, state="disabled",
@@ -140,11 +165,14 @@ class ScreenerView(ttk.Frame):
         )
 
         self.status_label = ttk.Label(self, text=(
-            "Scanne automatisch beim Start und danach alle "
-            f"{self._auto_scan_intervall_ms // 60000} Minuten erneut (zusätzlich "
-            "jederzeit manuell über \"Jetzt scannen\" möglich) - durchsucht 3 "
-            "Yahoo-Finance-Screens (Aktien) und Bitpandas eigenen ETF/ETC-Katalog nach "
-            "neuen Kandidaten, die noch nicht in der Watchlist stehen."
+            ("Scanne automatisch beim Start und danach alle "
+             f"{self._auto_scan_intervall_ms // 60000} Minuten erneut (zusätzlich "
+             "jederzeit manuell über \"Jetzt scannen\" möglich)"
+             if self._automatik_an() else
+             "Automatischer Scan aus (Schalter yahoo_screener_automatik, E-204) - "
+             "\"Jetzt scannen\" startet den Scan von Hand")
+            + " - durchsucht 3 Yahoo-Finance-Screens (Aktien) und Bitpandas eigenen "
+            "ETF/ETC-Katalog nach neuen Kandidaten, die noch nicht in der Watchlist stehen."
         ), foreground=theme.info_color(), wraplength=900, justify="left")
         self.status_label.pack(anchor="w", padx=8, pady=(0, 8))
 
@@ -207,8 +235,7 @@ class ScreenerView(ttk.Frame):
         self._schedule_next_auto_scan()
         if error is not None:
             self.status_label.config(
-                text=f"Scan fehlgeschlagen: {error} (naechster automatischer Versuch in "
-                     f"{self._auto_scan_intervall_ms // 60000} Minuten)",
+                text=f"Scan fehlgeschlagen: {error}. " + self._naechster_scan_text(),
                 foreground=theme.danger_color(),
             )
             return
@@ -324,7 +351,7 @@ class ScreenerView(ttk.Frame):
                  f"{etf_anzahl} neue ETF/ETC-Kandidaten (Bitpanda-Katalog). "
                  + (f"{self._ausgeblendet} nicht bei Bitpanda handelbar ausgeblendet. "
                     if getattr(self, '_ausgeblendet', 0) else "")
-                 + f"Naechster automatischer Scan in {self._auto_scan_intervall_ms // 60000} Minuten.",
+                 + self._naechster_scan_text(),
             foreground=theme.info_color(),
         )
 
@@ -337,7 +364,7 @@ class ScreenerView(ttk.Frame):
         automatischer Termin aussteht)."""
         if self._auto_scan_after_id is not None:
             self.after_cancel(self._auto_scan_after_id)
-        self._auto_scan_after_id = self.after(self._auto_scan_intervall_ms, self._on_scan_clicked)
+        self._auto_scan_after_id = self.after(self._auto_scan_intervall_ms, self._auto_scan_tick)
 
     def _on_select(self, event) -> None:
         selected = self.tree.selection()

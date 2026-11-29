@@ -474,8 +474,19 @@ def get_all_regional_m2(session: requests.Session | None = None) -> dict[str, Re
 DOLLAR_INDEX_TREND_THRESHOLD_PCT = 1.5
 
 
-@track_api_health("yfinance")
 def get_zinskurve(session: requests.Session | None = None) -> ZinskurveSnapshot | None:
+    """Zinskurve live - ⚠️⚠️ SCHALTER (E-205, 29.11.2026, R-R15): `yahoo_zinskurve`
+    in Basisinfos/quellen_schalter.yaml. Aus -> `QuelleAus`, KEIN Netzaufruf;
+    ausserhalb von `track_api_health`, damit ein abgeschalteter Abruf nicht als
+    Ausfall von yfinance gezaehlt wird (wie api/finra.py, E-204)."""
+    import quellen_schalter as _QS
+
+    _QS.sichere("yahoo_zinskurve")
+    return _zinskurve_abruf(session)
+
+
+@track_api_health("yfinance")
+def _zinskurve_abruf(session: requests.Session | None = None) -> ZinskurveSnapshot | None:
     """10-Jahres-Rendite (^TNX) minus 13-Wochen-Zins (^IRX) - Standard-Annaeherung
     an eine Zinskurven-Steilheit ohne FRED-Key-Abhaengigkeit (beide Ticker sind
     ueber yfinance frei abrufbar). `session`-Parameter nur fuer Signatur-

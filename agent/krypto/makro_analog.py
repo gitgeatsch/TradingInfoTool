@@ -145,11 +145,8 @@ def fetch_and_store_fred_series(conn, fred_api_key: str) -> None:
         )
 
 
-def fetch_and_store_price_series(conn) -> None:
-    """Laedt S&P-500- und BTC-Vollhistorie, berechnet die SPX-Trend-Abweichung
-    (siehe Modul-Docstring) und upserted Monats-Schlusskurse + Abweichung additiv
-    in makro_historie_monat. P-10: ein Fehlschlag einer Quelle blockiert die andere
-    nicht."""
+def _spx_abruf(conn) -> None:
+    """^GSPC-Vollhistorie -> Monatsschluss + Trendabweichung (ausgelagert 29.11. fuer den Schalter E-204)."""
     try:
         spx_history = get_full_price_history("^GSPC")
         spx_monthly_close = _to_monthly_last_from_pairs(spx_history)
@@ -167,6 +164,23 @@ def fetch_and_store_price_series(conn) -> None:
             )
     except Exception as exc:  # noqa: BLE001 - Krypto-Abruf soll trotzdem laufen
         logger.warning("SPX-Historie-Abruf/Regression fuer Makro-Analog fehlgeschlagen: %s", exc)
+
+
+def fetch_and_store_price_series(conn) -> None:
+    """Laedt S&P-500- und BTC-Vollhistorie, berechnet die SPX-Trend-Abweichung
+    (siehe Modul-Docstring) und upserted Monats-Schlusskurse + Abweichung additiv
+    in makro_historie_monat. P-10: ein Fehlschlag einer Quelle blockiert die andere
+    nicht."""
+    # ⚠️⚠️ SCHALTER (E-204, 29.11.2026, R-R15): Yahoo verbietet den
+    # automatisierten Abruf; die S&P-Spalten las im Betrieb nur der Pruefblock
+    # (stillgelegt, E-202). Aus -> die gespeicherte Monatsreihe bleibt stehen,
+    # BTC und der FRED-Teil laufen weiter; die Analoge rechnen auf dem, was da ist.
+    import quellen_schalter as _QS
+
+    if not _QS.aktiv("yahoo_spx_historie"):
+        logger.info("SPX-Historie: Quelle aus (quellen_schalter yahoo_spx_historie, E-204) - kein Abruf.")
+    else:
+        _spx_abruf(conn)
 
     try:
         btc_history = get_btc_full_price_history()

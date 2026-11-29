@@ -227,7 +227,14 @@ def fetch_fundamentals(symbol: str, yfinance_symbol: str) -> FundamentalsSnapsho
     vorhandene yfinance-Abhaengigkeit (Ticker.info/.calendar), bisher nirgends im
     Projekt genutzt. P-10: einzelne fehlende Felder bleiben None statt geraten -
     nur ein echter Netzwerk-/Timeout-Fehler wirft (wie bei _fetch_one()), ein
-    fehlendes EINZELNES Feld in einer sonst erfolgreichen Antwort nicht."""
+    fehlendes EINZELNES Feld in einer sonst erfolgreichen Antwort nicht.
+
+    ⚠️⚠️ SCHALTER (E-204, 29.11.2026, R-R15): `yahoo_fundamentaldaten`. Aus ->
+    `QuelleAus`, kein Abruf - auch fuer die (gesperrten) Pipelines; alle
+    Aufrufer fangen den Fehler ab und degradieren auf None."""
+    import quellen_schalter as _QS
+
+    _QS.sichere("yahoo_fundamentaldaten")
     return run_with_daemon_timeout(
         lambda: _fetch_fundamentals(symbol, yfinance_symbol), _YFINANCE_TIMEOUT_SECONDS
     )

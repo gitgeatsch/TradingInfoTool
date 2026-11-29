@@ -9413,7 +9413,13 @@ def paket_frische() -> None:
     # Dauerpruefungen im Paket "Terminmarkt"; HIER geht es um die
     # Datenbanklogik. Ohne diesen Schalter meldete die frisch gebaute
     # Datei drei Befunde aus echten Dateien.
-    frisch = DF.pruefe(bau(0), mit_dateien=False)
+    # ⚠️ ALLE DATENQUELLEN-SCHALTER AN (E-204, 29.11.2026, Gegenpruefung):
+    # hier wird die FRISCHELOGIK geprueft, nicht der Schalterstand - mit der
+    # echten Datei urteilten drei Quellen 'aus' und dieses Paket wurde rot.
+    # Den Schalterstand prueft Paket Quellenschalter.
+    import quellen_schalter as _QSF
+    _alle_an = {k: True for k in _QSF.VORGABE}
+    frisch = DF.pruefe(bau(0), mit_dateien=False, schalter=_alle_an)
     pruefe(P, "frische Datei: kein einziger Befund",
            not DF.auffaellig(frisch),
            f"{len(DF.auffaellig(frisch))} von {len(frisch)} auffaellig")
@@ -9426,7 +9432,7 @@ def paket_frische() -> None:
     # 30 Tage: laenger als jede Abrufgrenze, kuerzer als die grosszuegigste
     # Datengrenze (yfinance, 120) - so wird sichtbar, dass das ABRUFALTER
     # das Urteil traegt, nicht das Datenalter.
-    tot = DF.pruefe(bau(30), mit_dateien=False)
+    tot = DF.pruefe(bau(30), mit_dateien=False, schalter=_alle_an)
     pruefe(P, "stillstehende Datei: jede Quelle faellt auf",
            len(DF.auffaellig(tot)) == len(tot),
            f"{len(DF.auffaellig(tot))} von {len(tot)}")
@@ -9437,7 +9443,7 @@ def paket_frische() -> None:
     # Eine leere Datei ist NICHT "alles frisch" - der Fehler, der die
     # Pruefung wertlos machen wuerde.
     leer = sqlite3.connect(":memory:")
-    ohne = DF.pruefe(leer, mit_dateien=False)
+    ohne = DF.pruefe(leer, mit_dateien=False, schalter=_alle_an)
     pruefe(P, "leere Datei meldet 'fehlt', nicht 'frisch'",
            all(z["urteil"] == "fehlt" for z in ohne),
            str(sorted({z["urteil"] for z in ohne})))
@@ -35163,6 +35169,405 @@ def paket_gesamtplan() -> None:
     pruefe(P, "⛔ die alte Kette ist stillgelegt, wie Plan §2 sagt (rollen_job.ALTE_KETTE_STILLGELEGT)", _RJ.ALTE_KETTE_STILLGELEGT is True)
 
 
+def paket_quellenschalter() -> None:
+    """29.11.2026 (E-204, R-R15 Regel 5): DATENQUELLEN-SCHALTER (``quellen_schalter.py``, ``Basisinfos/quellen_schalter.yaml``).
+
+    Nutzer 29.11.: *"Ja, alle fünf aus"* - ETF-Stueckzahl, Fundamentaldaten, FINRA, S&P-500-Historie und Screener-Automatik
+    stehen AUS, die Wertpapierkurse (G22 Weg 3) AN. ⚠️⚠️ Geprueft am SEITENEFFEKT, nicht am Text: jede Abrufstelle wird mit
+    Attrappen statt der echten Quellen aufgerufen - einmal mit der ECHTEN Schalterdatei (muss schweigen), einmal mit einer
+    Wegwerf-Datei "alles an" (Gegenprobe: muss rufen; sonst waere die Pruefung immer gruen). Kein Netz, keine Betriebs-DB."""
+    P = "Quellenschalter"
+    import inspect as _in
+    import os as _os
+    import sqlite3 as _sq
+    import tempfile as _tf
+    import types as _ty
+
+    import quellen_schalter as _QS
+    import wegwerf as _W
+
+    _soll = {"yahoo_etf_bestand": False, "yahoo_fundamentaldaten": False, "finra_leerverkauf": False,
+             "yahoo_spx_historie": False, "yahoo_screener_automatik": False, "yahoo_zinskurve": False,
+             "yahoo_wertpapierkurse": True}
+    _ist = _QS.stand()
+    pruefe(P, "E-204/E-205: Datei-Stand = Entscheidung (sechs aus, Wertpapierkurse an) - Wiedereinschalten nur mit neuer Entscheidung",
+           _ist == _soll, str(_ist))
+    _roh = _QS.lade()
+    pruefe(P, "jeder Schalter steht AUSDRUECKLICH in der Datei (nicht nur ueber die Vorgabe)",
+           all(isinstance(_roh.get(k), bool) for k in _soll), str(sorted(k for k in _soll if not isinstance(_roh.get(k), bool))))
+    pruefe(P, "VORGABE kennt genau diese sieben Schalter", set(_QS.VORGABE) == set(_soll), str(sorted(_QS.VORGABE)))
+    _t = _tf.mkdtemp(prefix="quellenschalter_")
+    _echt = _QS.PFAD
+    try:
+        _fehlt = _os.path.join(_t, "fehlt.yaml")
+        pruefe(P, "fehlt die Datei: ROT-Quellen AUS, Wertpapierkurse AN (Vorgabe)", _QS.stand(_fehlt) == _soll, str(_QS.stand(_fehlt)))
+        _kaputt = _os.path.join(_t, "kaputt.yaml")
+        with open(_kaputt, "w", encoding="utf-8") as f:
+            f.write("yahoo_etf_bestand: 1\nfinra_leerverkauf: 'ja'\nyahoo_wertpapierkurse: 0\n")
+        pruefe(P, "ein unklarer Wert (1, 'ja', 0) schaltet nichts um - es gilt die Vorgabe", _QS.stand(_kaputt) == _soll,
+               str(_QS.stand(_kaputt)))
+        _an = _os.path.join(_t, "an.yaml")
+        with open(_an, "w", encoding="utf-8") as f:
+            f.write("".join("%s: true\n" % k for k in _soll))
+        _aus = _os.path.join(_t, "aus.yaml")
+        with open(_aus, "w", encoding="utf-8") as f:
+            f.write("".join("%s: false\n" % k for k in _soll))
+        try:
+            _QS.aktiv("gibt_es_nicht")
+            _ke = False
+        except KeyError:
+            _ke = True
+        pruefe(P, "ein unbekannter Schaltername ist ein Fehler (KeyError), kein stilles An", _ke)
+
+        from scheduler import background as _BG
+        from database import db as _DB
+        import api.finra as _FI
+        import api.yfinance_client as _YC
+        import api.sec_edgar as _SE                            # nur Attribute ersetzen - die Datei wird nicht gelesen
+        from agent.krypto import makro_analog as _MA
+
+        def _lauf(pfad):
+            """Ruft alle Abrufstellen mit Attrappen auf; zaehlt, welche Quelle gefragt wurde."""
+            n = {"etf": 0, "finra": 0, "fund": 0, "sec": 0, "spx": 0, "btc": 0, "kurse": 0, "conn": 0}
+            alt = {"pfad": _QS.PFAD, "sre": _DB.schreibe_externe_reihe, "dtc": _FI.get_days_to_cover_history,
+                   "fund": _YC.fetch_fundamentals, "ins": _SE.get_recent_insider_transactions,
+                   "sum": _SE.summarize_insider_activity, "sym": _BG._aktien_symbole,
+                   "spx": _MA.get_full_price_history, "btc": _MA.get_btc_full_price_history,
+                   "ups": _MA.db.upsert_makro_historie_monat}
+            _QS.PFAD = pfad
+            try:
+                _DB.schreibe_externe_reihe = lambda *a, **k: 0
+                _FI.get_days_to_cover_history = lambda *a, **k: n.__setitem__("finra", n["finra"] + 1) or []
+                _YC.fetch_fundamentals = lambda *a, **k: n.__setitem__("fund", n["fund"] + 1) or _ty.SimpleNamespace()
+                _SE.get_recent_insider_transactions = lambda *a, **k: n.__setitem__("sec", n["sec"] + 1) or []
+                _SE.summarize_insider_activity = lambda *a, **k: {}
+                _BG._aktien_symbole = lambda: ["PRUEF"]
+                _MA.get_full_price_history = lambda *a, **k: n.__setitem__("spx", n["spx"] + 1) or []
+                _MA.get_btc_full_price_history = lambda *a, **k: n.__setitem__("btc", n["btc"] + 1) or []
+                _MA.db.upsert_makro_historie_monat = lambda *a, **k: None
+
+                class _Tk:
+                    def __init__(self, sym):
+                        n["etf"] += 1
+                        self.info = {}
+                _BG._etf_bestaende(None, "2026-11-29", ticker=_Tk)
+                _BG._aktien_reihen(None)
+                _MA.fetch_and_store_price_series(None)
+
+                class _Client:
+                    def fetch_price_snapshots(self, *a, **k):
+                        n["kurse"] += 1
+                        return []
+
+                def _conn():
+                    n["conn"] += 1
+                    raise RuntimeError("Pruefung: keine Verbindung erlaubt")
+                if not _QS.aktiv("yahoo_wertpapierkurse"):
+                    _BG.refresh_securities_prices_job(_Client(), _conn, lambda: [])
+                    _BG._lade_wertpapier_kursreihen(None, [])
+                else:
+                    n["kurse"] = n["conn"] = -1                         # an-Arm nicht ausgefuehrt (braeuchte Netz/DB)
+            finally:
+                _QS.PFAD = alt["pfad"]
+                _DB.schreibe_externe_reihe = alt["sre"]
+                _FI.get_days_to_cover_history = alt["dtc"]
+                _YC.fetch_fundamentals = alt["fund"]
+                _SE.get_recent_insider_transactions = alt["ins"]
+                _SE.summarize_insider_activity = alt["sum"]
+                _BG._aktien_symbole = alt["sym"]
+                _MA.get_full_price_history = alt["spx"]
+                _MA.get_btc_full_price_history = alt["btc"]
+                _MA.db.upsert_makro_historie_monat = alt["ups"]
+            return n
+
+        _e = _lauf(_echt)
+        pruefe(P, "Seiteneffekt ECHTE Datei: kein Abruf ETF-Stueckzahl, FINRA, Fundamentaldaten, ^GSPC",
+               (_e["etf"], _e["finra"], _e["fund"], _e["spx"]) == (0, 0, 0, 0), str(_e))
+        pruefe(P, "Seiteneffekt ECHTE Datei: SEC-Insider und BTC-Historie laufen weiter (nur die fuenf sind aus)",
+               _e["sec"] == 1 and _e["btc"] == 1, str(_e))
+        _g = _lauf(_an)
+        pruefe(P, "Gegenprobe 'alles an': dieselben Stellen RUFEN (ETF 3, FINRA 1, Fundamentaldaten 1, ^GSPC 1) - die Pruefung kann rot werden",
+               (_g["etf"], _g["finra"], _g["fund"], _g["spx"]) == (3, 1, 1, 1), str(_g))
+        _a = _lauf(_aus)
+        pruefe(P, "Schalter yahoo_wertpapierkurse aus: kein Momentkurs-Abruf, keine Verbindung geoeffnet, Kursreihen kehren zurueck",
+               _a["kurse"] == 0 and _a["conn"] == 0, str(_a))
+
+        # ⚠️ PFAD, NICHT NUR FUNKTION (Gegenpruefung 29.11., R3): ruft der Job wirklich den Helfer?
+        _jobq = _in.getsource(_BG.externe_reihen_job)
+        pruefe(P, "externe_reihen_job ruft _etf_bestaende und holt keine ETF-Stueckzahl mehr selbst (kein .Ticker( im Job)",
+               "_etf_bestaende(conn, heute)" in _jobq and ".Ticker(" not in _jobq and "_aktien_reihen(conn)" in _jobq)
+        _mq = _in.getsource(_MA.fetch_and_store_price_series)
+        pruefe(P, "makro_analog: ^GSPC nur ueber _spx_abruf hinter dem Schalter", "get_full_price_history" not in _mq
+               and "_spx_abruf(conn)" in _mq and 'aktiv("yahoo_spx_historie")' in _mq)
+
+        # Kursreihen (Weg 3): Zaehler an den Folgeschritten - aus: keiner, an (Gegenprobe): alle vier
+        def _kursreihen(pfad):
+            z = {"backfill": 0, "andere": 0, "luecken": 0, "angaben": 0}
+            alt_k = (_QS.PFAD, _BG.backfill_all_aktien_ohlc, _BG._refresh_nicht_aktien_ohlc,
+                     _BG._schliesse_kursluecken, _BG._pruefe_kursangaben)
+            _QS.PFAD = pfad
+            _ck = _sq.connect(":memory:")
+            try:
+                _BG.backfill_all_aktien_ohlc = lambda *a, **k: z.__setitem__("backfill", z["backfill"] + 1) or []
+                _BG._refresh_nicht_aktien_ohlc = lambda *a, **k: z.__setitem__("andere", z["andere"] + 1)
+                _BG._schliesse_kursluecken = lambda *a, **k: z.__setitem__("luecken", z["luecken"] + 1)
+                _BG._pruefe_kursangaben = lambda *a, **k: z.__setitem__("angaben", z["angaben"] + 1)
+                _BG._lade_wertpapier_kursreihen(_ck, [])
+            finally:
+                (_QS.PFAD, _BG.backfill_all_aktien_ohlc, _BG._refresh_nicht_aktien_ohlc,
+                 _BG._schliesse_kursluecken, _BG._pruefe_kursangaben) = alt_k
+                _ck.close()
+            return z
+        _ka, _kn = _kursreihen(_aus), _kursreihen(_an)
+        pruefe(P, "Kursreihen: Schalter aus -> kein Folgeschritt; Gegenprobe an -> alle vier (Kerzen, Pipelines, Luecken, Angaben)",
+               set(_ka.values()) == {0} and set(_kn.values()) == {1}, "%s / %s" % (_ka, _kn))
+
+        # API-Ebene: auch ein Nebenweg (positionierung._gepflegte_reihe, gesperrte Pipelines) kommt nicht an FINRA/Fundamentaldaten vorbei
+        def _api(pfad):
+            z = {"finra": 0, "fund": 0, "aus": 0}
+            alt_a = (_QS.PFAD, _FI._short_interest_abruf, _YC.run_with_daemon_timeout)
+            _QS.PFAD = pfad
+            try:
+                _FI._short_interest_abruf = lambda *a, **k: z.__setitem__("finra", z["finra"] + 1) or []
+                _YC.run_with_daemon_timeout = lambda *a, **k: z.__setitem__("fund", z["fund"] + 1)
+                for f in (lambda: _FI.get_short_interest_history("PRUEF"), lambda: _FI.get_days_to_cover_history("PRUEF"),
+                          lambda: _YC.fetch_fundamentals("PRUEF", "PRUEF")):
+                    try:
+                        f()
+                    except _QS.QuelleAus:
+                        z["aus"] += 1
+            finally:
+                _QS.PFAD, _FI._short_interest_abruf, _YC.run_with_daemon_timeout = alt_a
+            return z
+        _pa, _pn = _api(_echt), _api(_an)
+        pruefe(P, "API-Ebene ECHTE Datei: FINRA (2 Wege) und Fundamentaldaten werfen QuelleAus ohne Abruf; Gegenprobe an: 2 + 1 Abrufe",
+               _pa == {"finra": 0, "fund": 0, "aus": 3} and _pn == {"finra": 2, "fund": 1, "aus": 0}, "%s / %s" % (_pa, _pn))
+
+        # Schalterdatei-Maengel: die echte ist sauber, eine kaputte wird erkannt (Statusseite zeigt es)
+        _vt = _os.path.join(_t, "vertippt.yaml")
+        with open(_vt, "w", encoding="utf-8") as f:
+            f.write("".join("%s: false\n" % k for k in _soll if k != "finra_leerverkauf") + "finra_leerverkaeufe: false\n")
+        _liste = _os.path.join(_t, "liste.yaml")
+        with open(_liste, "w", encoding="utf-8") as f:
+            f.write("- yahoo_etf_bestand\n")
+        pruefe(P, "maengel(): echte Datei sauber; erkannt werden fehlende Datei, Liste statt Zuordnung, vertippter Schluessel",
+               _QS.maengel() == [] and _QS.maengel(_fehlt) == ["Datei fehlt"] and _QS.maengel(_liste)
+               and any("finra_leerverkaeufe" in m for m in _QS.maengel(_vt)) and any("finra_leerverkauf fehlt" in m for m in _QS.maengel(_vt)),
+               "%s / %s / %s" % (_QS.maengel(_fehlt), _QS.maengel(_liste), _QS.maengel(_vt)))
+
+        # NB-Export (R5): abgeschaltete Reihen unter 'abgeschaltet', nicht 'veraltet' - Gegenprobe 'an'
+        import extract_notebook_diagnose as _EXq
+
+        def _export(pfad):
+            _ce = _sq.connect(":memory:")
+            alt_e = _QS.PFAD
+            _QS.PFAD = pfad
+            try:
+                _ce.execute("CREATE TABLE externe_reihe (quelle, schluessel, datum, wert, geholt_am)")
+                _ce.executemany("INSERT INTO externe_reihe VALUES (?,?,?,?,?)",
+                                [("etf_bestand", "gold_stueckzahl", "2026-01-01", 1.0, "2026-01-01T00:00:00+00:00"),
+                                 ("coinmetrics", "BTC_x", "2026-01-01", 1.0, "2026-01-01T00:00:00+00:00")])
+                return _EXq._externe_reihen(_ce)
+            finally:
+                _QS.PFAD = alt_e
+                _ce.close()
+        _xe, _xa = _export(_echt), _export(_an)
+        pruefe(P, "NB-Export: alte etf_bestand-Reihe steht unter 'abgeschaltet', die alte coinmetrics-Reihe weiter unter 'veraltet'; Gegenprobe an: beide veraltet",
+               _xe["abgeschaltet"]["reihen"] == ["etf_bestand/gold_stueckzahl"] and [v.split(" ")[0] for v in _xe["veraltet"]] == ["coinmetrics/BTC_x"]
+               and not _xa["abgeschaltet"]["reihen"] and len(_xa["veraltet"]) == 2,
+               "%s / %s" % ({k: _xe[k] for k in ("abgeschaltet", "veraltet")}, {k: _xa[k] for k in ("abgeschaltet", "veraltet")}))
+        _gem = _os.path.join(_t, "gemischt.yaml")
+        with open(_gem, "w", encoding="utf-8") as f:
+            f.write("on: true\n2026: false\n")
+        try:
+            _mg = _QS.maengel(_gem)
+            _mg_ok = any("True" in m for m in _mg) and any("2026" in m for m in _mg)
+        except Exception as exc:                               # noqa: BLE001
+            _mg, _mg_ok = [repr(exc)], False
+        pruefe(P, "maengel() vertraegt Nicht-Text-Schluessel (YAML 'on:' -> True, '2026:' -> Zahl) ohne Absturz", _mg_ok, str(_mg))
+
+        # Screener-Automatik: der Takt fragt JE TAKT den Schalter
+        from ui.screener_view import ScreenerView as _SV
+        _quelle = _in.getsource(_SV)
+        pruefe(P, "Screener: kein Timer ruft den Scan direkt - jeder geht ueber _auto_scan_tick",
+               "self.after(500, self._auto_scan_tick)" in _quelle and "self._auto_scan_intervall_ms, self._auto_scan_tick)" in _quelle
+               and "_on_scan_clicked)" not in _quelle.replace("command=self._on_scan_clicked)", ""))
+
+        def _tick(pfad):
+            z = {"scan": 0, "plan": 0}
+            o = _ty.SimpleNamespace(_automatik_an=_SV._automatik_an,
+                                    _on_scan_clicked=lambda: z.__setitem__("scan", z["scan"] + 1),
+                                    _schedule_next_auto_scan=lambda: z.__setitem__("plan", z["plan"] + 1))
+            alt_p = _QS.PFAD
+            _QS.PFAD = pfad
+            try:
+                _SV._auto_scan_tick(o)
+            finally:
+                _QS.PFAD = alt_p
+            return z
+        _st, _sg = _tick(_echt), _tick(_an)
+        pruefe(P, "Screener-Takt ECHTE Datei: kein Scan, nur naechster Takt geplant; Gegenprobe 'an': Scan",
+               _st == {"scan": 0, "plan": 1} and _sg == {"scan": 1, "plan": 0}, "%s / %s" % (_st, _sg))
+
+        # Datenfrische: ,aus' statt Alarm - und nur fuer abgeschaltete Quellen
+        from agent import datenfrische as _DF
+        _c = _sq.connect(":memory:")
+        try:
+            _z = {r["quelle"]: r["urteil"] for r in _DF.pruefe(_c, mit_dateien=False)}
+            alt_p = _QS.PFAD
+            _QS.PFAD = _an
+            try:
+                _z_an = {r["quelle"]: r["urteil"] for r in _DF.pruefe(_c, mit_dateien=False)}
+            finally:
+                _QS.PFAD = alt_p
+            _auff = {r["quelle"] for r in _DF.auffaellig(_DF.pruefe(_c, mit_dateien=False))}
+        finally:
+            _c.close()
+        _drei = ("etf_bestand", "finra", "yfinance", "zinskurve")
+        pruefe(P, "Datenfrische: etf_bestand/finra/yfinance/zinskurve urteilen 'aus' und sind NICHT auffaellig (kein Mailalarm)",
+               all(_z.get(q) == "aus" for q in _drei) and not (_auff & set(_drei)), "%s / auffaellig %s" % (
+                   {q: _z.get(q) for q in _drei}, sorted(_auff & set(_drei))))
+        pruefe(P, "Datenfrische Gegenprobe 'an': dieselben vier urteilen wieder nach Stand, und sonst steht keine Quelle auf 'aus'",
+               all(_z_an.get(q) != "aus" for q in _drei) and sorted(q for q, u in _z.items() if u == "aus") == sorted(_drei),
+               str({q: _z_an.get(q) for q in _drei}))
+        from agent import betriebslage as _BL
+        _sch = _BL.schalter()
+        pruefe(P, "Statusseite: alle sieben Quellen-Schalter in betriebslage.schalter() mit dem Datei-Stand, Schalterdatei in Ordnung",
+               all(_sch.get("quelle_" + k) is v for k, v in _soll.items()) and _sch.get("quelle_datei_in_ordnung") is True, str({k: v for k, v in _sch.items() if k.startswith("quelle_")}))
+        _srv = io.open(_os.path.join("remote", "server.py"), encoding="utf-8").read()
+        pruefe(P, "Statusseite: jeder Quellen-Schalter hat einen Klartext in remote/server.py (SCHALTER_TEXT)",
+               all(("quelle_%s:" % k) in _srv for k in _soll), str(sorted(k for k in _soll if ("quelle_%s:" % k) not in _srv)))
+
+        # ---- E-205 (29.11.2026, Nutzer: "Weg 1 abschalten"): Zinskurve ^TNX/^IRX ----
+        import sys as _sy
+        import lade_makro_historie_nach as _LMH
+        import api.macro as _MAC
+        from agent import kategorie_thesen as _KT
+
+        def _zins(pfad):
+            """hole_zinsen (Job und Nachladen von Hand) und get_zinskurve (Thesen) mit Attrappen statt Yahoo."""
+            z = {"ticker": 0, "live": 0, "aus": 0}
+            _yf = _sy.modules.get("yfinance")
+            alt_z = (_QS.PFAD, getattr(_yf, "Ticker", None), _MAC._zinskurve_abruf)
+
+            class _Tk:
+                def __init__(self, sym):
+                    z["ticker"] += 1
+
+                def history(self, *a, **k):
+                    import pandas as _pd
+                    return _pd.DataFrame({"Close": []})
+            _QS.PFAD = pfad
+            try:
+                if _yf is not None:
+                    _yf.Ticker = _Tk
+                _MAC._zinskurve_abruf = lambda *a, **k: z.__setitem__("live", z["live"] + 1)
+                for f in (lambda: _LMH.hole_zinsen("2026-11-01"), lambda: _MAC.get_zinskurve()):
+                    try:
+                        f()
+                    except _QS.QuelleAus:
+                        z["aus"] += 1
+            finally:
+                _QS.PFAD = alt_z[0]
+                if _yf is not None:
+                    _yf.Ticker = alt_z[1]
+                _MAC._zinskurve_abruf = alt_z[2]
+            return z
+        _ze, _zn = _zins(_echt), _zins(_an)
+        pruefe(P, "E-205 Seiteneffekt ECHTE Datei: hole_zinsen und get_zinskurve werfen QuelleAus ohne Yahoo-Aufruf; Gegenprobe an: 2 Ticker + 1 Live-Abruf",
+               _sy.modules.get("yfinance") is not None and _ze == {"ticker": 0, "live": 0, "aus": 2}
+               and _zn == {"ticker": 2, "live": 1, "aus": 0}, "%s / %s" % (_ze, _zn))
+        # Seiteneffekt des JOBS (Gegenpruefung 29.11.): Wegwerf-DB, Attrappen fuer alle drei Quellen, keine Mail, keine Statusbuchung
+        import lade_fear_greed_nach as _LFG
+        from datetime import date as _date
+
+        def _lagebild(pfad):
+            z = {"liq": 0, "zins": 0, "fg": 0, "fehler": 0}
+            _db = _os.path.join(_t, "lagebild_%d.db" % len(_os.listdir(_t)))
+            _c0 = _sq.connect(_db)
+            _c0.execute("CREATE TABLE macro_snapshot (date TEXT PRIMARY KEY, netto_liquiditaet_mrd REAL, rendite_10j_pct REAL, "
+                        "rendite_kurz_pct REAL, fear_greed_value REAL, fear_greed_label TEXT, fetched_at TEXT)")
+            _c0.execute("INSERT INTO macro_snapshot (date, rendite_10j_pct, rendite_kurz_pct, fetched_at) VALUES "
+                        "('2026-08-11', 4.1, 3.9, '2026-08-11T00:00:00+00:00')")
+            _c0.commit()
+            _c0.close()
+            heute = _date.today().isoformat()
+            alt_l = (_QS.PFAD, _LMH.hole_netto_liquiditaet, _LMH.hole_zinsen, _LFG.hole_alles, _DB.merke_joblauf,
+                     _BG._melde_datenfrische, _BG._notify_job_failure)
+            _QS.PFAD = pfad
+            try:
+                _LMH.hole_netto_liquiditaet = lambda *a, **k: z.__setitem__("liq", z["liq"] + 1) or {heute: 5000.0}
+                _LMH.hole_zinsen = lambda *a, **k: z.__setitem__("zins", z["zins"] + 1) or {heute: (4.5, 4.0)}
+                _LFG.hole_alles = lambda *a, **k: z.__setitem__("fg", z["fg"] + 1) or {heute: (50, "Neutral")}
+                _DB.merke_joblauf = lambda *a, **k: None
+                _BG._melde_datenfrische = lambda *a, **k: 0
+                _BG._notify_job_failure = lambda *a, **k: z.__setitem__("fehler", z["fehler"] + 1)
+                _BG.lagebild_reihen_job(lambda: _sq.connect(_db), "PRUEFSCHLUESSEL")
+            finally:
+                (_QS.PFAD, _LMH.hole_netto_liquiditaet, _LMH.hole_zinsen, _LFG.hole_alles, _DB.merke_joblauf,
+                 _BG._melde_datenfrische, _BG._notify_job_failure) = alt_l
+            _c1 = _sq.connect(_db)
+            try:
+                z["heute"] = _c1.execute("SELECT netto_liquiditaet_mrd, rendite_10j_pct, fear_greed_value FROM macro_snapshot "
+                                         "WHERE date = ?", (heute,)).fetchone()
+                z["alt"] = _c1.execute("SELECT rendite_10j_pct, rendite_kurz_pct FROM macro_snapshot WHERE date = '2026-08-11'").fetchone()
+            finally:
+                _c1.close()
+            return z
+        _le, _ln = _lagebild(_echt), _lagebild(_an)
+        pruefe(P, "E-205 Seiteneffekt JOB lagebild_reihen, ECHTE Datei: kein Zinsabruf, Liquiditaet und Fear & Greed geschrieben, alte Rendite bleibt; "
+                  "Gegenprobe an: Zinsabruf und Rendite geschrieben",
+               (_le["liq"], _le["zins"], _le["fg"], _le["fehler"]) == (1, 0, 1, 0) and _le["heute"] == (5000.0, None, 50.0)
+               and _le["alt"] == (4.1, 3.9)
+               and (_ln["zins"], _ln["fehler"]) == (1, 0) and _ln["heute"] == (5000.0, 4.5, 50.0),
+               "%s / %s" % (_le, _ln))
+
+        def _these(pfad):
+            z = {"live": 0}
+            alt_t = (_QS.PFAD, _MAC._zinskurve_abruf)
+            _QS.PFAD = pfad
+            try:
+                _MAC._zinskurve_abruf = lambda *a, **k: z.__setitem__("live", z["live"] + 1)   # liefert None
+                return _KT._abgleich_zinskurve(None), z["live"]
+            finally:
+                _QS.PFAD, _MAC._zinskurve_abruf = alt_t
+        (_ab, _nab), (_ab_an, _nab_an) = _these(_echt), _these(_an)
+        pruefe(P, "E-205 Thesen-Abgleich (Screener-Knopf), ECHTE Datei: 'nicht_pruefbar' mit 'Quelle aus', kein Abruf; Gegenprobe an: Abruf, "
+                  "Text 'fehlgeschlagen'",
+               _ab.einschaetzung == "nicht_pruefbar" and "Quelle aus" in _ab.begruendung and _nab == 0
+               and _nab_an == 1 and "fehlgeschlagen" in _ab_an.begruendung, "%s (%s) / %s (%s)" % (_ab, _nab, _ab_an, _nab_an))
+
+        # ---- E-205 Nebenbefund: LLM-Pruefblock FAIL-CLOSED ----
+        from agent import regel0_llm as _RL
+        _lk_f = _RL.lade(_os.path.join(_t, "fehlt_llm.yaml"))
+        _lk_k = _os.path.join(_t, "kaputt_llm.yaml")
+        with open(_lk_k, "w", encoding="utf-8") as f:
+            f.write("mail_block: [\n")
+        _lk_a = _os.path.join(_t, "an_llm.yaml")
+        with open(_lk_a, "w", encoding="utf-8") as f:
+            f.write("mail_block: true\nschatten: true\n")
+        _k_k, _k_a = _RL.lade(_lk_k), _RL.lade(_lk_a)
+        _lk_t = _os.path.join(_t, "text_llm.yaml")
+        with open(_lk_t, "w", encoding="utf-8") as f:
+            f.write("mail_block: 'false'\nschatten: 'ja'\n")
+        _k_t = _RL.lade(_lk_t)
+        pruefe(P, "E-205 Pruefblock: nur ein echter Wahrheitswert schaltet ein - Text 'false'/'ja' bleibt AUS",
+               (_k_t["mail_block"], _k_t["schatten"]) == (False, False), "%s/%s" % (_k_t["mail_block"], _k_t["schatten"]))
+        _k_echt = _RL.lade()
+        pruefe(P, "E-205 Kopplung: laeuft der LLM-Pruefblock (mail_block/schatten), muss die Zinskurven-Quelle an sein - sonst bekaeme die "
+                  "Markt-Rolle einen eingefrorenen Zinssatz als aktuell (marktlage.beschreibe_makro ohne Altersgrenze)",
+               not (_k_echt["mail_block"] or _k_echt["schatten"]) or _QS.aktiv("yahoo_zinskurve"),
+               "mail_block %s · schatten %s · yahoo_zinskurve %s" % (_k_echt["mail_block"], _k_echt["schatten"], _QS.aktiv("yahoo_zinskurve")))
+        pruefe(P, "E-205 Pruefblock fail-closed: fehlende oder kaputte regel0_llm.yaml -> mail_block und schatten AUS; Gegenprobe Datei 'an' -> an",
+               (_lk_f["mail_block"], _lk_f["schatten"], _k_k["mail_block"], _k_k["schatten"]) == (False, False, False, False)
+               and (_k_a["mail_block"], _k_a["schatten"]) == (True, True),
+               "fehlt %s/%s · kaputt %s/%s · an %s/%s" % (_lk_f["mail_block"], _lk_f["schatten"], _k_k["mail_block"], _k_k["schatten"],
+                                                         _k_a["mail_block"], _k_a["schatten"]))
+    finally:
+        _QS.PFAD = _echt
+        _W.aufraeumen(_t)
+
+
 def paket_siegelzeit() -> None:
     """28.11.2026 (E-200): VERSIEGELTE PRUEFZEIT ("Siegelzeit") AB 01.12.2026 - die Inventur (``siegelzeit.py``).
 
@@ -35450,7 +35855,8 @@ PAKETE = {"0": paket_0, "1": lambda: (paket_1(), paket_1_schema()),
           "Betriebsreihen": paket_betriebsreihen,
           "Hochrechnung": paket_hochrechnung,
           "Messstandard": paket_messstandard,
-          "Siegelzeit": paket_siegelzeit}
+          "Siegelzeit": paket_siegelzeit,
+          "Quellenschalter": _ohne_statusbuchung(paket_quellenschalter)}
 
 
 class _Mitschnitt:

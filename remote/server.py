@@ -910,12 +910,22 @@ const SCHALTER_TEXT = {
   spot_upbit_aktiv: ["Spot-Upbit-Verkaufsanlass (B3) – Mail", "an", "aus (nur Protokoll)"],
   spot_abbau_aktiv: ["Spot-Abbau-Reihenfolge (B4) – Mail", "an", "aus (nur Protokoll)"],
   season_ampel_aktiv: ["Season-Ampel (C1) – Mail beim Stufenwechsel", "an", "aus (nur Anzeige)"],
+  quelle_yahoo_etf_bestand: ["Quelle Yahoo: ETF-Stückzahl (E-204)", "AN", "aus"],
+  quelle_yahoo_fundamentaldaten: ["Quelle Yahoo: Fundamentaldaten (E-204)", "AN", "aus"],
+  quelle_finra_leerverkauf: ["Quelle FINRA: Leerverkauf (E-204)", "AN", "aus"],
+  quelle_yahoo_spx_historie: ["Quelle Yahoo: S&P-500-Historie (E-204)", "AN", "aus"],
+  quelle_yahoo_screener_automatik: ["Quelle Yahoo: Screener-Automatik (E-204)", "AN", "aus (Knopf bleibt)"],
+  quelle_yahoo_zinskurve: ["Quelle Yahoo: Zinskurve ^TNX/^IRX (E-205)", "AN", "aus"],
+  quelle_yahoo_wertpapierkurse: ["Quelle Yahoo: Wertpapierkurse (G22 Weg 3)", "an", "AUS"],
+  quelle_datei_in_ordnung: ["Schalterdatei quellen_schalter.yaml", "in Ordnung", "FEHLER"],
 };
 function renderSchalter(sch) {
   return Object.keys(sch).map(function (k) {
     const v = sch[k];
     const t = SCHALTER_TEXT[k] || [k, "true", "false"];
-    return zeile(esc(t[0]), v === true ? t[1] : (v === false ? t[2] : esc(v))) +
+    // Schalterdatei (E-204): ein Maengeltext wird ROT hervorgehoben, nicht nur als Text gezeigt
+    const cls = k === "quelle_datei_in_ordnung" ? (v === true ? "ok" : "stale") : undefined;
+    return zeile(esc(t[0]), v === true ? t[1] : (v === false ? t[2] : esc(v)), cls) +
       '<div class="unter muted-text">' + esc(k) + "</div>";
   }).join("");
 }

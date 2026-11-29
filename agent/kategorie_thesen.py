@@ -221,7 +221,13 @@ def _abgleich_cot_positionierung(these: These) -> TheseAbgleich:
 
 
 def _abgleich_zinskurve(these: These) -> TheseAbgleich:
-    zk = macro.get_zinskurve()
+    import quellen_schalter as _QS
+
+    try:
+        zk = macro.get_zinskurve()
+    except _QS.QuelleAus:
+        # E-205: nicht nachgesehen - nicht "fehlgeschlagen" und nicht "flach"
+        return TheseAbgleich("nicht_pruefbar", "Quelle aus (quellen_schalter yahoo_zinskurve, E-205) - nicht nachgesehen.", None)
     if zk is None:
         return TheseAbgleich("nicht_pruefbar", "Zinskurven-Abruf fehlgeschlagen.", None)
     begruendung = (

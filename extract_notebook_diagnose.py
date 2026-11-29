@@ -1916,6 +1916,21 @@ def _externe_reihen(conn) -> dict:
                            "Fremdquellen der Rolle G gab es noch nicht."}
     zeilen = []
     veraltet = []
+    # ⚠️ DATENQUELLEN-SCHALTER (E-204, 29.11.2026, Gegenpruefung): eine per
+    # Schalter abgeschaltete Quelle ist nicht ,veraltet', sondern ,aus' -
+    # sonst saehe der Export nach Ausfall aus. Zuordnung aus der Registratur
+    # der Datenfrische (Quelle -> Schalter), nicht hier aufgezaehlt.
+    abgeschaltet: dict = {}
+    try:
+        import quellen_schalter as _QS
+        from agent import datenfrische as _DFq
+
+        _st = _QS.stand()
+        abgeschaltet = {q.name: q.schalter for q in _DFq.REGISTRATUR
+                        if q.schalter and not _st.get(q.schalter, True)}
+    except Exception:                                        # noqa: BLE001
+        abgeschaltet = {}
+    aus_reihen = []
     for r in conn.execute(
             "SELECT quelle, schluessel, COUNT(*) n, MIN(datum) von, "
             "MAX(datum) bis, MAX(geholt_am) geholt FROM externe_reihe "
@@ -1928,7 +1943,10 @@ def _externe_reihen(conn) -> dict:
                 gestempelt = gestempelt.replace(tzinfo=timezone.utc)
             stunden = (datetime.now(timezone.utc) - gestempelt).total_seconds() / 3600.0
             eintrag["abruf_alter_stunden"] = round(stunden, 1)
-            if stunden > _REIHE_VERALTET_STUNDEN:
+            if r[0] in abgeschaltet:
+                eintrag["schalter_aus"] = abgeschaltet[r[0]]
+                aus_reihen.append(f"{r[0]}/{r[1]}")
+            elif stunden > _REIHE_VERALTET_STUNDEN:
                 veraltet.append(f"{r[0]}/{r[1]} ({stunden:.0f} h)")
         except ValueError:
             eintrag["abruf_alter_stunden"] = None
@@ -1940,6 +1958,7 @@ def _externe_reihen(conn) -> dict:
     return {
         "reihen": zeilen,
         "veraltet": veraltet,
+        "abgeschaltet": {"quellen": abgeschaltet, "reihen": aus_reihen},
         "abdeckung": {
             "krypto": "onchain" if "coinmetrics" in quellen else "FEHLT",
             "rohstoffe": "cot" if "cftc_cot" in quellen else "FEHLT",

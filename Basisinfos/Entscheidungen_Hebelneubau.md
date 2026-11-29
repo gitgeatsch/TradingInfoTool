@@ -2948,3 +2948,64 @@ Webseiten-Schnittstelle, die offizielle Alternative (CMS-WebSocket) braucht ein 
 - E-83/E-84/E-94 (Bau, Regel, Einschalten 10.10.) sind damit für den Betrieb überholt; der Code bleibt.
 
 **Betrieb:** ändert sich mit dem nächsten NB-Pull. Nichts committet.
+
+# E-204 · Yahoo/FINRA ohne laufenden Leser abgeschaltet, Datenquellen-Schalter eingeführt (29.11.2026)
+
+Nutzer 29.11.: *„Ja, alle fünf aus“* — auf die Vorlage Voranalyse §24.11 (Lösungswege 2 und 5 aus §24.10, Bestand je Abruf mit
+Gegenprüfung): die Bedingungen von Yahoo verbieten den automatisierten Abruf, FINRA ohne Konto ist GELB bis ROT (R-R15).
+
+**Entschieden:**
+- **Neue Schalterdatei** `Basisinfos/quellen_schalter.yaml` mit Modul `quellen_schalter.py` (R-R15 Regel 5) — **je Aufruf gelesen**,
+  weil `config.load_config()` bis zum Neustart zwischenspeichert. Fehlt die Datei oder ist ein Wert unklar: ROT-Quellen aus,
+  Wertpapierkurse an.
+- **Aus** (kein Abruf, die gespeicherten Reihen bleiben stehen): `yahoo_etf_bestand` (GLD/SLV/UNG, externe_reihen),
+  `yahoo_fundamentaldaten` (5 Aktien, externe_reihen), `finra_leerverkauf` (5 Aktien, externe_reihen — G22 Weg 5),
+  `yahoo_spx_historie` (^GSPC in makro_analog; BTC und FRED laufen weiter), `yahoo_screener_automatik` (GUI; der Knopf
+  „Jetzt scannen“ bleibt als Handlung des Nutzers).
+- **An** bis G22 Weg 3: `yahoo_wertpapierkurse` (Momentkurse 15 min, Kursreihen 05:30, Nachladen im Portfoliowert, Server-Knopf) —
+  Leser Portfoliowert/Kapital.
+- **Datenfrische:** abgeschaltete Quellen urteilen „aus“ und lösen keine Mail aus (etf_bestand, finra, yfinance); die Statusseite
+  zeigt alle sechs Schalter.
+- **Folge:** keine — keiner der fünf Abrufe hat einen laufenden fachlichen Leser (Rollen G/BC ruhen, Prüfblock E-202). Die
+  Makro-Analoge rechnen ohne neue S&P-Monate (Leser nur Prüfblock und Rollen-Kette). Die Zinskurve (^TNX/^IRX) bleibt offen —
+  eigene Entscheidung.
+- **Schalter auch auf API-Ebene** (Gegenprüfung 29.11.): `api/finra.get_short_interest_history` und
+  `api/yfinance_client.fetch_fundamentals` werfen bei Schalter aus `QuelleAus` („nicht nachgesehen“, nicht „nichts da“) — so kann
+  kein Nebenweg (`positionierung._gepflegte_reihe` holt bei veralteter Reihe selbst, gesperrte Pipelines) den Schalter umgehen;
+  außerhalb von `track_api_health`, damit „aus“ nicht als Ausfall zählt. Der NB-Export führt abgeschaltete Reihen unter
+  `abgeschaltet`, die Statusseite zeigt, ob die Schalterdatei in Ordnung ist (`maengel()`).
+- **Bekannt, nicht geändert:** ^GSPC über `compute_current_regime` (Hedge-Rekonstruktion, alte Pipelines, Marktscan) hängt an
+  anderen Riegeln (E-164, `marktscan.aktiv`, `thesen_pausiert`) bzw. an Weg 3; die Makro-Analoge werden ohne neue S&P-Monate
+  langsam dünner (5 statt 6 Dimensionen, Mindestwert 3).
+- **Wiedereinschalten nur mit neuer Entscheidung**; die Suite prüft Stand, Seiteneffekt und Pfad (Paket Quellenschalter,
+  23 Prüfungen mit Gegenproben).
+
+**Betrieb:** wirkt mit dem **nächsten NB-Pull und einem Neustart der App** (neuer Code, nicht nur ein Schalter); NB-Kontrolle
+**K-QUELLEN-AUS-1**. Nichts committet.
+
+# E-205 · Zinskurve ^TNX/^IRX abgeschaltet, LLM-Prüfblock fail-closed (29.11.2026)
+
+Nutzer 29.11.: *„Weg 1 abschalten“* — auf die Vorlage Voranalyse §24.12 (drei Wege: abschalten / FRED nur ab jetzt / FRED ab 2017).
+
+**Entschieden:**
+- **Siebter Datenquellen-Schalter** `yahoo_zinskurve: false` in `Basisinfos/quellen_schalter.yaml`. Kein Abruf mehr: im Job
+  `lagebild_reihen` (Netto-Liquidität von FRED und Fear & Greed laufen weiter), in `lade_makro_historie_nach.hole_zinsen` (auch das
+  Nachladen von Hand) und in `api/macro.get_zinskurve` (Thesen-Abgleich, Screener-Knopf → „nicht prüfbar, Quelle aus“). Die
+  gespeicherte Reihe in `macro_snapshot` bleibt stehen; die Datenfrische führt die Zinskurve als „aus“, ohne Mail.
+- **Kein Ersatz gebaut:** die Reihe hat keinen laufenden fachlichen Leser (Rolle A und Prüfblock ruhen, E-164/E-202); dieselben Größen
+  holt `agent/makro_lage` täglich von FRED (DGS10, T10Y3M, T10Y2Y). Kommt ein Leser zurück, nimmt er FRED — eigene Entscheidung.
+- **Nebenbefund behoben — fail-closed:** `agent/regel0_llm.VORGABE` `mail_block`/`schatten` jetzt `False`. Vorher lief der seit E-202
+  stillgelegte Gemini-Prüfblock bei fehlender oder unlesbarer `regel0_llm.yaml` still wieder an; zudem schaltet nur ein echter
+  Wahrheitswert ein (Text `'false'` wäre wahr gewesen).
+- **Kopplung (Gegenprüfung R1):** `marktlage.beschreibe_makro` nimmt den jüngsten Zinswert ohne Altersgrenze. Läuft der Prüfblock
+  oder Rolle A wieder an, während `yahoo_zinskurve` aus ist, bekäme die Markt-Rolle den Stand vom 28.11. als aktuell. Darum: **den
+  Prüfblock nur zusammen mit einer Zinskurvenquelle wieder einschalten** — die Suite wird rot, wenn das eine ohne das andere an ist.
+- **Suite:** Paket Quellenschalter 30 Prüfungen, jetzt unter `_ohne_statusbuchung` (keine Buchung in die Standard-DB). Neu:
+  Seiteneffekt der Abruffunktionen und des Jobs `lagebild_reihen` (Wegwerf-DB, Attrappen; Liquidität und Fear & Greed laufen
+  weiter, alte Rendite bleibt), Thesen-Abgleich, Fail-closed, Kopplung, Klartext je Schalter auf der Statusseite — je mit Gegenprobe.
+- **Bekannt, nicht geändert:** der Abrufstand der Zinskurve wird von den Liquiditäts- und F&G-Zeilen mitgestempelt (schon vor
+  E-205; bei abgeschalteter Quelle folgenlos, weil das Urteil „aus“ lautet). Das Nachladeskript endet bei Schalter aus mit einer
+  Meldung statt Traceback.
+
+**Betrieb:** wirkt mit dem **nächsten NB-Pull und einem Neustart der App** (zusammen mit E-202 bis E-204); NB-Kontrolle
+**K-ZINS-AUS-1**. Nichts committet.
