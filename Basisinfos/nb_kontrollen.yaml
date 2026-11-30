@@ -818,6 +818,15 @@ kontrollen:
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: je 15 min 'Wertpapier-Preis-Refresh: Quelle aus (quellen_schalter yahoo_momentkurse, E-207 K4)'; Ampel yfinance ohne neuen Momentkurs-Abruf (Kerzen 05:30 refresh_aktien_ohlc duerfen weiter buchen); price_cache seit Neustart ohne quelle=yahoo; Wertpapierkurse frisch von Bitpanda (Bitpanda-Kurse: 64/64); Statusseite 'Quelle Yahoo: Momentkurse Wertpapiere' = 'aus (Bitpanda)', Schalterdatei in Ordnung; Portfoliowert-Tageswert ohne neue 'gestoert'-Meldung"
     faellig_bis: "2026-12-14"
     status: offen
+  - id: K-KURS-6
+    titel: "E-209 K5-a: price_cache - Fremddaten (CoinGecko, Yahoo, ohne Quelle) auf 24 h gekuerzt, Bitpanda/OKX bleiben"
+    seit: "2026-11-30"
+    paket: Kursquelle
+    commit: ""
+    art: manuell
+    nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log einmal 'price_cache gekuerzt (K5-a): ~730.000 Zeilen ... (secure_delete)' kurz nach dem ersten Kursjob, danach hoechstens alle 20 h mit kleinen Zahlen; kein 'price_cache kuerzen fehlgeschlagen'; Kursjob-Laufzeit beim ersten Mal +~1 min, danach normal; DB-Sicherung des Exports: price_cache nur noch bitpanda/okx + Fremddaten der letzten 24 h + juengster je Symbol, integrity ok, gz deutlich kleiner (Probe 189 statt 238 MB); Statusseite Kurse frisch, Hebelfuehrung/Asset-Lage unveraendert"
+    faellig_bis: "2026-12-14"
+    status: offen
   - {id: K1-K14, titel: "Kontrollen nach den Pulls 15.-17.09. (Kursreihen-Job 05:30, Tageswert, Portfoliowert-Job, Schlusskurs-Rueckfall, Hebelstufen, Cash, ETF-Knoepfe, Gruppe)", seit: "2026-09-15", art: manuell, status: erfuellt, erfuellt_am: "2026-09-23", beleg: "Befunde 2.541-2.543; Memory 23.09.: 'Kontrollliste aus dem 15.09. vollstaendig abgearbeitet' (K6 nicht faellig geworden - kein Hebelsignal der alten Kette; abgeloest durch K-S7-4)"}
   - {id: K17-K18, titel: "Kontrollen 18.09.", seit: "2026-09-17", art: manuell, status: erfuellt, erfuellt_am: "2026-09-18", beleg: "Basisinfos: 'K17/K18 BESTAETIGT 18.09.'"}
   - {id: K19, titel: "Tabelle fuehrung_lauf entsteht, Empfehlungen und gepruefte Positionen", seit: "2026-09-18", art: manuell, status: erfuellt, erfuellt_am: "2026-10-10", beleg: "Prod-Sicherung 10.10. 05:14: fuehrung_lauf 4.098 Zeilen, 19.09. bis 09.10."}

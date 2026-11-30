@@ -35355,25 +35355,75 @@ def paket_kursquelle() -> None:
         pruefe(P, "DB: Migration additiv und wiederholbar", "quelle" in {r[1] for r in _alt.execute("PRAGMA table_info(price_cache)")})
         _alt.close()
 
-        # K5 Kuerzen
+        # K5-a Kuerzen (E-209): nur Fremddaten (CoinGecko, Yahoo, ohne Quelle), Bitpanda/OKX bleiben, juengster je Symbol bleibt
         _jetzt = _dt(2026, 11, 29, 12, 0, tzinfo=_tz.utc)
-        _k = _sq.connect(_os.path.join(_t, "kuerzen.db"))
-        _k.execute("CREATE TABLE price_cache (symbol TEXT, fetched_at TEXT, price_eur REAL)")
-        _k.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT)")
-        for sym, h in (("A", 48), ("A", 30), ("A", 1), ("B", 72)):
-            _k.execute("INSERT INTO price_cache VALUES (?, ?, 1)", (sym, (_jetzt - _td(hours=h)).isoformat()))
-        pruefe(P, "⚠️⚠️ K5 STEHT AUS bis zum Nutzerentscheid (NB-Historie fuer Messwerkzeuge, nicht umkehrbar)",
-               _BK.KUERZEN_AKTIV is False and _BK.kuerze_price_cache(_k, _jetzt, betrieb=True) is None
-               and _k.execute("SELECT COUNT(*) FROM price_cache").fetchone()[0] == 4)
-        _n0 = _BK.kuerze_price_cache(_k, _jetzt, betrieb=False, aktiv=True)
-        pruefe(P, "K5 Gegenprobe: eingeschaltet, aber nicht am Betriebsgeraet -> nichts geloescht", _n0 is None and
-               _k.execute("SELECT COUNT(*) FROM price_cache").fetchone()[0] == 4)
-        _n1 = _BK.kuerze_price_cache(_k, _jetzt, betrieb=True, aktiv=True)
-        _rest = sorted(_k.execute("SELECT symbol, fetched_at FROM price_cache").fetchall())
-        pruefe(P, "K5: aelter als 24 h weg, JUENGSTER je Symbol bleibt (B 72 h bleibt, A 1 h bleibt)",
-               _n1 == 2 and [r[0] for r in _rest] == ["A", "B"], "%s %s" % (_n1, _rest))
-        pruefe(P, "K5: hoechstens alle 20 h", _BK.kuerze_price_cache(_k, _jetzt + _td(hours=5), betrieb=True, aktiv=True) is None)
+        _MARKE = "GEHEIMMARKE_K5A"
+
+        def _k5_db(name):
+            c = _sq.connect(_os.path.join(_t, name))
+            c.execute("CREATE TABLE price_cache (symbol TEXT, coingecko_id TEXT, fetched_at TEXT, price_eur REAL, quelle TEXT)")
+            c.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT)")
+            for sym, h, q in (("A", 48, "coingecko"), ("A", 30, None), ("A", 1, "bitpanda"), ("B", 72, "yahoo"),
+                              ("C", 72, "bitpanda"), ("C", 2, "bitpanda"), ("D", 50, "okx"), ("D", 40, "coingecko"),
+                              ("D", 3, "coingecko")):
+                c.execute("INSERT INTO price_cache VALUES (?, ?, ?, 1, ?)",
+                          (sym, _MARKE if (sym, h) == ("A", 48) else None, (_jetzt - _td(hours=h)).isoformat(), q))
+            c.commit()
+            return c
+        _k = _k5_db("kuerzen.db")
+        pruefe(P, "K5-a ist eingeschaltet (Nutzer 30.11.: 'K5-a: nur Fremddaten'), behalten werden genau Bitpanda und OKX",
+               _BK.KUERZEN_AKTIV is True and set(_BK.KUERZEN_QUELLEN_BEHALTEN) == {"bitpanda", "okx"})
+        _n0 = _BK.kuerze_price_cache(_k, _jetzt, betrieb=False)
+        pruefe(P, "K5 Gegenprobe: nicht am Betriebsgeraet -> nichts geloescht", _n0 is None and
+               _k.execute("SELECT COUNT(*) FROM price_cache").fetchone()[0] == 9)
+        _n1 = _BK.kuerze_price_cache(_k, _jetzt, betrieb=True)
+        _rest = sorted((r[0], r[1]) for r in _k.execute("SELECT symbol, quelle FROM price_cache").fetchall())
+        _soll5 = sorted([("A", "bitpanda"), ("B", "yahoo"), ("C", "bitpanda"), ("C", "bitpanda"), ("D", "okx"), ("D", "coingecko")])
+        pruefe(P, "K5-a: CoinGecko/ohne Quelle aelter 24 h weg (3); Bitpanda 72 h und OKX 50 h bleiben; Yahoo 72 h bleibt als juengster; CoinGecko 3 h bleibt",
+               _n1 == 3 and _rest == _soll5, "%s %s" % (_n1, _rest))
+        pruefe(P, "K5-a: secure_delete danach wieder wie vorher (0), Zeitpunkt gemerkt",
+               _k.execute("PRAGMA secure_delete").fetchone()[0] == 0
+               and _k.execute("SELECT value FROM meta WHERE key=?", (_BK.META_GEKUERZT_AM,)).fetchone() is not None)
+        pruefe(P, "K5: hoechstens alle 20 h", _BK.kuerze_price_cache(_k, _jetzt + _td(hours=5), betrieb=True) is None)
         _k.close()
+        with open(_os.path.join(_t, "kuerzen.db"), "rb") as f:
+            _roh = f.read()
+        _g = _k5_db("kuerzen_ohne_secure.db")                  # Gegenprobe: dasselbe DELETE ohne secure_delete
+        _g.execute("PRAGMA secure_delete = OFF")
+        _g.execute("DELETE FROM price_cache WHERE coingecko_id = ?", (_MARKE,))
+        _g.commit()
+        _g.close()
+        with open(_os.path.join(_t, "kuerzen_ohne_secure.db"), "rb") as f:
+            _roh_g = f.read()
+        pruefe(P, "K5-a am SEITENEFFEKT: die geloeschte Zeile steht nicht mehr in der Datei (secure_delete); Gegenprobe ohne: sie steht noch drin",
+               _MARKE.encode() not in _roh and _MARKE.encode() in _roh_g)
+        # WAL und Produktionsschema (Gegenpruefung 30.11.): auch Hauptdatei UND -wal tragen die Zeile danach nicht mehr
+        _wp = _os.path.join(_t, "kuerzen_wal.db")
+        _w5 = _sq.connect(_wp)
+        _w5.row_factory = _sq.Row
+        _w5.execute("PRAGMA journal_mode=WAL")
+        _DB.init_db(_w5)
+        _DB.insert_price_snapshot(_w5, _DB.PriceSnapshot("A", _MARKE, 1.0, 1.0, None, None, None, (_jetzt - _td(hours=48)).isoformat()))
+        _DB.insert_price_snapshot(_w5, _DB.PriceSnapshot("A", None, 1.0, 1.0, None, None, None, (_jetzt - _td(hours=1)).isoformat(), "bitpanda"))
+        _w5.execute("PRAGMA wal_checkpoint(TRUNCATE)")          # Marke liegt jetzt sicher in der Hauptdatei
+        _nw = _BK.kuerze_price_cache(_w5, _jetzt, betrieb=True)
+        _roh_w = b""
+        for _end in ("", "-wal"):
+            if _os.path.exists(_wp + _end):
+                with open(_wp + _end, "rb") as f:
+                    _roh_w += f.read()
+        _w5.close()
+        pruefe(P, "K5-a im WAL-Modus mit Produktionsschema: Zeile geloescht, Marke weder in der Hauptdatei noch in -wal (Checkpoint)",
+               _nw == 1 and _MARKE.encode() not in _roh_w, "%s" % _nw)
+        _ohne = _sq.connect(_os.path.join(_t, "kuerzen_ohne_spalte.db"))
+        _ohne.execute("CREATE TABLE price_cache (symbol TEXT, fetched_at TEXT, price_eur REAL)")
+        _ohne.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT)")
+        _ohne.execute("INSERT INTO price_cache VALUES ('A', ?, 1)", ((_jetzt - _td(hours=48)).isoformat(),))
+        _ohne.execute("INSERT INTO price_cache VALUES ('A', ?, 1)", ((_jetzt - _td(hours=1)).isoformat(),))
+        pruefe(P, "K5-a: ohne Spalte quelle (Migration nicht gelaufen) wird NICHTS geloescht - Herkunft unbekannt",
+               _BK.kuerze_price_cache(_ohne, _jetzt, betrieb=True) is None
+               and _ohne.execute("SELECT COUNT(*) FROM price_cache").fetchone()[0] == 2)
+        _ohne.close()
         _gm = _os.path.join(_t, "geraet")
         _os.makedirs(_gm)
         pruefe(P, "K5 Geraet: ohne terminmarkt_historie.db -> kein Betriebsgeraet", _BK.ist_betriebsgeraet(_gm) is False)

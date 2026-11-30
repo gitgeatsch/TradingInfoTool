@@ -1061,6 +1061,10 @@ Behoben am 26.10.: Wegwerf (`p82_gegenprobe`), Kontrollen (K-SP-6 neu befristet,
 
 - **30.11. E-208 committet und gepusht** (`3ae4ae15`, mit der Export-Auswertung; Nutzer: *„Ja, committen + pushen“*). K-KURS-5 verknüpft. **NB-Pull vorbereitet:** Anleitung `NB_Pull_E208_30_11.txt` im Austauschordner (0422e46c → 3ae4ae15 oder neuer; Betriebsdateien `quellen_schalter.py`, `Basisinfos/quellen_schalter.yaml`, `scheduler/background.py`, `api/yfinance_client.py`, `remote/server.py`, `ui/bestand_tab.py`; keine neue Abhängigkeit, kein neuer Job, keine Schemaänderung).
 
+- **30.11. NB-Pull E-208 erledigt** (Nutzer: *„Pull am NB erledigt“*): NB auf `b341811d` (laut Ablauf `NB_Pull_E208_30_11.txt`), App neu gestartet; Yahoo-Momentkurse ab jetzt aus. Nachweis K-KURS-5 im nächsten NB-Export; offen weiter die Mailteile K-LLM-AUS-1, K-ANK-AUS-1, K-KURS-3 und der Nutzerblick K-G14-1 (Statusseite, GUI-Rückfrage).
+
+- **30.11. E-209 K5-a gebaut** (Nutzer: *„weiter mit K5“*, *„K5-a: nur Fremddaten“*): Voranalyse §24.13 (NB-Sicherung: 735.601 Zeilen, 550.509 CoinGecko, 183.173 Yahoo, 1.919 Bitpanda; Leser zwei Wege; `secure_delete`). Kürzen nur CoinGecko/Yahoo/ohne Quelle > 24 h, Bitpanda/OKX und jüngster je Symbol bleiben, je Symbol ein Commit, `secure_delete`, WAL-Checkpoint. Paket `Kursquelle` 52, fünf Mutationen je rot; Probe gegen Wegwerf-Kopie der NB-Sicherung: 729.713 Zeilen in 46 s, Sperre ≤ 1,0 s, jüngster Wert 65/65 unverändert, gz 189 statt 238 MB; Gegenprüfung (unabhängig): nichts Kritisches, WAL-Checkpoint eingearbeitet. Volle Suite 3.719 Prüfungen, 3 rot — dieselben drei bekannten aus G23 (Anleitung-Rückverweis, O54, AERO-Messreihe); Paket Standard-DB grün. NB-Kontrolle K-KURS-6. **G22 alte Nächstes-Spalte:** ¦ ✔ K4 (E-208), NB-Pull ✔; **P1:** K-KURS-5, K5; Weg 3 Kerzen ¦
+
 ## Feste Regeln für die Zusammenarbeit (Kurzform)
 
 - Schritt für Schritt: Voranalyse → Abstimmung → bauen → prüfen → gegenprüfen → Doku → Commit nur auf Ja → NB-Kontrolle

@@ -36,13 +36,17 @@ Schluessel, Bedingungen GRUEN § 9.4), Paar <SYMBOL>-USDT, USDT = USD. Danach
 bleibt CoinGecko als letzter Rueckfall im Kursjob. Wertpapiere haben keinen
 Rueckfall - ihr Kurs wird dann sichtbar veraltet.
 
-KUERZEN (K5). `price_cache` wurde nie gekuerzt (10.10.: 428.505 Zeilen). Alle
-Leser im BETRIEB nehmen den juengsten Wert je Symbol (Gegenpruefung 29.11.).
-⚠️⚠️ STEHT AUS (`KUERZEN_AKTIV = False`, Gegenpruefung 29.11.): die NB-Historie
-(rund fuenf Monate 15-min-Kurse) lesen Messwerkzeuge ueber die NB-Sicherungen
-(Takt, Verkaufsbasislinie, Anlass; Befund 2.463) - das Loeschen waere in der
-Produktion nicht umkehrbar. Eingeschaltet wird erst nach Nutzerentscheid
-(Regel: Ruecksprache vor dem Entfernen). Und nur am BETRIEBSGERAET.
+KUERZEN (K5-a, E-209, Nutzer 30.11.: *"K5-a: nur Fremddaten"*). `price_cache` wurde nie
+gekuerzt (NB 30.11.: 735.601 Zeilen). Gekuerzt werden NUR Kurse aus Quellen mit Speicherverbot:
+CoinGecko (API Terms § 6.2, erlaubt nur ein 24-h-Cache nach § 6.1) und Yahoo (ROT) - dazu die
+Zeilen vor E-207 ohne Quelle (die waren CoinGecko oder Yahoo). Bitpanda (kein Speicherverbot,
+API Terms § 5.2) und OKX bleiben ganz. Der JUENGSTE Wert je Symbol bleibt immer. Alle Leser im
+BETRIEB nehmen ohnehin den juengsten Wert (zwei Wege gegengeprueft, Voranalyse §24.13).
+⚠️⚠️ `PRAGMA secure_delete`: SQLite loescht sonst nicht physisch - die Zeilen blieben in freien
+Seiten und damit in jeder Sicherung. Geloescht wird JE SYMBOL mit eigenem Commit, damit die
+Schreibsperre kurz bleibt (andere Jobs warten sonst auf die ganze Loeschung).
+Nur am BETRIEBSGERAET, hoechstens alle 20 h. Die Historie Juli-November ist danach weg - so
+entschieden; nachrechenbar sind 2.463/2.470 (alte Kette) dann nicht mehr.
 """
 from __future__ import annotations
 
@@ -80,7 +84,8 @@ META_OHNE_ZUORDNUNG = "kursquelle_ohne_zuordnung"
 META_USD_JE_EUR = "kursquelle_usd_je_eur"           # "<wert>|<iso-zeit>" - letzter guter Wechselkurs
 USD_JE_EUR_HOECHSTALTER_STUNDEN = 72
 NETZFEHLER_ABBRUCH = 3                              # so viele Netzfehler IN FOLGE -> Rest des Laufs ohne Abruf
-KUERZEN_AKTIV = False                               # K5 - siehe Modulkopf: erst nach Nutzerentscheid
+KUERZEN_AKTIV = True                                # K5-a, Nutzer 30.11. - siehe Modulkopf
+KUERZEN_QUELLEN_BEHALTEN = (QUELLE_BITPANDA, QUELLE_OKX)   # ohne Speicherverbot - alles andere ist Fremddatum
 META_GEKUERZT_AM = "price_cache_gekuerzt_am"
 KUERZEN_FENSTER_STUNDEN = 24
 KUERZEN_ABSTAND_STUNDEN = 20
@@ -346,9 +351,10 @@ def ist_betriebsgeraet(ordner: str | None = None) -> bool:
 
 def kuerze_price_cache(conn, jetzt: datetime | None = None, betrieb: bool | None = None,
                        fenster_stunden: float = KUERZEN_FENSTER_STUNDEN, aktiv: bool | None = None) -> int | None:
-    """K5: Zeilen aelter als das Fenster loeschen, der JUENGSTE Wert je Symbol bleibt immer.
-    Hoechstens alle KUERZEN_ABSTAND_STUNDEN. Nur mit `KUERZEN_AKTIV` (steht aus bis zum Nutzerentscheid)
-    und nur am Betriebsgeraet. -> geloeschte Zeilen, None = nicht gelaufen."""
+    """K5-a: FREMDDATEN (CoinGecko, Yahoo, alte Zeilen ohne Quelle) aelter als das Fenster loeschen;
+    Bitpanda/OKX bleiben, der JUENGSTE Wert je Symbol bleibt immer. Mit `secure_delete`, je Symbol
+    ein Commit. Hoechstens alle KUERZEN_ABSTAND_STUNDEN, nur mit `KUERZEN_AKTIV` und nur am
+    Betriebsgeraet. -> geloeschte Zeilen, None = nicht gelaufen."""
     jetzt = jetzt or datetime.now(timezone.utc)
     if not (KUERZEN_AKTIV if aktiv is None else aktiv):
         return None
@@ -361,13 +367,36 @@ def kuerze_price_cache(conn, jetzt: datetime | None = None, betrieb: bool | None
                 return None
         except ValueError:
             pass
+    if "quelle" not in {c[1] for c in conn.execute("PRAGMA table_info(price_cache)").fetchall()}:
+        logger.warning("price_cache nicht gekuerzt: Spalte quelle fehlt (Migration E-207 nicht gelaufen)")
+        return None
     grenze = (jetzt - timedelta(hours=fenster_stunden)).isoformat()
-    n = conn.execute(
-        "DELETE FROM price_cache WHERE fetched_at < ? AND fetched_at < "
-        "(SELECT MAX(p2.fetched_at) FROM price_cache p2 WHERE p2.symbol = price_cache.symbol)", (grenze,)).rowcount
-    conn.execute("INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)", (META_GEKUERZT_AM, jetzt.isoformat()))
-    conn.commit()
-    logger.info("price_cache gekuerzt: %d Zeilen aelter als %.0f h (juengster Wert je Symbol bleibt)", n, fenster_stunden)
+    behalten = ",".join("?" * len(KUERZEN_QUELLEN_BEHALTEN))
+    vorher = conn.execute("PRAGMA secure_delete").fetchone()[0]
+    conn.commit()                                                # offene Transaktion des Aufrufers abschliessen
+    conn.execute("PRAGMA secure_delete = ON")
+    n = 0
+    try:
+        for (sym,) in conn.execute("SELECT DISTINCT symbol FROM price_cache").fetchall():
+            n += conn.execute(
+                "DELETE FROM price_cache WHERE symbol = ? AND fetched_at < ? "
+                "AND (quelle IS NULL OR quelle NOT IN (%s)) "
+                "AND fetched_at < (SELECT MAX(p2.fetched_at) FROM price_cache p2 WHERE p2.symbol = ?)" % behalten,
+                (sym, grenze, *KUERZEN_QUELLEN_BEHALTEN, sym)).rowcount
+            conn.commit()
+        conn.execute("INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)", (META_GEKUERZT_AM, jetzt.isoformat()))
+        conn.commit()
+    finally:
+        conn.execute("PRAGMA secure_delete = %d" % int(vorher))
+    # WAL (NB): die genullten Seiten stehen zuerst in der -wal-Datei, die Hauptdatei traegt den alten Inhalt bis zum
+    # Checkpoint (Gegenpruefung 30.11.). Ein voller Checkpoint schreibt sie zurueck; gelingt er wegen eines Lesers nicht,
+    # holt ihn der naechste automatische nach - kein Fehler.
+    try:
+        conn.execute("PRAGMA wal_checkpoint(TRUNCATE)").fetchone()
+    except sqlite3.Error as exc:
+        logger.info("price_cache gekuerzt, Checkpoint nicht moeglich (%s) - der naechste automatische holt ihn nach", exc)
+    logger.info("price_cache gekuerzt (K5-a): %d Zeilen CoinGecko/Yahoo/ohne Quelle aelter als %.0f h geloescht "
+                "(secure_delete); Bitpanda/OKX bleiben, juengster Wert je Symbol bleibt", n, fenster_stunden)
     return n
 
 

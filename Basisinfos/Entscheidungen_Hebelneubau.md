@@ -3141,3 +3141,37 @@ Yahoo-Abruf für ein Prüfsymbol gestartet (einmal im Mutationslauf; Desktop-Amp
 ebenfalls nur `price_eur`/`price_usd`), kein zweiter Momentkurs-Weg, keine neue Fehlmail; eingearbeitet: Schalter auch in der
 Abruffunktion, drei veraltete Texte. Volle Suite 3.715 Prüfungen, 3 rot — alle als bekannt in G23 (Anleitung-Rückverweis, O54, AERO-Messreihe aus der NB-Sicherung); Paket Standard-DB grün.
 **Wirksam am NB erst nach Pull und Neustart** (NB-Kontrolle K-KURS-5).
+
+
+# E-209 · K5-a: Fremddaten in `price_cache` auf 24 h kürzen, Bitpanda/OKX behalten (30.11.2026)
+
+Nutzer 30.11.: *„weiter mit K5“* → Voranalyse §24.13 (K5-a bis K5-d) → *„K5-a: nur Fremddaten“*.
+
+**Befunde** (NB-Sicherung 30.11. 04:00, nur lesend; Code auf zwei Wegen):
+- `price_cache` am NB: 735.601 Zeilen — CoinGecko 550.509 (06.07.–29.11., § 6.2 Speichern verboten, nur 24-h-Cache § 6.1),
+  Yahoo 183.173 (Wertpapiere, ROT), Bitpanda 1.919 (seit 29.11., kein Speicherverbot).
+- Alle Leser im Betrieb nehmen nur den jüngsten Wert je Symbol. Historie lesen nur Desktop-Messwerkzeuge der alten Kette bzw.
+  Altbestand (`phase3_takt`, `phase3_verkauf` — Befunde 2.463, 2.470; `messe_*`); Ersatz für Messungen: Binance-Stundenkurse, Tageskerzen.
+- SQLite löscht nicht physisch (freie Seiten); im WAL-Modus trägt die Hauptdatei den alten Inhalt bis zum Checkpoint.
+
+**Entschieden und gebaut:**
+- `api/bitpanda_kurse.kuerze_price_cache`: löscht Zeilen älter als 24 h, deren `quelle` CoinGecko, Yahoo oder leer (vor E-207) ist;
+  **Bitpanda und OKX bleiben ganz**, der **jüngste Wert je Symbol bleibt immer**. Je Symbol ein Commit (Sperre ≤ ~1 s),
+  `PRAGMA secure_delete = ON` (danach zurückgesetzt), anschließend `wal_checkpoint(TRUNCATE)` (Gegenprüfung). Ohne Spalte `quelle`
+  wird nichts gelöscht. `KUERZEN_AKTIV = True`; weiter nur am Betriebsgerät (Marke `terminmarkt_historie.db`), höchstens alle 20 h,
+  im Kursjob nach dem Schreiben der Kurse.
+- **Unwiderruflich:** die Historie Juli–November geht am NB verloren; die sieben rotierenden Sicherungen tragen sie noch bis zu
+  sieben Exporte lang. 2.463/2.470 sind danach nicht mehr nachrechenbar; `phase3_verkauf` (neueste Sicherung) ändert sein Ergebnis
+  still. `rollen_eingabe.umschlag` (stillgelegte Rollen-Kette) findet keine Marktkapitalisierung mehr — bei einer Wiederbelebung
+  der alten Kette zu beachten.
+
+**Geprüft:** Paket `Kursquelle` 52 (neu: Fremddaten weg, Bitpanda/OKX/jüngster bleiben; `secure_delete` am Seiteneffekt mit
+Gegenprobe ohne; WAL mit Produktionsschema — Marke weder in Hauptdatei noch in `-wal`; ohne Spalte nichts). Fünf Mutationen
+(ohne `secure_delete`, Quelle egal, ohne NULL-Zeilen, ohne Checkpoint, ohne `secure_delete` im WAL) — jede rot.
+**Probe gegen eine Wegwerf-Kopie der NB-Sicherung:** 729.713 von 735.601 Zeilen gelöscht in 46 s, längste Sperre 1,0 s
+(67 Commits), jüngster Wert je Symbol bei 65 von 65 unverändert, `quick_check` ok, Folgelauf nach 21 h 0,35 s, Sicherung
+gz 189 statt 238 MB; Desktop-DB unverändert (md5).
+**Unabhängige Gegenprüfung:** kein kritischer Befund (SQL, Zeitstempel, Transaktionen, Leser, Geräteerkennung geprüft);
+eingearbeitet: Checkpoint im WAL und die WAL-Prüfung; dokumentiert: Umschlag der Rollen-Kette, `phase3_verkauf`; leicht und offen:
+ein Fehlschlag des Kürzens steht nur im Log (G23). Volle Suite 3.719 Prüfungen, 3 rot — dieselben drei bekannten aus G23 (Anleitung-Rückverweis, O54, AERO-Messreihe); Paket Standard-DB grün.
+**Wirksam am NB erst nach Pull und Neustart** (NB-Kontrolle K-KURS-6); der erste Lauf kommt mit dem ersten Kursjob danach.

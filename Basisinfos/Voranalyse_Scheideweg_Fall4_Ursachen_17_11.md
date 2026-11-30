@@ -1539,6 +1539,40 @@ gegen Wegwerf-DB; NB-Kontrollen (Anteil `quelle=bitpanda`, Zeilenzahl, REGEL0-Ab
 
 **K4 gebaut 30.11. (E-208; Nutzer: *„Ja, K4 bauen“*):** NB-Export 30.11. belegt K3 (64/64 von Bitpanda) und zeigt, dass der Yahoo-Rückfall wegen des Takts nie lief; Yahoo-Momentkurse daher mit eigenem Schalter `yahoo_momentkurse` aus, die Kerzen (`yahoo_wertpapierkurse`) bleiben bis Weg 3.
 
+**K5 Voranalyse 30.11. (Nutzer: *„weiter mit K5“*)** — gemessen an der NB-Sicherung 30.11. 04:00 (nur lesend, Kopie auf D:, danach entfernt):
+
+| Teil von `price_cache` am NB | Zeilen | Zeitraum | Symbole | Bedingungen |
+|---|---|---|---|---|
+| CoinGecko (vor E-207, `coingecko_id` gesetzt) | 550.509 | 06.07.–29.11. | 48 | § 6.2 Speichern verboten, nur 24-h-Cache (§ 6.1) |
+| Yahoo (vor E-207, Wertpapiere) | 183.173 | 10.07.–29.11. | 17 | ROT (automatisierter Abruf verboten) |
+| Bitpanda (seit E-207) | 1.919 | ab 29.11. 21:30 | 64 | kein Speicherverbot (API Terms § 5.2) |
+
+Gesamt 735.601 Zeilen, grob 95 MB der 900-MB-Datei; Bitpanda wächst um ~6.100 Zeilen/Tag (~0,8 MB/Tag, ~290 MB/Jahr).
+**Leser** (Code, zwei Wege — Textsuche und alle DB-Helfer): im Betrieb lesen **alle nur den jüngsten Wert je Symbol**
+(`get_latest_prices`, `positionsfuehrung.kurs_mit_stand`, `absicherung_fakten`, `asset_lage`, `yfinance_krypto_fallback`,
+`rollen_eingabe` Kurs/Wechselkurs); einzige Ausnahme `rollen_eingabe` Umschlag (Marktkapitalisierung-Fenster) — stillgelegte
+Rollen-Kette, und Bitpanda füllt die Felder ohnehin nicht. **Historie** nutzen nur Desktop-Messwerkzeuge über die NB-Sicherungen:
+`phase3_takt`, `phase3_verkauf` (Befunde 2.463, 2.470-verkauf-basislinie — alte Kette), `messe_auswahl_historie`,
+`messe_tagewahl_je_symbol`, `messe_verkaufsseite` (Altbestand), `messe_coingecko_gegen_binance` (Norm; Frage CoinGecko gegen
+Binance, entfällt mit CoinGecko). Die Suite-Pakete dazu rechnen auf gestellten Daten (kein Bruch). Ersatz für künftige
+Messungen: Binance-Stundenkurse (`stundenkurse_alle.db`, 537 Assets) und Tageskerzen (`price_history_ohlc`).
+⚠️ **Technisch:** SQLite löscht nicht physisch — gelöschte Zeilen bleiben in freien Seiten und damit in jeder Sicherung, bis sie
+überschrieben werden (`secure_delete` am NB aus). Wirkliches Löschen braucht `PRAGMA secure_delete = ON` in der löschenden
+Verbindung. Die sieben rotierenden Sicherungen im Austauschordner tragen die Historie noch bis zu sieben Exporte lang.
+
+| Weg | Was | Auswirkung |
+|---|---|---|
+| **K5-a** | nur Fremddaten mit Speicherverbot kürzen (CoinGecko, Yahoo, jeweils jüngster Wert je Symbol bleibt), Bitpanda und OKX behalten; mit `secure_delete` | Rechtslage CoinGecko/Yahoo bereinigt; eine erlaubte 15-min-Historie zum Handelskurs wächst ab 29.11. (~290 MB/Jahr, Verdichtung später möglich); die Alt-Historie Juli–November ist **unwiderruflich** weg (nach 7 Exporten auch aus den Sicherungen); 2.463/2.470 nicht mehr nachrechenbar |
+| **K5-b** | alles auf 24 h (wie gebaut), mit `secure_delete` | wie K5-a, zusätzlich keine eigene Kurshistorie im Betrieb; die Datei bleibt klein |
+| **K5-c** | nicht kürzen, bis P3 | nichts geht verloren; der Verstoß gegen CoinGecko § 6.2 und die Yahoo-Bestände bleiben (wachsen nicht mehr, CoinGecko nur noch Rückfall) |
+| **K5-d** | Historie vorher am Desktop archivieren, dann kürzen | verschiebt die Speicherung nur auf den Desktop — derselbe Verstoß, daher kein echter Weg |
+
+**Empfehlung K5-a.** Nichts im Betrieb liest die Historie, die betroffenen Befunde gehören zur stillgelegten alten Kette, und für
+Messungen gibt es Ersatz. Die Bitpanda-Reihe ist erlaubt und der richtige Kurs; ihr Wachstum ist tragbar und später verdichtbar.
+Nichts entschieden, nichts gebaut.
+
+**Entschieden und gebaut 30.11. (E-209; Nutzer: *„K5-a: nur Fremddaten“*):** K5-a mit `secure_delete` und WAL-Checkpoint (Gegenprüfung); Probe gegen eine Wegwerf-Kopie der NB-Sicherung: 729.713 Zeilen in 46 s, jüngster Wert je Symbol unverändert. Wirksam nach dem NB-Pull.
+
 ## 25. Altcode-Bestandsaufnahme — und die Frage Umbau oder Neubau (29.11.2026)
 
 Nutzer 29.11.: *„nach dem Punkt Datenquellen abschalten sollten wir uns überlegen ob ein weiterer Umbau des Systems sinnvoll ist oder wir

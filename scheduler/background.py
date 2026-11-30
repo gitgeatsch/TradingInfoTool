@@ -256,7 +256,8 @@ def refresh_prices_job(client, conn_factory, watchlist_provider) -> bool:
         logger.info("Preis-Refresh: %d/%d Assets aktualisiert",
                     len(snapshots) - len(verworfen), len(watchlist))
         _record_job_success_for_backoff("refresh_prices")
-        # K5 (E-207): price_cache auf 24 h kuerzen - nur am Betriebsgeraet, hoechstens alle 20 h.
+        # K5-a (E-209): Fremddaten in price_cache (CoinGecko, Yahoo) auf 24 h kuerzen, Bitpanda/OKX bleiben -
+        # nur am Betriebsgeraet, hoechstens alle 20 h.
         try:
             import api.bitpanda_kurse as _BK
             _BK.kuerze_price_cache(conn)
