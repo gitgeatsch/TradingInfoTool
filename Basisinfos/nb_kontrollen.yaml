@@ -822,7 +822,7 @@ kontrollen:
     titel: "E-209 K5-a: price_cache - Fremddaten (CoinGecko, Yahoo, ohne Quelle) auf 24 h gekuerzt, Bitpanda/OKX bleiben"
     seit: "2026-11-30"
     paket: Kursquelle
-    commit: ""
+    commit: aa96b962
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log einmal 'price_cache gekuerzt (K5-a): ~730.000 Zeilen ... (secure_delete)' kurz nach dem ersten Kursjob, danach hoechstens alle 20 h mit kleinen Zahlen; kein 'price_cache kuerzen fehlgeschlagen'; Kursjob-Laufzeit beim ersten Mal +~1 min, danach normal; DB-Sicherung des Exports: price_cache nur noch bitpanda/okx + Fremddaten der letzten 24 h + juengster je Symbol, integrity ok, gz deutlich kleiner (Probe 189 statt 238 MB); Statusseite Kurse frisch, Hebelfuehrung/Asset-Lage unveraendert"
     faellig_bis: "2026-12-14"
