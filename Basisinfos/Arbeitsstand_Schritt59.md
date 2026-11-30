@@ -1067,6 +1067,10 @@ Behoben am 26.10.: Wegwerf (`p82_gegenprobe`), Kontrollen (K-SP-6 neu befristet,
 
 - **30.11. E-209 committet und gepusht** (`aa96b962`; Nutzer: *„Ja, committen + pushen“*). K-KURS-6 verknüpft. **NB-Pull vorbereitet:** Anleitung `NB_Pull_E209_30_11.txt` im Austauschordner (b341811d → aa96b962 oder neuer; Betriebsdateien `api/bitpanda_kurse.py`, `scheduler/background.py`; keine neue Abhängigkeit, kein neuer Job, keine Schemaänderung; erster Kursjob nach dem Neustart löscht ~730.000 Zeilen in ~1 min).
 
+- **30.11. NB-Pull E-209 erledigt** (Nutzer: *„Pull am NB erledigt“*): NB auf `b303a708` (laut Ablauf `NB_Pull_E209_30_11.txt`), App neu gestartet; K5-a kürzt beim ersten Kursjob die Fremdkurse (unwiderruflich, so entschieden). Nachweis K-KURS-5 und K-KURS-6 im nächsten NB-Export.
+
+- **30.11. E-210 Z3-a gebaut** (Nutzer: *„weiter mit Z-3“*, *„Z3-a: nur Neues“*): Voranalyse §26; Mail nur bei erster Überschreitung, neuem Tief, erneuter Überschreitung nach Erholung (aus der Gegenprüfung), Ende beim neuen Hoch; Zustand meta `z3_episode` nur nach erfolgreichem Versand; Export `z3_status.episode_zustand`; Regelwerksmanual Z-3 nachgeführt. Paket `Z3Meldung` 16, fünf Mutationen je rot (eine erst nach Skriptfehler richtig gesetzt). Volle Suite 3.734 Prüfungen, 3 rot — dieselben drei bekannten aus G23; Paket Standard-DB grün. NB-Kontrolle K-Z3-1. **G23 alte Teile:** ¦ ✔ Z-3-Mail kein Fehlalarm (30.11.) ¦ … Z-3 tägliche Mail (Vorlage) ¦
+
 ## Feste Regeln für die Zusammenarbeit (Kurzform)
 
 - Schritt für Schritt: Voranalyse → Abstimmung → bauen → prüfen → gegenprüfen → Doku → Commit nur auf Ja → NB-Kontrolle

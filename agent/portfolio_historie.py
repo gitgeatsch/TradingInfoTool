@@ -1421,6 +1421,78 @@ def pruefe_z3(conn: sqlite3.Connection, *, schwelle_prozent: float) -> dict:
     }
 
 
+META_Z3_EPISODE = "z3_episode"
+
+
+def z3_episode(reihe: list[tuple[str, float, int]], ab: str | None = None) -> dict:
+    """Die LAUFENDE Episode ab dem juengsten Hoechststand (E-210, 30.11.2026): wann war er, wie weit liegt der
+    Index heute darunter, wie tief ging es seitdem - und mit ``ab`` zusaetzlich, wie tief es seit diesem Tag ging
+    (``tief_ab_prozent``, gemessen gegen dasselbe Hoch). Ein neues Hoch beendet die Episode."""
+    if not reihe:
+        return {"hoch_am": None, "aktuell_prozent": 0.0, "tief_prozent": 0.0, "tief_am": None,
+                "tief_ab_prozent": 0.0, "tief_ab_am": None, "letzter_tag": None}
+    hoch, hoch_am = reihe[0][1], reihe[0][0]
+    tief, tief_am = 0.0, reihe[0][0]
+    tief_ab, tief_ab_am = 0.0, None
+    for tag, wert, _ in reihe:
+        if wert > hoch:
+            hoch, hoch_am, tief, tief_am, tief_ab, tief_ab_am = wert, tag, 0.0, tag, 0.0, None
+        r = (hoch - wert) / hoch * 100 if hoch > 0 else 0.0
+        if r > tief:
+            tief, tief_am = r, tag
+        if ab is not None and tag >= ab and r > tief_ab:
+            tief_ab, tief_ab_am = r, tag
+    letzter = reihe[-1][1]
+    return {"hoch_am": hoch_am, "aktuell_prozent": (hoch - letzter) / hoch * 100 if hoch > 0 else 0.0,
+            "tief_prozent": tief, "tief_am": tief_am, "tief_ab_prozent": tief_ab, "tief_ab_am": tief_ab_am,
+            "letzter_tag": reihe[-1][0]}
+
+
+def z3_meldungen(reihe: list[tuple[str, float, int]], schwelle_prozent: float,
+                 zustand: dict | None) -> tuple[list[str], dict, dict]:
+    """Z3-a (E-210, Nutzer 30.11.: *"Z3-a: nur Neues"*): eine Mail NUR bei neuer Information -
+
+    - ``ausgeloest``: erste Ueberschreitung der Schwelle in einer Episode (Episode = vom Hoch bis zum naechsten Hoch);
+    - ``neues_tief``: der Rueckschlag seit dem Hoch wird groesser als der zuletzt gemeldete;
+    - ``erneut``: nach einer Erholung UNTER die Schwelle wieder darueber (Gegenpruefung 30.11.: sonst bliebe ein
+      zweiter Einbruch, der das alte Tief nicht erreicht, bis zum naechsten Hoch still). Die Erholung selbst wird
+      still vermerkt; neue Tiefs zaehlen danach ab dem Wiedereintritt;
+    - ``beendet``: neuer Hoechststand des Index (nur ein SPAETERES Hoch - eine Neuberechnung alter Tage, die ein
+      frueheres Hoch hervorbringt, beendet nichts).
+
+    Kein neuer Parameter. RG-6 bleibt unberuehrt: Schwelle und Alarm bleiben, nichts wird abgeschaltet - es entfaellt
+    nur die Wiederholung derselben Aussage. -> (Arten in Reihenfolge, neuer Zustand, Episode)."""
+    z = dict(zustand or {})
+    ep = z3_episode(reihe, z.get("scharf_am") if z.get("aktiv") else None)
+    arten: list[str] = []
+    if z.get("aktiv") and ep["hoch_am"] is not None and z.get("hoch_am") is not None and ep["hoch_am"] > z["hoch_am"]:
+        arten.append("beendet")
+        z = {"aktiv": False, "hoch_am": ep["hoch_am"]}
+        ep = z3_episode(reihe)
+    if not z.get("aktiv"):
+        if ep["aktuell_prozent"] >= schwelle_prozent:
+            arten.append("ausgeloest")
+            z = {"aktiv": True, "erholt": False, "hoch_am": ep["hoch_am"], "scharf_am": None,
+                 "gemeldet_tief_prozent": ep["tief_prozent"], "gemeldet_tief_am": ep["tief_am"]}
+        return arten, z, ep
+    if z.get("erholt"):
+        if ep["aktuell_prozent"] >= schwelle_prozent:
+            arten.append("erneut")
+            z.update({"erholt": False, "scharf_am": ep["letzter_tag"], "vorher_tief_prozent": z.get("gemeldet_tief_prozent"),
+                      "vorher_tief_am": z.get("gemeldet_tief_am"), "gemeldet_tief_prozent": ep["aktuell_prozent"],
+                      "gemeldet_tief_am": ep["letzter_tag"]})
+        return arten, z, ep
+    tief = ep["tief_ab_prozent"] if z.get("scharf_am") else ep["tief_prozent"]
+    tief_am = ep["tief_ab_am"] if z.get("scharf_am") else ep["tief_am"]
+    if tief > float(z.get("gemeldet_tief_prozent") or 0.0) + 1e-9:
+        arten.append("neues_tief")
+        z.update({"vorher_tief_prozent": z.get("gemeldet_tief_prozent"), "vorher_tief_am": z.get("gemeldet_tief_am"),
+                  "gemeldet_tief_prozent": tief, "gemeldet_tief_am": tief_am})
+    if ep["aktuell_prozent"] < schwelle_prozent:
+        z["erholt"] = True                                   # still - Stand steht taeglich auf der Statusseite
+    return arten, z, ep
+
+
 def schreibe_rekonstruktion(
     conn: sqlite3.Connection, ergebnis: RekonstruktionsErgebnis
 ) -> int:

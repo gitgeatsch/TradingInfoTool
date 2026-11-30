@@ -3175,3 +3175,39 @@ gz 189 statt 238 MB; Desktop-DB unverändert (md5).
 eingearbeitet: Checkpoint im WAL und die WAL-Prüfung; dokumentiert: Umschlag der Rollen-Kette, `phase3_verkauf`; leicht und offen:
 ein Fehlschlag des Kürzens steht nur im Log (G23). Volle Suite 3.719 Prüfungen, 3 rot — dieselben drei bekannten aus G23 (Anleitung-Rückverweis, O54, AERO-Messreihe); Paket Standard-DB grün.
 **Wirksam am NB erst nach Pull und Neustart** (NB-Kontrolle K-KURS-6); der erste Lauf kommt mit dem ersten Kursjob danach.
+
+
+# E-210 · Z3-a: Z-3-Mail nur bei neuer Information (30.11.2026)
+
+Nutzer 30.11.: *„weiter mit Z-3“* → Voranalyse §26 (Z3-a bis Z3-e) → *„Z3-a: nur Neues“*.
+
+**Befunde:** Z-3 ist kein Fehlalarm (Index 16.10.→28.11. −23,8 % bei vollständigen Kursen, BTC-EUR −25,3 %); die Mail kam seit dem
+14.11. jeden Morgen mit derselben Aussage. RG-6 verbietet das **Abschalten** von Z-3; die Wirkung ist ein dringender Alarm, S-5
+ist nicht gebaut. Spannung zu *„jede Mail eine Handlung“* (09.10.) und Regel 4.
+
+**Entschieden und gebaut** (`agent/portfolio_historie.z3_episode`, `z3_meldungen`; `scheduler/background.portfolio_wert_job`):
+- Mail nur bei **neuer Information**: erste Überschreitung einer Episode (Hoch bis nächstes Hoch) · **neues Tief** · **erneute
+  Überschreitung nach einer Erholung unter die Schwelle** (Gegenprüfung: sonst bliebe ein zweiter Einbruch ohne das alte Tief bis
+  zum nächsten Hoch still; die Erholung selbst wird still vermerkt, neue Tiefs zählen danach ab dem Wiedereintritt) · **Ende beim
+  neuen Höchststand** (nur ein späteres Hoch — eine Neuberechnung alter Tage beendet nichts). Kein neuer Parameter.
+- Täglich weiter: Statusseite (Karte Portfolio + Z-3), Log-Zeile mit Episode und tiefstem Stand, NB-Export (`z3_status`, neu mit
+  `episode_zustand`).
+- Zustand in `meta z3_episode` (JSON), gespeichert **nur nach erfolgreichem Versand** — scheitert er, kommt die Meldung am Folgetag.
+- Mailtext: Betreff je Ereignis (AUSGELOEST / NEUES TIEF / ERNEUT UEBER DER SCHWELLE / BEENDET); die Auslösemail nennt das
+  Episodentief, gegen das ein neues Tief misst; S-5 als „im System noch nicht gebaut, Frage fürs Zielbild (P2)“ benannt; erste Mail
+  nach dem Deploy mit Umstellungshinweis. **RG-6 bleibt:** Schwelle 15 %, Prüfung und Alarm unverändert, nichts abgeschaltet.
+- Am NB erwartet: die erste Prüfung nach dem Pull schickt **genau eine** Mail „AUSGELOEST“ (Umstellung, Tief 24,1 % am 20.11.),
+  danach Ruhe bis zu einem Index unter 82,355, einem neuen Hoch über 108,45 oder einer erneuten Überschreitung nach Erholung.
+
+**Folge, bewusst:** Pendelt der Index täglich um die Schwelle, kommt die Mail höchstens jeden zweiten Tag (statt täglich). Bei
+stetigem Abrutschen kommt sie täglich — dann je mit neuer Zahl.
+
+**Geprüft:** neues Paket `Z3Meldung` 16 (Szenarien mit Gegenprobe „alte Regel“, Erneut-Fall, Grenzfall um die Schwelle, früheres
+Hoch, NB-Reihe 16.10.–28.11.; Job mit Wegwerf-DB, gestellter Config und gestelltem Versand inkl. Fehlschlag; Export-Feld; Pfad).
+Fünf Mutationen (täglich melden, Zustand trotz Fehlschlag speichern, ohne Ende, ohne Erholung, Hoch rückwärts) — jede rot.
+Beim Bau: eine Mutation war wegen eines Skriptfehlers zunächst nicht eingebaut (Ergebnis grün = unveränderter Code) — neu gesetzt, rot.
+**Unabhängige Gegenprüfung:** ein mittlerer Befund — der stille zweite Einbruch nach Erholung — **eingearbeitet** („erneut“); dazu
+eingearbeitet: Ende nur bei späterem Hoch, Episodentief in der Auslösemail, Episodenzustand im Export, Umstellungshinweis nur für
+eine Episode vor dem Deploy. Offen und leicht: ein per Hand korrigierter Ausreißer kann das gemeldete Tief zu hoch lassen (gilt nur
+bis zum nächsten „erneut“/Ende); Mail-Schalter aus mitten in einer Episode speichert den Zustand ohne Mail. Volle Suite 3.734 Prüfungen, 3 rot — dieselben drei bekannten aus G23; Paket Standard-DB grün.
+**Wirksam am NB erst nach Pull und Neustart** (NB-Kontrolle K-Z3-1).

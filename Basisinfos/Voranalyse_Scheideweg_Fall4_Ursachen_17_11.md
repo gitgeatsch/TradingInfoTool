@@ -1644,3 +1644,40 @@ Bei einem **Neubau** (neue Zielrichtung, echtes Dashboard) entfallen D und E wei
 **Empfehlung:** jetzt höchstens **B** (klein, unabhängig vom Grundsatz); C, D und E erst **mit** dem Grundsatz entscheiden. Reihenfolge
 laut Nutzer: Zinskurve → Datenquellen Wege 3/4 → W-XIX → **Grundsatz Umbau oder Neubau** (mit diesem Befund als Grundlage).
 **Nichts entschieden, nichts gebaut.**
+
+## 26. Z-3 Drawdown-Notbremse — tägliche Mail ohne Handlung (30.11.2026; Nutzer: *„weiter mit Z-3“*)
+
+**Befund (NB-Export und NB-Sicherung 30.11.):** Z-3 ist **kein Fehlalarm** — der mengenkonstante Portfolio-Index fiel vom 16.10.
+(108,4) bis 28.11. (82,7) um **23,8 %**, an jedem Tag mit vollständigen Kursen; BTC verlor in EUR 25,3 %. Die Schwelle 15 %
+(`ziele.max_drawdown_prozent`) ist seit dem 14.11. überschritten, die Mail kommt seither **jeden Morgen 06:30 mit derselben Aussage**.
+
+**Was Z-3 ist** (Spezifikation, Regelwerksmanual): Z-3/RM-7 „Bei zu großem Gesamtverlust Kapitalschutz-Modus S-5 **erwägen**“;
+das System führt nie selbst aus, Schutzregeln wirken als **dringender Alarm** (Spezifikation Kap. 2). **RG-6:** kein Override —
+weder Nutzer noch KI — darf Z-3 **abschalten**. Der Code verzichtet bewusst auf einen Cooldown („ein anhaltender Drawdown IST die
+Meldung wert, jeden Tag“, `portfolio_wert_job`, August). **S-5 ist nicht gebaut** — die Mail empfiehlt eine Handlung, die es im
+System nicht gibt. Z-3 steht zusätzlich täglich auf der Statusseite (Karte Portfolio + Z-3).
+
+**Spannung mit den späteren Regeln:** *„Jede Mail eine Handlung“* (Nutzer 09.10.) und Regel 4 (*ein Fakt ist keine Begründung*) —
+ein Rückschlag ist ein Fakt über die Vergangenheit; die zweite bis n-te Mail derselben Episode trägt keine neue Information.
+
+| Weg | Was | Auswirkung |
+|---|---|---|
+| **Z3-a** | Mail **nur bei neuer Information:** erste Überschreitung einer Episode, jedes **neue Tief** (größter Rückschlag wächst), Ende der Episode beim **neuen Höchststand**; täglich weiter auf der Statusseite | ohne neuen Parameter; Schwelle und Alarm bleiben (RG-6 nicht berührt, nichts wird abgeschaltet); heute käme keine Mail, solange der Index über dem Tief vom 20.11. bleibt; bei einem stetigen Abrutschen kommt sie weiter täglich — dann mit neuer Zahl |
+| **Z3-b** | eigene Mail entfällt, Z-3 als **Zeile in jeder Handlungsmail** (REGEL0, Spot) und auf der Statusseite | keine Einzelmail mehr; die Lage steht dort, wo gehandelt wird — **schwächt aber den „dringenden Alarm“** und berührt RG-6 → nur mit ausdrücklicher Änderung von RG-6 |
+| **Z3-c** | seltener (z. B. wöchentlich) | Wiederholung bleibt, nur seltener; braucht einen gewählten Takt (Regel 1: der Takt ist kein Signalgeber) |
+| **Z3-d** | unverändert täglich | nichts zu bauen; die Mail bleibt Arbeit ohne Handlung |
+| **Z3-e** | Z-3 abschalten | **verstößt gegen RG-6** — nur mit Aufhebung von RG-6; kein Weg in P1 |
+
+**Beispiel Z3-a** (Betreff und Kernsatz):
+- *Z-3 AUSGELOEST: Rückschlag 15,2 % vom Hoch 16.10. — Schwelle 15 %* (erste Überschreitung)
+- *Z-3 NEUES TIEF: Rückschlag 26,1 % (bisher tiefster Stand 24,1 % am 20.11.)*
+- *Z-3 BEENDET: neuer Höchststand des Index, Rückschlag 0 %*
+
+**Was eine echte Handlung wäre** (für P2, nicht jetzt): eine **gemessene** Wirkung des Drawdowns auf die Strategien — z. B. ob
+REGEL0-Hebel oder Spot-Einstiege in tiefen Rückschlägen anders laufen. Das ist eine Regel- und Messfrage (R-R9), keine
+Mailfrage; S-5 als Begriff gehört in das Zielbild (Katalog §20). Kein Anlageratschlag.
+
+**Empfehlung Z3-a.** Der Alarm bleibt hart und kommt bei jeder Verschlechterung — nur die Wiederholung ohne neue Zahl entfällt.
+Nichts entschieden, nichts gebaut.
+
+**Entschieden und gebaut 30.11. (E-210; Nutzer: *„Z3-a: nur Neues“*):** wie oben, dazu aus der Gegenprüfung *erneut über der Schwelle nach einer Erholung* — sonst bliebe ein zweiter Einbruch ohne das alte Tief still. Wirksam nach dem NB-Pull.

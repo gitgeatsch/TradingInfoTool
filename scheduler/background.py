@@ -1225,11 +1225,13 @@ def portfolio_wert_job(conn_factory, watchlist_provider) -> None:
     hat ohnehin keine Handels-API. Die Mail sagt "melden und Kapitalschutz S-5
     erwaegen", nicht "verkaufen".
 
-    BEWUSST OHNE COOLDOWN, anders als die Cash-Veto-Warnung: ein anhaltender
-    Drawdown IST die Meldung wert, und zwar jeden Tag, an dem er anhaelt. Ein
-    Spam-Schutz wuerde hier genau die Wiederholung unterdruecken, die die
-    Dringlichkeit ausmacht. Solange der Rueckschlag unter der Schwelle bleibt,
-    kommt ohnehin keine Mail."""
+    ⚠️ SEIT E-210 (30.11.2026, Nutzer: *"Z3-a: nur Neues"*) NUR BEI NEUER INFORMATION:
+    erste Ueberschreitung, jedes neue Tief, erneute Ueberschreitung nach einer
+    Erholung unter die Schwelle, Ende beim neuen Hoechststand
+    (`agent.portfolio_historie.z3_meldungen`). Vorher kam die Mail jeden Tag mit
+    derselben Aussage (seit 14.11. taeglich) - das widersprach "jede Mail eine
+    Handlung". RG-6 bleibt: Schwelle und Alarm bleiben, nichts ist abgeschaltet;
+    taeglich steht Z-3 weiter auf der Statusseite und im Log."""
     import config as config_module
     from agent.portfolio_historie import pruefe_z3, schreibe_tageswert
     from api.email_notify import send_notification_email
@@ -1256,20 +1258,32 @@ def portfolio_wert_job(conn_factory, watchlist_provider) -> None:
         config_dict = config_module.load_config()
         schwelle = config_dict.get("ziele", {}).get("max_drawdown_prozent", 15)
         z3 = pruefe_z3(conn, schwelle_prozent=schwelle)
-        if not z3["ausgeloest"]:
-            logger.info(
-                "Z-3: Rueckschlag %.1f%% (Schwelle %.0f%%, %d Tage Historie)",
-                z3["aktuell_prozent"], schwelle, z3["tage_historie"],
-            )
-            return
+        import json as _json
+        from agent.portfolio_historie import META_Z3_EPISODE, z3_meldungen
 
-        logger.warning(
-            "Z-3 AUSGELOEST: Rueckschlag %.1f%% >= Schwelle %.0f%%",
-            z3["aktuell_prozent"], schwelle,
+        _reihe = [(z["datum"], z["index_wert"], 0) for z in db.get_portfolio_wert_historie(conn)
+                  if z["index_wert"] is not None]
+        try:
+            zustand = _json.loads(db.get_meta_wert(conn, META_Z3_EPISODE) or "{}")
+        except ValueError:
+            zustand = {}
+        arten, zustand_neu, ep = z3_meldungen(_reihe, schwelle, zustand)
+        logger.info(
+            "Z-3: Rueckschlag %.1f%% (Schwelle %.0f%%, %d Tage Historie), Episode seit Hoch %s, tiefster %.1f%% am %s"
+            " - %s", z3["aktuell_prozent"], schwelle, z3["tage_historie"], ep["hoch_am"], ep["tief_prozent"],
+            ep["tief_am"], ", ".join(arten) if arten else "keine neue Information, keine Mail (E-210)",
         )
+        if not arten:
+            return
+        if z3["ausgeloest"]:
+            logger.warning(
+                "Z-3 AUSGELOEST: Rueckschlag %.1f%% >= Schwelle %.0f%%",
+                z3["aktuell_prozent"], schwelle,
+            )
         email_cfg = config_dict.get("benachrichtigung", {}).get("email", {})
         empfaenger = email_cfg.get("empfaenger")
         if not (email_cfg.get("aktiv", False) and empfaenger):
+            db.set_meta_wert(conn, META_Z3_EPISODE, _json.dumps(zustand_neu))
             return
 
         hinweis = ""
@@ -1280,8 +1294,28 @@ def portfolio_wert_job(conn_factory, watchlist_provider) -> None:
                 "ist wenig aussagekraeftig - dieser Alarm sagt derzeit mehr ueber die "
                 "Datenlage als ueber den Markt."
             )
+        _neu = {
+            "ausgeloest": "Z-3 / RM-7 (Drawdown-Notbremse) ausgeloest - erste Ueberschreitung in dieser Episode "
+                          f"(Hoch am {ep['hoch_am']}; tiefster Stand seitdem {ep['tief_prozent']:.1f} % am {ep['tief_am']} - "
+                          "gegen diesen Wert misst ein kuenftiges NEUES TIEF).",
+            "erneut": f"Z-3 ERNEUT UEBER DER SCHWELLE: Rueckschlag wieder {ep['aktuell_prozent']:.1f} % seit dem Hoch am "
+                      f"{ep['hoch_am']}, nach einer Erholung unter {schwelle} % (bisher tiefster Stand "
+                      f"{float(zustand_neu.get('vorher_tief_prozent') or 0):.1f} % am {zustand_neu.get('vorher_tief_am')}). "
+                      "Neue Tiefs zaehlen ab heute.",
+            "neues_tief": f"Z-3: NEUES TIEF - Rueckschlag {float(zustand_neu.get('gemeldet_tief_prozent') or 0):.1f} % "
+                          f"seit dem Hoch am {ep['hoch_am']} "
+                          f"(bisher tiefster gemeldeter Stand {float(zustand_neu.get('vorher_tief_prozent') or 0):.1f} % "
+                          f"am {zustand_neu.get('vorher_tief_am')}).",
+            "beendet": f"Z-3 BEENDET - der Index hat einen neuen Hoechststand ({ep['hoch_am']}); die Episode ist vorbei.",
+        }
+        if not zustand and "ausgeloest" in arten and (ep["hoch_am"] or "") < "2026-11-30":
+            _neu["ausgeloest"] += (" Hinweis: erste Meldung nach der Umstellung E-210 - die Episode lief schon vorher; "
+                                   "ab jetzt kommt die Mail nur noch bei neuer Information.")
         body = (
-            f"Z-3 / RM-7 (Drawdown-Notbremse) ausgeloest.\n\n"
+            "\n".join(_neu[a] for a in arten) + "\n\n"
+            "Seit E-210 (30.11.2026) kommt diese Mail nur bei neuer Information: erste Ueberschreitung, neues Tief, "
+            "erneute Ueberschreitung nach einer Erholung, Ende beim neuen Hoechststand. Den taeglichen Stand zeigt die "
+            "Statusseite.\n\n"
             f"Rueckschlag vom Hoechststand: {z3['aktuell_prozent']:.1f} %\n"
             f"Schwelle (ziele.max_drawdown_prozent): {schwelle} %\n"
             f"Groesster Rueckschlag im Zeitraum: {z3['max_prozent']:.1f} % "
@@ -1292,10 +1326,19 @@ def portfolio_wert_job(conn_factory, watchlist_provider) -> None:
             "Marktbewegung, kein Effekt eigener Handelsaktivitaet.\n\n"
             "Z-3 ist ein hartes Limit und laut RG-6 weder durch den Nutzer noch "
             "durch die KI ueberschreibbar. Es wirkt als dringender Hinweis, nicht "
-            "als automatische Aktion - zu pruefen ist der Kapitalschutz-Modus S-5."
+            "als automatische Aktion. Den Kapitalschutz-Modus S-5 der Spezifikation "
+            "gibt es im System noch nicht - was aus einem tiefen Rueckschlag folgt, "
+            "ist eine Mess- und Regelfrage fuer das Zielbild (P2)."
             f"{hinweis}"
         )
-        send_notification_email("TradingInfoTool: Z-3 AUSGELOEST - Drawdown-Notbremse", body, empfaenger)
+        _betreff = {"ausgeloest": "Z-3 AUSGELOEST - Drawdown-Notbremse",
+                    "neues_tief": "Z-3 NEUES TIEF - Rueckschlag %.1f %%" % float(zustand_neu.get("gemeldet_tief_prozent") or 0),
+                    "erneut": "Z-3 ERNEUT UEBER DER SCHWELLE - Rueckschlag %.1f %%" % ep["aktuell_prozent"],
+                    "beendet": "Z-3 BEENDET - neuer Hoechststand"}
+        # Zustand NUR nach erfolgreichem Versand - send_notification_email meldet einen Fehlschlag still mit False;
+        # dann bleibt der alte Zustand und die Meldung kommt am naechsten Tag erneut, statt verloren zu gehen.
+        if send_notification_email("TradingInfoTool: " + " / ".join(_betreff[a] for a in arten), body, empfaenger):
+            db.set_meta_wert(conn, META_Z3_EPISODE, _json.dumps(zustand_neu))
     except Exception:
         logger.exception("portfolio_wert_job fehlgeschlagen")
         # ⚠️ HIER FEHLTE DAS ZWEITE ARGUMENT (gefunden 11.09.2026). Der Aufruf

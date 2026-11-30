@@ -35178,6 +35178,131 @@ def paket_gesamtplan() -> None:
     pruefe(P, "⛔ die alte Kette ist stillgelegt, wie Plan §2 sagt (rollen_job.ALTE_KETTE_STILLGELEGT)", _RJ.ALTE_KETTE_STILLGELEGT is True)
 
 
+def paket_z3meldung() -> None:
+    """30.11.2026 (E-210, Nutzer: *"Z3-a: nur Neues"*): Z-3-Mail NUR bei neuer Information - erste Ueberschreitung,
+    neues Tief, Ende beim neuen Hoechststand. RG-6 bleibt: Schwelle und Alarm unveraendert, nichts abgeschaltet.
+    Geprueft an der reinen Funktion (Szenario mit Gegenprobe "alte Regel") und am JOB mit Wegwerf-DB, gestellter
+    Config und gestelltem Versand (kein Netz, keine Mail, keine Betriebs-DB)."""
+    P = "Z3Meldung"
+    import json as _json
+    import os as _os
+    import tempfile as _tf
+    from database import db as _DB
+    from agent import portfolio_historie as _PH
+    from scheduler import background as _BG
+    import wegwerf as _W
+
+    def _r(werte):
+        return [("T%03d" % (i + 1), w, 0) for i, w in enumerate(werte)]
+
+    def _lauf(werte, start=None):
+        zustand, folge = dict(start or {}), []
+        for n in range(1, len(werte) + 1):
+            arten, zustand, _ = _PH.z3_meldungen(_r(werte[:n]), 15, zustand)
+            folge.append(arten)
+        return folge, zustand
+
+    # Szenario: Hoch 100, Absturz ueber 15 %, tiefer, Zwischenerholung, tiefer, Erholung, neues Hoch, kleiner Ruecksetzer
+    werte = [100, 84, 83, 83.5, 83, 82, 90, 101, 96]
+    folge, _ = _lauf(werte)
+    alt = sum(1 for n in range(1, len(werte) + 1) if _PH.z3_episode(_r(werte[:n]))["aktuell_prozent"] >= 15)
+    pruefe(P, "Z3-a Szenario: ausgeloest, neues Tief, still bei Zwischenerholung und gleichem Tief, neues Tief, still, beendet beim neuen Hoch, still",
+           folge == [[], ["ausgeloest"], ["neues_tief"], [], [], ["neues_tief"], [], ["beendet"], []], str(folge))
+    pruefe(P, "Gegenprobe alte Regel: taeglich bei >= Schwelle waeren es 5 Mails gewesen, Z3-a meldet 4 Ereignisse mit je neuer Zahl",
+           alt == 5 and sum(len(a) for a in folge) == 4, "%s / %s" % (alt, folge))
+    # Gegenpruefung 30.11. (Loch): Erholung unter die Schwelle, dann zweiter Einbruch OHNE das alte Tief -> ERNEUT
+    _f2, _ = _lauf([100, 70, 99.9, 80])
+    _f3, _ = _lauf([100, 80, 95, 84])
+    _f4, _ = _lauf([100, 80, 90, 82, 79])
+    pruefe(P, "Z3-a: zweiter Einbruch nach Erholung unter die Schwelle meldet ERNEUT (auch ohne das alte Tief); danach zaehlen Tiefs ab dem Wiedereintritt",
+           _f2 == [[], ["ausgeloest"], [], ["erneut"]] and _f3 == [[], ["ausgeloest"], [], ["erneut"]]
+           and _f4 == [[], ["ausgeloest"], [], ["erneut"], ["neues_tief"]], "%s %s %s" % (_f2, _f3, _f4))
+    _f5, _ = _lauf([100, 84, 86, 84, 86, 84])
+    pruefe(P, "Z3-a Grenzfall um die Schwelle: wechselt der Index taeglich darueber/darunter, kommt die Mail hoechstens jeden zweiten Tag (nie taeglich)",
+           _f5 == [[], ["ausgeloest"], [], ["erneut"], [], ["erneut"]], str(_f5))
+    _f6, _ = _lauf([100, 90, 86])
+    pruefe(P, "unter der Schwelle (14 %) keine Mail, auch nicht beim Tiefer-Werden", _f6 == [[], [], []], str(_f6))
+    pruefe(P, "Episode beginnt am JUENGSTEN Hoch - ein Rueckschlag vor einem neuen Hoch zaehlt nicht mit",
+           _PH.z3_episode(_r([100, 80, 120, 110]))["tief_prozent"] < 9 and _PH.z3_episode(_r([100, 80, 95, 84]))["tief_prozent"] == 20.0)
+    _ar, _zr, _ = _PH.z3_meldungen([("T001", 120, 0), ("T002", 100, 0), ("T003", 84, 0)], 15,
+                                   {"aktiv": True, "erholt": False, "hoch_am": "T002", "gemeldet_tief_prozent": 16.0})
+    pruefe(P, "Gegenpruefung 30.11.: ein FRUEHERES Hoch (Neuberechnung alter Tage) meldet kein BEENDET", "beendet" not in _ar, str(_ar))
+
+    # Die NB-Reihe 16.10.-28.11. (Index aus der NB-Sicherung 30.11.): Umstellung -> genau EINE Mail, dann still
+    nb = [108.4485, 107.0483, 106.8394, 107.1275, 106.3439, 106.6906, 103.4573, 104.1949, 103.0925, 101.6691, 102.0760,
+          103.6871, 103.4973, 97.9872, 99.8019, 100.8880, 100.8602, 97.6746, 97.4450, 100.2325, 95.2563, 96.8277, 96.8264,
+          96.6950, 96.3945, 95.8509, 96.1053, 95.0970, 94.8213, 90.3974, 91.9646, 90.7803, 89.9942, 87.0971, 86.3530,
+          82.3550, 83.1059, 84.1589, 87.0779, 84.1370, 82.6943, 83.3256, 83.6662, 82.6511]
+    _a1, _z1, _ = _PH.z3_meldungen(_r(nb), 15, {})
+    _a2, _z2, _ = _PH.z3_meldungen(_r(nb), 15, _z1)
+    pruefe(P, "NB-Reihe: nach der Umstellung genau eine Mail (ausgeloest, tiefster 24,1 %), am Folgetag ohne neues Tief keine",
+           _a1 == ["ausgeloest"] and abs(_z1["gemeldet_tief_prozent"] - 24.06) < 0.01 and _a2 == [], "%s %s %s" % (_a1, _z1, _a2))
+    _a3, _, _ = _PH.z3_meldungen(_r(nb + [82.0]), 15, _z2)
+    pruefe(P, "NB-Reihe Gegenprobe: ein Index unter dem Tief vom 20.11. (82,0 < 82,355) meldet NEUES TIEF", _a3 == ["neues_tief"], str(_a3))
+
+    # Job mit Wegwerf-DB, gestellter Config und gestelltem Versand
+    _t = _tf.mkdtemp(prefix="z3meldung_")
+    _alt = (_DB.DB_PATH, _BG._tageswert_mit_eingabepruefung)
+    import config as _cfg
+    import api.email_notify as _EN
+    _alt_cfg, _alt_send = _cfg.load_config, _EN.send_notification_email
+    gesendet, erfolg = [], [True]
+    try:
+        from pathlib import Path as _Pa
+        _DB.DB_PATH = _Pa(_t) / "wegwerf.db"
+        _c0 = _DB.get_connection()
+        _DB.init_db(_c0)
+        _c0.close()
+        _BG._tageswert_mit_eingabepruefung = lambda conn, wl: {"geschrieben": False}
+        _cfg.load_config = lambda *a, **k: {"ziele": {"max_drawdown_prozent": 15},
+                                             "benachrichtigung": {"email": {"aktiv": True, "empfaenger": "pruef@example.invalid"}}}
+        _EN.send_notification_email = lambda betreff, body, empf, **k: gesendet.append((betreff, body)) or erfolg[0]
+
+        def _tag(i, w):
+            c = _DB.get_connection()
+            _DB.upsert_portfolio_wert(c, "2026-11-%02d" % i, w, index_wert=w, quelle="laufend")
+            c.commit()
+            c.close()
+            _BG.portfolio_wert_job(_DB.get_connection, lambda: [])
+            return [g[0] for g in gesendet]
+        _tag(1, 100.0)
+        _tag(2, 84.0)
+        _tag(3, 84.5)
+        _s3 = list(gesendet)
+        erfolg[0] = False
+        _tag(4, 83.0)
+        _tag(5, 83.0)
+        _vor_ok = len(gesendet)
+        erfolg[0] = True
+        _tag(6, 83.0)
+        _tag(7, 83.0)
+        _betreffs = [g[0] for g in gesendet]
+        pruefe(P, "Job: Tag 2 AUSGELOEST, Tag 3 (kein neues Tief) still",
+               len(_s3) == 1 and "AUSGELOEST" in _s3[0][0] and "Umstellung" in _s3[0][1], str([g[0] for g in _s3]))
+        pruefe(P, "Job: scheitert der Versand (False), bleibt der Zustand - am Folgetag kommt NEUES TIEF erneut, nach Erfolg nicht mehr",
+               _vor_ok == 3 and _betreffs[1:4] == ["TradingInfoTool: Z-3 NEUES TIEF - Rueckschlag 17.0 %"] * 3
+               and len(_betreffs) == 4, str(_betreffs))
+        c = _DB.get_connection()
+        _zs = _json.loads(_DB.get_meta_wert(c, _PH.META_Z3_EPISODE))
+        c.close()
+        pruefe(P, "Job: Zustand in meta (aktiv, Hoch am 01.11., gemeldetes Tief 17 %)",
+               _zs.get("aktiv") is True and _zs.get("hoch_am") == "2026-11-01" and abs(_zs["gemeldet_tief_prozent"] - 17.0) < 1e-9, str(_zs))
+        _tag(8, 101.0)
+        pruefe(P, "Job: neuer Hoechststand -> BEENDET", gesendet[-1][0] == "TradingInfoTool: Z-3 BEENDET - neuer Hoechststand",
+               gesendet[-1][0])
+    finally:
+        _DB.DB_PATH, _BG._tageswert_mit_eingabepruefung = _alt
+        _cfg.load_config, _EN.send_notification_email = _alt_cfg, _alt_send
+        _W.aufraeumen(_t)
+    _jq = __import__("inspect").getsource(_BG.portfolio_wert_job)
+    _eq = __import__("inspect").getsource(__import__("extract_notebook_diagnose").main)
+    pruefe(P, "NB-Export: z3_status traegt den Episodenzustand (meta z3_episode) - Nachweis nicht nur ueber das Log",
+           'z3_status["episode_zustand"]' in _eq or 'z3_status["episode_zustand"]' in __import__("inspect").getsource(
+               __import__("extract_notebook_diagnose")))
+    pruefe(P, "Pfad: der Job meldet ueber z3_meldungen und speichert den Zustand nur nach erfolgreichem Versand",
+           "z3_meldungen(_reihe, schwelle, zustand)" in _jq and "if send_notification_email(" in _jq)
+
+
 def paket_kursquelle() -> None:
     """29.11.2026 (E-207, G22 Weg 4 A2): MOMENTKURSE VON BITPANDA FUER ALLE KLASSEN (``api/bitpanda_kurse.py``).
 
@@ -36315,7 +36440,8 @@ PAKETE = {"0": paket_0, "1": lambda: (paket_1(), paket_1_schema()),
           "Messstandard": paket_messstandard,
           "Siegelzeit": paket_siegelzeit,
           "Quellenschalter": _ohne_statusbuchung(paket_quellenschalter),
-          "Kursquelle": _ohne_statusbuchung(paket_kursquelle)}
+          "Kursquelle": _ohne_statusbuchung(paket_kursquelle),
+          "Z3Meldung": _ohne_statusbuchung(paket_z3meldung)}
 
 
 class _Mitschnitt:

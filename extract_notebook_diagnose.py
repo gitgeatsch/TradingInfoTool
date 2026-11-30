@@ -985,6 +985,13 @@ def _rohdaten_fuer_backtest(conn) -> dict:
             conn,
             schwelle_prozent=config_module.load_config()["ziele"]["max_drawdown_prozent"],
         )
+        # E-210 (30.11.2026): der Mail-Zustand der Episode (Z3-a) - sonst waere nur ueber das Log nachweisbar, was gemeldet wurde
+        try:
+            from agent.portfolio_historie import META_Z3_EPISODE as _MZ3
+            _zr = conn.execute("SELECT value FROM meta WHERE key = ?", (_MZ3,)).fetchone()
+            z3_status["episode_zustand"] = json.loads(_zr[0]) if _zr and _zr[0] else None
+        except Exception as _exz:                            # noqa: BLE001
+            z3_status["episode_zustand"] = {"nicht_lesbar": str(_exz)}
         portfolio_wert_historie = [
             row_to_dict(r) for r in db.get_portfolio_wert_historie(conn)
         ]
