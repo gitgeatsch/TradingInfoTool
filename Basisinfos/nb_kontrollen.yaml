@@ -831,7 +831,7 @@ kontrollen:
     titel: "E-211 W3-a: Wertpapier-Tageskerzen aus den eigenen Bitpanda-Kursen, Yahoo-Kerzen aus (yahoo_wertpapierkurse false)"
     seit: "2026-11-30"
     paket: Tageskerzen
-    commit: ""
+    commit: bbea5327
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: z3_status.bitpanda_tageskerzen.yahoo_kerzen_an = false, je_wert fuer alle 17 Wertpapiere letzte = Vortag des Exports (erste Kerze 2026-11-29); Log 05:30 'Bitpanda-Tageskerzen (W3-a, E-211): ... fuer 17 Wertpapiere geschrieben', keine Zeile 'Aktien-OHLC-Refresh' oder 'Kursangaben geprueft' nach dem Pull; Tageswert der Folgetage ohne fortgeschriebene Wertpapiere (portfolio_wert_historie symbole_ohne_kurs unveraendert); keine Datenfrische-Mail zu SPY/Futures/Hedge-Index/Kursangabe; Statusseite 'Quelle Yahoo: Wertpapier-Kerzen (E-211 W3-a)' = aus"
     faellig_bis: "2026-12-07"
