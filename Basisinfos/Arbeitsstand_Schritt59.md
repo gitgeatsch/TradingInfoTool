@@ -1059,6 +1059,8 @@ Behoben am 26.10.: Wegwerf (`p82_gegenprobe`), Kontrollen (K-SP-6 neu befristet,
 
 - **30.11. E-208 K4 gebaut** (Nutzer: *„Ja, K4 bauen“*): eigener Schalter `yahoo_momentkurse` (aus) in Job und Abruffunktion, `yahoo_wertpapierkurse` (an) nur noch Kerzen/Nachladen (G22 Weg 3); Statusseite, Texte. Pakete `Quellenschalter` 35, `Kursquelle` 48, drei Mutationen je rot; Gegenprüfung (unabhängig): nichts Kritisches, Schalter auch in der Abruffunktion und drei Texte eingearbeitet; beim Bau: erste API-Prüfung hätte im Fehlerfall echt bei Yahoo gefragt → Attrappe. Volle Suite 3.715 Prüfungen, 3 rot — alle als bekannt in G23 (Anleitung-Rückverweis, O54, AERO-Messreihe aus der NB-Sicherung); Paket Standard-DB grün. NB-Kontrolle K-KURS-5. G23 neu: Wertpapier ohne Bitpanda-Zuordnung nur im Log. **G22 alte Nächstes-Spalte:** ¦ **P1:** K4 Yahoo aus (Vorlage), K5; Weg 3 Tageskerzen ¦
 
+- **30.11. E-208 committet und gepusht** (`3ae4ae15`, mit der Export-Auswertung; Nutzer: *„Ja, committen + pushen“*). K-KURS-5 verknüpft. **NB-Pull vorbereitet:** Anleitung `NB_Pull_E208_30_11.txt` im Austauschordner (0422e46c → 3ae4ae15 oder neuer; Betriebsdateien `quellen_schalter.py`, `Basisinfos/quellen_schalter.yaml`, `scheduler/background.py`, `api/yfinance_client.py`, `remote/server.py`, `ui/bestand_tab.py`; keine neue Abhängigkeit, kein neuer Job, keine Schemaänderung).
+
 ## Feste Regeln für die Zusammenarbeit (Kurzform)
 
 - Schritt für Schritt: Voranalyse → Abstimmung → bauen → prüfen → gegenprüfen → Doku → Commit nur auf Ja → NB-Kontrolle

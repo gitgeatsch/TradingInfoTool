@@ -813,7 +813,7 @@ kontrollen:
     titel: "E-208 K4: Yahoo-Momentkurse der Wertpapiere aus (quellen_schalter yahoo_momentkurse), Kerzen laufen weiter"
     seit: "2026-11-30"
     paket: Quellenschalter
-    commit: ""
+    commit: 3ae4ae15
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: je 15 min 'Wertpapier-Preis-Refresh: Quelle aus (quellen_schalter yahoo_momentkurse, E-207 K4)'; Ampel yfinance ohne neuen Momentkurs-Abruf (Kerzen 05:30 refresh_aktien_ohlc duerfen weiter buchen); price_cache seit Neustart ohne quelle=yahoo; Wertpapierkurse frisch von Bitpanda (Bitpanda-Kurse: 64/64); Statusseite 'Quelle Yahoo: Momentkurse Wertpapiere' = 'aus (Bitpanda)', Schalterdatei in Ordnung; Portfoliowert-Tageswert ohne neue 'gestoert'-Meldung"
     faellig_bis: "2026-12-14"
