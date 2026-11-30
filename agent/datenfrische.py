@@ -430,6 +430,15 @@ def _kursreihen_je_wert(conn, heute, watchlist=None) -> dict:
         from agent import assetklassen as _AK
     except Exception:                                        # noqa: BLE001
         return aus
+    # ⚠️ E-211 (W3-a, 30.11.2026): sind die Yahoo-Kerzen aus, kommen die Kerzen
+    # der Wertpapiere aus den eigenen Bitpanda-Kursen - SPY, Futures und
+    # Hedge-Indizes (nur Yahoo, Leser nur die ruhende Rolle A) werden nicht mehr
+    # geschrieben und hier nicht mehr erwartet; ebenso die Kursangaben (unten).
+    try:
+        import quellen_schalter as _QS
+        _yahoo_kerzen = _QS.aktiv("yahoo_wertpapierkurse")
+    except Exception:                                        # noqa: BLE001
+        _yahoo_kerzen = False                    # wie VORGABE (Gegenpruefung 30.11.: sonst Fehlalarme SPY/Kursangaben)
     ziele: dict[str, tuple[str, str]] = {}       # symbol -> (art, job)
     for a in watchlist or []:
         if getattr(a, "ist_cash_aequivalent", False):
@@ -443,6 +452,8 @@ def _kursreihen_je_wert(conn, heute, watchlist=None) -> dict:
             ziele[sym] = ("krypto", "refresh_ohlc")
         else:
             ziele[sym] = ("wertpapier", "refresh_aktien_ohlc")
+            if not _yahoo_kerzen:
+                continue
             if g in ("aktien", "themen_etf"):
                 ziele[REFERENZ_SPY] = ("referenz", "refresh_aktien_ohlc")
             if str(getattr(a, "assetklasse", "")).lower() == "rohstoffe":
@@ -468,6 +479,11 @@ def _kursreihen_je_wert(conn, heute, watchlist=None) -> dict:
         if art == "krypto":
             alter = _tage(str(letzt), heute)
             grenze, einheit = KURS_GRENZE_KRYPTO_TAGE, "Tage"
+        elif art == "wertpapier" and not _yahoo_kerzen:
+            # E-211: die eigene Bitpanda-Kerze gibt es JEDEN Kalendertag - die Krypto-Grenze; sonst kaeme die Meldung erst,
+            # wenn der Titel schon aus dem Tageswert faellt (4 Tage Fortschreibung, Gegenpruefung 30.11.)
+            alter = _tage(str(letzt), heute)
+            grenze, einheit = KURS_GRENZE_KRYPTO_TAGE, "Tage"
         else:
             alter = handelstage_alter(str(letzt), heute)
             grenze, einheit = KURS_GRENZE_WERTPAPIER_HANDELSTAGE, "Handelstage"
@@ -481,6 +497,16 @@ def _kursreihen_je_wert(conn, heute, watchlist=None) -> dict:
     # Hoehe von der Kursangabe - OD7H.SG/OD7C.SG meldeten zwei Jahre den Preis
     # vom 02.09.2022. Der 05:30-Job legt den letzten Handel je Wert ab; hier
     # wird er gelesen, damit Mail und Export ihn ohne eigenen Zweig nennen.
+    # E-211: ohne Yahoo-Kerzen schreibt niemand mehr `meta.kursangaben_json` -
+    # der eingefrorene Stand meldete nach 5 Handelstagen jeden Wert als ,tot'.
+    if not _yahoo_kerzen:
+        # ihr Gegenstueck: ein eingefrorener Bitpanda-Kurs (flache, gleiche Kerze an mehr als 5 Werktagen in Folge)
+        try:
+            from agent import bitpanda_tageskerzen as _BTK
+            aus["veraltet"].extend(_BTK.eingefroren(conn, watchlist, heute))
+        except Exception:                                    # noqa: BLE001
+            pass
+        return aus
     try:
         import json as _json
 

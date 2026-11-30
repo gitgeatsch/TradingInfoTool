@@ -267,13 +267,23 @@ def tages_fx_kurse(conn: sqlite3.Connection) -> tuple[dict[str, float], list[str
     Rueckgabe: (kurse_je_datum, verworfene_tage). Verworfen wird ein Tag, wenn
     zu wenige Symbole ihn stuetzen oder die Symbole einander widersprechen -
     lieber eine Luecke, die als Luecke sichtbar ist, als ein plausibel
-    aussehender Falschkurs."""
+    aussehender Falschkurs.
+
+    ⚠️⚠️ OHNE DIE BITPANDA-TAGESKERZEN (E-211, W3-a, 30.11.2026): eine eigene
+    EUR-Kerze (Bitpanda-Kurs) neben einer Yahoo-USD-Kerze desselben Titels und
+    Tages ist kein Wechselkurs - zwei Quellen, zwei Zeitpunkte. Ohne Ausschluss
+    waere der Uebergangstag verfaelscht (`agent/bitpanda_tageskerzen.py`)."""
+    from agent.bitpanda_tageskerzen import QUELLE_TAG as _BP_TAG
+
+    _mit_quelle = any(c[1] == "quelle" for c in conn.execute("PRAGMA table_info(price_history_ohlc)").fetchall())
     rows = conn.execute(
         "SELECT e.symbol AS symbol, e.date AS datum, e.close AS eur, u.close AS usd "
         "FROM price_history_ohlc e "
         "JOIN price_history_ohlc u ON u.symbol = e.symbol AND u.date = e.date "
         "WHERE e.currency = 'EUR' AND u.currency = 'USD' "
         "AND e.close > 0 AND u.close > 0"
+        + (" AND e.quelle != ? AND u.quelle != ?" if _mit_quelle else ""),
+        (_BP_TAG, _BP_TAG) if _mit_quelle else (),
     ).fetchall()
 
     je_tag: dict[str, list[float]] = {}

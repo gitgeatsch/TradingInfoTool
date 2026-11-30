@@ -6,7 +6,7 @@
 # (R-R15 Regel 7); die Suite prueft den Stand (Paket Quellenschalter).
 #
 # Fehlt diese Datei oder ein Schluessel, gilt die Vorgabe in
-# quellen_schalter.VORGABE: ROT-Quellen AUS, Kerzen (Weg 3) AN, Yahoo-Momentkurse AUS (E-207 K4).
+# quellen_schalter.VORGABE: alle Yahoo-/FINRA-Abrufe AUS (Kerzen seit E-211 aus eigenen Bitpanda-Kursen, Momentkurse E-207 K4).
 
 # --- E-204: Yahoo/FINRA ohne laufenden fachlichen Leser -> AUS ---------------
 yahoo_etf_bestand: false        # externe_reihen 06:35, sharesOutstanding GLD/SLV/UNG (Rolle G, ruht)
@@ -18,8 +18,8 @@ yahoo_screener_automatik: false # GUI-Screener: Scan beim Start und alle N Minut
 # --- E-205: Zinskurve ohne laufenden fachlichen Leser -> AUS -----------------
 yahoo_zinskurve: false          # lagebild_reihen 06:40, ^TNX/^IRX (Rolle A und Pruefblock ruhen); FRED DGS10/T10Y3M in makro_lage
 
-# --- G22 Weg 3 (offen): Kerzen der Wertpapiere, Leser Portfoliowert/Kapital -> vorerst AN ---
-yahoo_wertpapierkurse: true     # refresh_aktien_ohlc (05:30), Nachladen in portfolio_wert (Tageskerzen); sperrt auch die Momentkurse
+# --- E-211 W3-a (30.11.2026): Kerzen der Wertpapiere aus den eigenen Bitpanda-Kursen -> Yahoo AUS ---
+yahoo_wertpapierkurse: false    # aus = refresh_aktien_ohlc (05:30) und Nachladen bilden Bitpanda-Tageskerzen; an = Yahoo (dann keine eigenen), Nutzer: "W3-a: eigene Kerzen"
 
 # --- E-207 K4 (30.11.2026): Momentkurse der Wertpapiere kommen von Bitpanda -> AUS ---
 yahoo_momentkurse: false        # refresh_securities_prices (15 min) und Server-Knopf "Preise"; Ersatz Bitpanda (E-207), Nutzer: "Ja, K4 bauen"

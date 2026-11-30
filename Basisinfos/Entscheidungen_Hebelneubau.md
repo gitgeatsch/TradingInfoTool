@@ -3211,3 +3211,49 @@ eingearbeitet: Ende nur bei späterem Hoch, Episodentief in der Auslösemail, Ep
 eine Episode vor dem Deploy. Offen und leicht: ein per Hand korrigierter Ausreißer kann das gemeldete Tief zu hoch lassen (gilt nur
 bis zum nächsten „erneut“/Ende); Mail-Schalter aus mitten in einer Episode speichert den Zustand ohne Mail. Volle Suite 3.734 Prüfungen, 3 rot — dieselben drei bekannten aus G23; Paket Standard-DB grün.
 **Wirksam am NB erst nach Pull und Neustart** (NB-Kontrolle K-Z3-1).
+
+
+# E-211 · W3-a: Wertpapier-Tageskerzen aus den eigenen Bitpanda-Kursen, Yahoo ganz aus (30.11.2026)
+
+Nutzer 30.11.: *„weiter mit G22 Weg 3“* → Voranalyse §24.14 (W3-a bis W3-d) → *„W3-a: eigene Kerzen“*.
+
+**Befunde:** Tageswert und Z-3-Index lesen nur `price_history_ohlc.close`; ohne Yahoo-Kerzen fielen die 17 Wertpapiere nach 4 Tagen
+aus dem Index, dazu täglich eine Datenfrische-Mail und Fehlalarme „Kursangabe tot“. Bitpanda hat keinen Kursverlauf je Asset; die
+eigenen 15-min-Kurse (seit E-207, behalten seit E-209) tragen eine Tagesreihe. Sprung Bitpanda gegen Yahoo-Schluss 27.11. je Wert
+−0,6 bis +3,0 % (OD7C +3,0 % = Drift der alten Rekonstruktion).
+
+**Entschieden und gebaut** (`agent/bitpanda_tageskerzen.py`; `scheduler/background._lade_wertpapier_kursreihen`):
+- `quellen_schalter yahoo_wertpapierkurse` **AUS** (Datei und Vorgabe). Dann bildet der Ladeweg (05:30 und das Nachladen im
+  Portfoliowert) je Wertpapier und abgeschlossenem UTC-Tag eine EUR-Kerze aus `price_cache` (nur Quelle `bitpanda`, Kurs > 0):
+  erster/höchster/niedrigster/letzter Wert, Quelle `bitpanda_tag`, Nachholen ab der letzten eigenen Kerze. Kein Yahoo-Schritt
+  mehr: keine Kerzen, kein SPY, keine Futures, keine Hedge-Indizes, keine Rekonstruktion, kein Kurslücken-Rückfall, keine
+  Kursangaben-Prüfung. Steht der Schalter an, läuft nur Yahoo (kein Parallelbetrieb).
+- Echte Yahoo-Kerzen (`gemessen`) werden nie überschrieben; **Platzhalter** (`schnappschuss`, `rekonstruiert`) ersetzt die eigene
+  Kerze (Gegenprüfung).
+- `tages_fx_kurse` nimmt `bitpanda_tag` aus der Wechselkurs-Ableitung (Bitpanda-EUR neben Yahoo-USD ist kein Wechselkurs); der
+  Wechselkurs entsteht weiter aus den Krypto-Reihen (NB-Kopie: 37 Werte je Tag).
+- Sperre in der Abruffunktion selbst: `get_full_ohlc_history` wirft `QuelleAus`, `letzter_handel` gibt None (auch Nebenwege).
+- Datenfrische bei Schalter aus: keine Yahoo-Referenzen und keine `kursangaben_json`-Auswertung mehr; die Wertpapierreihe bleibt
+  bewacht, mit der **Grenze 2 Kalendertage** (die eigene Kerze gibt es jeden Tag); neu **„Bitpanda-Kurs eingefroren“** — flache,
+  gleiche Kerze an mehr als 5 Werktagen in Folge (Gegenstück zur alten Kursangaben-Wache 2.455), mit Handlungshinweis in der Mail.
+- Logzeile je Lauf mit Namen: geschrieben, belassene Tage, Titel ohne Kurs von gestern (WARNING), unvollständige Tage (letzte Zeile
+  vor 20:00 UTC). NB-Export `z3_status.bitpanda_tageskerzen` (Schalter, je Wert jüngste eigene Kerze und Anzahl). Statusseite:
+  „Quelle Yahoo: Wertpapier-Kerzen (E-211 W3-a)“ = aus.
+
+**Folgen, bewusst:** `wert_eur` springt beim Wechsel einmal; der **Z-3-Index nicht**, weil die Kerze des Vortags (29.11.) schon
+von Bitpanda kommt (Probe NB-Kopie: ohne diese Kerze +0,12 % künstlicher Indexschritt). Kommt der Pull erst nach dem 05:30-Lauf,
+bleibt für den 30.11. eine echte Yahoo-EUR-Kerze einzelner ETF stehen (Stufe bis ~0,9 % einmal). Die alte Yahoo-Historie vor dem
+30.11. bleibt stehen (Löschen ist eine eigene Frage wie K5). GUI-Knopf „Signal berechnen“ der alten Wertpapier-Pipelines meldet
+jetzt „Quelle aus“ (alte Kette ruht). Die Uhrzeit des Schlusses ist die des letzten 15-min-Abrufs, nicht ein Börsenschluss.
+
+**Geprüft:** neues Paket `Tageskerzen` 23 (Kerzenregel, laufender Tag, fremde/Platzhalter-Kerzen, Krypto/Cash, Nachholen, Ausfall
+eines Titels, unvollständige Tage, Zeitformat des Kursjobs, Tageswert liest EUR direkt, Wechselkurs mit Gegenprobe, beide
+Schalterwege des Jobs, API-Sperre mit Gegenprobe, Datenfrische aus/an, Grenze, eingefroren mit Grenzfall, Verdrahtung, Export).
+Vier bestehende Prüfungen des Yahoo-Wegs (Kursreihen, Kursangabe) laufen jetzt gegen eine Wegwerf-Schalterdatei „an“
+(`_kerzen_schalter`) statt gegen den Datei-Stand; Quellenschalter-Soll auf „alle acht aus“. **Zwölf Mutationen**, jede rot (zwei
+erst nach Nachschärfen der Prüfung: Einfriergrenze und stiller Titelausfall waren zunächst nicht getroffen). **Probe gegen die
+NB-Sicherung 30.11. 04:00 (Wegwerfkopie):** 34 Kerzen für 17 Wertpapiere in 0,7 s, Wechselkurs unverändert, keine
+Datenfrische-Meldung, quick_check ok. **Unabhängige Gegenprüfung:** kein hoher Befund; eingearbeitet: eingefrorener Kurs (mittel),
+Platzhalter ersetzen, Grenze 2 Tage, Ausfall/unvollständig benennen, Rückfall bei Importfehler auf AUS; Betriebshinweis
+„Schalterdatei und Code nur zusammen“ steht in der Pull-Anleitung (App vor dem Pull beenden). Volle Suite 3.756 Prüfungen, 3 rot — dieselben drei bekannten aus G23; Paket Standard-DB grün.
+**Wirksam am NB erst nach Pull und Neustart** (NB-Kontrolle K-W3A-1).

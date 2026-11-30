@@ -608,13 +608,22 @@ def _lade_wertpapier_kursreihen(conn, watchlist) -> None:
     Reihen, denen der letzte Handelstag noch fehlt. OHNE Lock: den nimmt der
     Aufrufer.
 
-    ⚠️ SCHALTER (E-204, 29.11.2026): `yahoo_wertpapierkurse`, vorerst AN. Hier
-    und nicht im Job, weil auch `portfolio_wert` diesen Weg zum Nachladen nimmt."""
+    ⚠️ SCHALTER (E-204, 29.11.2026): `yahoo_wertpapierkurse`. Hier und nicht im
+    Job, weil auch `portfolio_wert` diesen Weg zum Nachladen nimmt.
+
+    ⚠️⚠️ SEIT E-211 (30.11.2026, W3-a, Nutzer: *"W3-a: eigene Kerzen"*) AUS: dann
+    entstehen die Tageskerzen aus den EIGENEN Bitpanda-Kursen in `price_cache`
+    (`agent/bitpanda_tageskerzen.py`) - kein Yahoo-Abruf, keine Rekonstruktion,
+    kein Schlusskurs-Rueckfall, keine Kursangaben-Pruefung. Nur einer der beiden
+    Wege laeuft (kein Parallelbetrieb: Wechselkurs-Ableitung, siehe dort)."""
     import quellen_schalter as _QS
 
     if not _QS.aktiv("yahoo_wertpapierkurse"):
-        logger.info("Wertpapier-Kursreihen: Quelle aus (quellen_schalter "
-                    "yahoo_wertpapierkurse) - kein Abruf.")
+        from agent import bitpanda_tageskerzen as _BTK
+
+        _erg = _BTK.bilde_tageskerzen(conn, watchlist)
+        (logger.warning if (_erg["fehler"] or _erg["ohne_kurse"] or _erg["ohne_neue_kurse"]) else logger.info)(
+            "%s (Yahoo-Kerzen aus, quellen_schalter yahoo_wertpapierkurse)", _BTK.zeile(_erg))
         return
     from agent import kursluecke as KL
 
@@ -786,6 +795,8 @@ def _tageswert_mit_eingabepruefung(conn, watchlist, nachladen=None, abfrage=None
     if abfrage is None and not _QS.aktiv("yahoo_wertpapierkurse"):
         # Schalter aus (E-204): keine Handelsplatz-Abfrage - jeder Rest gilt
         # als ,gestoert' und wird laut gemeldet, nicht still fortgeschrieben.
+        # Seit E-211 (W3-a) der Normalfall: die Bitpanda-Kerze gibt es auch am
+        # Feiertag (flach); fehlt sie, war das Geraet aus oder der Kursjob gestoert.
         abfrage = lambda _ticker: None                       # noqa: E731
     abfrage = abfrage or letzter_handel
     ticker = {a.symbol: getattr(a, "yfinance_symbol", None) for a in watchlist or []}
@@ -2572,6 +2583,16 @@ def _melde_datenfrische(conn) -> int:
                         "rekonstruierten Reihe stimmen dann nicht. Abhilfe: in "
                         "config.yaml ein gehandeltes Kuerzel eintragen (bei "
                         "Stuttgart oft die ISIN mit .SG).")
+                if any(v.get("art") == "eingefroren"
+                       for z in _nur_werte for v in z["veraltete_werte"]):
+                    # E-211 (30.11.2026, Gegenpruefung): Gegenstueck ohne Yahoo
+                    _was_tun += (
+                        "\n\nZEILEN MIT ,BITPANDA-KURS EINGEFROREN': die eigene "
+                        "Tageskerze ist an mehr als 5 Werktagen in Folge flach und "
+                        "gleich - Bitpanda liefert fuer diesen Wert keinen neuen "
+                        "Kurs (Handel ausgesetzt, Delisting, Zuordnung). Tageswert "
+                        "und Z-3 rechnen dann mit dem alten Preis. In der Bitpanda-"
+                        "App den Wert ansehen.")
             _kopf = ("%d Datenquelle(n) aus %d Job(s) ohne frischen Abruf."
                      % (len(_kritisch) - len(_nur_werte), len(_je_job))
                      if _je_job else "Alle Jobs rufen ab.")

@@ -992,6 +992,16 @@ def _rohdaten_fuer_backtest(conn) -> dict:
             z3_status["episode_zustand"] = json.loads(_zr[0]) if _zr and _zr[0] else None
         except Exception as _exz:                            # noqa: BLE001
             z3_status["episode_zustand"] = {"nicht_lesbar": str(_exz)}
+        # E-211 (30.11.2026, W3-a): die Wertpapier-Kerzen kommen aus den eigenen Bitpanda-Kursen - je Wert juengste eigene
+        # Kerze und Anzahl, dazu der Schalter (Nachweis K-W3A-1 ohne Log)
+        try:
+            import quellen_schalter as _QSk
+            from agent import bitpanda_tageskerzen as _BTK
+            z3_status["bitpanda_tageskerzen"] = {
+                "yahoo_kerzen_an": _QSk.aktiv("yahoo_wertpapierkurse"),
+                "je_wert": _BTK.stand(conn, config_module.get_watchlist())}
+        except Exception as _exk:                            # noqa: BLE001
+            z3_status["bitpanda_tageskerzen"] = {"nicht_lesbar": str(_exk)}
         portfolio_wert_historie = [
             row_to_dict(r) for r in db.get_portfolio_wert_historie(conn)
         ]

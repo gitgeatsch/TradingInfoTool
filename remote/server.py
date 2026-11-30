@@ -916,7 +916,7 @@ const SCHALTER_TEXT = {
   quelle_yahoo_spx_historie: ["Quelle Yahoo: S&P-500-Historie (E-204)", "AN", "aus"],
   quelle_yahoo_screener_automatik: ["Quelle Yahoo: Screener-Automatik (E-204)", "AN", "aus (Knopf bleibt)"],
   quelle_yahoo_zinskurve: ["Quelle Yahoo: Zinskurve ^TNX/^IRX (E-205)", "AN", "aus"],
-  quelle_yahoo_wertpapierkurse: ["Quelle Yahoo: Wertpapier-Kerzen (G22 Weg 3)", "an", "AUS"],
+  quelle_yahoo_wertpapierkurse: ["Quelle Yahoo: Wertpapier-Kerzen (E-211 W3-a)", "AN", "aus (eigene Bitpanda-Kerzen)"],
   quelle_yahoo_momentkurse: ["Quelle Yahoo: Momentkurse Wertpapiere (E-207 K4)", "AN", "aus (Bitpanda)"],
   quelle_datei_in_ordnung: ["Schalterdatei quellen_schalter.yaml", "in Ordnung", "FEHLER"],
 };

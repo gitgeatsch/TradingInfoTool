@@ -88,6 +88,10 @@ def get_full_ohlc_history(ticker: str, symbol: str, currency: str = "USD") -> li
     Unsicherheit, nicht fuer einen bereits bestaetigten Dauerzustand), sauberer
     Skip mit leerer Liste - identisches Verhalten zum bereits etablierten
     fehlenden-yfinance_symbol-Guard in agent/aktien/pipeline.py."""
+    # E-211 (W3-a): Schalter in der Abruffunktion SELBST - auch ein Nebenweg (alte Pipelines, GUI) holt keine Yahoo-Kerzen.
+    import quellen_schalter as _QS
+
+    _QS.sichere("yahoo_wertpapierkurse")
     if ticker in YFINANCE_HISTORY_UNRELIABLE_TICKERS:
         logger.info(
             "OHLC-Historie fuer %s (%s) uebersprungen - bekannter 'nur fast_info'-Ticker, "
@@ -116,6 +120,10 @@ def letzter_handel(ticker: str, auch_nur_fast_info: bool = False) -> dict | None
     Jahre lang einen Preis vom 02.09.2022. `history_metadata` kommt auch dann,
     wenn die Historie selbst leer bleibt (live geprueft: OD7N ueber die ISIN)."""
     if ticker in YFINANCE_HISTORY_UNRELIABLE_TICKERS and not auch_nur_fast_info:
+        return None
+    import quellen_schalter as _QS
+
+    if not _QS.aktiv("yahoo_wertpapierkurse"):               # E-211 (W3-a): kein Yahoo-Abruf, "nicht nachgesehen"
         return None
     try:
         return run_with_daemon_timeout(lambda: _fetch_letzter_handel(ticker),

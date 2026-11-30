@@ -28740,6 +28740,35 @@ def paket_laufzeit() -> None:
            "Dauerbetrieb %s h, Ausfall %s h" % (b1.get("ausfall_stunden"), b2.get("ausfall_stunden")))
 
 
+class _kerzen_schalter:
+    """E-211 (W3-a, 30.11.2026): eine Pruefung des YAHOO-Kerzenwegs laeuft gegen eine WEGWERF-Schalterdatei, nicht gegen den
+    Datei-Stand - seit E-211 steht `yahoo_wertpapierkurse` dort AUS, und eine Pruefung, die den Datei-Stand annimmt, prueft
+    am Ende den falschen Weg (Regel 4: Zustaende nicht annehmen). `an=True`: Yahoo-Kerzen an, alle anderen Schalter aus."""
+
+    def __init__(self, an: bool):
+        self.an = an
+
+    def __enter__(self):
+        import os
+        import tempfile
+
+        import quellen_schalter as _QS
+        self._t = tempfile.mkdtemp(prefix="kerzenschalter_")
+        self.pfad = os.path.join(self._t, "quellen_schalter.yaml")
+        with open(self.pfad, "w", encoding="utf-8") as f:
+            f.write("".join("%s: %s\n" % (k, "true" if (k == "yahoo_wertpapierkurse" and self.an) else "false")
+                            for k in _QS.VORGABE))
+        self._alt = _QS.PFAD
+        _QS.PFAD = self.pfad
+        return self
+
+    def __exit__(self, *a):
+        import quellen_schalter as _QS
+        _QS.PFAD = self._alt
+        wegwerf.aufraeumen(self._t)
+        return False
+
+
 def paket_kursreihen() -> None:
     """2.453-spy / 2.453-rohstoff / 2.453-kursreihe: frische Kursreihen je Wert.
 
@@ -28817,8 +28846,9 @@ def paket_kursreihen() -> None:
            ("AAA", "2026-09-11"), ("_THEMEN_ETF_BENCHMARK_SPY", "2026-08-13"),
            ("ROH", "2026-09-08"), ("_ROHSTOFF_FUTURES_ROH", "2026-09-11")]
     c1 = _db(alt)
-    z1 = [x for x in _DF.pruefe(c1, heute=mo, mit_dateien=False, watchlist=wl)
-          if x["quelle"] == "kursreihe"][0]
+    with _kerzen_schalter(an=True):                         # E-211: dieser Teil prueft den Yahoo-Weg (SPY, Futures)
+        z1 = [x for x in _DF.pruefe(c1, heute=mo, mit_dateien=False, watchlist=wl)
+              if x["quelle"] == "kursreihe"][0]
     gemeldet = sorted(v["symbol"] for v in z1["veraltete_werte"])
     pruefe(P, "⚠️⚠️⚠️ veraltete Reihen JE WERT benannt: ETH (3 Tage), ROH (4 Handelstage), S&P (Monat)",
            z1["urteil"] == "werte"
@@ -28831,8 +28861,9 @@ def paket_kursreihen() -> None:
     c2 = _db([("BTC", "2026-09-13"), ("ETH", "2026-09-14"), ("AAA", "2026-09-11"),
               ("_THEMEN_ETF_BENCHMARK_SPY", "2026-09-11"), ("ROH", "2026-09-11"),
               ("_ROHSTOFF_FUTURES_ROH", "2026-09-11")])
-    z2 = [x for x in _DF.pruefe(c2, heute=mo, mit_dateien=False, watchlist=wl)
-          if x["quelle"] == "kursreihe"][0]
+    with _kerzen_schalter(an=True):
+        z2 = [x for x in _DF.pruefe(c2, heute=mo, mit_dateien=False, watchlist=wl)
+              if x["quelle"] == "kursreihe"][0]
     c2.close()
     pruefe(P, "alles frisch (Wertpapiere am Montag mit Freitagskurs): kein Urteil ,werte'",
            z2["urteil"] == "frisch" and not z2["veraltete_werte"],
@@ -29770,8 +29801,9 @@ def paket_kursangabe() -> None:
     _alt = _YH._fetch_letzter_handel
     try:
         _YH._fetch_letzter_handel = lambda t: {"datum": "2022-09-02"}
-        ohne = _YH.letzter_handel("GB00B15KXX56.SG")
-        mit = _YH.letzter_handel("GB00B15KXX56.SG", auch_nur_fast_info=True)
+        with _kerzen_schalter(an=True):                     # E-211: der Yahoo-Weg; aus -> Paket Tageskerzen
+            ohne = _YH.letzter_handel("GB00B15KXX56.SG")
+            mit = _YH.letzter_handel("GB00B15KXX56.SG", auch_nur_fast_info=True)
     finally:
         _YH._fetch_letzter_handel = _alt
     pruefe(P, "⚠️ ,nur fast_info'-Ticker: der Rueckfall fragt nicht, die Kursangaben-Pruefung schon",
@@ -29796,8 +29828,9 @@ def paket_kursangabe() -> None:
     import json as _json
     abgelegt = _json.loads(c.execute("SELECT value FROM meta WHERE key=?",
                                      (_KL.META_KURSANGABEN,)).fetchone()[0])
-    z = next(x for x in _DF.pruefe(c, heute=heute, mit_dateien=False, watchlist=wl2)
-             if x["quelle"] == "kursreihe")
+    with _kerzen_schalter(an=True):
+        z = next(x for x in _DF.pruefe(c, heute=heute, mit_dateien=False, watchlist=wl2)
+                 if x["quelle"] == "kursreihe")
     pruefe(P, "⚠️⚠️ Job legt ab und meldet; die Datenfrische sagt ,werte' mit dem toten Kuerzel",
            len(tot_job) == 1 and set(abgelegt) == {"OD7H", "CEBS"}
            and z["urteil"] == "werte"
@@ -29805,8 +29838,9 @@ def paket_kursangabe() -> None:
            "%s / %s" % (z["urteil"], z.get("veraltete_werte")))
     _BG._pruefe_kursangaben(c, [wl_neu[0], wl[1]],
                             abfrage=lambda t: {"datum": "2026-09-14"}, jetzt=jetzt)
-    z2 = next(x for x in _DF.pruefe(c, heute=heute, mit_dateien=False, watchlist=[wl_neu[0], wl[1]])
-              if x["quelle"] == "kursreihe")
+    with _kerzen_schalter(an=True):
+        z2 = next(x for x in _DF.pruefe(c, heute=heute, mit_dateien=False, watchlist=[wl_neu[0], wl[1]])
+                  if x["quelle"] == "kursreihe")
     pruefe(P, "und nach der Umstellung auf das gehandelte Kuerzel wieder frisch",
            z2["urteil"] == "frisch" and not z2["veraltete_werte"], str(z2.get("veraltete_werte")))
     c.close()
@@ -35715,6 +35749,270 @@ def paket_kursquelle() -> None:
         _W.aufraeumen(_t)
 
 
+def paket_tageskerzen() -> None:
+    """E-211 (W3-a, 30.11.2026, Nutzer: *"W3-a: eigene Kerzen"*): die Tageskerzen der Wertpapiere entstehen aus den EIGENEN
+    Bitpanda-Kursen in `price_cache` (`agent/bitpanda_tageskerzen.py`); die Yahoo-Kerzen sind aus.
+
+    Geprueft am SEITENEFFEKT (Wegwerf-Datenbank, Wegwerf-Schalterdatei, kein Netz): Kerzenregel, laufender Tag, fremde Kerzen,
+    Krypto/Cash, Nachholen, Wechselkurs-Ausschluss, beide Schalterwege des Jobs, Sperre in der Abruffunktion, Datenfrische ohne
+    Yahoo-Referenzen, Exportfeld. Jede Aussage mit Gegenprobe."""
+    P = "Tageskerzen"
+    import inspect as _in
+    import json as _js
+    import os as _os
+    import sqlite3 as _sq
+    import tempfile as _tf
+    import types as _ty
+    from datetime import date as _d, datetime as _dt, timezone as _tz
+
+    import api.yfinance_history as _YH
+    import database.db as _DB
+    import quellen_schalter as _QS
+    from agent import bitpanda_tageskerzen as _BTK
+    from agent import datenfrische as _DF
+    from agent import kursluecke as _KL
+    from agent import portfolio_historie as _PH
+    from database.models import OhlcPoint as _OP
+    from scheduler import background as _BG
+
+    def _a(sym, klasse, cash=False, ticker=None):
+        return _ty.SimpleNamespace(symbol=sym, assetklasse=klasse, ist_cash_aequivalent=cash, coingecko_id=None,
+                                   yfinance_symbol=ticker)
+    wl = [_a("VST", "aktien", ticker="VST"), _a("CEBS", "etf", ticker="CEBS.DE"), _a("BTC", "krypto"),
+          _a("EURCV", "krypto", cash=True)]
+    _t = _tf.mkdtemp(prefix="tageskerzen_")
+
+    def _neu(name):
+        c = _sq.connect(_os.path.join(_t, name))
+        c.row_factory = _sq.Row
+        _DB.init_db(c)
+        return c
+
+    def _pc(c, sym, zeit, eur, quelle="bitpanda"):
+        c.execute("INSERT INTO price_cache (symbol, coingecko_id, price_usd, price_eur, market_cap_usd, volume_24h_usd, "
+                  "change_24h_pct, fetched_at, quelle) VALUES (?, NULL, NULL, ?, NULL, NULL, NULL, ?, ?)", (sym, eur, zeit, quelle))
+
+    def _kerzen(c):
+        return {(r["symbol"], r["date"]): (r["open"], r["high"], r["low"], r["close"], r["currency"], r["quelle"])
+                for r in c.execute("SELECT * FROM price_history_ohlc")}
+    try:
+        c = _neu("kerzen.db")
+        for z, w in (("2026-11-28T09:00:00+00:00", 100.0), ("2026-11-28T15:00:00+00:00", 104.0),
+                     ("2026-11-28T23:45:00+00:00", 102.0), ("2026-11-29T00:00:00+00:00", 101.0),
+                     ("2026-11-29T23:59:59+00:00", 99.0), ("2026-11-30T01:00:00+00:00", 150.0)):
+            _pc(c, "VST", z, w)
+        _pc(c, "VST", "2026-11-29T12:00:00+00:00", 500.0, quelle="coingecko")
+        _pc(c, "VST", "2026-11-29T13:00:00+00:00", 0.0)
+        _pc(c, "CEBS", "2026-11-28T10:00:00+00:00", 7.9)
+        _pc(c, "CEBS", "2026-11-29T10:00:00+00:00", 7.95)
+        _pc(c, "BTC", "2026-11-29T10:00:00+00:00", 55000.0)
+        _pc(c, "EURCV", "2026-11-29T10:00:00+00:00", 1.0)
+        _DB.upsert_ohlc_points(c, [_OP(symbol="CEBS", currency="EUR", date="2026-11-29", open=7.8, high=7.8, low=7.8,
+                                       close=7.8, volume=5.0, fetched_at="yahoo")], quelle="gemessen")
+        c.commit()
+        j1 = _dt(2026, 11, 30, 5, 30, tzinfo=_tz.utc)
+        e1 = _BTK.bilde_tageskerzen(c, wl, jetzt=j1)
+        k = _kerzen(c)
+        pruefe(P, "Kerze VST 28.11.: O/H/L/C = erster/hoechster/niedrigster/letzter Bitpanda-Wert des UTC-Tages, EUR, Quelle bitpanda_tag",
+               k.get(("VST", "2026-11-28")) == (100.0, 104.0, 100.0, 102.0, "EUR", "bitpanda_tag"), str(k.get(("VST", "2026-11-28"))))
+        pruefe(P, "VST 29.11.: CoinGecko-Zeile (500) und Nullkurs zaehlen NICHT; der laufende Tag 30.11. entsteht NICHT",
+               k.get(("VST", "2026-11-29")) == (101.0, 101.0, 99.0, 99.0, "EUR", "bitpanda_tag") and ("VST", "2026-11-30") not in k,
+               "%s / 30.11. %s" % (k.get(("VST", "2026-11-29")), k.get(("VST", "2026-11-30"))))
+        pruefe(P, "fremde Kerze (Yahoo CEBS 29.11.) bleibt unveraendert und ist benannt; CEBS 28.11. entsteht",
+               k.get(("CEBS", "2026-11-29")) == (7.8, 7.8, 7.8, 7.8, "EUR", "gemessen") and e1["fremd"] == {"CEBS": ["2026-11-29"]}
+               and (k.get(("CEBS", "2026-11-28")) or (0, 0, 0, 0))[3] == 7.9, "%s %s" % (e1["fremd"], k.get(("CEBS", "2026-11-29"))))
+        pruefe(P, "Krypto (BTC) und Cash-Aequivalent (EURCV) bekommen keine Kerze - auch mit Bitpanda-Zeilen",
+               not any(s in ("BTC", "EURCV") for s, _ in k), str(sorted(k)))
+        _z = _BTK.zeile(e1)
+        pruefe(P, "Logzeile nennt Anzahl, Zeitraum und die belassenen Tage beim Namen",
+               "3 Kerzen fuer 2 Wertpapiere" in _z and "2026-11-28 bis 2026-11-29" in _z and "CEBS 2026-11-29" in _z, _z)
+        e2 = _BTK.bilde_tageskerzen(c, wl, jetzt=j1)
+        pruefe(P, "zweiter Lauf am selben Tag schreibt nichts (idempotent) und aendert keine Kerze", not e2["geschrieben"]
+               and _kerzen(c) == k, str(e2))
+        c.execute("DELETE FROM price_cache WHERE symbol = 'VST' AND fetched_at >= '2026-11-30'")
+        _pc(c, "VST", "2026-12-01T10:00:00+00:00", 98.0)
+        c.commit()
+        e3 = _BTK.bilde_tageskerzen(c, wl, jetzt=_dt(2026, 12, 2, 5, 30, tzinfo=_tz.utc))
+        pruefe(P, "Nachholen: nach einem Tag ganz ohne Kurse (Geraet aus) entsteht der naechste Tag; der leere bleibt Luecke",
+               e3["geschrieben"].get("VST") == ["2026-12-01"] and ("VST", "2026-11-30") not in _kerzen(c), str(e3))
+        pruefe(P, "Gegenpruefung 30.11.: ein Titel mit frueheren eigenen Kerzen, aber OHNE Kurs von gestern wird benannt "
+                  "(CEBS); ein Tag, dessen letzte Zeile vor 20:00 UTC liegt, heisst unvollstaendig (VST 01.12. bis 10:00)",
+               e3["ohne_neue_kurse"] == ["CEBS"] and e3["unvollstaendig"] == {"VST": ["2026-12-01 bis 10:00 UTC"]}
+               and e1["unvollstaendig"] == {"CEBS": ["2026-11-28 bis 10:00 UTC"]} and not e1["ohne_neue_kurse"]
+               and "OHNE KURS VON GESTERN: CEBS" in _BTK.zeile(e3),
+               "%s %s / %s" % (e3["ohne_neue_kurse"], e3["unvollstaendig"], e1["unvollstaendig"]))
+        # Platzhalter (Schnappschuss, Rekonstruktion) ersetzt die eigene Kerze; echtes Zeitformat des Kursjobs
+        cp = _neu("platzhalter.db")
+        _zeit = _dt(2026, 11, 28, 21, 15, 2, 320454, tzinfo=_tz.utc).isoformat()   # wie hole_snapshots: isoformat() mit Mikrosekunden
+        _pc(cp, "VST", _zeit, 101.5)
+        _pc(cp, "CEBS", _zeit, 7.93)
+        _DB.upsert_ohlc_points(cp, [_OP(symbol="VST", currency="EUR", date="2026-11-28", open=9, high=9, low=9, close=9.0,
+                                        volume=0, fetched_at="x")], quelle="schnappschuss")
+        _DB.upsert_ohlc_points(cp, [_OP(symbol="CEBS", currency="EUR", date="2026-11-28", open=8, high=8, low=8, close=8.0,
+                                        volume=0, fetched_at="x")], quelle="rekonstruiert")
+        cp.commit()
+        ep = _BTK.bilde_tageskerzen(cp, wl, jetzt=j1)
+        kp = _kerzen(cp)
+        ep2 = _BTK.bilde_tageskerzen(cp, wl, jetzt=_dt(2026, 12, 3, 5, 30, tzinfo=_tz.utc))   # danach KEINE Zeile mehr
+        cp.close()
+        pruefe(P, "Gegenpruefung 30.11.: liefert Bitpanda nach eigenen Kerzen gar nichts mehr, stehen beide Titel unter "
+                  "'ohne_neue_kurse' (nicht still)", sorted(ep2["ohne_neue_kurse"]) == ["CEBS", "VST"] and not ep2["geschrieben"],
+               str(ep2))
+        pruefe(P, "Gegenpruefung 30.11.: Platzhalter (schnappschuss, rekonstruiert) werden durch die eigene Kerze ERSETZT; "
+                  "Zeitstempel im Format des Kursjobs (isoformat mit Mikrosekunden) landen am richtigen UTC-Tag",
+               kp.get(("VST", "2026-11-28")) == (101.5, 101.5, 101.5, 101.5, "EUR", "bitpanda_tag")
+               and kp.get(("CEBS", "2026-11-28")) == (7.93, 7.93, 7.93, 7.93, "EUR", "bitpanda_tag") and not ep["fremd"],
+               "%s %s" % (kp, ep["fremd"]))
+
+        # Eingefroren: flach und gleich an mehr als 5 Werktagen in Folge -> gemeldet; Wochenende zaehlt nicht
+        def _flach(name, werte):
+            ce = _neu(name)
+            _DB.upsert_ohlc_points(ce, [_OP(symbol="VST", currency="EUR", date=t, open=w, high=w, low=w, close=w, volume=0,
+                                            fetched_at="x") for t, w in werte], quelle=_BTK.QUELLE_TAG)
+            ein = _BTK.eingefroren(ce, wl)
+            ce.close()
+            return ein
+        _tage = ["2026-11-%02d" % d for d in range(20, 31)]                  # Fr 20.11. bis Mo 30.11. = 7 Werktage
+        _e_ja = _flach("ein1.db", [(t, 100.0) for t in _tage])
+        _e_bew = _flach("ein2.db", [(t, 100.0) for t in _tage[:-1]] + [(_tage[-1], 100.5)])
+        _e_kurz = _flach("ein3.db", [(t, 100.0) for t in _tage[3:]])        # Mo 23.11. bis Mo 30.11. = 6 Werktage
+        _e_knapp = _flach("ein4.db", [(_tage[3], 99.0)] + [(t, 100.0) for t in _tage[4:]])   # Mo 23.11. anders, dann 5 Werktage flach
+        pruefe(P, "Gegenpruefung 30.11. (Ersatz der Kursangaben-Wache): flach und gleich an 7 bzw. 6 Werktagen -> 'Bitpanda-Kurs "
+                  "eingefroren'; Gegenproben: Bewegung am letzten Tag -> nichts, genau 5 Werktage -> nichts (Grenze)",
+               [x["symbol"] for x in _e_ja] == ["VST (Bitpanda-Kurs eingefroren)"] and _e_ja[0]["alter"] == 7
+               and len(_e_kurz) == 1 and not _e_bew and not _e_knapp, "%s / %s / %s / %s" % (_e_ja, _e_bew, _e_kurz, _e_knapp))
+
+        st = _BTK.stand(c, wl)
+        pruefe(P, "Stand je Wertpapier (fuer den NB-Export): juengste eigene Kerze und Anzahl, nur Wertpapiere",
+               st == {"VST": {"letzte": "2026-12-01", "anzahl": 3}, "CEBS": {"letzte": "2026-11-28", "anzahl": 1}}, str(st))
+
+        # Tageswert: die EUR-Kerze wird DIREKT gelesen (kein Wechselkurs)
+        _DB.upsert_ohlc_points(c, [_OP(symbol="VST", currency="USD", date="2026-11-27", open=1, high=1, low=1, close=120.0,
+                                       volume=1.0, fetched_at="yahoo")], quelle="gemessen")
+        kurs_am, herkunft = _PH._kurs_lookup(c, {"VST"}, "2026-11-20", {}, set())
+        pruefe(P, "Tageswert: ab dem ersten Bitpanda-Tag liest der Kurs die EUR-Kerze direkt (VST 28.11. = 102,0 EUR)",
+               kurs_am("VST", "2026-11-28") == 102.0 and herkunft.get("VST") == "eur", "%s %s" % (kurs_am("VST", "2026-11-28"), herkunft))
+        c.close()
+
+        # Wechselkurs: Bitpanda-EUR neben Yahoo-USD desselben Tages ist KEIN Wechselkurs
+        f = _neu("fx.db")
+        n = _PH.MIN_SYMBOLE_FUER_FX
+        _usd = [_OP(symbol="S%d" % i, currency="USD", date="2026-11-30", open=1, high=1, low=1, close=100.0, volume=0,
+                    fetched_at="x") for i in range(n)]
+        _eur = [_OP(symbol="S%d" % i, currency="EUR", date="2026-11-30", open=1, high=1, low=1, close=91.4, volume=0,
+                    fetched_at="x") for i in range(n)]
+        _DB.upsert_ohlc_points(f, _usd, quelle="gemessen")
+        _DB.upsert_ohlc_points(f, _eur, quelle=_BTK.QUELLE_TAG)
+        fx_aus, _ = _PH.tages_fx_kurse(f)
+        _DB.upsert_ohlc_points(f, _eur, quelle="gemessen")
+        fx_an, _ = _PH.tages_fx_kurse(f)
+        f.close()
+        pruefe(P, "Wechselkurs: Bitpanda-EUR-Kerze + Yahoo-USD-Kerze desselben Tages gehen NICHT in die Ableitung; Gegenprobe "
+                  "dieselben Zeilen als 'gemessen' -> 0,914",
+               "2026-11-30" not in fx_aus and abs((fx_an.get("2026-11-30") or 0) - 0.914) < 1e-9, "%s / %s" % (fx_aus, fx_an))
+
+        # Job-Weg: aus -> Kerzen, kein Yahoo-Schritt; an -> Yahoo-Schritte, keine eigenen Kerzen (kein Parallelbetrieb)
+        def _job(an, name):
+            z = {"yahoo": 0}
+            alt = (_BG.backfill_all_aktien_ohlc, _BG._refresh_nicht_aktien_ohlc, _BG._schliesse_kursluecken,
+                   _BG._pruefe_kursangaben)
+            cj = _neu(name)
+            _pc(cj, "VST", "2026-11-28T10:00:00+00:00", 100.0)
+            cj.commit()
+            try:
+                _BG.backfill_all_aktien_ohlc = lambda *a, **k: z.__setitem__("yahoo", z["yahoo"] + 1) or []
+                _BG._refresh_nicht_aktien_ohlc = lambda *a, **k: z.__setitem__("yahoo", z["yahoo"] + 1)
+                _BG._schliesse_kursluecken = lambda *a, **k: z.__setitem__("yahoo", z["yahoo"] + 1)
+                _BG._pruefe_kursangaben = lambda *a, **k: z.__setitem__("yahoo", z["yahoo"] + 1)
+                with _kerzen_schalter(an=an):
+                    _BG._lade_wertpapier_kursreihen(cj, wl)
+                n_k = cj.execute("SELECT COUNT(*) FROM price_history_ohlc WHERE quelle = ?", (_BTK.QUELLE_TAG,)).fetchone()[0]
+            finally:
+                (_BG.backfill_all_aktien_ohlc, _BG._refresh_nicht_aktien_ohlc, _BG._schliesse_kursluecken,
+                 _BG._pruefe_kursangaben) = alt
+                cj.close()
+            return z["yahoo"], n_k
+        _ja, _jan = _job(False, "job_aus.db"), _job(True, "job_an.db")
+        pruefe(P, "Job (05:30 und Nachladen im Portfoliowert): Yahoo-Kerzen aus -> eigene Kerze geschrieben, KEIN Yahoo-Schritt; "
+                  "Gegenprobe an -> vier Yahoo-Schritte, KEINE eigene Kerze",
+               _ja == (0, 1) and _jan == (4, 0), "%s / %s" % (_ja, _jan))
+
+        # Abruffunktion selbst: auch ein Nebenweg kommt nicht an Yahoo vorbei
+        _n = {"n": 0}
+        _alt_rw = _YH.run_with_daemon_timeout
+        _YH.run_with_daemon_timeout = lambda fn, t: _n.__setitem__("n", _n["n"] + 1) or []
+        try:
+            with _kerzen_schalter(an=False):
+                try:
+                    _YH.get_full_ohlc_history("VST", "VST", "USD")
+                    _gesperrt = False
+                except _QS.QuelleAus:
+                    _gesperrt = True
+                _lh = _YH.letzter_handel("VST")
+            _n_aus = _n["n"]
+            with _kerzen_schalter(an=True):
+                _YH.get_full_ohlc_history("VST", "VST", "USD")
+                _YH.letzter_handel("VST")
+            _n_an = _n["n"] - _n_aus
+        finally:
+            _YH.run_with_daemon_timeout = _alt_rw
+        pruefe(P, "API: aus -> get_full_ohlc_history wirft QuelleAus, letzter_handel None, KEIN Abruf; Gegenprobe an -> beide fragen",
+               _gesperrt and _lh is None and _n_aus == 0 and _n_an == 2, "%s %s %s %s" % (_gesperrt, _lh, _n_aus, _n_an))
+
+        # Datenfrische: ohne Yahoo-Kerzen keine Yahoo-Referenzen und keine eingefrorene Kursangabe - die Reihe selbst bleibt bewacht
+        cd = _sq.connect(":memory:")
+        cd.execute("CREATE TABLE price_history_ohlc (symbol TEXT, currency TEXT, date TEXT, fetched_at TEXT)")
+        cd.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT)")
+        for sym, tag in (("VST", "2026-11-27"), ("CEBS", "2026-12-03"), ("BTC", "2026-12-03")):
+            cd.execute("INSERT INTO price_history_ohlc VALUES (?, 'EUR', ?, 'x')", (sym, tag))
+        cd.execute("INSERT INTO meta VALUES (?, ?)", (_KL.META_KURSANGABEN, _js.dumps(
+            {"CEBS": {"ticker": "CEBS.DE", "letzter_handel": "2026-09-01"}})))
+        _heute = _d(2026, 12, 4)
+        with _kerzen_schalter(an=False):
+            j_aus = _DF._kursreihen_je_wert(cd, _heute, wl)
+        with _kerzen_schalter(an=True):
+            j_an = _DF._kursreihen_je_wert(cd, _heute, wl)
+        cd.close()
+        _va = sorted(v["symbol"] for v in j_aus["veraltet"])
+        pruefe(P, "Datenfrische aus: keine SPY-Referenz erwartet, keine eingefrorene Kursangabe gemeldet - die Wertpapierreihe "
+                  "selbst bleibt bewacht (VST 5 Handelstage alt -> gemeldet)",
+               _va == ["VST"] and _DF.REFERENZ_SPY not in j_aus["ohne_reihe"], "%s / %s" % (_va, j_aus["ohne_reihe"]))
+        pruefe(P, "Gegenprobe an: SPY wird erwartet (ohne_reihe) und die tote Kursangabe CEBS gemeldet",
+               _DF.REFERENZ_SPY in j_an["ohne_reihe"] and any("Kursangabe" in v["symbol"] for v in j_an["veraltet"]),
+               "%s / %s" % (j_an["ohne_reihe"], [v["symbol"] for v in j_an["veraltet"]]))
+        # Grenze: die eigene Kerze gibt es jeden Kalendertag -> 2 Kalendertage (Gegenpruefung 30.11.)
+        cg = _sq.connect(":memory:")
+        cg.execute("CREATE TABLE price_history_ohlc (symbol TEXT, currency TEXT, date TEXT, fetched_at TEXT)")
+        cg.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT)")
+        for sym, tag in (("VST", "2026-12-01"), ("CEBS", "2026-12-03"), ("BTC", "2026-12-03")):
+            cg.execute("INSERT INTO price_history_ohlc VALUES (?, 'EUR', ?, 'x')", (sym, tag))
+        with _kerzen_schalter(an=False):
+            g_aus = sorted(v["symbol"] for v in _DF._kursreihen_je_wert(cg, _heute, wl)["veraltet"])
+        with _kerzen_schalter(an=True):
+            g_an = sorted(v["symbol"] for v in _DF._kursreihen_je_wert(cg, _heute, wl)["veraltet"])
+        cg.close()
+        pruefe(P, "Datenfrische aus: Wertpapierkerze vom Di 01.12. ist am Fr 04.12. gemeldet (3 Kalendertage > 2); Gegenprobe an: "
+                  "nach der alten Grenze (3 Handelstage) noch frisch",
+               g_aus == ["VST"] and g_an == [], "%s / %s" % (g_aus, g_an))
+        _dq = _in.getsource(_DF._kursreihen_je_wert)
+        _bq = _in.getsource(_BG.paket_mail_hilfe) if hasattr(_BG, "paket_mail_hilfe") else _quelltext("scheduler/background.py")
+        pruefe(P, "Datenfrische: faellt der Schalter-Import aus, gilt AUS (Vorgabe) - keine Fehlalarme SPY/Kursangaben; der "
+                  "eingefrorene Kurs ist verdrahtet und die Mail sagt, was zu tun ist",
+               "_yahoo_kerzen = False" in _dq and "_BTK.eingefroren(conn, watchlist, heute)" in _dq
+               and "BITPANDA-KURS EINGEFROREN" in _bq and 'v.get("art") == "eingefroren"' in _bq, "")
+
+        # Verdrahtung und Export
+        _lq = _in.getsource(_BG._lade_wertpapier_kursreihen)
+        pruefe(P, "verdrahtet: der Ladeweg bildet bei Schalter aus die Bitpanda-Kerzen und kehrt VOR jedem Yahoo-Schritt zurueck",
+               "bilde_tageskerzen(conn, watchlist)" in _lq
+               and _lq.index("bilde_tageskerzen(conn, watchlist)") < _lq.index("backfill_all_aktien_ohlc(conn, watchlist)"), "")
+        _eq = _quelltext("extract_notebook_diagnose.py")
+        pruefe(P, "NB-Export: z3_status traegt bitpanda_tageskerzen (Schalter und Stand je Wert) - Nachweis ohne Log",
+               'z3_status["bitpanda_tageskerzen"]' in _eq and "_BTK.stand(conn" in _eq, "")
+    finally:
+        wegwerf.aufraeumen(_t)
+
+
 def paket_quellenschalter() -> None:
     """29.11.2026 (E-204, R-R15 Regel 5): DATENQUELLEN-SCHALTER (``quellen_schalter.py``, ``Basisinfos/quellen_schalter.yaml``).
 
@@ -35734,9 +36032,9 @@ def paket_quellenschalter() -> None:
 
     _soll = {"yahoo_etf_bestand": False, "yahoo_fundamentaldaten": False, "finra_leerverkauf": False,
              "yahoo_spx_historie": False, "yahoo_screener_automatik": False, "yahoo_zinskurve": False,
-             "yahoo_wertpapierkurse": True, "yahoo_momentkurse": False}
+             "yahoo_wertpapierkurse": False, "yahoo_momentkurse": False}
     _ist = _QS.stand()
-    pruefe(P, "E-204/E-205/E-207 K4: Datei-Stand = Entscheidung (sieben aus, Wertpapier-Kerzen an) - Wiedereinschalten nur mit neuer Entscheidung",
+    pruefe(P, "E-204/E-205/E-207 K4/E-211 W3-a: Datei-Stand = Entscheidung (alle acht aus; Kerzen aus eigenen Bitpanda-Kursen) - Wiedereinschalten nur mit neuer Entscheidung",
            _ist == _soll, str(_ist))
     _roh = _QS.lade()
     pruefe(P, "jeder Schalter steht AUSDRUECKLICH in der Datei (nicht nur ueber die Vorgabe)",
@@ -35746,7 +36044,7 @@ def paket_quellenschalter() -> None:
     _echt = _QS.PFAD
     try:
         _fehlt = _os.path.join(_t, "fehlt.yaml")
-        pruefe(P, "fehlt die Datei: ROT-Quellen AUS, Wertpapier-Kerzen AN, Yahoo-Momentkurse AUS (Vorgabe)", _QS.stand(_fehlt) == _soll,
+        pruefe(P, "fehlt die Datei: alle Yahoo-/FINRA-Abrufe AUS (Vorgabe; Kerzen seit E-211 aus Bitpanda)", _QS.stand(_fehlt) == _soll,
                str(_QS.stand(_fehlt)))
         _kaputt = _os.path.join(_t, "kaputt.yaml")
         with open(_kaputt, "w", encoding="utf-8") as f:
@@ -36441,7 +36739,8 @@ PAKETE = {"0": paket_0, "1": lambda: (paket_1(), paket_1_schema()),
           "Siegelzeit": paket_siegelzeit,
           "Quellenschalter": _ohne_statusbuchung(paket_quellenschalter),
           "Kursquelle": _ohne_statusbuchung(paket_kursquelle),
-          "Z3Meldung": _ohne_statusbuchung(paket_z3meldung)}
+          "Z3Meldung": _ohne_statusbuchung(paket_z3meldung),
+          "Tageskerzen": _ohne_statusbuchung(paket_tageskerzen)}
 
 
 class _Mitschnitt:

@@ -1573,6 +1573,55 @@ Nichts entschieden, nichts gebaut.
 
 **Entschieden und gebaut 30.11. (E-209; Nutzer: *„K5-a: nur Fremddaten“*):** K5-a mit `secure_delete` und WAL-Checkpoint (Gegenprüfung); Probe gegen eine Wegwerf-Kopie der NB-Sicherung: 729.713 Zeilen in 46 s, jüngster Wert je Symbol unverändert. Wirksam nach dem NB-Pull.
 
+### 24.14 Weg 3: Tageskerzen der Wertpapiere ohne Yahoo (30.11.2026; Nutzer: *„weiter mit G22 Weg 3“*)
+
+**Rechtslage:** Yahoo/yfinance ist ROT (automatisierter Abruf verboten, robots.txt, §24.10). Nach E-208 holt Yahoo noch die
+**Tageskerzen** (`refresh_aktien_ohlc` 05:30, Schalter `yahoo_wertpapierkurse`).
+
+**Bitpanda hat keinen Kursverlauf:** die neue Schnittstelle kennt nur den aktuellen Kurs je Asset (`/v1/tickers/{assetId}`) und
+`/v1/portfolio-history` (Verlauf des ganzen Depots, nicht je Asset); Docs `docs.public.bitpanda.com` gelesen 30.11.
+
+**Was Yahoo heute holt** (Code, Bestandsaufnahme mit Datei:Zeile): Kerzen der Aktien (immer voll, Währung fest USD), Themen-ETF
+(Notierungswährung je Lauf über `fast_info`), SPY-Referenz, Rohstoff-Futures SI/GC/HG/NG (für die Rekonstruktion der ETC OD7x),
+Hedge-Indizes ^GSPC/^NDX (für die Rekonstruktion von DBPK/3QSS), Kurslücken (`letzter_handel`), Ticker-Gültigkeit
+(`meta.kursangaben_json`); dazu das Nachladen im Portfoliowert-Job.
+
+**Wer das im Betrieb liest:**
+
+| Leser | liest | Folge, wenn Yahoo ohne Ersatz aus wäre |
+|---|---|---|
+| **Tageswert / Z-3-Index** (`schreibe_tageswert`) | **nur `price_history_ohlc.close`** (EUR direkt, sonst USD × Tages-FX), nie `price_cache` | 4 Tage still fortgeschrieben (0 % Rendite), danach „ohne Kurs“: der Index rechnet die Wertpapiere heraus — **ihre Bewegung fehlt Z-3 dauerhaft**; unter 80 % Abdeckung wird kein Tag geschrieben |
+| Statusseite Z-3-Karte | letzte Wertzeile gegen den Portfoliowert aus `price_cache` | ab Tag 5 rot „Symbole ohne Kurs“ |
+| Statusseite Hedge-Wirksamkeit | 90 Tage Kerzen der Bestände | still verflacht |
+| **Datenfrische** | `MAX(date)` je Wertpapier, SPY, Futures, Hedge-Index; Ticker-Gültigkeit | ab dem 4. Werktag **täglich eine Fehlermail**; nach 5 Handelstagen zusätzlich **Fehlalarm** „Kursangabe tot … Ticker umstellen“ für jeden Wert |
+| Spot B1/B3/B4, Season-Ampel, Asset-Lage, GUI, REGEL0 | Krypto bzw. `price_cache` | unberührt |
+
+→ **Abschalten allein ist kein Weg.** Es braucht eine Tagesreihe, die der Tageswert liest.
+
+**Ersatz, der schon läuft:** seit E-207 holt Bitpanda alle 15 min die Kurse **aller 17 Wertpapiere in EUR**, und seit E-209 bleiben
+diese Zeilen in `price_cache` (kein Speicherverbot). Daraus lässt sich je Tag eine eigene Kerze bilden (erster, höchster,
+niedrigster, letzter Wert des UTC-Tages) — in EUR, zum Handelskurs, ohne Wechselkurs. Für OD7x, DBPK, 3QSS liefert Bitpanda den
+echten Kurs, die Rekonstruktion über Futures/Indizes entfällt.
+
+| Weg | Was | Auswirkung |
+|---|---|---|
+| **W3-a** | **eigene Tageskerzen aus den Bitpanda-Kursen** (`price_history_ohlc`, EUR, Quelle `bitpanda_tag`), dann Yahoo-Kerzen samt SPY, Futures, Hedge-Indizes, Lücken-/Ticker-Abfrage aus; Datenfrische auf die neue Reihe; Rekonstruktionen entfallen | **Yahoo ganz aus dem Betrieb** (G22 ROT erledigt); Portfoliowert und Z-3 zum Handelskurs in EUR; einmaliger kleiner Sprung beim Quellwechsel (Yahoo-Schluss gegen Bitpanda-Tagesende); Reihe beginnt am 30.11. (Montag), davor bleibt Yahoo; Aufwand **mittel** (eine Sitzung, ein NB-Pull) |
+| **W3-b** | Twelve Data Basic (Konto und Schlüssel nötig, GELB eher grün, 800/Tag) | echte Börsenkerzen, aber eine **neue fremde Quelle** samt Konto; Speicherdauer in den Bedingungen offen; mehr Aufwand, kein fachlicher Vorteil gegenüber dem Handelskurs |
+| **W3-c** | Yahoo-Kerzen bis P3 behalten | nichts zu bauen; der ROT-Abruf bleibt im Betrieb |
+| **W3-d** | Yahoo aus ohne Ersatz | Wertpapiere fallen aus dem Z-3-Index, tägliche Datenfrische-Mails, Fehlalarme — **kein Weg** |
+
+⚠️ **Für den Bau zu beachten (W3-a):** (1) Der Tageswert leitet den Tages-Wechselkurs aus Symbolen mit **EUR- und USD-Reihe am
+selben Tag** ab — eine Bitpanda-EUR-Kerze neben einer Yahoo-USD-Kerze desselben Titels würde den Wechselkurs verfälschen. Deshalb
+kein Parallelbetrieb ohne Ausschluss: die Bitpanda-Kerzen gehen nicht in die Wechselkurs-Ableitung, oder Yahoo endet am selben Tag.
+(2) Ein Tag zählt erst, wenn er vorbei ist; fehlende Tage (Ausfall) werden aus `price_cache` nachgeholt, solange die Zeilen da sind.
+(3) Wochenende/Feiertag: Bitpanda zeigt dann den letzten Kurs — die Kerze ist flach, das ist richtig. (4) Die alte Yahoo-Historie in
+`price_history_ohlc` (vor 30.11.) bleibt stehen; ob sie gelöscht wird, ist eine eigene Frage wie K5.
+
+**Empfehlung W3-a**, Yahoo-Kerzen am Tag der ersten Bitpanda-Kerze aus (kein Parallelbetrieb, wegen (1)); Nachweis wie bei K3/K4 im
+NB-Export. Nichts entschieden, nichts gebaut.
+
+**Entschieden und gebaut 30.11. (E-211; Nutzer: *„W3-a: eigene Kerzen“*):** wie oben; aus der Gegenprüfung dazu: Platzhalter-Kerzen (Schnappschuss, Rekonstruktion) werden ersetzt, Datenfrische-Grenze 2 Kalendertage, „Bitpanda-Kurs eingefroren“ als Ersatz der Kursangaben-Wache. Wirksam nach dem NB-Pull.
+
 ## 25. Altcode-Bestandsaufnahme — und die Frage Umbau oder Neubau (29.11.2026)
 
 Nutzer 29.11.: *„nach dem Punkt Datenquellen abschalten sollten wir uns überlegen ob ein weiterer Umbau des Systems sinnvoll ist oder wir

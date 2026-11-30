@@ -9,13 +9,17 @@ Nutzer 30.11.2026: *"Ja, K4 bauen"* (E-207 K4) - die Momentkurse der Wertpapiere
 einen eigenen achten Schalter ``yahoo_momentkurse``, AUS: seit E-207 liefert Bitpanda die Momentkurse aller Klassen (NB 30.11.:
 64/64), und der Yahoo-Rueckfall lief ohnehin nie (Takt 5 s nach dem Kursjob). ``yahoo_wertpapierkurse`` bleibt AN und deckt nur
 noch die Kerzen und das Nachladen fuer den Portfoliowert (G22 Weg 3).
+Nutzer 30.11.2026: *"W3-a: eigene Kerzen"* (E-211, Voranalyse §24.14) - ``yahoo_wertpapierkurse`` AUS: die Tageskerzen der
+Wertpapiere entstehen aus den eigenen Bitpanda-Kursen (``agent/bitpanda_tageskerzen.py``). Damit holt der Betrieb nichts mehr von
+Yahoo; SPY, Futures, Hedge-Indizes, Kurslueckenrueckfall und Kursangaben-Pruefung entfallen mit.
 
 WARUM EINE EIGENE DATEI UND NICHT config.yaml: ``config.load_config()`` liest einmal je Prozess und haelt den Stand bis zum
 Neustart. Am Notebook gibt es keinen automatischen Neustart - ein Schalter in config.yaml wirkte erst nach dem naechsten
 Handgriff. ``Basisinfos/quellen_schalter.yaml`` wird JE AUFRUF gelesen (wie ``regel0_betrieb.yaml`` fuer E-203).
 
 VORGABE BEI FEHLENDER DATEI ODER DEFEKTEM INHALT: ROT-Quellen AUS (sonst liefe ein verbotener Abruf still wieder an),
-Kerzen der Wertpapiere AN (sonst stuende der Portfoliowert still), Yahoo-Momentkurse AUS (Ersatz Bitpanda, E-207 K4). Ein unbekannter Name ist ein Programmierfehler -> KeyError.
+Yahoo-Kerzen der Wertpapiere AUS (seit E-211; Ersatz eigene Bitpanda-Tageskerzen - vorher AN, sonst stuende der Portfoliowert
+still), Yahoo-Momentkurse AUS (Ersatz Bitpanda, E-207 K4). Ein unbekannter Name ist ein Programmierfehler -> KeyError.
 """
 from __future__ import annotations
 
@@ -34,7 +38,7 @@ VORGABE: dict[str, tuple[bool, str]] = {
     "yahoo_spx_historie": (False, "makro_analog: ^GSPC-Vollhistorie"),
     "yahoo_screener_automatik": (False, "GUI-Screener: automatischer Scan"),
     "yahoo_zinskurve": (False, "lagebild_reihen: ^TNX/^IRX -> macro_snapshot; live get_zinskurve (E-205)"),
-    "yahoo_wertpapierkurse": (True, "Kerzen der Wertpapiere und Nachladen fuer den Portfoliowert (G22 Weg 3)"),
+    "yahoo_wertpapierkurse": (False, "Kerzen der Wertpapiere bei Yahoo - aus heisst: eigene Bitpanda-Tageskerzen (E-211 W3-a)"),
     "yahoo_momentkurse": (False, "refresh_securities_prices: Momentkurse der Wertpapiere - Ersatz Bitpanda (E-207 K4)"),
 }
 

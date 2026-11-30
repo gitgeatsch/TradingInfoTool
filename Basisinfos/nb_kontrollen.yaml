@@ -827,6 +827,15 @@ kontrollen:
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log einmal 'price_cache gekuerzt (K5-a): ~730.000 Zeilen ... (secure_delete)' kurz nach dem ersten Kursjob, danach hoechstens alle 20 h mit kleinen Zahlen; kein 'price_cache kuerzen fehlgeschlagen'; Kursjob-Laufzeit beim ersten Mal +~1 min, danach normal; DB-Sicherung des Exports: price_cache nur noch bitpanda/okx + Fremddaten der letzten 24 h + juengster je Symbol, integrity ok, gz deutlich kleiner (Probe 189 statt 238 MB); Statusseite Kurse frisch, Hebelfuehrung/Asset-Lage unveraendert"
     faellig_bis: "2026-12-14"
     status: offen
+  - id: K-W3A-1
+    titel: "E-211 W3-a: Wertpapier-Tageskerzen aus den eigenen Bitpanda-Kursen, Yahoo-Kerzen aus (yahoo_wertpapierkurse false)"
+    seit: "2026-11-30"
+    paket: Tageskerzen
+    commit: ""
+    art: manuell
+    nachweis: "Nach Pull UND Neustart, naechster NB-Export: z3_status.bitpanda_tageskerzen.yahoo_kerzen_an = false, je_wert fuer alle 17 Wertpapiere letzte = Vortag des Exports (erste Kerze 2026-11-29); Log 05:30 'Bitpanda-Tageskerzen (W3-a, E-211): ... fuer 17 Wertpapiere geschrieben', keine Zeile 'Aktien-OHLC-Refresh' oder 'Kursangaben geprueft' nach dem Pull; Tageswert der Folgetage ohne fortgeschriebene Wertpapiere (portfolio_wert_historie symbole_ohne_kurs unveraendert); keine Datenfrische-Mail zu SPY/Futures/Hedge-Index/Kursangabe; Statusseite 'Quelle Yahoo: Wertpapier-Kerzen (E-211 W3-a)' = aus"
+    faellig_bis: "2026-12-07"
+    status: offen
   - id: K-Z3-1
     titel: "E-210 Z3-a: Z-3-Mail nur bei neuer Information (erste Ueberschreitung, neues Tief, erneut nach Erholung, Ende)"
     seit: "2026-11-30"
