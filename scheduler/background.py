@@ -279,8 +279,8 @@ def _kurse_holen(client, conn, watchlist) -> list:
         1  Bitpanda `/v1/tickers/{assetId}` - ALLE Klassen, in EUR, der Handelskurs
         2  OKX <SYMBOL>-USDT - nur Krypto ohne Bitpanda-Kurs (Nutzer 29.11.: OKX als Rueckfall)
         3  CoinGecko `/simple/price` - nur Krypto, die danach noch fehlt
-    Wertpapiere ohne Bitpanda-Kurs holt weiter der Yahoo-Job (bis K4) - sonst bleiben sie
-    sichtbar veraltet. Ohne `BITPANDA_API_KEY` laeuft es wie vor E-207 (OKX braucht den
+    Wertpapiere ohne Bitpanda-Kurs bleiben seit K4 (30.11.) sichtbar veraltet - die
+    Yahoo-Momentkurse sind aus (quellen_schalter `yahoo_momentkurse`). Ohne `BITPANDA_API_KEY` laeuft es wie vor E-207 (OKX braucht den
     USD-Kurs aus Bitpanda und faellt dann aus): alles Krypto von CoinGecko."""
     import os
     import api.bitpanda_kurse as BK
@@ -315,18 +315,28 @@ def _kurse_holen(client, conn, watchlist) -> list:
 
 def refresh_securities_prices_job(client, conn_factory, watchlist_provider) -> bool:
     """Multi-Asset-Tracking (Nutzer-Idee 2026-07-09): Preis-Refresh fuer Aktien/ETF/
-    Rohstoffe ueber yfinance, analog zu refresh_prices_job() fuer Krypto. Assets mit
+    Rohstoffe ueber yfinance, analog zu refresh_prices_job() fuer Krypto.
+
+    ⚠️ SEIT E-207 K4 (30.11.2026) RUHEND: die Momentkurse aller Klassen holt refresh_prices_job
+    von Bitpanda; dieser Job kehrt am Schalter `yahoo_momentkurse` (aus) zurueck und bleibt nur
+    eingeplant, damit ein Wiedereinschalten (neue Entscheidung) ohne Codeaenderung wirkt. Assets mit
     assetklasse == 'krypto' werden von YFinanceClient.fetch_price_snapshots() selbst
     uebersprungen, kein Vorfiltern hier noetig. Rueckgabewert wie refresh_prices_job().
     `watchlist_provider` siehe refresh_prices_job()-Docstring (2026-07-23)."""
-    # ⚠️ SCHALTER (E-204, 29.11.2026, R-R15 Regel 5): steht vorerst AN - die
-    # Kurse tragen Portfoliowert und Kapital; abgeloest wird ueber G22 Weg 3.
+    # ⚠️ SCHALTER (E-204, 29.11.2026, R-R15 Regel 5): `yahoo_wertpapierkurse` (Kerzen, AN) UND seit
+    # E-207 K4 (30.11.) `yahoo_momentkurse` (AUS) - beide muessen an sein, damit Yahoo hier fragt.
     # Deckt auch den Server-Knopf `/api/refresh-prices` ab (ruft diese Funktion).
     import quellen_schalter as _QS
 
     if not _QS.aktiv("yahoo_wertpapierkurse"):
         logger.info("Wertpapier-Preis-Refresh: Quelle aus (quellen_schalter "
                     "yahoo_wertpapierkurse) - kein Abruf.")
+        return False
+    # ⚠️ E-207 K4 (Nutzer 30.11.: "Ja, K4 bauen"): die Momentkurse aller Klassen kommen von Bitpanda (refresh_prices_job).
+    # Yahoo-Momentkurse haben einen eigenen Schalter, AUS; die Kerzen (yahoo_wertpapierkurse) bleiben davon unberuehrt.
+    if not _QS.aktiv("yahoo_momentkurse"):
+        logger.info("Wertpapier-Preis-Refresh: Quelle aus (quellen_schalter yahoo_momentkurse, E-207 K4) - "
+                    "Momentkurse der Wertpapiere kommen von Bitpanda, kein Yahoo-Abruf.")
         return False
     # E-207 (Gegenpruefung 29.11.): laeuft gerade der Kursjob (Bitpanda fuer alle Klassen), wartet Yahoo
     # einen Takt - sonst ueberschriebe ein spaeterer Yahoo-Zeitstempel den Handelskurs (Neustart: 5 s Versatz).
@@ -346,7 +356,8 @@ def refresh_securities_prices_job(client, conn_factory, watchlist_provider) -> b
         # A-5) - kein zusaetzlicher Wechselkurs-Call noetig, echter Marktkurs statt
         # geratener Zahl. Fehlt der EURCV-Snapshot, bleibt eur_usd_fx_rate None (P-10).
         # E-207: was Bitpanda frisch liefert, holt Yahoo nicht mehr (sonst ueberschriebe der
-        # spaetere Yahoo-Kurs den Handelskurs). Bis K4 bleibt Yahoo Rueckfall fuer Wertpapiere.
+        # spaetere Yahoo-Kurs den Handelskurs). Seit K4 (30.11.) erreicht der Job diese Stelle nur, wenn
+        # `yahoo_momentkurse` wieder eingeschaltet wird (neue Entscheidung, R-R15 Regel 7).
         _preise = db.get_latest_prices(conn)
         _frisch_bp = {s for s, p in _preise.items()
                       if getattr(p, "quelle", None) == "bitpanda" and not staleness.is_price_stale(p.fetched_at)}

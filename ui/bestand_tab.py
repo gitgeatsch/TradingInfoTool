@@ -50,7 +50,7 @@ TIPP = {
     "symbol": "Kurzzeichen des Assets, wie bei Bitpanda geführt.",
     "name": "Vollständiger Name des Assets (aus der Watchlist; ohne Eintrag dort steht das Kurzzeichen).",
     "assetklasse": "krypto, aktien, etf oder rohstoffe - aus der Watchlist.",
-    "price_eur": "Letzter Kurs in Euro aus dem Preis-Abruf (Krypto: CoinGecko, Wertpapiere: yfinance). ⚠ = veraltet, kein aktueller Abruf.",
+    "price_eur": "Letzter Kurs in Euro aus dem Preis-Abruf (seit E-207 alle Klassen von Bitpanda; Krypto-Rückfall OKX, CoinGecko). ⚠ = veraltet, kein aktueller Abruf.",
     "avg_buy_price_eur": "Durchschnittlicher Einstandspreis je Stück in Euro - aus deinen Bitpanda-Käufen berechnet. '(m)' = manuell per "
                          "Doppelklick überschrieben, '⚠' = ein Teil der Menge ohne bekannten Kaufpreis (z. B. Staking-Gutschrift) - wie viel, "
                          "zeigt das Mouseover auf der Zeile.",

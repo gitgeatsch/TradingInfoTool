@@ -1537,6 +1537,8 @@ gegen Wegwerf-DB; NB-Kontrollen (Anteil `quelle=bitpanda`, Zeilenzahl, REGEL0-Ab
 
 **Gebaut 29.11. (E-207; Nutzer: *„Ja, so bauen“*):** K1–K3, K6–K8 wie oben; K4 folgt nach dem NB-Nachweis; **K5 gebaut, steht AUS** — die Gegenprüfung fand, dass Messwerkzeuge die NB-Historie in `price_cache` über die NB-Sicherungen lesen; das Löschen ist eine eigene Nutzerentscheidung. Dazu aus der Gegenprüfung: Abbruch nach 3 Netzfehlern, Ersatz-Wechselkurs bis 72 h, Zeitstempel je Abruf, Yahoo wartet auf den laufenden Kursjob, Katalog mit Sperre und fester Reihenfolge. SPC −16 % war Rundung des Positionswerts (0,03 EUR).
 
+**K4 gebaut 30.11. (E-208; Nutzer: *„Ja, K4 bauen“*):** NB-Export 30.11. belegt K3 (64/64 von Bitpanda) und zeigt, dass der Yahoo-Rückfall wegen des Takts nie lief; Yahoo-Momentkurse daher mit eigenem Schalter `yahoo_momentkurse` aus, die Kerzen (`yahoo_wertpapierkurse`) bleiben bis Weg 3.
+
 ## 25. Altcode-Bestandsaufnahme — und die Frage Umbau oder Neubau (29.11.2026)
 
 Nutzer 29.11.: *„nach dem Punkt Datenquellen abschalten sollten wir uns überlegen ob ein weiterer Umbau des Systems sinnvoll ist oder wir

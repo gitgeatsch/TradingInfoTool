@@ -3107,3 +3107,37 @@ Wertpapiere aus · Katalog in fester Reihenfolge (kaufbare Gruppe zuerst) und mi
 Änderung. Bewusst nicht: leere Marktkapitalisierung/Volumen treffen nur die stillgelegte Rollen-Kette und `risk_gate` (alte Kette,
 E-164); GUI zeigt bei 24 h „-“. Im Katalog keine mehrdeutigen Krypto-Symbole (889, live). 
 Volle Suite 3.709 Prüfungen, 2 rot (vorbestehend: Anleitung-Rückverweis, O54 FRED-Revisionen).
+
+
+# E-208 · K4: Yahoo-Momentkurse der Wertpapiere aus, eigener Schalter `yahoo_momentkurse` (30.11.2026)
+
+Nutzer 30.11. nach der Auswertung des NB-Exports: *„Ja, K4 bauen“* (Vorlage: K4 bauen oder den Yahoo-Takt reparieren).
+
+**Befunde, die die Entscheidung tragen** (NB-Export 30.11. 05:00 und DB-Sicherung 30.11. 04:00, nur lesend):
+- Seit dem Neustart 29.11. 21:31 kommen alle 64 Momentkurse von Bitpanda (30 von 30 Läufen, 1.919 Zeilen `quelle=bitpanda`).
+- Der Yahoo-Rückfall aus E-207 lief nie: der Yahoo-Job startet 5 s nach dem Kursjob, der ~40 s braucht, und überspringt jeden Takt.
+- Vor dem Neustart scheiterte Yahoo bei 7 von 17 Wertpapieren („possibly delisted“, `exchangeTimezoneName`).
+- G22 baut Quellen außerhalb ihrer Bedingungen ab; mit Bitpanda gibt es für die Momentkurse einen Ersatz mit Leser.
+
+**Gebaut:**
+- Achter Quellen-Schalter `yahoo_momentkurse` in `quellen_schalter.py` (Vorgabe **aus**) und `Basisinfos/quellen_schalter.yaml` (`false`).
+  Er wirkt im Job `refresh_securities_prices_job` (auch Server-Knopf „Preise“) und in der Abruffunktion
+  `YFinanceClient.fetch_price_snapshots` selbst (`QuelleAus`, Gegenprüfung: kein Nebenweg am Job vorbei).
+- `yahoo_wertpapierkurse` bleibt **an** und steuert nur noch die Kerzen der Wertpapiere und das Nachladen für den Portfoliowert
+  (G22 Weg 3, offen). Die beiden Schalter sind im Momentkurs-Job mit UND verknüpft.
+- Statusseite: „Quelle Yahoo: Momentkurse Wertpapiere (E-207 K4)“ mit „aus (Bitpanda)“; der alte Eintrag heißt „Wertpapier-Kerzen“.
+- Texte nachgezogen: Docstrings `_kurse_holen`/`refresh_securities_prices_job`, Tooltip Bestand-Tab („alle Klassen von Bitpanda“).
+
+**Folge, bewusst:** Ein Wertpapier ohne Bitpanda-Kurs bleibt sichtbar veraltet (Statusseite „Preise veraltet“); ein Wertpapier ohne
+Bitpanda-Zuordnung bekommt keinen Kurs und steht heute nur als Warnung im Log (Stand 30.11.: 0 Werte betroffen) → Kleinpunkt G23
+(Information nie nur ins Log). Wiedereinschalten nur mit neuer Entscheidung (R-R15 Regel 7).
+
+**Geprüft:** Paket `Quellenschalter` 35 (neu: echte Datei → kein Momentkurs, nur Momentkurs-Schalter aus reicht, Kerzen hängen
+nicht daran, API-Ebene mit Attrappe statt Netz, je mit Gegenprobe), Paket `Kursquelle` 48 (Yahoo-Prüfungen gegen eine
+Wegwerf-Schalterdatei „Momentkurse an“, dazu: echte Datei → Yahoo fragt nie). Mutationen: Job ohne Schalter, Datei auf `true`,
+Abruffunktion ohne Schalter — jede rot. Beim Bau gefunden: die erste Fassung der API-Prüfung hätte im Fehlerfall einen echten
+Yahoo-Abruf für ein Prüfsymbol gestartet (einmal im Mutationslauf; Desktop-Ampel unverändert) → Einzelabruf jetzt Attrappe.
+**Unabhängige Gegenprüfung:** kein kritischer, kein mittlerer Befund; kein Leser verliert ein Feld (Yahoo füllte bei Wertpapieren
+ebenfalls nur `price_eur`/`price_usd`), kein zweiter Momentkurs-Weg, keine neue Fehlmail; eingearbeitet: Schalter auch in der
+Abruffunktion, drei veraltete Texte. Volle Suite 3.715 Prüfungen, 3 rot — alle als bekannt in G23 (Anleitung-Rückverweis, O54, AERO-Messreihe aus der NB-Sicherung); Paket Standard-DB grün.
+**Wirksam am NB erst nach Pull und Neustart** (NB-Kontrolle K-KURS-5).

@@ -35391,7 +35391,7 @@ def paket_kursquelle() -> None:
                "kuerze_price_cache(conn)" in _jq and "_kurse_holen(client, conn, watchlist)" in _jq)
 
         # Yahoo nur noch fuer Wertpapiere ohne frischen Bitpanda-Kurs
-        def _yahoo(quelle):
+        def _yahoo(quelle, schalter):
             gefragt = []
 
             class _Yc:
@@ -35406,18 +35406,29 @@ def paket_kursquelle() -> None:
             cc.close()
             _alt_nf = _BG._notify_job_failure
             _BG._notify_job_failure = lambda *a, **k: gefragt.append("FEHLERMAIL")
+            _alt_qs = _QSk.PFAD
+            _QSk.PFAD = schalter
             try:
                 _BG.refresh_securities_prices_job(_Yc(), lambda: _sq.connect(_os.path.join(_t, "y_%s.db" % quelle)),
                                                   lambda: [_a("VST", "aktien"), _a("BTC")])
             finally:
                 _BG._notify_job_failure = _alt_nf
+                _QSk.PFAD = _alt_qs
             return gefragt
-        _y1, _y2 = _yahoo("bitpanda"), _yahoo("yahoo")
-        pruefe(P, "Yahoo: frischer Bitpanda-Kurs -> kein Yahoo-Abruf; Gegenprobe Yahoo-Kurs -> Yahoo fragt VST",
+        import quellen_schalter as _QSk
+        _y_an = _os.path.join(_t, "schalter_momentkurse_an.yaml")
+        with open(_y_an, "w", encoding="utf-8") as f:
+            f.write("".join("%s: %s\n" % (k, "true" if k in ("yahoo_wertpapierkurse", "yahoo_momentkurse") else "false")
+                            for k in _QSk.VORGABE))
+        _y0 = _yahoo("yahoo", _QSk.PFAD)
+        pruefe(P, "K4 (30.11.): mit der ECHTEN Schalterdatei fragt Yahoo nie - auch nicht fuer ein Wertpapier mit Yahoo-Kurs",
+               _y0 == [] and _QSk.aktiv("yahoo_momentkurse") is False, str(_y0))
+        _y1, _y2 = _yahoo("bitpanda", _y_an), _yahoo("yahoo", _y_an)
+        pruefe(P, "Yahoo (Momentkurse wieder an): frischer Bitpanda-Kurs -> kein Yahoo-Abruf; Gegenprobe Yahoo-Kurs -> Yahoo fragt VST",
                _y1 == [] and "VST" in _y2 and "FEHLERMAIL" not in _y2, "%s / %s" % (_y1, _y2))
         _BG.refresh_prices_lock.acquire()
         try:
-            _y3 = _yahoo("yahoo")
+            _y3 = _yahoo("yahoo", _y_an)
         finally:
             _BG.refresh_prices_lock.release()
         pruefe(P, "Yahoo (Gegenpruefung): laeuft der Kursjob gerade, entfaellt der Yahoo-Takt (kein spaeterer Zeitstempel ueber Bitpanda)",
@@ -35548,22 +35559,23 @@ def paket_quellenschalter() -> None:
 
     _soll = {"yahoo_etf_bestand": False, "yahoo_fundamentaldaten": False, "finra_leerverkauf": False,
              "yahoo_spx_historie": False, "yahoo_screener_automatik": False, "yahoo_zinskurve": False,
-             "yahoo_wertpapierkurse": True}
+             "yahoo_wertpapierkurse": True, "yahoo_momentkurse": False}
     _ist = _QS.stand()
-    pruefe(P, "E-204/E-205: Datei-Stand = Entscheidung (sechs aus, Wertpapierkurse an) - Wiedereinschalten nur mit neuer Entscheidung",
+    pruefe(P, "E-204/E-205/E-207 K4: Datei-Stand = Entscheidung (sieben aus, Wertpapier-Kerzen an) - Wiedereinschalten nur mit neuer Entscheidung",
            _ist == _soll, str(_ist))
     _roh = _QS.lade()
     pruefe(P, "jeder Schalter steht AUSDRUECKLICH in der Datei (nicht nur ueber die Vorgabe)",
            all(isinstance(_roh.get(k), bool) for k in _soll), str(sorted(k for k in _soll if not isinstance(_roh.get(k), bool))))
-    pruefe(P, "VORGABE kennt genau diese sieben Schalter", set(_QS.VORGABE) == set(_soll), str(sorted(_QS.VORGABE)))
+    pruefe(P, "VORGABE kennt genau diese acht Schalter", set(_QS.VORGABE) == set(_soll), str(sorted(_QS.VORGABE)))
     _t = _tf.mkdtemp(prefix="quellenschalter_")
     _echt = _QS.PFAD
     try:
         _fehlt = _os.path.join(_t, "fehlt.yaml")
-        pruefe(P, "fehlt die Datei: ROT-Quellen AUS, Wertpapierkurse AN (Vorgabe)", _QS.stand(_fehlt) == _soll, str(_QS.stand(_fehlt)))
+        pruefe(P, "fehlt die Datei: ROT-Quellen AUS, Wertpapier-Kerzen AN, Yahoo-Momentkurse AUS (Vorgabe)", _QS.stand(_fehlt) == _soll,
+               str(_QS.stand(_fehlt)))
         _kaputt = _os.path.join(_t, "kaputt.yaml")
         with open(_kaputt, "w", encoding="utf-8") as f:
-            f.write("yahoo_etf_bestand: 1\nfinra_leerverkauf: 'ja'\nyahoo_wertpapierkurse: 0\n")
+            f.write("yahoo_etf_bestand: 1\nfinra_leerverkauf: 'ja'\nyahoo_wertpapierkurse: 0\nyahoo_momentkurse: 1\n")
         pruefe(P, "ein unklarer Wert (1, 'ja', 0) schaltet nichts um - es gilt die Vorgabe", _QS.stand(_kaputt) == _soll,
                str(_QS.stand(_kaputt)))
         _an = _os.path.join(_t, "an.yaml")
@@ -35622,11 +35634,14 @@ def paket_quellenschalter() -> None:
                 def _conn():
                     n["conn"] += 1
                     raise RuntimeError("Pruefung: keine Verbindung erlaubt")
-                if not _QS.aktiv("yahoo_wertpapierkurse"):
+                # E-207 K4: der Momentkurs-Job schweigt, sobald EINER der beiden Schalter aus ist; die Kursreihen nur ueber
+                # yahoo_wertpapierkurse. Ein an-Arm wird nicht ausgefuehrt (braeuchte Netz/DB) -> -1.
+                if not (_QS.aktiv("yahoo_wertpapierkurse") and _QS.aktiv("yahoo_momentkurse")):
                     _BG.refresh_securities_prices_job(_Client(), _conn, lambda: [])
-                    _BG._lade_wertpapier_kursreihen(None, [])
                 else:
-                    n["kurse"] = n["conn"] = -1                         # an-Arm nicht ausgefuehrt (braeuchte Netz/DB)
+                    n["kurse"] = n["conn"] = -1
+                if not _QS.aktiv("yahoo_wertpapierkurse"):
+                    _BG._lade_wertpapier_kursreihen(None, [])
             finally:
                 _QS.PFAD = alt["pfad"]
                 _DB.schreibe_externe_reihe = alt["sre"]
@@ -35643,13 +35658,43 @@ def paket_quellenschalter() -> None:
         _e = _lauf(_echt)
         pruefe(P, "Seiteneffekt ECHTE Datei: kein Abruf ETF-Stueckzahl, FINRA, Fundamentaldaten, ^GSPC",
                (_e["etf"], _e["finra"], _e["fund"], _e["spx"]) == (0, 0, 0, 0), str(_e))
+        pruefe(P, "E-207 K4 Seiteneffekt ECHTE Datei: kein Yahoo-Momentkurs, keine Verbindung (Kerzen-Schalter an, Momentkurse aus)",
+               _e["kurse"] == 0 and _e["conn"] == 0, str(_e))
+        _nurm = _os.path.join(_t, "nur_momentkurse_aus.yaml")
+        with open(_nurm, "w", encoding="utf-8") as f:
+            f.write("".join("%s: %s\n" % (k, "false" if k == "yahoo_momentkurse" else "true") for k in _soll))
+        _na = _lauf(_nurm)
+        pruefe(P, "E-207 K4: NUR yahoo_momentkurse aus reicht (Kerzen-Schalter an) - kein Momentkurs-Abruf",
+               _na["kurse"] == 0 and _na["conn"] == 0, str(_na))
+        pruefe(P, "E-207 K4 Gegenprobe: beide an -> der Job wuerde fragen (an-Arm markiert, nicht ausgefuehrt)",
+               _lauf(_an)["kurse"] == -1)
+        # API-Ebene (Gegenpruefung 30.11.): auch ein Nebenweg am Job vorbei kommt nicht an Yahoo
+        # Der Einzelabruf ist eine Attrappe - auch wenn der Schalter einmal versagt, beruehrt die Pruefung kein Netz.
+        _alt_p, _alt_eins = _QS.PFAD, _YC.YFinanceClient._fetch_one_guarded
+        _abrufe = []
+        _ziel = [_ty.SimpleNamespace(symbol="PRUEF", assetklasse="aktien", yfinance_symbol="PRUEF")]
+        try:
+            _YC.YFinanceClient._fetch_one_guarded = lambda self, a, f, fx, q: (_abrufe.append(a.symbol), q.put((a, "ok", None)))
+            _QS.PFAD = _echt
+            try:
+                _YC.YFinanceClient().fetch_price_snapshots(_ziel)
+                _api_aus = False
+            except _QS.QuelleAus:
+                _api_aus = True
+            _n_aus = len(_abrufe)
+            _QS.PFAD = _an
+            _YC.YFinanceClient().fetch_price_snapshots(_ziel)
+        finally:
+            _QS.PFAD, _YC.YFinanceClient._fetch_one_guarded = _alt_p, _alt_eins
+        pruefe(P, "E-207 K4 API-Ebene: fetch_price_snapshots wirft mit der ECHTEN Datei QuelleAus, 0 Abrufe; Gegenprobe 'an': 1 Abruf",
+               _api_aus and _n_aus == 0 and _abrufe == ["PRUEF"], "%s / %s / %s" % (_api_aus, _n_aus, _abrufe))
         pruefe(P, "Seiteneffekt ECHTE Datei: SEC-Insider und BTC-Historie laufen weiter (nur die fuenf sind aus)",
                _e["sec"] == 1 and _e["btc"] == 1, str(_e))
         _g = _lauf(_an)
         pruefe(P, "Gegenprobe 'alles an': dieselben Stellen RUFEN (ETF 3, FINRA 1, Fundamentaldaten 1, ^GSPC 1) - die Pruefung kann rot werden",
                (_g["etf"], _g["finra"], _g["fund"], _g["spx"]) == (3, 1, 1, 1), str(_g))
         _a = _lauf(_aus)
-        pruefe(P, "Schalter yahoo_wertpapierkurse aus: kein Momentkurs-Abruf, keine Verbindung geoeffnet, Kursreihen kehren zurueck",
+        pruefe(P, "Schalter alle aus: kein Momentkurs-Abruf, keine Verbindung geoeffnet, Kursreihen kehren zurueck",
                _a["kurse"] == 0 and _a["conn"] == 0, str(_a))
 
         # ⚠️ PFAD, NICHT NUR FUNKTION (Gegenpruefung 29.11., R3): ruft der Job wirklich den Helfer?
@@ -35681,6 +35726,9 @@ def paket_quellenschalter() -> None:
         _ka, _kn = _kursreihen(_aus), _kursreihen(_an)
         pruefe(P, "Kursreihen: Schalter aus -> kein Folgeschritt; Gegenprobe an -> alle vier (Kerzen, Pipelines, Luecken, Angaben)",
                set(_ka.values()) == {0} and set(_kn.values()) == {1}, "%s / %s" % (_ka, _kn))
+        _km = _kursreihen(_nurm)
+        pruefe(P, "E-207 K4: die Kerzen haengen NICHT am Momentkurs-Schalter (nur yahoo_momentkurse aus -> alle vier laufen)",
+               set(_km.values()) == {1}, str(_km))
 
         # API-Ebene: auch ein Nebenweg (positionierung._gepflegte_reihe, gesperrte Pipelines) kommt nicht an FINRA/Fundamentaldaten vorbei
         def _api(pfad):
@@ -35792,7 +35840,7 @@ def paket_quellenschalter() -> None:
                str({q: _z_an.get(q) for q in _drei}))
         from agent import betriebslage as _BL
         _sch = _BL.schalter()
-        pruefe(P, "Statusseite: alle sieben Quellen-Schalter in betriebslage.schalter() mit dem Datei-Stand, Schalterdatei in Ordnung",
+        pruefe(P, "Statusseite: alle Quellen-Schalter (aus VORGABE, seit K4 acht) in betriebslage.schalter() mit dem Datei-Stand, Schalterdatei in Ordnung",
                all(_sch.get("quelle_" + k) is v for k, v in _soll.items()) and _sch.get("quelle_datei_in_ordnung") is True, str({k: v for k, v in _sch.items() if k.startswith("quelle_")}))
         _srv = io.open(_os.path.join("remote", "server.py"), encoding="utf-8").read()
         pruefe(P, "Statusseite: jeder Quellen-Schalter hat einen Klartext in remote/server.py (SCHALTER_TEXT)",

@@ -134,7 +134,14 @@ class YFinanceClient:
         wie haengengeblieben wirken. Jetzt laufen alle Abrufe PARALLEL (eigener
         Daemon-Thread je Asset), mit einer GEMEINSAMEN Gesamt-Deadline von
         _YFINANCE_TIMEOUT_SECONDS - Gesamtlaufzeit bleibt dadurch auf ca. 15s
-        begrenzt, unabhaengig von der Anzahl betroffener Assets."""
+        begrenzt, unabhaengig von der Anzahl betroffener Assets.
+
+        ⚠️⚠️ SCHALTER (E-207 K4, 30.11.2026): `yahoo_momentkurse`. Aus -> `QuelleAus`, kein Abruf -
+        auch fuer einen kuenftigen Nebenweg am Job vorbei (Gegenpruefung 30.11.). Der Job prueft den
+        Schalter vorher selbst und erreicht diese Stelle dann nicht."""
+        import quellen_schalter as _QS
+
+        _QS.sichere("yahoo_momentkurse")
         fetched_at = datetime.now(timezone.utc).isoformat()
         targets = [a for a in assets if a.assetklasse != "krypto" and a.yfinance_symbol]
         if not targets:

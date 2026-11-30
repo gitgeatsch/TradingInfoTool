@@ -402,8 +402,9 @@ kontrollen:
     commit: c4e3d8a3
     art: ereignis
     nachweis: "naechste B1-, B3- oder B4-Mail: Betreff bzw. Handlungssatz mit 'verkaufen oder in EURCV tauschen' (B4: 'verkaufe oder tausche in EURCV zuerst') und der Satz 'Ob in Euro (Fiat) oder in den Stablecoin EURCV, ist deine Wahl'"
-    faellig_bis: "2026-11-30"
+    faellig_bis: "2026-12-31"
     status: offen
+    teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): im Fenster keine B1-, B3- oder B4-Mail - Ereignis steht aus, Frist verlaengert"
   - id: K-O21-2
     titel: "M1/B1: naechste REGEL0-Signalmail hat 'Messstand im Betrieb deine gemailten Signale ...' und 'Deine Hebel-Trades seit 03.10.: ...' (Ergebnis zum Schlusskurs, Hinweis EURCV)"
     seit: "2026-10-17"
@@ -558,9 +559,10 @@ kontrollen:
     commit: ""
     art: ereignis
     nachweis: "erste echte REGEL0-Signalmail nach dem Pull: Zeile 'Beleg' vor 'Gefahr je Stufe' (Text) und im HTML"
-    faellig_bis: "2026-11-30"
+    faellig_bis: "2026-12-31"
     status: offen
     teilbeleg_27_10: "NB-Export 27.10. 13:28: Pull-Neustart 07:32; letzte REGEL0-Signalmail BEAMX 06:09 (VOR dem Pull), danach keine (neu_schalter_an 0) - noch nicht pruefbar"
+    teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): im Fenster keine REGEL0-Signalmail - Ereignis steht aus, Frist verlaengert"
   - id: K-DVOL-1
     titel: "E-161: Lagebild L7 DVOL - Statusseite/GUI/Diagnose zeigen 7 Zeilen, Mailzeile 'BTC-DVOL', kein 'DVOL nicht abrufbar' im Log"
     seit: "2026-10-27"
@@ -672,7 +674,9 @@ kontrollen:
     commit: ""
     art: ereignis
     nachweis: "Ereignis = Pull des NB-Buendels G8. Export danach: Log 03:20 'Lebendigkeit uebersprungen - alte Kette stillgelegt (W-3 S-2, E-166)', 06:00 'Backward-Tracking uebersprungen', 07:15 'Ausstiegs-Empfehlungen uebersprungen' (keine Zeilen 'Fuehrung protokolliert'/'Ausstiege verfolgt'); beim Neustart KEIN 'hole sofort nach' fuer Backward-Tracking/Multi-Asset-Batch; joblaeufe: alle vier mit Alter < 26 h; Statusseite Karte Ausstieg 'stillgelegt'; Diagnose lebendigkeit.stillgelegt gesetzt; Thesen/Marktscan weiter 'pausiert/deaktiviert' wie bisher"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-11-30"
+    beleg: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): 27.-30.11. taeglich 'Lebendigkeit uebersprungen' (03:20), 'Backward-Tracking uebersprungen' (06:00), 'Ausstiegs-Empfehlungen uebersprungen' (07:15), keine 'Fuehrung protokolliert'/'Ausstiege verfolgt'; bei drei Neustarts 29.11. kein 'hole sofort nach'; joblaeufe der vier < 26 h (1,6/21,7/22,0/23,0 h); Diagnose lebendigkeit.stillgelegt und ausstiegs_empfehlungen.stillgelegt gesetzt; multi_asset_batch 58 h = Wochenende (nur Mo-Fr, ebenfalls 'uebersprungen'). Statusseite Karte Ausstieg nicht gesehen (Nutzerblick)"
     teilbeleg_04_11: "NB-Export 04.11. 07:38 (NB auf e776ada0, Neustart 03.11. 22:53 nach dem REGEL0-Lauf 22:08): Log 04.11. 03:20 'Lebendigkeit uebersprungen', 06:00 'Backward-Tracking uebersprungen', 07:15 'Ausstiegs-Empfehlungen uebersprungen' (W-3 S-2, E-166); letzte 'Fuehrung protokolliert'/'Ausstiege verfolgt' 03.11. 07:15 (alter Code); Neustart 22:53 ohne 'hole sofort nach' (19:20 noch mit); joblaeufe alle vier < 26 h (multi_asset_batch 12,6 h); Diagnose ausstiegs_empfehlungen.stillgelegt und kapitel93.lebendigkeit.stillgelegt gesetzt; Thesen pausiert, Marktscan deaktiviert. Offen nur: Statusseite Karte Ausstieg 'stillgelegt' (Nutzerblick)"
   - id: K-G14-1
     titel: "G14 (E-167): Kern BTC/ETH/SOL fuer REGEL0/Hebel abgesichert - Rueckfrage beim Ausschalten, Warnzeile, Lesefehler der Schalter gemeldet - erst mit dem NB-Buendel G8"
@@ -685,6 +689,7 @@ kontrollen:
     teilbeleg_07_11: "NB-Export 07.11. 09:55 (NB auf 100b8696): Diagnose kern_hebel_luecke = []; alle 73 REGEL0-ERGEBNIS-Zeilen im 72-h-Fenster mit schalter_fehler = []. Offen nur Nutzerblick: Statusseite ohne rote Kern-Zeile, GUI-Rueckfrage beim Hebel-Schalter BTC (mit Nein abbrechen)"
     teilbeleg_17_11: "NB-Export 17.11. 06:46 (NB auf 100b8696): kern_hebel_luecke = []; 72/72 REGEL0-ERGEBNIS mit schalter_fehler = []; Gegenprobe DB-Sicherung 17.11.: asset_hebel_settings BTC/ETH/SOL = 1. Offen weiter nur der Nutzerblick (Statusseite, GUI-Rueckfrage)"
     teilbeleg_04_11: "NB-Export 04.11. 07:38 (NB auf e776ada0, Neustart 03.11. 22:53): kern_hebel_luecke = []; REGEL0-ERGEBNIS seit dem Neustart 10 von 10 mit schalter_fehler = []; seit dem Neustart kein ERROR/Traceback (nur WARNING AERO ohne Watchlist-Eintrag und einmal Statusaufbau 15 s). Offen nur: Statusseite ohne rote Zeile 'Kernwert ohne REGEL0/Hebel' und GUI-Rueckfrage beim Klick auf den BTC-Hebel-Schalter (Nutzerblick)"
+    teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log) (NB auf 0422e46c): kern_hebel_luecke = []; REGEL0-ERGEBNIS mit schalter_fehler = []; keine Fehlermail dazu. Offen weiter nur der Nutzerblick (Statusseite, GUI-Rueckfrage)"
   - id: K-AL-1
     titel: "G19 B2/B4 (E-171): Job asset_lage nach dem Pull vorhanden, Schalter AUS, nichts geschrieben"
     seit: "2026-11-07"
@@ -703,9 +708,10 @@ kontrollen:
     paket: AssetLage
     commit: ""
     art: manuell
-    faellig_bis: "2026-11-30"
+    faellig_bis: "2027-01-31"
     nachweis: "Nach asset_lage_aktiv: true und einem Tag Betrieb, Diagnose asset_lage: tag.alter_h < 26 und tag.fehler null; signal.alter_h < 2 (jeder Stundenlauf steht im Protokoll, auch mit 0 Karten); fehler_24h = 0; signalkarte_verzug_min.median <= 90; Zustaende je Quelle: kurs, bestand, regel0_signal, ankuendigung, season, makro, gesamtmarkt, termine je mindestens ein 'ok' (hebel nur bei offener Position; verwaesserung am NB bis ~Dez. 'leer' = SOLL, G11; sichten 'nicht abgefragt' = SOLL bis G8b); data/asset_lage.db waechst ohne Fehler (Diagnose groesse.mb, wachstum_mb_7t, warnung false); nach dem naechsten Export liegt asset_lage_<datum>.db.gz in DB_Backups (E-172, hoechstens einmal je Woche, 4 Staende); keine Mail"
     status: offen
+    teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): Schalter asset_lage_aktiv aus (Diagnose asset_lage.schalter false, zustand 'fehlt') - Bedingung 'nach dem Einschalten (Nutzer-Ja)' nicht eingetreten; Einschalten gehoert zum Dashboard (G19, Mindestziel E-197), Frist verlaengert"
   - id: K-Z1-1
     titel: "Z-1 Fassung 2 (G8 Weg b): REGEL0-Pruefblock erkennt grosse Zahlen als EINE Zahl, Spalte ungedeckt traegt die Fassung - mit dem NB-Buendel G8a"
     seit: "2026-11-03"
@@ -726,6 +732,7 @@ kontrollen:
     nachweis: "Nach dem Pull und Neustart, naechster NB-Export: llm_kontingent.heute_je_quelle ohne gemini-Zeile bzw. anzahl 0 an jedem Tag nach dem Pull; llm_aufrufe_heute gemini 0; naechste REGEL0-Signalmail OHNE Block PRUEFUNG DURCH DIE ROLLEN; Mail kommt weiter"
     faellig_bis: "2026-12-20"
     status: offen
+    teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): llm_aufrufe_heute alle 0; llm_kontingent.taeglich_verlauf letzter Gemini-Tag 26.11. (vor dem Pull), keiner am 29./30.11. Offen: naechste REGEL0-Signalmail ohne Block PRUEFUNG DURCH DIE ROLLEN (seit dem Pull keine Signalmail)"
   - id: K-ANK-AUS-1
     titel: "E-203: Binance-Ankuendigungen abgeschaltet (regel0_betrieb.yaml ankuendigung_aktiv false) - kein Abruf von binance.com/bapi mehr"
     seit: "2026-11-28"
@@ -735,6 +742,7 @@ kontrollen:
     nachweis: "Nach dem Pull, naechster NB-Export: Schalterstand ankuendigung_aktiv aus (Statusseite 'Binance-Ankuendigungen (O29)': aus); Teilexport BINANCE-ANKUENDIGUNGEN ohne neue Laeufe nach dem Pull (der Job kehrt bei Schalter aus STILL zurueck, ohne Logzeile); REGEL0-Signalmail ohne Ankuendigungszeile, Mail kommt weiter"
     faellig_bis: "2026-12-20"
     status: offen
+    teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): binance_ankuendigungen_job laeuft stuendlich und kehrt in ~15 ms ohne Logzeile zurueck (kein Abruf). Offen: Statusseite (Nutzerblick) und REGEL0-Signalmail ohne Ankuendigungszeile (seit dem Pull keine Signalmail)"
   - id: K-QUELLEN-AUS-1
     titel: "E-204: Yahoo ETF-Stueckzahl, Fundamentaldaten, S&P-Historie, Screener-Automatik und FINRA abgeschaltet (Basisinfos/quellen_schalter.yaml)"
     seit: "2026-11-29"
@@ -743,7 +751,9 @@ kontrollen:
     art: manuell
     nachweis: "Nach Pull UND Neustart der App, naechster NB-Export: Statusseite zeigt die fuenf Quellen-Schalter 'aus' und yahoo_wertpapierkurse 'an'; Datenfrische fuehrt etf_bestand, finra, yfinance mit Urteil 'aus' (keine Mail 'JOB externe_reihen'); Log zeigt je Lauf 'Quelle aus (quellen_schalter ...)' fuer ETF-Bestaende, Leerverkaufspositionen, Fundamentaldaten, SPX-Historie; Screener-Tab ohne automatischen Scan; Statusseite 'Schalterdatei quellen_schalter.yaml: in Ordnung'; Export-Abschnitt externe_reihen fuehrt etf_bestand/finra/yfinance unter 'abgeschaltet', nicht 'veraltet'; Wertpapierkurse und Portfoliowert laufen weiter"
     faellig_bis: "2026-12-20"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-11-30"
+    beleg: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): Log nach Neustart je einmal 'Quelle aus' fuer SPX-Historie, ETF-Bestaende, Leerverkaufspositionen, Fundamentaldaten; externe_reihen.abgeschaltet = etf_bestand/finra/yfinance (18 Reihen), nicht veraltet; Datenfrische Urteil 'aus' fuer alle drei, keine Mail 'JOB externe_reihen'; Wertpapierkurse laufen weiter (seit E-207 von Bitpanda). Statusseite und Screener-Tab nicht gesehen (Nutzerblick)"
   - id: K-ZINS-AUS-1
     titel: "E-205: Zinskurve ^TNX/^IRX abgeschaltet (quellen_schalter yahoo_zinskurve), LLM-Pruefblock fail-closed"
     seit: "2026-11-29"
@@ -752,7 +762,9 @@ kontrollen:
     art: manuell
     nachweis: "Nach Pull UND Neustart der App, naechster NB-Export: Statusseite zeigt quelle_yahoo_zinskurve 'aus'; Datenfrische fuehrt zinskurve mit Urteil 'aus' (keine Mail); Log zeigt in lagebild_reihen 'Zinskurve: Quelle aus (quellen_schalter yahoo_zinskurve, E-205)'; Netto-Liquiditaet und Fear & Greed weiter frisch; llm_aufrufe_heute im Betrieb 0 (sonst Herkunft je Weg klaeren - z. B. Marktscan-Erfolgsmessung, background.py ~1335; nicht E-205, Gegenpruefung 29.11.)"
     faellig_bis: "2026-12-20"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-11-30"
+    beleg: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): Log 21:30 'Zinskurve: Quelle aus (quellen_schalter yahoo_zinskurve, E-205)'; Datenfrische zinskurve Urteil 'aus', keine Mail; netto_liquiditaet und fear_greed 'frisch'; llm_aufrufe_heute alle 0. Statusseite nicht gesehen (Nutzerblick)"
   # ---- Historie (erfuellt / abgeloest), aus dem Memory uebernommen mit Beleg ---------------------------------------------
   - id: K-KURS-1
     titel: "E-207 K1-K3: Momentkurse aller Klassen von Bitpanda (neue Schnittstelle), Rueckfall OKX/CoinGecko nur fuer Krypto"
@@ -762,7 +774,9 @@ kontrollen:
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log je 15 min 'Bitpanda-Kurse: N zugeordnet, N mit Kurs, 0 ohne Zuordnung ... USD je EUR 1,0x' (Desktop-Probe 64/64); keine Zeile 'Kurs-Rueckfall' im Normalbetrieb; price_cache juengste Zeile je Symbol mit quelle=bitpanda (Krypto UND Wertpapiere); Statusseite Kurse frisch (< 30 min); Hebelfuehrung/Liquidationsabstand laeuft weiter; Laufzeit des Kursjobs < 3 min"
     faellig_bis: "2026-12-06"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-11-30"
+    beleg: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log) + DB-Sicherung 30.11. 04:00 (nur lesend, Kopie auf D:, danach entfernt): 30 von 30 Laeufen seit Neustart 21:31 mit 'Bitpanda-Kurse: 64 zugeordnet, 64 mit Kurs, 0 ohne Zuordnung' (erster Lauf einmal EXH3 ohne Kurs), Laufzeit ~40 s; keine Zeile 'Kurs-Rueckfall', Ampel coingecko ohne Abruf seit Neustart; price_cache seit Neustart 1.919 Zeilen, alle quelle=bitpanda, 64 Symbole, juengste Zeile je Watchlist-Symbol bitpanda; Sprung beim Quellwechsel BTC/ETH/SOL +0,13 bis +0,16 %, GOOGL +0,37 %, VST -0,23 %, EXH3 +0,03 %"
   - id: K-KURS-2
     titel: "E-207: Yahoo holt nur noch Wertpapiere ohne frischen Bitpanda-Kurs (Vorstufe zu K4 'Yahoo-Momentkurse aus')"
     seit: "2026-11-29"
@@ -771,7 +785,9 @@ kontrollen:
     art: manuell
     nachweis: "Log 'Wertpapier-Preis-Refresh: alle Wertpapierkurse frisch von Bitpanda - kein Yahoo-Abruf' bzw. 'Kursjob laeuft gerade (Bitpanda) - dieser Takt entfaellt'; kein Yahoo-Kurs (quelle=yahoo) juenger als der Bitpanda-Kurs desselben Symbols; Portfoliowert unveraendert plausibel. Danach Vorlage K4 an den Nutzer"
     faellig_bis: "2026-12-06"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-11-30"
+    beleg: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): seit Neustart jeder Yahoo-Takt 'Kursjob laeuft gerade (Bitpanda) - dieser Takt entfaellt', Ampel yfinance ohne Abruf seit Neustart, kein Yahoo-Kurs juenger als Bitpanda. BEFUND: der Yahoo-Job startet 5 s nach dem Kursjob (beide 15-min-Takt ab App-Start), der Kursjob braucht ~40 s - der Yahoo-Rueckfall fuer Wertpapiere ohne Bitpanda-Kurs laeuft damit NIE. Folge heute keine (64/64 von Bitpanda); vor dem Neustart scheiterte Yahoo an 7 von 17 Wertpapieren ('possibly delisted'). -> Vorlage K4"
   - id: K-KURS-3
     titel: "E-207 K6/K7: REGEL0-Mail und Bitpanda-Katalog ohne die alte Schnittstelle api.bitpanda.com (Abschaltung 31.01.2027)"
     seit: "2026-11-29"
@@ -781,6 +797,7 @@ kontrollen:
     nachweis: "Naechste REGEL0-Signalmail: Zeile 'Bitpanda ... USD, Binance ... (Abweichung ...)' statt 'nicht gegengeprueft', Kurs jetzt EUR vorhanden; keine Logzeile 'REGEL0-Mail: Live-Kurse nicht abrufbar'; Ampel 'bitpanda' (alter Katalog) ohne neue Abrufe, Ampel 'bitpanda_public' gruen; hebel_screening_job ohne Stacktrace 'v3/assets'"
     faellig_bis: "2026-12-20"
     status: offen
+    teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): Ampel 'bitpanda' (alter Katalog) letzter Abruf 29.11. 20:24 UTC, vor dem Neustart - seither keiner; Ampel 'bitpanda_public' gruen; keine Logzeile 'REGEL0-Mail: Live-Kurse nicht abrufbar', kein Stacktrace 'v3/assets'. Offen: naechste REGEL0-Signalmail mit Abgleichzeile"
   - id: K-KURS-4
     titel: "E-207 K8: Ablaufdatum des Bitpanda-Hauptschluessels von Bitpanda gemerkt (einmal je Tag)"
     seit: "2026-11-29"
@@ -789,6 +806,17 @@ kontrollen:
     art: manuell
     nachweis: "meta schluessel_bitpanda_ablauf_api_stand vom Tag des Neustarts; Wert leer, solange der Schluessel kein Ablaufdatum hat (Desktop-Probe 29.11.: null); keine Logzeile 'Ablaufdatum des BITPANDA_API_KEY nicht abrufbar'"
     faellig_bis: "2026-12-06"
+    status: erfuellt
+    erfuellt_am: "2026-11-30"
+    beleg: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log) + DB-Sicherung 30.11.: meta schluessel_bitpanda_ablauf_api_stand 2026-11-29T21:00 UTC (erster Bestandslauf nach Neustart), Wert leer = Schluessel ohne Ablaufdatum; keine Logzeile 'Ablaufdatum des BITPANDA_API_KEY nicht abrufbar'"
+  - id: K-KURS-5
+    titel: "E-208 K4: Yahoo-Momentkurse der Wertpapiere aus (quellen_schalter yahoo_momentkurse), Kerzen laufen weiter"
+    seit: "2026-11-30"
+    paket: Quellenschalter
+    commit: ""
+    art: manuell
+    nachweis: "Nach Pull UND Neustart, naechster NB-Export: je 15 min 'Wertpapier-Preis-Refresh: Quelle aus (quellen_schalter yahoo_momentkurse, E-207 K4)'; Ampel yfinance ohne neuen Momentkurs-Abruf (Kerzen 05:30 refresh_aktien_ohlc duerfen weiter buchen); price_cache seit Neustart ohne quelle=yahoo; Wertpapierkurse frisch von Bitpanda (Bitpanda-Kurse: 64/64); Statusseite 'Quelle Yahoo: Momentkurse Wertpapiere' = 'aus (Bitpanda)', Schalterdatei in Ordnung; Portfoliowert-Tageswert ohne neue 'gestoert'-Meldung"
+    faellig_bis: "2026-12-14"
     status: offen
   - {id: K1-K14, titel: "Kontrollen nach den Pulls 15.-17.09. (Kursreihen-Job 05:30, Tageswert, Portfoliowert-Job, Schlusskurs-Rueckfall, Hebelstufen, Cash, ETF-Knoepfe, Gruppe)", seit: "2026-09-15", art: manuell, status: erfuellt, erfuellt_am: "2026-09-23", beleg: "Befunde 2.541-2.543; Memory 23.09.: 'Kontrollliste aus dem 15.09. vollstaendig abgearbeitet' (K6 nicht faellig geworden - kein Hebelsignal der alten Kette; abgeloest durch K-S7-4)"}
   - {id: K17-K18, titel: "Kontrollen 18.09.", seit: "2026-09-17", art: manuell, status: erfuellt, erfuellt_am: "2026-09-18", beleg: "Basisinfos: 'K17/K18 BESTAETIGT 18.09.'"}
