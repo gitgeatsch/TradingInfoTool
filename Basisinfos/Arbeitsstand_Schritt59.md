@@ -1071,6 +1071,8 @@ Behoben am 26.10.: Wegwerf (`p82_gegenprobe`), Kontrollen (K-SP-6 neu befristet,
 
 - **30.11. E-210 Z3-a gebaut** (Nutzer: *„weiter mit Z-3“*, *„Z3-a: nur Neues“*): Voranalyse §26; Mail nur bei erster Überschreitung, neuem Tief, erneuter Überschreitung nach Erholung (aus der Gegenprüfung), Ende beim neuen Hoch; Zustand meta `z3_episode` nur nach erfolgreichem Versand; Export `z3_status.episode_zustand`; Regelwerksmanual Z-3 nachgeführt. Paket `Z3Meldung` 16, fünf Mutationen je rot (eine erst nach Skriptfehler richtig gesetzt). Volle Suite 3.734 Prüfungen, 3 rot — dieselben drei bekannten aus G23; Paket Standard-DB grün. NB-Kontrolle K-Z3-1. **G23 alte Teile:** ¦ ✔ Z-3-Mail kein Fehlalarm (30.11.) ¦ … Z-3 tägliche Mail (Vorlage) ¦
 
+- **30.11. E-210 committet und gepusht** (`bab4c0c8`; Nutzer: *„Ja, committen + pushen“*). K-Z3-1 verknüpft. **NB-Pull vorbereitet:** Anleitung `NB_Pull_E210_30_11.txt` im Austauschordner (b303a708 → bab4c0c8 oder neuer; Betriebsdateien `agent/portfolio_historie.py`, `scheduler/background.py`, `extract_notebook_diagnose.py`; keine neue Abhängigkeit, kein neuer Job, keine Schemaänderung; erwartet: um 06:30 genau eine Z-3-Mail mit Umstellungshinweis, danach Ruhe).
+
 ## Feste Regeln für die Zusammenarbeit (Kurzform)
 
 - Schritt für Schritt: Voranalyse → Abstimmung → bauen → prüfen → gegenprüfen → Doku → Commit nur auf Ja → NB-Kontrolle

@@ -831,7 +831,7 @@ kontrollen:
     titel: "E-210 Z3-a: Z-3-Mail nur bei neuer Information (erste Ueberschreitung, neues Tief, erneut nach Erholung, Ende)"
     seit: "2026-11-30"
     paket: Z3Meldung
-    commit: ""
+    commit: bab4c0c8
     art: manuell
     nachweis: "Nach Pull UND Neustart: erste Pruefung 06:30 schickt GENAU EINE Mail 'Z-3 AUSGELOEST' mit Umstellungshinweis und Tief 24,1 % am 20.11.; an den Folgetagen keine Z-3-Mail, solange der Index nicht unter 82,355 faellt (dann 'NEUES TIEF'); Log taeglich 'Z-3: Rueckschlag ... Episode seit Hoch 2026-10-16, tiefster 24,1% am 2026-11-20 - keine neue Information, keine Mail (E-210)'; NB-Export z3_status.episode_zustand = aktiv, hoch_am 2026-10-16, gemeldet_tief_prozent ~24,06; Statusseite Z-3 unveraendert"
     faellig_bis: "2026-12-07"
