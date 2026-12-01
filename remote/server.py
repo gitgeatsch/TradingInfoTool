@@ -918,6 +918,7 @@ const SCHALTER_TEXT = {
   quelle_yahoo_zinskurve: ["Quelle Yahoo: Zinskurve ^TNX/^IRX (E-205)", "AN", "aus"],
   quelle_yahoo_wertpapierkurse: ["Quelle Yahoo: Wertpapier-Kerzen (E-211 W3-a)", "AN", "aus (eigene Bitpanda-Kerzen)"],
   quelle_yahoo_momentkurse: ["Quelle Yahoo: Momentkurse Wertpapiere (E-207 K4)", "AN", "aus (Bitpanda)"],
+  quelle_coingecko_umlauf_verlauf: ["Quelle CoinGecko: Umlauf-Verlauf + Verwässerung (E-212)", "AN", "aus (nur Tageswert)"],
   quelle_datei_in_ordnung: ["Schalterdatei quellen_schalter.yaml", "in Ordnung", "FEHLER"],
 };
 function renderSchalter(sch) {
@@ -1252,6 +1253,8 @@ refreshStatus();
 // beim Beobachten eines Laufs benutzt, braucht keine Zwei-Sekunden-Aufloesung.
 setInterval(refreshStatus, 5000);
 </script>
+<!-- E-212 (01.12.2026): Nennung nach CoinGecko-API-Bedingungen 4.1.3 - Kurs-Rueckfall, ID-Suche und Umlauf kommen von CoinGecko -->
+<p class="muted-text" style="font-size:12px;margin:16px 0 8px 0;">Powered by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a></p>
 </body>
 </html>
 """

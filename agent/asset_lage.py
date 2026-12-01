@@ -364,6 +364,8 @@ def _verwaesserung(ordner, reihen, zusatz, k, krypto: bool, jetzt) -> dict:
         return fakt("verwaesserung", "Verwässerung: Umlaufmenge fehlt", q, zustand=NICHT, jetzt=jetzt)
     from agent import verwaesserung as VW
     f = VW.fakt(ordner, k["bitpanda"] or k["binance"], heute=jetzt.date(), reihen=reihen, zusatz=zusatz)
+    if f.get("aus"):                                             # E-212 P-b: Umlauf-Verlauf aus (CoinGecko § 6.2)
+        return fakt("verwaesserung", "Verwässerung: abgeschaltet (CoinGecko-Bedingungen, E-212)", q, zustand=NICHT, jetzt=jetzt)
     if "hat_reihe" not in f:                                     # VW.fakt hat eine Ausnahme abgefangen
         return fakt("verwaesserung", f.get("text") or "Verwässerung nicht lesbar", q, zustand=NICHT, jetzt=jetzt)
     satz = VW.text(f)                                            # ohne den Freigabe-Rhythmus: der ist ein gemessener Satz (Nr. 7)

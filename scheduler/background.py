@@ -2152,16 +2152,35 @@ def externe_reihen_job(conn_factory) -> None:
                     "(Umbaukonzept T7)", _ziel)
             else:
                 _HU.taeglich(_ziel)
-                # P22b (15.10.2026): Zusatz-Coins ausserhalb Binance - eigene Tabelle, nur fuer die Verwaesserung (Spot §57)
-                try:
-                    import agent.umlauf_zusatz as _UZ
-                    import config as _cfg22b
-                    _z = _UZ.pflege(_ziel, _cfg22b.get_watchlist())
-                    logger.info("Umlauf-Zusatz: %d Kandidaten · Erstabruf %s · Tageswert %d · ohne Wert %d%s", _z["kandidaten"],
-                                ", ".join("%s %s" % (x[0], x[1]) for x in _z["erstabruf"]) or "-", _z["tageswert"], _z["ohne_wert"],
-                                (" · Fehler " + ", ".join(_z["fehler"])) if _z["fehler"] else "")
-                except Exception as exc:                     # noqa: BLE001
-                    logger.warning("Umlauf-Zusatz nicht gepflegt: %s", exc)
+                # E-212 P-b (01.12.2026): Umlauf-VERLAUF aus -> nur Tageswert (CoinGecko § 6.1); Zusatz-Coins und Verwaesserung entfallen,
+                # die NB-Betriebskopie wird gekuerzt (nur mit Marke _nur_betrieb), verw_universum geleert (nur am Betriebsgeraet)
+                import agent.umlauf_cache as _UC
+                if not _UC.verlauf_an():
+                    try:
+                        _k = _UC.kuerze(_ziel)
+                        _a = _UC.kuerze_ablage(_os.path.dirname(_os.path.abspath(_ziel)))
+                        if _k is None:                       # Gegenpruefung 01.12.: Betriebsgeraet ohne Marke = waechst still weiter
+                            from api.bitpanda_kurse import ist_betriebsgeraet as _ibg
+                            if _ibg(_os.path.dirname(_os.path.abspath(_ziel))):
+                                logger.warning("Umlauf (E-212): %s traegt am Betriebsgeraet KEINE Marke _nur_betrieb - nicht gekuerzt, "
+                                               "der Verlauf waechst weiter. Datei pruefen (baue_nb_umlaufmenge.py)", _ziel)
+                        logger.info("Umlauf nur Tageswert (E-212): %s · Verwaesserungsablage %s",
+                                    ("geloescht %d Werte, %d Zusatz, bleiben %d" % (_k["umlauf"], _k["zusatz"], _k["bleiben"]))
+                                    if _k is not None else "nicht gekuerzt (keine Betriebskopie)",
+                                    ("%d Zeilen geleert" % _a) if _a is not None else "unberuehrt")
+                    except Exception as exc:                 # noqa: BLE001
+                        logger.warning("Umlauf kuerzen (E-212) fehlgeschlagen: %s", exc)
+                else:
+                    # P22b (15.10.2026): Zusatz-Coins ausserhalb Binance - eigene Tabelle, nur fuer die Verwaesserung (Spot §57)
+                    try:
+                        import agent.umlauf_zusatz as _UZ
+                        import config as _cfg22b
+                        _z = _UZ.pflege(_ziel, _cfg22b.get_watchlist())
+                        logger.info("Umlauf-Zusatz: %d Kandidaten · Erstabruf %s · Tageswert %d · ohne Wert %d%s", _z["kandidaten"],
+                                    ", ".join("%s %s" % (x[0], x[1]) for x in _z["erstabruf"]) or "-", _z["tageswert"], _z["ohne_wert"],
+                                    (" · Fehler " + ", ".join(_z["fehler"])) if _z["fehler"] else "")
+                    except Exception as exc:                 # noqa: BLE001
+                        logger.warning("Umlauf-Zusatz nicht gepflegt: %s", exc)
         except Exception as exc:                             # noqa: BLE001
             logger.warning("Freier Umlauf nicht auffrischbar: %s", exc)
 

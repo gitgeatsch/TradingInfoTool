@@ -10,7 +10,8 @@ die Klasse ``Wert`` hier ist DERSELBE Code):
                PLUS die GEHALTENEN Coins ausserhalb Binance mit >= 400 Kerzen in der Produktion (Uebernahmeregel §42.1). Ohne Stablecoins
                (Median |Tagesrendite| < 0,2 %), Sonderwerte und Kern
     Klasse     Marktwert-Rang (Umlauf CoinGecko x Schluss): H = Rang <= 30 an t, t-1M, t-2M und >= 730 T Daten; M <= 100; S Rest; ohne
-               Umlauf die Umsatz-Klasse. ⚠️ Fehlt der Umlauf eines VORMONATS (NB-Reihe erst ab 09/2026), gilt der Umlauf am Stichtag -
+               Umlauf die Umsatz-Klasse. ⚠️ SEIT E-212 (01.12.2026) IMMER der Umlauf des Stichtags, auch fuer die Vormonate
+               (gemessen 0,2 % anderes Fuenftel; die NB-Reihe haelt nur noch den Tageswert, CoinGecko § 6.1). ⚠️ Fehlt der Umlauf eines VORMONATS (NB-Reihe erst ab 09/2026), gilt der Umlauf am Stichtag -
                dieselbe Ersatzregel wie in der Messung vor 21.09.2025 (Spot §48.6: mit ihr 0 Abweichungen, ohne sie H 24 -> 0)
     Wert       ohne F9: Mittel der Perzentile in der Zelle (Stichtag x Klasse) von F1 Tiefe unter dem Hoch (unten), F2 Tage seit dem
                Hoch (oben), F8 Alter = Tage seit dem ersten Kurs DER REIHE (oben); ein Merkmal zaehlt in Zellen mit >= 10 Coins; F1/F2
@@ -50,6 +51,10 @@ FENSTER_T = 420                          # Rechenfenster; Stammsatz bis t - FENS
 MIN_KERZEN = 400                         # Uebernahmeregel = MESSgrenze (lade_messreihen.MIN_KERZEN)
 STABIL = 0.002                           # Median |Tagesrendite| darunter = Stablecoin (s3_stufe1.stabil)
 LETZTER_TAG = 5                          # bis zum 5. wird gewartet, dann gerechnet mit dem, was da ist
+STICHTAG_NACH_T = 31                     # E-212 C5: Umlauf NACH dem Stichtag hoechstens so viele Tage spaeter (Zwischenspeicher am NB;
+                                         # 31 statt 7 nach der Gegenpruefung: nach einer NB-Pause ueber den 7. hinaus fiele sonst
+                                         # JEDER Umlauf weg - Normalfall ist t+1 bis t+4)
+UMLAUF_MINDESTANTEIL = 0.5               # E-212: hat weniger als die Haelfte des Universums einen Umlauf, wird NICHT gerechnet
 ZUORDNUNG_TOLERANZ = 0.03                # D5: Tagesschluss Produktion / Binance-Reihe im Median ausserhalb 0,97-1,03 = anderer Coin
 # s3_stufe1.SONDER (Fiat, Gold, Wrapped, Stablecoins mit Namen, Kern) - dieselbe Liste wie in der Messung
 SONDER = {"AEUR", "AUD", "EUR", "EURI", "GBP", "PAXG", "WBTC", "WBETH", "BNSOL", "BFUSD", "BUSD", "FDUSD", "PAX", "TUSD", "USD1", "USDC",
@@ -445,14 +450,31 @@ def lauf(conn_prod, ordner: str, watchlist: list, heute: date | None = None, htt
         cgh = _umlauf(ordner)
 
         def umlauf(s, m):
+            # E-212 C5 (01.12.2026): IMMER der Umlauf des Stichtags, auch fuer t-1M und t-2M - die Ersatzregel §48.6 gilt dauerhaft.
+            # Gemessen (Voranalyse_Scheideweg §24.15): 0,2 % anderes Fuenftel gegen die volle Reihe; die NB-Reihe haelt nur noch den
+            # Tageswert (CoinGecko § 6.1). ``m`` bleibt in der Signatur, weil ``Wert`` je Vormonat fragt.
             r = cgh.get(s)
             if r is None:
                 return np.nan
-            h = _asof(r, m)
-            if h is None:
-                h = _asof(r, pd.Timestamp(t))       # ⚠️ Ersatzregel §48.6: Vormonat ohne Umlauf -> Umlauf am Stichtag
+            h = _stichtag_wert(r, pd.Timestamp(t))
             return h if h is not None else np.nan
         W = Wert(K, U, ausschluss | (set(K.columns) - set(stamm)), umlauf, stamm=stamm, erst=erst)
+        # E-212 (Gegenpruefung 01.12.): ohne Umlauf faellt ein Coin STILL in die Umsatz-Klasse - fehlt er fuer die Mehrheit (Zwischen-
+        # speicher leer oder zu alt), waere das eine andere Regel (gemessen 24,6 % andere Fuenftel). Dann warten bzw. Fehler, keine Mail.
+        _mit = sum(1 for s in W.X.columns if umlauf(s, pd.Timestamp(t)) == umlauf(s, pd.Timestamp(t)))
+        if len(W.X.columns) and _mit < UMLAUF_MINDESTANTEIL * len(W.X.columns):
+            grund_u = "Umlauf am Stichtag nur fuer %d von %d Coins (Zwischenspeicher leer oder aelter als %d T nach dem Stichtag)" % (
+                _mit, len(W.X.columns), STICHTAG_NACH_T)
+            c.execute("INSERT INTO protokoll VALUES (?,?,?,?)", (jt, "-", "abbau umlauf", grund_u))
+            if heute.day < LETZTER_TAG:
+                c.execute("INSERT OR REPLACE INTO abbau_lauf (stichtag, am, status, fehlend) VALUES (?,?,?,?)",
+                          (t.isoformat(), jt, "wartet", json.dumps([grund_u])))
+                c.commit()
+                erg.update(status="wartet", fehlend=[grund_u])
+                return erg
+            c.commit()
+            erg.update(status="fehler", fehler=grund_u)
+            return erg
         z = W.fuenftel(pd.Timestamp(t)).set_index("sym")
         if mit_tabelle:                                      # Pruefstand: das ganze Universum, nicht nur der Bestand
             erg["_tabelle"] = z.reset_index()
@@ -525,6 +547,18 @@ def _asof(r: pd.Series, m) -> float | None:
     if len(x) and (m - x.index[-1]).days <= 7 and x.iloc[-1] > 0:
         return float(x.iloc[-1])
     return None
+
+
+def _stichtag_wert(r: pd.Series, t) -> float | None:
+    """E-212 C5: der Umlauf am Stichtag ``t`` - der juengste Wert bis ``t`` (hoechstens 7 T alt, wie ``_asof``); gibt es keinen, der
+    erste Wert NACH ``t`` innerhalb von ``STICHTAG_NACH_T`` Tagen. Der zweite Fall ist der Normalfall am NB: der Lauf rechnet am 2.
+    bis 5., und der Zwischenspeicher haelt nur den Wert des Tages."""
+    h = _asof(r, t)
+    if h is not None:
+        return h
+    x = r[t: t + pd.Timedelta(days=STICHTAG_NACH_T)]
+    x = x[x > 0]
+    return float(x.iloc[0]) if len(x) else None
 
 
 def _umlauf(ordner: str) -> dict:
@@ -647,14 +681,26 @@ def stand(ordner: str, heute=None) -> dict:
             except Exception:                                    # noqa: BLE001
                 rhy = []
         return {"ablage": True, "laeufe": n, "letzter": tuple(l) if l else None, "stamm": st[0] or 0, "stamm_binance": st[1] or 0, "letzte": letzte,
-                "verw_staerkstes": verw, "verw_rhythmus": rhy}
+                # E-212: ohne Umlauf-Verlauf None statt [] - die Statusseite zeigte sonst "staerkstes Fuenftel: keine"
+                "verw_staerkstes": verw if _verw_an() else None, "verw_rhythmus": rhy}
     finally:
         c.close()
+
+
+def _verw_an() -> bool:
+    try:
+        from agent import verwaesserung as VW
+        return VW.aktiv()
+    except Exception:                                        # noqa: BLE001
+        return False
 
 
 def verw_am_stichtag(ordner: str, t: str, liste: list, heute=None) -> dict:
     """P22: {Bestandsymbol: (log-Wachstum 90 T, Fuenftel)} fuer die Zeilen ``liste`` (abbau_fuenftel: symbol, reihe, ...) am Stichtag.
     ``heute`` (30.10.2026): Vorgabe der echte Tag (Rhythmus-Text in der Mail); der Pruefstand P22c setzt seinen festen Stichtag."""
+    from agent import verwaesserung as _VW0
+    if not _VW0.aktiv():                                     # E-212: ohne Umlauf-Verlauf keine Verwaesserung in der Mail
+        return None
     p = os.path.join(ordner, ABLAGE)
     if not os.path.exists(p):
         return {}

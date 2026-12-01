@@ -1821,7 +1821,7 @@ Jede Handlungsmail trägt Fakten, die **nichts auslösen und nichts sperren** (V
 |---|---|---|---|
 | **Termin** | REGEL0 | CPI, Arbeitsmarkt, FOMC ab 2 h vor dem Einstieg bis zum Ausstieg, Ortszeit, Abstand | BTC 2 h ×1,8 (CPI) / ×1,5 / ×2,3 (FOMC), 24 h ×1,1; für REGEL0 nicht belegt (Schritt7 §23.53) |
 | **Makro** | REGEL0, B1, B3, B4 | lang/kurz, Treiber, Tendenz, Hinweis auf die ATR | Richtung und Risiko-Bremse nicht belegt (§51.7, Schritt7 §23.56) |
-| **Verwässerung** | REGEL0, B1, B3, B4 | Umlaufmenge 90 T, Fünftel, Rhythmus | Spot §54–§57 |
+| **Verwässerung** | ~~REGEL0, B1, B3, B4~~ **aus seit E-212** (01.12.2026: CoinGecko erlaubt keinen gespeicherten Verlauf) | Umlaufmenge 90 T, Fünftel, Rhythmus | Spot §54–§57 |
 | **Prüfblock** | REGEL0 | erste Zeile *„gemessen: trennt nicht – nicht danach handeln“* | N4/N5 (Schritt7 §23.51) |
 
 **Drei Zustände überall:** Wert · kein Wert · **NICHT ABGEFRAGT / NICHT VERFÜGBAR**. Der dritte sieht nie wie der zweite aus. Ein scheiternder Lieferant hält keine Mail auf.
@@ -5375,6 +5375,8 @@ eine Messung einen Befund um, die ihn zuerst reproduziert (zuletzt 2.672,
 | 1 | **Reproduziert wird auf der GRÖSSE des registrierten Befunds**, nicht auf einer neuen. Wer als Schritt 0 eine andere Kennzahl ansetzt, hat nichts reproduziert. Er hat etwas Neues gemessen und hält den Unterschied fälschlich für einen Widerspruch | L2-a Schritt 0 (E-149/E-151): „an gegen alle“ statt E-126s S1 |
 | 2 | **Der Ertrag beginnt NACH dem Zeitpunkt der Information.** Bei Quellen mit gröberem Takt (Wochen gegen Tage) ist der Startpunkt die erste Beobachtung **nach** dem Stichtag, nie die letzte davor | p92b/V3: Der CMC-Ertrag begann bis zu 6 T vor dem Stichtag und drückte das Ergebnis künstlich (Berichtigung E-149) |
 | 3 | **Ein historischer Rang braucht die historische Größe.** Die heutige Umlaufmenge auf die Vergangenheit angewandt ist ein Vorgriff. Tokens mit großen Freigaben stehen dann zu hoch (ENA 2024-06: Rang 9 statt 61). Vor jeder Messung mit Marktwert-Klassen den Rang gegen eine zeitrichtige Quelle (CMC-Wochen) prüfen | L1-c-Ursache (E-151): A1-Top-30 ohne den Vorgriff nicht trennbar |
+
+**Betrieb B4 (E-212, 01.12.2026):** die B4-Klasse nimmt für t−1M und t−2M den Umlauf des **Stichtags** — im Betrieb kein Vorgriff (am Stichtag bekannt), aber eine Näherung des Vormonatsrangs, gemessen 0,2 % anderes Fünftel (Voranalyse_Scheideweg §24.15). Für **Messungen** gilt Regel 3 unverändert.
 
 **Umsetzung von Regel 3 (26.10.2026, E-153/E-154):**
 - `mk_messung.RANG_QUELLE` hat die Vorgabe `"cmc"`: Marktwert zeitrichtig aus den CMC-Wochen. Rangkorrelation zu CMC 0,997.

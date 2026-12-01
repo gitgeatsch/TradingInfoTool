@@ -1622,6 +1622,91 @@ NB-Export. Nichts entschieden, nichts gebaut.
 
 **Entschieden und gebaut 30.11. (E-211; Nutzer: *„W3-a: eigene Kerzen“*):** wie oben; aus der Gegenprüfung dazu: Platzhalter-Kerzen (Schnappschuss, Rekonstruktion) werden ersetzt, Datenfrische-Grenze 2 Kalendertage, „Bitpanda-Kurs eingefroren“ als Ersatz der Kursangaben-Wache. Wirksam nach dem NB-Pull.
 
+### 24.15 Strom C: der freie Umlauf von CoinGecko — was ihn braucht, was er braucht, Ersatz (01.12.2026; Nutzer: *„G22 Umlauf CoinGecko“*)
+
+**Ausgangslage** (§24.13): § 6.2 der CoinGecko-Bedingungen verbietet Speichern und Ableiten außer 24-h-Caching (§ 6.1). Der Job
+`externe_reihen` (06:35) hängt je Tag einen Wert an `data/umlaufmenge_cg.db` (NB seit 08.09.2026, nie gekürzt); `umlauf_zusatz` holt
+für Coins außerhalb Binance beim Erstabruf 365 Tage. Die Nennung *„Powered by CoinGecko“* (4.1.3) fehlt bis heute in Mail und
+Statusseite (Suche im Code: kein Treffer).
+
+**Wer liest den Umlauf** (Code gelesen 01.12.):
+
+| Leser | wofür | braucht | Rolle |
+|---|---|---|---|
+| **Spot B4** (`spot_abbau.Wert.klassen`, läuft seit 14.10.) | Klasse H/M/S nach Marktwert-Rang (Umlauf × Schluss) an t, t−1M, t−2M; ohne Umlauf gilt die Umsatz-Klasse | Umlauf **am Stichtag** (Ersatzregel §48.6 nimmt ihn auch für die Vormonate) | **S** |
+| **Verwässerung** (`verwaesserung`, P22) | Umlauf heute gegen vor 90 Tagen, Fünftel in der B4-Klasse; Faktzeile in REGEL0-Signal (*„beim Kauf“*, Nutzer 15.10.), B1, B3, B4 und Statusseite; Ablage `verw_universum` je Stichtag | **90 Tage Reihe** je Coin, täglich (Mails zwischen den Stichtagen lesen den Wert *heute*) | F |
+| Dashboard `asset_lage` | Verwässerung als Fakt | wie oben | A (Schalter aus) |
+| `turnover`/`umschlag_frei` | nicht im Betrieb (`live_groesse`); `turnover` live rechnet mit Coin Metrics `SplyCur`, nicht CoinGecko | — | — |
+
+**Gemessen 01.12. — wie stark hängt B4 an der gespeicherten Historie?** (Messbasis Desktop bis 20.09.2026, nur lesend, alle drei
+Datenbanken vorher/nachher prüfsummengleich; `G22_Umlauf_01_12/g22c_b4_umlauf.py` → `.txt`). Bezug = B4 wie gemessen und betrieben
+(volle CoinGecko-Reihe). Alle zehn Monatsstichtage 12/2025–09/2026, 3.708 Stichtag-Coins:
+
+| Variante | anderes Fünftel | andere Klasse | Wechsel am unteren Fünftel (= Mail) |
+|---|---|---|---|
+| **V1 nur der Umlauf des Stichtags** (auch für t−1M, t−2M) | **6 (0,2 %)** — 8 von 10 Stichtagen **0** | 2 | 2 (beide 12/2025) |
+| **V2 ganz ohne Umlauf** (Umsatz-Klasse = Weg C3) | **912 (24,6 %)** | 759 | 192 (≈ 19 je Stichtag) |
+
+**Gegenweg** (`g22c_gegenweg.py`, ohne die B4-Klasse, direkt aus Umlauf und Binance-Schluss): Marktwert-Rang am Vormonat mit dem
+Umlauf des Vormonats gegen den des Stichtags — **64 von 7.310 (0,88 %)** springen über eine der Grenzen 30/100; für die Klasse zählt
+nur die 30 an t−1M/t−2M, daher in B4 nur 2 Klassenwechsel. Stimmig mit §48.6 (01.08./01.09.: 0 Abweichungen).
+
+⇒ **B4 braucht keine Umlauf-Historie**, nur den Wert am Stichtag — das ist mit einem 24-h-Zwischenspeicher zu haben.
+⇒ **Ohne Umlauf ist B4 eine andere Regel** (jedes vierte Fünftel anders) — C3 bleibt Neubau-Arbeit (P2/P3), nicht P1.
+⇒ **Die Verwässerung braucht die Historie** (90 T) — mit CoinGecko geht das nur mit Erlaubnis.
+
+**Ersatzquellen** (Recherche 01.12., nur Bedingungs- und Dokuseiten, je Quelle höchstens ein Probeabruf; [V] = an der Primärseite
+geprüft): **keine kostenlose Quelle** liefert den freien Umlauf für ~350 Binance-Werte **und** erlaubt das Speichern ausdrücklich.
+
+| Quelle | Umlauf | Speichern | Urteil |
+|---|---|---|---|
+| Coin Metrics Community (CC BY-NC 4.0) | nein — `SplyCur` = ausgegebene Menge, 139 Werte; `SplyFF` nicht in Community [V] | erlaubt (nicht kommerziell, mit Namensnennung) | GRÜN Lizenz, ROT Größe/Abdeckung |
+| Mobula (Schlüssel, 10.000 Credits/Monat) | `circulating_supply`, nur aktuell [V] | Bedingungen schweigen (*„personal or commercial purposes“*) [V] | GRÜN/GELB; Abdeckung Binance-Kleinwerte ungeprüft; täglich 350 Werte ≈ 10.500 Credits/Monat (knapp drüber) |
+| LiveCoinWatch (Schlüssel) | `circulatingSupply` [V] | schweigen; Link auf jeder Anzeige Pflicht [V] | GELB |
+| Coinranking (Schlüssel) | aktuell frei [V] | Löschpflicht bei Vertragsende (§ 8.3b) [V] | GELB |
+| CoinLore (ohne Schlüssel) | `csupply` [V] | Nutzungsbedingungen verbieten Bots und Kopieren [V] | GELB/ROT |
+| CoinPaprika frei | im Free-Plan **kein** Umlauf-Feld [V] | — | ROT |
+| CoinCap, CoinDesk/CryptoCompare (frei seit 21.05.2026 eingestellt), Börsen-APIs, DefiLlama | — | verboten bzw. Feld fehlt [V] | ROT |
+| CoinMarketCap Basic, SoSoValue, CryptoRank, Messari | teils | Vertragstext nicht lesbar | GELB, ungeprüft |
+
+⚠️ Jeder Quellenwechsel ändert die **Messgröße**: B4 (E-101) und die Verwässerung (§54.1, +5,8 Pp) sind mit dem CoinGecko-Umlauf
+gemessen; die Anbieter zählen den Umlauf verschieden (Sperren, Treasury). Vor einem Wechsel: Abdeckung am NB und R-R11 (Fünftel und
+Befund auf der neuen Quelle reproduzieren).
+
+**Wege, getrennt nach den beiden Lesern** (eine Entscheidung je Frage):
+
+*Frage C-B4 — die B4-Klassen:*
+
+| Weg | was | Auswirkung | Aufwand |
+|---|---|---|---|
+| **C5 Stichtag-Wert als 24-h-Zwischenspeicher** (neu, gemessen) | B4 nimmt nur den jüngsten Umlauf (Ersatzregel §48.6 dauerhaft); der Job überschreibt je Tag den Vortageswert statt anzuhängen | B4 praktisch unverändert (0,2 % anderes Fünftel, 2 Mail-Wechsel in 10 Monaten); das *Speichern* ist erledigt; die **Ableitung** (gespeicherte Fünftel in `spot_betrieb.db`) bleibt GELB | klein (Job, `spot_abbau.umlauf`, Prüfpaket, NB-Kontrolle) |
+| C2 Ersatzquelle (Mobula) | B4 auf Mobula-Umlauf | nichts ausdrücklich erlaubt, nur nicht verboten; Abdeckung und R-R11 erst messen | mittel bis groß |
+| C3 Umsatz-Klasse | kein Umlauf mehr | **andere Regel** (24,6 %) — R-R9, neu messen | P2/P3 |
+| C4 lassen bis P3 | nichts | Risiko ROT bis GELB bleibt und wächst (je Tag +1 Punkt je Coin) | keiner |
+
+*Frage C-V — die Verwässerung* (folgt nach C-B4): **V1** Anfrage an CoinGecko (du schreibst, Entwurf von mir; bis zur Antwort bleibt
+die Reihe), **V2** Verwässerung aus der Mail nehmen (Faktzeile fällt in 4 Mails und auf der Statusseite weg; der Wunsch vom 15.10.
+*„immer die Verwässerung auch beim Kauf“* ginge verloren), **V3** eigene Reihe aus Mobula (GELB, Abdeckung + Nachmessung §54.1),
+**V4** Coin Metrics `SplyCur` (GRÜN, aber andere Größe und ≤ 139 Werte, Nachmessung). Dazu unabhängig von beiden: **die Nennung
+„Powered by CoinGecko“**, solange irgendein CoinGecko-Wert läuft (Kurs-Rückfall, `/search`, Umlauf) — Pflicht, klein.
+
+**Die beiden Fragen hängen zusammen:** C5 allein spart kein Speichern, solange die Verwässerung 90 Tage liest — die Reihe am NB
+kann erst schrumpfen, wenn C-V entschieden ist. Deshalb als **ein** Entscheid mit drei Paketen:
+
+| Paket | jetzt | danach | Auswirkung |
+|---|---|---|---|
+| **P-a Anfrage mit Frist** (Empfehlung) | Nennung „Powered by CoinGecko“ in Mail und Statusseite; C5 bauen (B4 hängt nur noch am Tageswert); Anfrage an CoinGecko (du schickst, Entwurf von mir) | **Frist 31.12.2026**: ohne schriftliches Ja Verwässerung aus (V2) und NB-Reihe auf den jüngsten Wert kürzen (unwiderruflich); die Verwässerung geht mit V3/V4 ins Zielbild (P2) | bis 31.12. bleibt das Risiko, aber mit Ende; B4 unverändert; Faktzeile bleibt bis dahin |
+| P-b sofort sauber | Nennung, C5, Verwässerung aus, NB-Reihe kürzen | — | Speichern sofort beendet; Faktzeile *„beim Kauf“* fällt sofort weg; Kürzung unwiderruflich |
+| P-c lassen bis P3 | nur die Nennung | Frage geht in den Neubau | nichts bricht; Speichern und Ableiten laufen weiter und wachsen |
+
+**Empfehlung P-a:** Die Anfrage kostet nichts und kann alles lösen; C5 ist gemessen wirkungslos auf B4 und macht B4 unabhängig von der
+Antwort; die Frist verhindert, dass ein Schweigen zum Dauerzustand wird (P1 = Abschließen). Mobula (V3) ist nicht besser gestellt
+als CoinGecko mit Anfrage — nur nicht ausdrücklich verboten — und kostete eine Nachmessung.
+
+Nichts entschieden, nichts gebaut.
+
+**Entschieden und gebaut 01.12. (E-212; Nutzer: *„P-b sofort“*):** P-b wie oben. Aus der Gegenprüfung dazu: B4 nimmt einen Umlauf bis 31 T nach dem Stichtag (NB-Pause) und rechnet nicht, wenn die Mehrheit keinen hat; der Einspieler der Historie ist gesperrt; abgeleitete Kennzahlen der Zuordnung geleert. Offen: Historien-Kopien im Austauschordner und am NB, Desktop-Messbasis (wie K5). Wirksam nach dem NB-Pull.
+
 ## 25. Altcode-Bestandsaufnahme — und die Frage Umbau oder Neubau (29.11.2026)
 
 Nutzer 29.11.: *„nach dem Punkt Datenquellen abschalten sollten wir uns überlegen ob ein weiterer Umbau des Systems sinnvoll ist oder wir

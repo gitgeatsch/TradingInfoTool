@@ -3257,3 +3257,48 @@ Datenfrische-Meldung, quick_check ok. **Unabhängige Gegenprüfung:** kein hoher
 Platzhalter ersetzen, Grenze 2 Tage, Ausfall/unvollständig benennen, Rückfall bei Importfehler auf AUS; Betriebshinweis
 „Schalterdatei und Code nur zusammen“ steht in der Pull-Anleitung (App vor dem Pull beenden). Volle Suite 3.756 Prüfungen, 3 rot — dieselben drei bekannten aus G23; Paket Standard-DB grün.
 **Wirksam am NB erst nach Pull und Neustart** (NB-Kontrolle K-W3A-1).
+
+
+# E-212 · P-b: CoinGecko-Umlauf nur noch als Tageswert, Verwässerung aus, Nennung „Powered by CoinGecko“ (01.12.2026)
+
+Nutzer 01.12.: *„G22 Umlauf CoinGecko“* → Voranalyse §24.15 (Pakete P-a, P-b, P-c) → *„P-b sofort“*.
+
+**Befunde (§24.15):** CoinGecko § 6.2 verbietet Speichern und Ableiten, erlaubt ist nur Caching (§ 6.1, 24 h). Leser des Umlaufs:
+B4-Klassen (S) und Verwässerung (F, 90 T). **Gemessen** (10 Stichtage, 3.708 Coins): B4 mit nur dem Umlauf des Stichtags 0,2 %
+anderes Fünftel, ganz ohne Umlauf 24,6 %; Gegenweg 0,88 % Grenzwechsel. Keine freie Ersatzquelle liefert den freien Umlauf mit
+ausdrücklich erlaubtem Speichern (Recherche zwölf Anbieter).
+
+**Entschieden und gebaut** (`agent/umlauf_cache.py`; Schalter `coingecko_umlauf_verlauf` **AUS**, Datei und Vorgabe):
+- **C5 — B4 nimmt den Umlauf des Stichtags** auch für t−1M und t−2M (Ersatzregel §48.6 dauerhaft; `spot_abbau._stichtag_wert`:
+  jüngster Wert bis t, höchstens 7 T alt, sonst der erste **nach** t binnen 31 T — am NB der Normalfall, Lauf am 2.–5.). ⚠️ Berührt
+  Prüfregel 3 vom 26.10. (*„historischer Rang braucht die historische Größe“*): im Betrieb **kein Vorgriff** (am Stichtag bekannt),
+  aber eine Näherung des Vormonatsrangs — gemessen 0,2 %. Hat weniger als die Hälfte des Universums einen Umlauf, rechnet B4
+  **nicht** (bis zum 5. *wartet*, danach *fehler*, keine Mail) — sonst fiele alles still in die Umsatz-Klasse (andere Regel).
+- **Kürzung am NB** (Job `externe_reihen` 06:35, nach dem Tageswert): nur in der Datei **mit Marke `_nur_betrieb`** — je Coin der
+  jüngste Wert (≤ 7 T), `umlaufmenge_zusatz`/`abruf_zusatz` leer, aus dem Verlauf abgeleitete Kennzahlen der Zuordnung (Punkte,
+  Sprünge) geleert; `secure_delete`, VACUUM bei der großen ersten Kürzung. `verw_universum`/`verw_grenzen` in `spot_betrieb.db`
+  geleert (nur am Betriebsgerät), `abbau_fuenftel` bleibt. **Unwiderruflich** (so entschieden). Die Desktop-Messbasis (ohne Marke)
+  wird nie angefasst.
+- **Verwässerung aus:** jeder Eingang (`fakt`, `mailteil`, `speichere`, `stand_bestand`, `rhythmus_bestand`, B4-Mail, Statusseite,
+  Dashboard, Teilexport) schweigt; der Erstabruf der Zusatz-Coins (365 T) hat einen Riegel in `umlauf_zusatz.pflege` selbst; der
+  Einspieler `ergaenze_umlauf_nb` verweigert sich, der Export bietet ihn nicht mehr an. Der Code bleibt für eine neue Entscheidung.
+- **Nennung „Powered by CoinGecko“** (§ 4.1.3) unter jeder Mail (Text und HTML) und am Ende der Statusseite.
+- Statusseite „Quelle CoinGecko: Umlauf-Verlauf + Verwässerung (E-212)“ = aus; NB-Export `freier_umlauf.e212` (Schalter, Marke,
+  Zeilen, ältester Tag, Zusatz, Ablage, Sicherungen) mit Auffälligkeit, wenn die Kopie mehr als den Tageswert hält, am Betriebsgerät
+  keine Marke trägt oder Einspieler-Sicherungen mit Historie daneben liegen; Warnzeile im Log ohne Marke.
+
+**Geprüft:** neues Paket `Umlaufcache` 24 (Kürzung mit Bytes-Nachweis, Folgetag ohne VACUUM, Schutz Messbasis, beide Schalterwege,
+Ablage, B4-Stichtagswert mit Grenzen, Mehrheitsriegel, jeder Verwässerungs-Eingang aus/an, Riegel im Abruf und im Einspieler,
+Mail/Statusseite, Job, Export, Prüfpfad als Mangel). **25 Mutationen, jede rot.** Probe gegen die NB-Kopie im Austauschordner
+(Wegwerfkopie): 5.603 → 374 Werte (einer je Coin), integrity ok, von 1.582 gelöschten Werten keiner mehr in den Bytes; Originale
+unverändert. Bestehende Prüfungen der Verwässerung (Paket Verwaesserung mit den Prüfständen P22/P22b/P22c/P22u, AssetLage) laufen
+gegen eine Wegwerf-Schalterdatei mit Verlauf AN (`_schalter_an`; Prüfstände im eigenen Prozess über `TIT_PRUEF_QUELLEN_SCHALTER`,
+im Betrieb ein Mangel); p22b liest den Job-Abschnitt an der neuen Einrückung; Quellenschalter-Soll auf „alle neun aus“;
+`pruefstand_asset_lage` E-172: alle Sicherungsstände altern (der Name trägt den echten Tag, am 01.12. fiel einer aus dem Muster).
+**Unabhängige Gegenprüfung:** 9 Befunde, eingearbeitet: Einspieler gesperrt + Export ohne Angebot (hoch), B4 nach NB-Pause (31 T +
+Mehrheitsriegel), Warnung ohne Marke, Teilexport „AUS“, abgeleitete Kennzahlen, VACUUM nur bei großer Kürzung, Prüfpfad als Mangel,
+Prüflücken (Bytes mit Nachkommastellen, Endmarke als Code). Volle Suite 3.779 Prüfungen, 3 rot (die bekannten: Rückverweis 260 Dokumente, O54, AERO-Messreihe), Standard-DB grün.
+
+**Offen, eigene Fragen:** Kopien mit Historie außerhalb der Kürzung — im Austauschordner `umlauf_ergaenzung.db` (7,7 MB) und
+`umlaufmenge_cg.db` (22.09.), am NB ggf. `data/umlaufmenge_cg.vor_ergaenzung_*.db` (zeigt der Export); die Desktop-Messbasis
+(wie K5). Löschen nur auf Nutzer-Ja. **Wirksam am NB erst nach Pull und Neustart** (NB-Kontrolle K-UML-1).

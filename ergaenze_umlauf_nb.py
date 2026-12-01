@@ -75,7 +75,19 @@ def pruefen(quelle: Path, ziel: Path = ZIEL_VORGABE) -> dict:
     return aus
 
 
+def gesperrt() -> bool:
+    """E-212 P-b (01.12.2026): mit ``coingecko_umlauf_verlauf`` AUS haelt der Betrieb nur den Tageswert - eine Ergaenzung mit
+    Historie waere genau das Speichern, das abgeschaltet wurde. Der Einspieler verweigert sich dann (Trockenlauf und Einspielen)."""
+    try:
+        import agent.umlauf_cache as _UC
+        return not _UC.verlauf_an()
+    except Exception:                                            # noqa: BLE001
+        return True
+
+
 def einspielen(quelle: Path, ziel: Path = ZIEL_VORGABE, jetzt: dt.datetime | None = None) -> dict:
+    if gesperrt():
+        raise RuntimeError("Umlauf-Verlauf aus (quellen_schalter coingecko_umlauf_verlauf, E-212) - keine Ergaenzung")
     jetzt = jetzt or dt.datetime.now(dt.timezone.utc)
     if not ziel.exists():
         raise SystemExit("⛔ %s fehlt" % ziel)
@@ -134,6 +146,10 @@ def einspielen(quelle: Path, ziel: Path = ZIEL_VORGABE, jetzt: dt.datetime | Non
 
 def main() -> int:
     nur = "--nur-pruefen" in sys.argv
+    if gesperrt():
+        print("⛔ GESPERRT seit E-212 (01.12.2026): der CoinGecko-Umlauf wird nur noch als Tageswert gehalten "
+              "(quellen_schalter coingecko_umlauf_verlauf aus) - keine Ergaenzung mit Historie")
+        return 3
     pfade = [a for a in sys.argv[1:] if not a.startswith("--")]
     quelle = Path(pfade[0]) if pfade else finde_quelle()
     if not quelle or not quelle.exists():

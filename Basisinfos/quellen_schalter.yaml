@@ -23,3 +23,6 @@ yahoo_wertpapierkurse: false    # aus = refresh_aktien_ohlc (05:30) und Nachlade
 
 # --- E-207 K4 (30.11.2026): Momentkurse der Wertpapiere kommen von Bitpanda -> AUS ---
 yahoo_momentkurse: false        # refresh_securities_prices (15 min) und Server-Knopf "Preise"; Ersatz Bitpanda (E-207), Nutzer: "Ja, K4 bauen"
+
+# --- E-212 P-b (01.12.2026): CoinGecko-Umlauf nur als Tageswert (24-h-Zwischenspeicher, CoinGecko § 6.1) -> Verlauf AUS ---
+coingecko_umlauf_verlauf: false # aus = kein Erstabruf 365 T (umlauf_zusatz), keine Verwaesserung, NB-Reihe auf den juengsten Wert gekuerzt; B4 nimmt den Umlauf des Stichtags, Nutzer: "P-b sofort"

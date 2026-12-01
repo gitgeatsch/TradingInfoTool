@@ -817,7 +817,9 @@ kontrollen:
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: je 15 min 'Wertpapier-Preis-Refresh: Quelle aus (quellen_schalter yahoo_momentkurse, E-207 K4)'; Ampel yfinance ohne neuen Momentkurs-Abruf (Kerzen 05:30 refresh_aktien_ohlc duerfen weiter buchen); price_cache seit Neustart ohne quelle=yahoo; Wertpapierkurse frisch von Bitpanda (Bitpanda-Kurse: 64/64); Statusseite 'Quelle Yahoo: Momentkurse Wertpapiere' = 'aus (Bitpanda)', Schalterdatei in Ordnung; Portfoliowert-Tageswert ohne neue 'gestoert'-Meldung"
     faellig_bis: "2026-12-14"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-12-01"
+    beleg: "NB-Export 01.12.: 58 Zeilen 'Wertpapier-Preis-Refresh: Quelle aus (quellen_schalter yahoo_momentkurse, E-207 K4)' 30.11. 06:25-20:26, danach (E-211) 'Quelle aus (quellen_schalter yahoo_wertpapierkurse)'; price_cache der Sicherung 01.12. 05:57 nur quelle bitpanda (+1 Altzeile ohne Quelle = juengster Wert); 'Bitpanda-Kurse: 64 zugeordnet, 64 mit Kurs'; keine 'gestoert'-Zeile; Statusseite nicht im Export (nicht eigens nachgesehen)"
   - id: K-KURS-6
     titel: "E-209 K5-a: price_cache - Fremddaten (CoinGecko, Yahoo, ohne Quelle) auf 24 h gekuerzt, Bitpanda/OKX bleiben"
     seit: "2026-11-30"
@@ -826,6 +828,17 @@ kontrollen:
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log einmal 'price_cache gekuerzt (K5-a): ~730.000 Zeilen ... (secure_delete)' kurz nach dem ersten Kursjob, danach hoechstens alle 20 h mit kleinen Zahlen; kein 'price_cache kuerzen fehlgeschlagen'; Kursjob-Laufzeit beim ersten Mal +~1 min, danach normal; DB-Sicherung des Exports: price_cache nur noch bitpanda/okx + Fremddaten der letzten 24 h + juengster je Symbol, integrity ok, gz deutlich kleiner (Probe 189 statt 238 MB); Statusseite Kurse frisch, Hebelfuehrung/Asset-Lage unveraendert"
     faellig_bis: "2026-12-14"
+    status: erfuellt
+    erfuellt_am: "2026-12-01"
+    beleg: "NB-Export 01.12.: 'price_cache gekuerzt (K5-a): 730289 Zeilen ...' 30.11. 07:17, danach 01.12. 03:19 3392 Zeilen (Abstand > 20 h); kein 'kuerzen fehlgeschlagen'; Sicherung 01.12. 05:57: quick_check ok, price_cache nur bitpanda 8.767 Zeilen ab 29.11. 20:30 (+1 Altzeile), gz 192 statt 238 MB (30.11.)"
+  - id: K-UML-1
+    titel: "E-212 P-b: CoinGecko-Umlauf nur Tageswert (coingecko_umlauf_verlauf false), Verwaesserung aus, Nennung Powered by CoinGecko"
+    seit: "2026-12-01"
+    paket: Umlaufcache
+    commit: ""
+    art: manuell
+    nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log 'Umlauf nur Tageswert (E-212): geloescht ~6.000+ Werte, ... Zusatz, bleiben ~374 · Verwaesserungsablage N Zeilen geleert' beim ersten externe_reihen-Lauf (Start oder 06:35), danach taeglich ~374 Werte; keine Zeile 'Umlauf-Zusatz:' mehr; freier_umlauf.e212: verlauf_an false, betriebskopie true, zeilen = symbole, aeltester >= Vortag, umlaufmenge_zusatz 0, verw_universum 0, sicherungen (falls genannt: Nutzerfrage Loeschen); keine Auffaelligkeit 'Umlauf E-212'; Spot-Abbau-Lauf 01.12. 'fertig' (oder schon vor dem Pull fertig) ohne 'abbau umlauf'; Mails ohne Verwaesserungszeile, mit 'Powered by CoinGecko' am Ende; Statusseite 'Quelle CoinGecko: Umlauf-Verlauf + Verwaesserung (E-212)' = aus und 'Powered by CoinGecko' am Seitenende; Teilexport 'Verwaesserung 90 T (P22): AUS (E-212 ...)'"
+    faellig_bis: "2026-12-08"
     status: offen
   - id: K-W3A-1
     titel: "E-211 W3-a: Wertpapier-Tageskerzen aus den eigenen Bitpanda-Kursen, Yahoo-Kerzen aus (yahoo_wertpapierkurse false)"
@@ -835,7 +848,9 @@ kontrollen:
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: z3_status.bitpanda_tageskerzen.yahoo_kerzen_an = false, je_wert fuer alle 17 Wertpapiere letzte = Vortag des Exports (erste Kerze 2026-11-29); Log 05:30 'Bitpanda-Tageskerzen (W3-a, E-211): ... fuer 17 Wertpapiere geschrieben', keine Zeile 'Aktien-OHLC-Refresh' oder 'Kursangaben geprueft' nach dem Pull; Tageswert der Folgetage ohne fortgeschriebene Wertpapiere (portfolio_wert_historie symbole_ohne_kurs unveraendert); keine Datenfrische-Mail zu SPY/Futures/Hedge-Index/Kursangabe; Statusseite 'Quelle Yahoo: Wertpapier-Kerzen (E-211 W3-a)' = aus"
     faellig_bis: "2026-12-07"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-12-01"
+    beleg: "NB-Export 01.12. 06:57 (NB auf 793df243, 72 h Log): z3_status.bitpanda_tageskerzen.yahoo_kerzen_an false, alle 17 Wertpapiere letzte 2026-11-30 (Vortag), je 2 Kerzen; Log 05:30 'Bitpanda-Tageskerzen (W3-a, E-211): 34 Kerzen fuer 17 Wertpapiere geschrieben (2026-11-29 bis 2026-11-30)'; nach dem Neustart 30.11. 20:33 keine Zeile 'Aktien-OHLC-Refresh'/'Kursangaben geprueft', kein yfinance-Abruf (Ampel yfinance letzter Erfolg 30.11. 04:30 UTC = alter 05:30-Lauf); portfolio_wert_historie 30.11. ohne fortgeschriebene Werte; DB-Sicherung: price_history_ohlc ab 29.11. bitpanda_tag 34. Uebergang: beim Neustart 30.11. 20:34 EINE Datenfrische-Mail 'Job datenfrische fehlgeschlagen' (kursreihe Wertpapiere: letzte Yahoo-Kerze aelter als die neue 2-Tage-Grenze, eigene Kerzen erst 05:30) - einmalig, 06:40 'alle 23 Faktenquellen frisch'"
   - id: K-Z3-1
     titel: "E-210 Z3-a: Z-3-Mail nur bei neuer Information (erste Ueberschreitung, neues Tief, erneut nach Erholung, Ende)"
     seit: "2026-11-30"

@@ -22999,6 +22999,14 @@ def paket_haltedauer() -> None:
 
 
 def paket_verwaesserung() -> None:
+    """E-212 (01.12.2026): die Verwaesserung ist im Betrieb AUS (``coingecko_umlauf_verlauf``, CoinGecko § 6.2). Ihr Code bleibt
+    fuer eine neue Entscheidung stehen und wird weiter geprueft - gegen eine Wegwerf-Schalterdatei mit Verlauf AN (auch die
+    Pruefstaende im eigenen Prozess, ueber ``TIT_PRUEF_QUELLEN_SCHALTER``). Dass sie AUS ist, prueft Paket Umlaufcache."""
+    with _schalter_an("coingecko_umlauf_verlauf"):
+        _paket_verwaesserung_kern()
+
+
+def _paket_verwaesserung_kern() -> None:
     """P22 (15.10.2026, Spot §53/§54): VERWAESSERUNG ALS FAKT IN MAIL UND STATUSSEITE.
 
     Nutzer: *"haette gerne immer die Verwaesserung auch beim Kauf"* · *"die GUI nutze ich nur zur Wartung - der Rest kommt per eMail"*.
@@ -23339,8 +23347,8 @@ def paket_spot_abbau() -> None:
     pruefe(P, "Job taeglich 07:25, eigenstaendig, Mail nur mit Schalter, Hinweis 'ausserhalb' nach Binance-SPOT",
            'id="spot_abbau"' in _bq and "minute=25," in _bq.split('id="spot_abbau"')[0][-200:] and "_G.spot_abbau_aktiv()" in _bq
            and "spot_abbau" not in _quelltext("agent/rollen_lauf.py") and _bq.count("_BL.mit_binance_spot(") == 3)
-    pruefe(P, "⚠️ Ersatzregel Umlauf (Vormonat ohne Wert -> Umlauf am Stichtag, Spot §48.6) und Kopie nur Krypto",
-           "_asof(r, pd.Timestamp(t))" in _sq_ and _sq_.count("assetklasse='krypto'") >= 4)
+    pruefe(P, "⚠️ Umlauf des Stichtags fuer alle Vormonate (Ersatzregel Spot §48.6, seit E-212 dauerhaft) und Kopie nur Krypto",
+           "h = _stichtag_wert(r, pd.Timestamp(t))" in _sq_ and _sq_.count("assetklasse='krypto'") >= 4)
     pruefe(P, "die Ablage ist eine eigene Datei, die Produktion wird nur gelesen", _SA.ABLAGE == "spot_betrieb.db"
            and "conn_prod.execute(" not in _sq_ and "conn_prod.commit" not in _sq_)
 
@@ -35116,7 +35124,11 @@ def paket_asset_lage() -> None:
     P = "AssetLage"
     import pruefstand_asset_lage as _PA
 
-    for name, ok, detail in _PA.pruefungen():
+    # E-212 (01.12.2026): der Pruefstand prueft die Verwaesserung als echten Fakt - mit Verlauf AN (Wegwerf-Schalterdatei);
+    # dass der Betrieb sie AUS hat und das Dashboard dann 'abgeschaltet' zeigt, prueft Paket Umlaufcache
+    with _schalter_an("coingecko_umlauf_verlauf"):
+        _erg = list(_PA.pruefungen())
+    for name, ok, detail in _erg:
         pruefe(P, name, ok, detail)
 
 
@@ -35749,6 +35761,342 @@ def paket_kursquelle() -> None:
         _W.aufraeumen(_t)
 
 
+class _schalter_an:
+    """E-212 (01.12.2026): Wegwerf-Schalterdatei, in der genau die genannten Schalter AN stehen, alle anderen AUS - auch fuer
+    Pruefstaende in einem EIGENEN Prozess (Umgebungsvariable ``TIT_PRUEF_QUELLEN_SCHALTER``, ``quellen_schalter.PFAD``)."""
+
+    def __init__(self, *namen):
+        self.namen = set(namen)
+
+    def __enter__(self):
+        import os
+        import tempfile
+
+        import quellen_schalter as _QS
+        self._t = tempfile.mkdtemp(prefix="quellenschalter_")
+        self.pfad = os.path.join(self._t, "quellen_schalter.yaml")
+        with open(self.pfad, "w", encoding="utf-8") as f:
+            f.write("".join("%s: %s\n" % (k, "true" if k in self.namen else "false") for k in _QS.VORGABE))
+        self._alt = _QS.PFAD
+        self._env = os.environ.get(_QS.PRUEF_UMGEBUNG)
+        _QS.PFAD = self.pfad
+        os.environ[_QS.PRUEF_UMGEBUNG] = self.pfad
+        return self
+
+    def __exit__(self, *a):
+        import os
+
+        import quellen_schalter as _QS
+        _QS.PFAD = self._alt
+        if self._env is None:
+            os.environ.pop(_QS.PRUEF_UMGEBUNG, None)
+        else:
+            os.environ[_QS.PRUEF_UMGEBUNG] = self._env
+        wegwerf.aufraeumen(self._t)
+        return False
+
+
+def paket_umlaufcache() -> None:
+    """E-212 P-b (01.12.2026, Nutzer: *"P-b sofort"*; Voranalyse_Scheideweg §24.15): der freie Umlauf von CoinGecko nur noch als
+    TAGESWERT (CoinGecko § 6.1), B4 nimmt den Umlauf des Stichtags (C5), Verwaesserung und Zusatz-Coins aus, die NB-Betriebskopie
+    wird gekuerzt, Nennung "Powered by CoinGecko" in Mail und Statusseite.
+
+    Geprueft am SEITENEFFEKT (Wegwerf-Dateien, Wegwerf-Schalterdatei, kein Netz, keine Mail): Kuerzung mit Bytes-Nachweis, Schutz der
+    Messbasis, beide Schalterwege, B4-Stichtagswert mit Grenzen, jeder Verwaesserungs-Eingang aus/an, Riegel im Abruf, Mail und
+    Statusseite, Job-Verdrahtung, Export. Jede Aussage mit Gegenprobe."""
+    P = "Umlaufcache"
+    import hashlib as _hl
+    import inspect as _in
+    import os as _os
+    import shutil as _sh
+    import sqlite3 as _sq
+    import struct as _st
+    import tempfile as _tf
+    from datetime import date as _d
+    from unittest import mock as _mk
+
+    import pandas as _pd
+
+    import api.email_notify as _EM
+    import quellen_schalter as _QS
+    from agent import asset_lage as _AL
+    from agent import spot_abbau as _SA
+    from agent import umlauf_cache as _UC
+    from agent import umlauf_zusatz as _UZ
+    from agent import verwaesserung as _VW
+
+    _t = _tf.mkdtemp(prefix="umlaufcache_")
+
+    def _md5(p):
+        return _hl.md5(open(p, "rb").read()).hexdigest()
+
+    def _mengen(name, marke=True, verw=False):
+        """Wegwerf-Mengendatei: AAA 3 Tage (alter Wert 111.125 nur in der Historie), BBB 1 Tag, CCC nur ein ALTER Tag (>7 T)."""
+        p = _os.path.join(_t, name)
+        c = _sq.connect(p)
+        c.execute("CREATE TABLE umlaufmenge (symbol TEXT, datum TEXT, wert REAL, PRIMARY KEY (symbol, datum))")
+        c.execute("CREATE TABLE abruf_symbol (symbol TEXT, coingecko_id TEXT, punkte INTEGER, spruenge INTEGER, groesster_sprung REAL, "
+                  "urteil TEXT)")
+        c.execute("INSERT INTO abruf_symbol VALUES ('AAA', 'aaa', 365, 2, 0.4375, 'ok')")
+        c.executemany("INSERT INTO umlaufmenge VALUES (?,?,?)", [
+            ("AAA", "2026-11-28", 111.125), ("AAA", "2026-11-30", 222.25), ("AAA", "2026-12-01", 333.5),
+            ("BBB", "2026-12-01", 444.75), ("CCC", "2026-11-20", 555.875)])
+        _UZ.schema(c)
+        c.executemany("INSERT INTO umlaufmenge_zusatz VALUES (?,?,?)", [("ZZZ", "2026-%02d-01" % m, 666.5 + m) for m in range(1, 12)])
+        c.execute("INSERT INTO abruf_zusatz (symbol, coingecko_id, urteil) VALUES ('ZZZ', 'zzz', 'ok')")
+        if marke:
+            c.execute("CREATE TABLE _nur_betrieb (gebaut_am TEXT, tage INTEGER, hinweis TEXT)")
+        c.commit()
+        c.close()
+        return p
+
+    def _rows(p):
+        c = _sq.connect("file:%s?mode=ro" % p.replace("\\", "/"), uri=True)
+        try:
+            return (sorted(c.execute("SELECT symbol, datum, wert FROM umlaufmenge").fetchall()),
+                    c.execute("SELECT COUNT(*) FROM umlaufmenge_zusatz").fetchone()[0],
+                    c.execute("SELECT COUNT(*) FROM abruf_zusatz").fetchone()[0])
+        finally:
+            c.close()
+
+    try:
+        # ── Schalter ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+        pruefe(P, "Schalter coingecko_umlauf_verlauf: Vorgabe AUS, Datei AUS, Datei ohne Maengel; faellt der Import aus, gilt AUS",
+               _QS.VORGABE[_UC.SCHALTER][0] is False and _QS.aktiv(_UC.SCHALTER) is False and not _QS.maengel()
+               and "return False" in _in.getsource(_UC.verlauf_an).split("except")[1], str(_QS.stand()))
+
+        # ── Kuerzung der NB-Betriebskopie ─────────────────────────────────────────────────────────────────────────────────────
+        p1 = _mengen("nb.db")
+        with _schalter_an():
+            k1 = _UC.kuerze(p1, heute=_d(2026, 12, 1))
+        r1 = _rows(p1)
+        roh = open(p1, "rb").read()
+        pruefe(P, "Kuerzung (Marke _nur_betrieb, Verlauf aus): je Coin nur der juengste Wert, ein Wert aelter als 7 T faellt ganz, "
+                  "Zusatz und Zusatz-Zuordnung leer",
+               r1 == ([("AAA", "2026-12-01", 333.5), ("BBB", "2026-12-01", 444.75)], 0, 0)
+               and k1 == {"umlauf": 3, "zusatz": 11, "abruf_zusatz": 1, "kennzahlen": 1, "bleiben": 2}, "%s %s" % (r1, k1))
+        _ca = _sq.connect(p1)
+        _ka = _ca.execute("SELECT symbol, coingecko_id, punkte, spruenge, groesster_sprung, urteil FROM abruf_symbol").fetchall()
+        _ca.close()
+        pruefe(P, "Gegenpruefung 01.12.: aus dem Verlauf abgeleitete Kennzahlen der Zuordnung (Punkte, Spruenge) geleert; Symbol, ID und "
+                  "Urteil bleiben (der Tagesabruf braucht sie)", _ka == [("AAA", "aaa", None, None, None, "ok")], str(_ka))
+        pruefe(P, "⚠️ unwiderruflich am Byte-Inhalt: die geloeschten Werte (111.125, 222.25, 555.875, Zusatz) stehen nicht mehr in "
+                  "der Datei (secure_delete + VACUUM); Gegenprobe: der behaltene 333.5 steht drin",
+               all(_st.pack(">d", v) not in roh for v in (111.125, 222.25, 555.875, 667.5, 676.5, 0.4375))
+               and _st.pack(">d", 333.5) in roh, str(_os.path.getsize(p1)))
+        with _schalter_an():
+            k1b = _UC.kuerze(p1, heute=_d(2026, 12, 1))
+        pruefe(P, "zweiter Lauf am selben Tag loescht nichts mehr (idempotent)", k1b == {"umlauf": 0, "zusatz": 0, "abruf_zusatz": 0,
+                                                                                       "kennzahlen": 0, "bleiben": 2}, str(k1b))
+        # Folgetag: kleine Kuerzung (ein Wert je Coin) - ohne VACUUM, secure_delete nullt trotzdem
+        _cf = _sq.connect(p1)
+        _cf.executemany("INSERT INTO umlaufmenge VALUES (?,?,?)", [("AAA", "2026-12-02", 777.625), ("BBB", "2026-12-02", 888.375)])
+        _cf.commit()
+        _cf.close()
+        with _schalter_an():
+            k1c = _UC.kuerze(p1, heute=_d(2026, 12, 2))
+        roh_c = open(p1, "rb").read()
+        pruefe(P, "Folgetag: der Vortageswert faellt, der neue bleibt; ohne VACUUM (unter %d Zeilen) stehen die geloeschten Werte "
+                  "trotzdem nicht mehr in der Datei (secure_delete)" % _UC.VACUUM_AB_ZEILEN,
+               k1c["umlauf"] == 2 and _rows(p1)[0] == [("AAA", "2026-12-02", 777.625), ("BBB", "2026-12-02", 888.375)]
+               and _st.pack(">d", 333.5) not in roh_c and _st.pack(">d", 444.75) not in roh_c and _st.pack(">d", 777.625) in roh_c,
+               "%s %s" % (k1c, _rows(p1)[0]))
+        p2 = _mengen("messbasis.db", marke=False)
+        h2 = _md5(p2)
+        with _schalter_an():
+            k2 = _UC.kuerze(p2, heute=_d(2026, 12, 1))
+        pruefe(P, "⚠️⚠️ Schutz der Desktop-Messbasis: ohne Marke _nur_betrieb wird NICHTS gekuerzt (Datei bytegleich)",
+               k2 is None and _md5(p2) == h2, str(k2))
+        p3 = _mengen("nb_an.db")
+        h3 = _md5(p3)
+        with _schalter_an(_UC.SCHALTER):
+            k3 = _UC.kuerze(p3, heute=_d(2026, 12, 1))
+        pruefe(P, "Gegenprobe Schalter AN: keine Kuerzung, Datei bytegleich", k3 is None and _md5(p3) == h3, str(k3))
+
+        # ── Ablage spot_betrieb.db: abgeleitete Verwaesserung ─────────────────────────────────────────────────────────────────
+        from agent import spot_mitnahme as _SM
+
+        def _ablage(name):
+            o = _os.path.join(_t, name)
+            _os.makedirs(o, exist_ok=True)
+            c = _sq.connect(_os.path.join(o, _SM.ABLAGE))
+            _VW.schema(c)
+            c.execute("INSERT INTO verw_universum VALUES ('2026-11-01', 'AAA', 'S', 0.1, 5)")
+            c.execute("INSERT INTO verw_grenzen VALUES ('2026-11-01', 'S', '[0.1]', 12)")
+            c.execute("CREATE TABLE abbau_fuenftel (stichtag TEXT, symbol TEXT)")
+            c.execute("INSERT INTO abbau_fuenftel VALUES ('2026-11-01', 'AAA')")
+            c.commit()
+            c.close()
+            return o
+        o1, o2, o3 = _ablage("a1"), _ablage("a2"), _ablage("a3")
+        with _schalter_an():
+            n1 = _UC.kuerze_ablage(o1, betrieb=True)
+            n2 = _UC.kuerze_ablage(o2, betrieb=False)
+        with _schalter_an(_UC.SCHALTER):
+            n3 = _UC.kuerze_ablage(o3, betrieb=True)
+
+        def _z(o):
+            c = _sq.connect(_os.path.join(o, _SM.ABLAGE))
+            try:
+                return tuple(c.execute("SELECT COUNT(*) FROM %s" % t).fetchone()[0] for t in ("verw_universum", "verw_grenzen", "abbau_fuenftel"))
+            finally:
+                c.close()
+        pruefe(P, "Ablage: verw_universum und verw_grenzen geleert, die B4-Fuenftel bleiben; Gegenproben: nicht am Betriebsgeraet und "
+                  "Schalter AN -> unberuehrt",
+               n1 == 2 and _z(o1) == (0, 0, 1) and n2 is None and _z(o2) == (1, 1, 1) and n3 is None and _z(o3) == (1, 1, 1),
+               "%s %s %s / %s %s %s" % (n1, n2, n3, _z(o1), _z(o2), _z(o3)))
+
+        # ── B4: Umlauf des Stichtags (C5) ─────────────────────────────────────────────────────────────────────────────────────
+        T = _pd.Timestamp("2026-12-01")
+        r_vor = _pd.Series([10.0, 20.0], index=_pd.to_datetime(["2026-11-20", "2026-11-28"]))
+        r_nach = _pd.Series([30.0], index=_pd.to_datetime(["2026-12-03"]))
+        r_spaet = _pd.Series([40.0], index=_pd.to_datetime(["2026-12-09"]))
+        r_null = _pd.Series([0.0, 50.0], index=_pd.to_datetime(["2026-12-02", "2026-12-04"]))
+        r_alt = _pd.Series([60.0], index=_pd.to_datetime(["2026-11-20"]))
+        r_zuspaet = _pd.Series([70.0], index=_pd.to_datetime(["2027-01-02"]))
+        w = [_SA._stichtag_wert(r, T) for r in (r_vor, r_nach, r_spaet, r_null, r_alt, r_zuspaet)]
+        pruefe(P, "B4 C5: Umlauf am Stichtag = juengster bis t (<= 7 T alt), sonst der erste NACH t binnen %d T (Zwischenspeicher am "
+                  "NB, Lauf am 2.-5., nach einer NB-Pause auch spaeter); 32 T danach / 11 T davor -> keiner; ein Nullwert zaehlt nicht"
+                  % _SA.STICHTAG_NACH_T, w == [20.0, 30.0, 40.0, 50.0, None, None] and _SA.STICHTAG_NACH_T == 31, str(w))
+        _lq = _in.getsource(_SA.lauf)
+        _um = _lq.split("def umlauf(s, m):")[1].split("W = Wert(")[0]
+        pruefe(P, "B4 C5 verdrahtet: umlauf(s, m) fragt fuer JEDEN Vormonat den Stichtag t (nicht m) - gemessen 0,2 % anderes Fuenftel "
+                  "(Voranalyse §24.15); die Ersatzregel ist damit dauerhaft",
+               "_stichtag_wert(r, pd.Timestamp(t))" in _um and "_asof(r, m)" not in _um, _um[:200])
+        _wq = _lq.split("W = Wert(")[1].split("z = W.fuenftel(")[0]
+        pruefe(P, "Gegenpruefung 01.12.: hat weniger als die Haelfte des Universums einen Umlauf, rechnet B4 NICHT (still Umsatz-Klasse "
+                  "= andere Regel): bis zum 5. 'wartet', danach 'fehler' - beides ohne Mail, mit Protokollzeile",
+               "_mit < UMLAUF_MINDESTANTEIL * len(W.X.columns)" in _wq and '"wartet"' in _wq and 'status="fehler"' in _wq
+               and '"abbau umlauf"' in _wq and _SA.UMLAUF_MINDESTANTEIL == 0.5, _wq[:300])
+
+        # ── Verwaesserung aus: jeder Eingang schweigt; Gegenprobe an ─────────────────────────────────────────────────────────
+        mc = _sq.connect(":memory:")
+        with _schalter_an():
+            a_fakt = _VW.fakt(_t, "AAA")
+            a_mail = _VW.mailteil(_t, "AAA")
+            a_sp = _VW.speichere(mc, "2026-12-01", _pd.DataFrame({"sym": ["AAA"], "kl": ["S"]}), {})
+            a_tab = [r[0] for r in mc.execute("SELECT name FROM sqlite_master")]
+            a_sb = _VW.stand_bestand(o3, {"AAA": "AAA"})
+            a_rb = _VW.rhythmus_bestand(o3, {"AAA": "AAA"})
+            a_vs = _SA.verw_am_stichtag(o3, "2026-11-01", [("AAA", "AAA")])
+            a_al = _AL._verwaesserung(_t, {}, set(), {"bitpanda": "AAA", "binance": "AAA"}, True, _pd.Timestamp("2026-12-01").to_pydatetime())
+        pruefe(P, "Verwaesserung AUS: fakt ohne Text, Mailteil leer, keine Ablage (nicht einmal die Tabelle), Statuszeilen leer, B4-Mail "
+                  "ohne Zeile (None), Dashboard 'abgeschaltet'",
+               a_fakt.get("aus") is True and a_fakt.get("text") is None and a_mail == {} and a_sp is None and a_tab == []
+               and a_sb == [] and a_rb == [] and a_vs is None and "abgeschaltet" in str(a_al.get("text", a_al)),
+               "%s %s %s %s %s" % (a_fakt, a_mail, a_sp, a_vs, a_al))
+        with _schalter_an(_UC.SCHALTER):
+            b_fakt = _VW.fakt(_t, "AAA")
+            b_vs = _SA.verw_am_stichtag(o3, "2026-11-01", [("AAA", "AAA")])
+        pruefe(P, "Gegenprobe AN: fakt liefert wieder einen Text, die B4-Mail bekommt ihre Verwaesserung (Code bleibt fuer eine neue "
+                  "Entscheidung bestehen)", not b_fakt.get("aus") and b_fakt.get("text") and isinstance(b_vs, dict) and "AAA" in b_vs,
+               "%s %s" % (b_fakt, b_vs))
+        _sq_st = _in.getsource(_SA.stand)
+        pruefe(P, "Statusseite: verw_staerkstes ist None (nicht [] - das zeigte 'staerkstes Fuenftel: keine'), wenn der Verlauf aus ist",
+               '"verw_staerkstes": verw if _verw_an() else None' in _sq_st, "")
+
+        # ── Riegel im Abruf der Zusatz-Coins ─────────────────────────────────────────────────────────────────────────────────
+        p4 = _mengen("zusatz.db")
+        h4 = _md5(p4)
+        _gerufen = []
+
+        def _http(url):
+            _gerufen.append(url)
+            raise RuntimeError("kein Netz im Pruefstand")
+        with _schalter_an():
+            z4 = _UZ.pflege(p4, [], http=_http, pause=0)
+        pruefe(P, "umlauf_zusatz.pflege mit Verlauf AUS: kein Abruf (auch nicht ueber einen Nebenweg), Datei bytegleich, Grund genannt",
+               not _gerufen and _md5(p4) == h4 and "Umlauf-Verlauf aus" in z4.get("grund", ""), str(z4))
+
+        # ── Nennung "Powered by CoinGecko" ───────────────────────────────────────────────────────────────────────────────────
+        gesendet = []
+
+        class _Smtp:
+            def __init__(self, *a, **k):
+                pass
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+            def starttls(self, *a, **k):
+                pass
+
+            def login(self, *a, **k):
+                pass
+
+            def send_message(self, m, *a, **k):
+                gesendet.append(m)
+
+            def sendmail(self, a, b, m):
+                gesendet.append(m)
+        with _mk.patch.object(_EM.smtplib, "SMTP", _Smtp), \
+                _mk.patch.dict(_os.environ, {"GMAIL_ABSENDER_ADRESSE": "pruef@example.invalid", "GMAIL_APP_PASSWORT": "x"}):
+            ok = _EM.send_notification_email("Pruefung", "Zeile eins", "empfaenger@example.invalid")
+        teile = []
+        for m in gesendet:
+            m = m if not isinstance(m, str) else __import__("email").message_from_string(m)
+            for t in m.walk():
+                if t.get_content_type() in ("text/plain", "text/html"):
+                    teile.append((t.get_content_type(), t.get_payload(decode=True).decode("utf-8")))
+        pruefe(P, "Mail: 'Powered by CoinGecko' unter Text- UND HTML-Fassung jeder Mail (CoinGecko-Bedingungen 4.1.3), Inhalt bleibt",
+               ok and len(teile) == 2 and all("Powered by" in x and "CoinGecko" in x for _, x in teile)
+               and all("Zeile eins" in x for _, x in teile), str([(k, x[-120:]) for k, x in teile]))
+        _qs = _quelltext("remote/server.py")
+        pruefe(P, "Statusseite: Nennung mit Link am Seitenende und Schalterzeile 'Quelle CoinGecko: Umlauf-Verlauf + Verwaesserung'",
+               'Powered by <a href="https://www.coingecko.com"' in _qs and "quelle_coingecko_umlauf_verlauf:" in _qs, "")
+
+        # ── Job und Export ───────────────────────────────────────────────────────────────────────────────────────────────────
+        _qb = _quelltext("scheduler/background.py")
+        # Endmarke ist CODE (der Kommentar "O54 ..." waere in _quelltext nicht sicher) - fehlt sie, ist _j leer und die Pruefung ROT
+        _j = _qb.split("_HU.taeglich(_ziel)")[1].split("import agent.makro_lage as _ML")[0] if "import agent.makro_lage as _ML" in _qb else ""
+        _pos = [_j.find(x) for x in ("if not _UC.verlauf_an():", "_UC.kuerze(_ziel)", "_UC.kuerze_ablage(", "else:", "_UZ.pflege(_ziel")]
+        pruefe(P, "Job externe_reihen: nach dem Tageswert kuerzen (Datei + Ablage) nur bei Verlauf AUS, die Zusatz-Pflege nur bei AN; "
+                  "beides faengt Fehler ab",
+               min(_pos) >= 0 and _pos == sorted(_pos) and "Umlauf kuerzen (E-212) fehlgeschlagen" in _j, "%s %s" % (_pos, _j[:300]))
+        _qx = _quelltext("extract_notebook_diagnose.py")
+        pruefe(P, "Gegenpruefung 01.12.: am Betriebsgeraet eine Datei OHNE Marke -> WARNUNG im Log und Auffaelligkeit im Export (sonst "
+                  "wuechse der Verlauf still); Sicherungen des Einspielers werden im Export genannt",
+               "KEINE Marke _nur_betrieb - nicht gekuerzt" in _j and "keine Marke _nur_betrieb - wird nicht gekuerzt" in _qx
+               and "Sicherungen mit Historie liegen noch daneben" in _qx, "")
+        # ergaenze_umlauf_nb stellt beim Import sys.stdout um - deshalb im EIGENEN Prozess (Schalter ueber TIT_PRUEF_QUELLEN_SCHALTER)
+        import subprocess as _sp
+        _h1 = _md5(p1)
+        _kode = ("import sys, pathlib, ergaenze_umlauf_nb as e\n"
+                 "try:\n    e.einspielen(pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])); print('EIN:lief')\n"
+                 "except RuntimeError as x:\n    print('EIN:' + str(x))\n"
+                 "print('GES:%s' % e.gesperrt())\n")
+        with _schalter_an():
+            _r_main = _sp.run([sys.executable, "-X", "utf8", "ergaenze_umlauf_nb.py", "--nur-pruefen", p3], capture_output=True, text=True,
+                              encoding="utf-8", errors="replace", timeout=120)
+            _r_ein = _sp.run([sys.executable, "-X", "utf8", "-c", _kode, p3, p1], capture_output=True, text=True, encoding="utf-8",
+                             errors="replace", timeout=120)
+        with _schalter_an(_UC.SCHALTER):
+            _r_an = _sp.run([sys.executable, "-X", "utf8", "-c", "import ergaenze_umlauf_nb as e; print('GES:%s' % e.gesperrt())"],
+                            capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
+        pruefe(P, "Gegenpruefung 01.12.: der Einspieler der Umlauf-Historie (ergaenze_umlauf_nb) verweigert sich bei Verlauf AUS - "
+                  "Trockenlauf (Rueckgabe 3) und Einspielen (Ausnahme, Ziel bytegleich); Gegenprobe AN: nicht gesperrt; Export bietet "
+                  "ihn nicht mehr an",
+               _r_main.returncode == 3 and "GESPERRT seit E-212" in _r_main.stdout and "EIN:Umlauf-Verlauf aus" in _r_ein.stdout
+               and "GES:True" in _r_ein.stdout and "GES:False" in _r_an.stdout and _md5(p1) == _h1 and "_EN.gesperrt()" in _qx,
+               "%s | %s | %s" % (_r_main.returncode, (_r_ein.stdout + _r_ein.stderr)[-200:], _r_an.stdout[-60:]))
+        with _schalter_an():
+            _m_pr = _QS.maengel()
+        pruefe(P, "Gegenpruefung 01.12.: ein gesetzter Pruefpfad (TIT_PRUEF_QUELLEN_SCHALTER) ist ein MANGEL (Statusseite 'FEHLER'), "
+                  "ausserhalb der Pruefung keiner", any("Pruefpfad" in x for x in _m_pr) and not _QS.maengel(), str(_m_pr))
+        st = _UC.stand(p1, o1)
+        pruefe(P, "Export: freier_umlauf.e212 = Schalter, Marke, Zeilen/Symbole/aeltester Tag, Zusatz, Verwaesserungsablage; "
+                  "Auffaelligkeit, wenn die Kopie mehr als den Tageswert haelt",
+               "_UC.stand(_ffd" in _quelltext("extract_notebook_diagnose.py") and "der Job externe_reihen kuerzt nicht" in
+               _quelltext("extract_notebook_diagnose.py") and st.get("betriebskopie") is True and st.get("zeilen") == 2
+               and st.get("sicherungen") == []
+               and st.get("symbole") == 2 and st.get("umlaufmenge_zusatz") == 0 and st.get("verw_universum") == 0, str(st))
+    finally:
+        wegwerf.aufraeumen(_t)
+
+
 def paket_tageskerzen() -> None:
     """E-211 (W3-a, 30.11.2026, Nutzer: *"W3-a: eigene Kerzen"*): die Tageskerzen der Wertpapiere entstehen aus den EIGENEN
     Bitpanda-Kursen in `price_cache` (`agent/bitpanda_tageskerzen.py`); die Yahoo-Kerzen sind aus.
@@ -36032,19 +36380,19 @@ def paket_quellenschalter() -> None:
 
     _soll = {"yahoo_etf_bestand": False, "yahoo_fundamentaldaten": False, "finra_leerverkauf": False,
              "yahoo_spx_historie": False, "yahoo_screener_automatik": False, "yahoo_zinskurve": False,
-             "yahoo_wertpapierkurse": False, "yahoo_momentkurse": False}
+             "yahoo_wertpapierkurse": False, "yahoo_momentkurse": False, "coingecko_umlauf_verlauf": False}
     _ist = _QS.stand()
-    pruefe(P, "E-204/E-205/E-207 K4/E-211 W3-a: Datei-Stand = Entscheidung (alle acht aus; Kerzen aus eigenen Bitpanda-Kursen) - Wiedereinschalten nur mit neuer Entscheidung",
+    pruefe(P, "E-204/E-205/E-207 K4/E-211 W3-a/E-212: Datei-Stand = Entscheidung (alle neun aus; Kerzen aus eigenen Bitpanda-Kursen, Umlauf nur Tageswert) - Wiedereinschalten nur mit neuer Entscheidung",
            _ist == _soll, str(_ist))
     _roh = _QS.lade()
     pruefe(P, "jeder Schalter steht AUSDRUECKLICH in der Datei (nicht nur ueber die Vorgabe)",
            all(isinstance(_roh.get(k), bool) for k in _soll), str(sorted(k for k in _soll if not isinstance(_roh.get(k), bool))))
-    pruefe(P, "VORGABE kennt genau diese acht Schalter", set(_QS.VORGABE) == set(_soll), str(sorted(_QS.VORGABE)))
+    pruefe(P, "VORGABE kennt genau diese neun Schalter", set(_QS.VORGABE) == set(_soll), str(sorted(_QS.VORGABE)))
     _t = _tf.mkdtemp(prefix="quellenschalter_")
     _echt = _QS.PFAD
     try:
         _fehlt = _os.path.join(_t, "fehlt.yaml")
-        pruefe(P, "fehlt die Datei: alle Yahoo-/FINRA-Abrufe AUS (Vorgabe; Kerzen seit E-211 aus Bitpanda)", _QS.stand(_fehlt) == _soll,
+        pruefe(P, "fehlt die Datei: alle Yahoo-/FINRA-Abrufe und der CoinGecko-Umlaufverlauf AUS (Vorgabe; Kerzen seit E-211 aus Bitpanda)", _QS.stand(_fehlt) == _soll,
                str(_QS.stand(_fehlt)))
         _kaputt = _os.path.join(_t, "kaputt.yaml")
         with open(_kaputt, "w", encoding="utf-8") as f:
@@ -36740,7 +37088,8 @@ PAKETE = {"0": paket_0, "1": lambda: (paket_1(), paket_1_schema()),
           "Quellenschalter": _ohne_statusbuchung(paket_quellenschalter),
           "Kursquelle": _ohne_statusbuchung(paket_kursquelle),
           "Z3Meldung": _ohne_statusbuchung(paket_z3meldung),
-          "Tageskerzen": _ohne_statusbuchung(paket_tageskerzen)}
+          "Tageskerzen": _ohne_statusbuchung(paket_tageskerzen),
+          "Umlaufcache": _ohne_statusbuchung(paket_umlaufcache)}
 
 
 class _Mitschnitt:

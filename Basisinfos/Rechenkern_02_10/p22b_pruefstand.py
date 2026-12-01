@@ -242,10 +242,11 @@ pruefe("Z6", fh["zusatz"] and VW.ZUSATZ_VERMERK in fh["text"] and abs(fh["heute"
 O7 = baue("pfad")
 U7 = os.path.join(O7, SA.UMLAUF)
 quelle = open("scheduler/background.py", encoding="utf-8").read()
-a = quelle.index("                # P22b (15.10.2026): Zusatz-Coins ausserhalb Binance")
-b = quelle.index('                    logger.warning("Umlauf-Zusatz nicht gepflegt: %s", exc)\n', a)
-block = quelle[a:b + len('                    logger.warning("Umlauf-Zusatz nicht gepflegt: %s", exc)\n')]
-block = "\n".join(z[16:] for z in block.splitlines())
+# E-212 (01.12.2026): der Abschnitt steht jetzt im else-Zweig von "if not _UC.verlauf_an()" - vier Stellen tiefer eingerueckt
+a = quelle.index("                    # P22b (15.10.2026): Zusatz-Coins ausserhalb Binance")
+b = quelle.index('                        logger.warning("Umlauf-Zusatz nicht gepflegt: %s", exc)\n', a)
+block = quelle[a:b + len('                        logger.warning("Umlauf-Zusatz nicht gepflegt: %s", exc)\n')]
+block = "\n".join(z[20:] for z in block.splitlines())
 _orig = HU.hole
 HU.hole = http
 meldung = []

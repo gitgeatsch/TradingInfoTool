@@ -42,7 +42,7 @@ Prüffrage vor jedem Vorschlag: **Bewertung oder Fakt?** Im Wortlaut steht das i
 | **Spot B1** Mitnahme ×3 · **B3** Upbit-Listing · **B4** Abbau-Fünftel (Monatsstichtag) | laufen seit 12.–14.10. | `spot_*_aktiv` |
 | **Season-Ampel** B1–B3 | läuft seit 18.10. | `season_ampel_aktiv` |
 | **Binance-Ankündigungen** (Delisting, Monitoring) als Fakt | **abgeschaltet 28.11. (E-203)** — robots.txt sperrt `/bapi/`; wirkt mit dem nächsten NB-Pull (K-ANK-AUS-1) | `ankuendigung_aktiv` |
-| **Makro-Lage** K1–K9, Lagebild L1–L7, DVOL, Termine, Verwässerung | als **Fakt** in Statusseite und Mails | `agent/makro_lage.py`, `termin_fakt.py`, `verwaesserung.py` |
+| **Makro-Lage** K1–K9, Lagebild L1–L7, DVOL, Termine (Verwässerung aus, E-212) | als **Fakt** in Statusseite und Mails | `agent/makro_lage.py`, `termin_fakt.py`, `verwaesserung.py` |
 | **Statusseite** | `remote/server.py` (Flask, Tailscale) | – |
 | **Stillgelegt** | alte LLM-Kette (Rolle A, BC, Gate, Z1, Z.ai, Spot-Kette, Entscheider): E-164, [`Voranalyse_W3_Stilllegung_alte_Kette_27_10.md`](Voranalyse_W3_Stilllegung_alte_Kette_27_10.md) · alter Hebelweg: E-46 | `scheduler/rollen_job.ALTE_KETTE_STILLGELEGT` |
 
@@ -146,7 +146,7 @@ Offene **Kontrollen am NB** stehen nur in [`nb_kontrollen.yaml`](nb_kontrollen.y
 | **G19** | **Dashboard: Unterbau** (Fakt-Sammler B2, Job mit Protokoll B4) | **E-171** (07.11.): nur Unterbau jetzt; **Mindestziel** (E-197): Dashboard mit Mail, mit/ohne LLM-Bewertung (= W-I) | ✔ **gebaut 07.11.** ([`Voranalyse_G19_Dashboard_Bau_07_11.md`](Voranalyse_G19_Dashboard_Bau_07_11.md) §11): Paket `AssetLage` 28/28, Schalter aus; Ablage E-172 · NB: K-AL-1 Teilbeleg · B1/B3/B5 → **P3** |
 | **G20** | **Strang 2 Krypto · Spot** — Eckpunkte für die Roadmap | zurückgestellt bis Hebel trägt (E-169) | Eckpunkte in G18 §8 → Zielbild **P2** |
 | **G21** | **Strang 3 Multiasset** — Eckpunkte | offen bis der Krypto-Ansatz trägt (E-169); im System gänzlich anders zu handhaben | Eckpunkte in G18 §8 → Zielbild **P2** |
-| **G22** | **Datenquellen im Rahmen ihrer Bedingungen** ([Rechtslage](Rechtslage_KI_Dienste_YouTube_28_11.docx) §11, [Voranalyse](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md) §24.10–13) | ✔ aus: Binance, FINRA, Yahoo ganz (E-203–E-205, E-208, E-211) · ✔ Kurse + Kerzen Bitpanda (E-207, E-211) · offen: Umlauf CoinGecko | ✔ K4, K5-a NB ✔; W3-a gebaut; **P1:** K-KURS-5/6, K-W3A-1 |
+| **G22** | **Datenquellen im Rahmen ihrer Bedingungen** ([Rechtslage](Rechtslage_KI_Dienste_YouTube_28_11.docx) §11, [Voranalyse](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md) §24.10–15) | ✔ aus: Binance, FINRA, Yahoo ganz (E-203–E-205, E-208, E-211) · ✔ Kurse + Kerzen Bitpanda (E-207, E-211) · ✔ Umlauf CoinGecko nur Tageswert (E-212) | ✔ K4, K5-a, W3-a NB ✔; E-212 gebaut; **P1:** K-UML-1 |
 | **G23** | **Kleinpunkte zum Abschluss** | ✔ Z-3: Mail nur bei Neuem (E-210) · doppeltes `paket_haltedauer` · `referenz_spy` in `bestand.py` · rote Prüfungen O54, AERO/ASTER, Anleitung · `refresh_history` je Neustart · Wertpapier ohne Bitpanda-Zuordnung: nur Log | **P1:** je beheben oder als bekannt führen; K-Z3-1 |
 | **G7** | **Messplan**: Faktentreue der Prüfer und Wert der Sichten im Rückspiel | Stufen 0–3 ✔ (2.464 Gutachten; keine Sicht, nicht das finale LLM trägt) · je Stufe: **§5.2** · Grundlagen §4.2 | **P1:** abschließen — Stufen 4/5 laufen nur bei Befund in 2/3 |
 | **G8** | **NB-Bündel** | ✔ entschieden **b** (geteilt, 03.11.): **G8a** = S-2 (E-166) + G14 (E-167) + Z-1 (E-168) · **G8b** = Bau B1–B6, Ebenen 2/3, GDELT am NB, S7 live, Wal-Fünftel ([`Voranalyse_G8_NB_Buendel_03_11.md`](Voranalyse_G8_NB_Buendel_03_11.md), [`Bauplan_Dashboard_A3_A4_28_10.md`](Bauplan_Dashboard_A3_A4_28_10.md); Rest: Arbeitsstand 29.11.) | **P1:** ✔ K-W3-S2 (30.11.); K-G14-1 offen nur Nutzerblick · G8b → **P3** |
@@ -154,7 +154,7 @@ Offene **Kontrollen am NB** stehen nur in [`nb_kontrollen.yaml`](nb_kontrollen.y
 | **G5** | **ECOS-Schlüssel** (Bank of Korea) | zurückgestellt 29.10.: nice to have (Korea-Anleihe täglich, amtliches M2 für S5); Anmeldung vermutlich nur mit koreanischer Handynummer | → **P3**, erst bei S5 |
 | **G6** | Frankreich/Italien 10J **täglich** | kein freier Weg gefunden | → **P3**; bis dahin keine Suche |
 | **G10** | `soll_ist.py` (maschinelle Schrittliste, Paket Plan) | seit 21.09. **nicht fortgeschrieben**: 29 offene Schritte, die meisten der alten Kette | → **P3**, mit dem Altcode (Voranalyse §25) |
-| **G11** | Verwässerung am NB | ✔ 30.11.: Umlaufreihe ab ~08.09. → 90-T-Vergleich **SOLL leer bis ~07.12.** | erste REGEL0-Signalmail danach |
+| **G11** | Verwässerung am NB | entfällt: aus seit E-212 (CoinGecko-Bedingungen) | – |
 | **G12** | NB-Kontrollen | die offenen stehen **nur** in [`nb_kontrollen.yaml`](nb_kontrollen.yaml) und auf der Statusseite — hier keine Aufzählung, sie veraltet | nach jedem Pull / NB-Export |
 | **G15** | Hebel-Phasen | [`Plan_Hebel_fuenf_Phasen_27_09.md`](Plan_Hebel_fuenf_Phasen_27_09.md) (wird maschinell gelesen) | → **P3** |
 

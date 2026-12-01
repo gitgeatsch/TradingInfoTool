@@ -1,0 +1,23 @@
+Messbasis bis 2026-09-20 · Universum 516
+2025-12-01 V1 gemeinsam 394 · anderes Fuenftel   4 ( 1.0 %) · andere Klasse   1 · H/M/S 23/81/290 -> 22/82/290 · unteres Fuenftel verlassen 1 / neu 1
+2025-12-01 V2 gemeinsam 394 · anderes Fuenftel  92 (23.4 %) · andere Klasse  71 · H/M/S 23/81/290 -> 18/82/294 · unteres Fuenftel verlassen 9 / neu 9
+2026-01-01 V1 gemeinsam 391 · anderes Fuenftel   0 ( 0.0 %) · andere Klasse   0 · H/M/S 23/82/286 -> 23/82/286 · unteres Fuenftel verlassen 0 / neu 0
+2026-01-01 V2 gemeinsam 391 · anderes Fuenftel  77 (19.7 %) · andere Klasse  72 · H/M/S 23/82/286 -> 18/82/291 · unteres Fuenftel verlassen 8 / neu 8
+2026-02-01 V1 gemeinsam 390 · anderes Fuenftel   0 ( 0.0 %) · andere Klasse   0 · H/M/S 24/78/288 -> 24/78/288 · unteres Fuenftel verlassen 0 / neu 0
+2026-02-01 V2 gemeinsam 390 · anderes Fuenftel  93 (23.8 %) · andere Klasse  68 · H/M/S 24/78/288 -> 21/79/290 · unteres Fuenftel verlassen 11 / neu 12
+2026-03-01 V1 gemeinsam 384 · anderes Fuenftel   2 ( 0.5 %) · andere Klasse   1 · H/M/S 23/80/281 -> 22/81/281 · unteres Fuenftel verlassen 0 / neu 0
+2026-03-01 V2 gemeinsam 384 · anderes Fuenftel  89 (23.2 %) · andere Klasse  69 · H/M/S 23/80/281 -> 20/80/284 · unteres Fuenftel verlassen 10 / neu 9
+2026-04-01 V1 gemeinsam 383 · anderes Fuenftel   0 ( 0.0 %) · andere Klasse   0 · H/M/S 23/80/280 -> 23/80/280 · unteres Fuenftel verlassen 0 / neu 0
+2026-04-01 V2 gemeinsam 383 · anderes Fuenftel  94 (24.5 %) · andere Klasse  69 · H/M/S 23/80/280 -> 20/80/283 · unteres Fuenftel verlassen 11 / neu 11
+2026-05-01 V1 gemeinsam 366 · anderes Fuenftel   0 ( 0.0 %) · andere Klasse   0 · H/M/S 24/79/263 -> 24/79/263 · unteres Fuenftel verlassen 0 / neu 0
+2026-05-01 V2 gemeinsam 366 · anderes Fuenftel  90 (24.6 %) · andere Klasse  77 · H/M/S 24/79/263 -> 22/78/266 · unteres Fuenftel verlassen 11 / neu 11
+2026-06-01 V1 gemeinsam 361 · anderes Fuenftel   0 ( 0.0 %) · andere Klasse   0 · H/M/S 24/79/258 -> 24/79/258 · unteres Fuenftel verlassen 0 / neu 0
+2026-06-01 V2 gemeinsam 361 · anderes Fuenftel  89 (24.7 %) · andere Klasse  81 · H/M/S 24/79/258 -> 21/79/261 · unteres Fuenftel verlassen 8 / neu 9
+2026-07-01 V1 gemeinsam 356 · anderes Fuenftel   0 ( 0.0 %) · andere Klasse   0 · H/M/S 24/79/253 -> 24/79/253 · unteres Fuenftel verlassen 0 / neu 0
+2026-07-01 V2 gemeinsam 356 · anderes Fuenftel  92 (25.8 %) · andere Klasse  81 · H/M/S 24/79/253 -> 22/78/256 · unteres Fuenftel verlassen 8 / neu 9
+2026-08-01 V1 gemeinsam 350 · anderes Fuenftel   0 ( 0.0 %) · andere Klasse   0 · H/M/S 24/80/246 -> 24/80/246 · unteres Fuenftel verlassen 0 / neu 0
+2026-08-01 V2 gemeinsam 350 · anderes Fuenftel  98 (28.0 %) · andere Klasse  81 · H/M/S 24/80/246 -> 22/78/250 · unteres Fuenftel verlassen 7 / neu 7
+2026-09-01 V1 gemeinsam 333 · anderes Fuenftel   0 ( 0.0 %) · andere Klasse   0 · H/M/S 24/79/230 -> 24/79/230 · unteres Fuenftel verlassen 0 / neu 0
+2026-09-01 V2 gemeinsam 333 · anderes Fuenftel  98 (29.4 %) · andere Klasse  90 · H/M/S 24/79/230 -> 20/80/233 · unteres Fuenftel verlassen 12 / neu 12
+SUMME V1: 3708 Stichtag-Coins · anderes Fuenftel 6 (0.2 %) · andere Klasse 2 · Wechsel am unteren Fuenftel 2
+SUMME V2: 3708 Stichtag-Coins · anderes Fuenftel 912 (24.6 %) · andere Klasse 759 · Wechsel am unteren Fuenftel 192

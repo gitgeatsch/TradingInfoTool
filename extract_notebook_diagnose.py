@@ -1826,6 +1826,24 @@ def _terminmarkt_und_umlaufmenge(conn) -> dict:
                 "Freier Umlauf ist LIVE, aber %s fehlt - turnover faellt "
                 "komplett aus. Die Datei kommt per USB (Umbaukonzept T7)"
                 % _ffd)
+        # E-212 P-b (01.12.2026): nur Tageswert - Schalter, Zeilen, aeltester Tag, Zusatz und Verwaesserungsablage (Nachweis K-UML-1)
+        try:
+            import agent.umlauf_cache as _UC
+            _ff["e212"] = _UC.stand(_ffd, os.path.dirname(os.path.abspath(_ffd)))
+            from api.bitpanda_kurse import ist_betriebsgeraet as _ibg212
+            if not _ff["e212"].get("verlauf_an") and not _ff["e212"].get("betriebskopie") and _ibg212(os.path.dirname(os.path.abspath(_ffd))):
+                auffaellig.append("Umlauf E-212: am Betriebsgeraet traegt %s keine Marke _nur_betrieb - wird nicht gekuerzt" % _ffd)
+            if not _ff["e212"].get("verlauf_an") and _ff["e212"].get("sicherungen"):
+                auffaellig.append("Umlauf E-212: Sicherungen mit Historie liegen noch daneben: %s" % ", ".join(_ff["e212"]["sicherungen"]))
+            if not _ff["e212"].get("verlauf_an") and _ff["e212"].get("betriebskopie") and (
+                    (_ff["e212"].get("zeilen") or 0) > (_ff["e212"].get("symbole") or 0)
+                    or _ff["e212"].get("umlaufmenge_zusatz") or _ff["e212"].get("verw_universum")):
+                auffaellig.append(
+                    "Umlauf E-212: Verlauf aus, aber die Betriebskopie haelt noch mehr als den "
+                    "Tageswert (%s) - der Job externe_reihen kuerzt nicht" % (
+                        {k: _ff["e212"].get(k) for k in ("zeilen", "symbole", "umlaufmenge_zusatz", "verw_universum")}))
+        except Exception as _e3:                             # noqa: BLE001
+            _ff["e212"] = {"fehler": f"{type(_e3).__name__}: {_e3}"}
         aus["freier_umlauf"] = _ff
     except Exception as exc:                                 # noqa: BLE001
         aus["freier_umlauf"] = {
@@ -3208,6 +3226,8 @@ def _austausch_eingang() -> dict:
         q = _EN.finde_quelle()
         if q is None:
             return {"umlauf_ergaenzung": {"vorhanden": False}}
+        if _EN.gesperrt():                                           # E-212: kein Angebot eines abgeschalteten Schritts
+            return {"umlauf_ergaenzung": {"vorhanden": True, "pfad": str(q), "gesperrt": "E-212 - Umlauf-Verlauf aus, nicht einspielen"}}
         p = _EN.pruefen(q)
         aus["umlauf_ergaenzung"] = {"vorhanden": True, "pfad": p["quelle"], "mb": p["quelle_mb"], "zeilen": p["zeilen"],
                                     "pruefsumme_ok": p["pruefsumme_ok"], "bis_exklusiv": p["bis_exklusiv"],

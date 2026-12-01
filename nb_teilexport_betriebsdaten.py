@@ -467,26 +467,32 @@ def _inhalt() -> int:
                                                                                          (" · FEHLER " + str(l[10])) if l[10] else ""))
             for r in sa["letzte"]:
                 print("    %s · %-8s %-17s %s" % (r[0], r[1], r[2], str(r[3])[:110]))
-            # P22 (15.10.2026): Verwaesserung je Bestandscoin am Stichtag (Fakt)
+            # P22 (15.10.2026): Verwaesserung je Bestandscoin am Stichtag (Fakt) - seit E-212 (01.12.2026) mit Umlauf-Verlauf AUS abgeschaltet
             try:
-                import agent.spot_abbau as _SA22
-                _c22 = _SA22.SM._ro(os.path.join(DATEN, _SA22.ABLAGE))
-                try:
-                    _z22 = _c22.execute("SELECT f.symbol, v.klasse, v.verw90, v.fuenftel FROM abbau_fuenftel f LEFT JOIN verw_universum v "
-                                        "ON v.stichtag = f.stichtag AND v.symbol = f.reihe WHERE f.stichtag=? ORDER BY v.verw90 DESC", (l[0],)).fetchall()
-                finally:
-                    _c22.close()
-                _mit = [r for r in _z22 if r[2] is not None]
-                print("    Verwaesserung 90 T (P22): %d von %d Bestandscoins mit Wert%s" % (len(_mit), len(_z22), "" if _mit else
-                      " - am NB ab 12/2026 (90 T Mengenhistorie) oder nach USB-Ergaenzung"))
-                for r in _mit:
-                    print("      %-8s Klasse %s · %+.1f %% · Fuenftel %s" % (r[0], r[1], 100 * (__import__("math").exp(r[2]) - 1), r[3] or "-"))
-                for r in sa.get("verw_rhythmus") or []:            # P22c
-                    print("      Rhythmus %-8s %s · naechste um %s · je Freigabe %s" % r)
-                _uz = __import__("agent.umlauf_zusatz", fromlist=["stand"]).stand(os.path.join(DATEN, "umlaufmenge_cg.db"))   # P22b
-                print("    Umlauf-Zusatz (P22b, Coins ausserhalb Binance): %s" % (
-                    ("%s · %s bis %s · ok: %s" % (_uz.get("je_urteil"), _uz.get("von"), _uz.get("bis"), ", ".join(_uz.get("ok") or [])))
-                    if _uz.get("tabelle") else "noch nicht angelegt (erster Lauf des Jobs externe_reihen)"))
+              if not __import__("agent.verwaesserung", fromlist=["aktiv"]).aktiv():
+                _st212 = __import__("agent.umlauf_cache", fromlist=["stand"]).stand(os.path.join(DATEN, "umlaufmenge_cg.db"), DATEN)
+                print("    Verwaesserung 90 T (P22): AUS (E-212, CoinGecko-Bedingungen) · Umlauf nur Tageswert: %s Werte / %s Symbole, "
+                      "aeltester %s · Zusatz %s · Verwaesserungsablage %s" % (_st212.get("zeilen"), _st212.get("symbole"), _st212.get("aeltester"),
+                                                                           _st212.get("umlaufmenge_zusatz"), _st212.get("verw_universum")))
+              else:
+                  import agent.spot_abbau as _SA22
+                  _c22 = _SA22.SM._ro(os.path.join(DATEN, _SA22.ABLAGE))
+                  try:
+                      _z22 = _c22.execute("SELECT f.symbol, v.klasse, v.verw90, v.fuenftel FROM abbau_fuenftel f LEFT JOIN verw_universum v "
+                                          "ON v.stichtag = f.stichtag AND v.symbol = f.reihe WHERE f.stichtag=? ORDER BY v.verw90 DESC", (l[0],)).fetchall()
+                  finally:
+                      _c22.close()
+                  _mit = [r for r in _z22 if r[2] is not None]
+                  print("    Verwaesserung 90 T (P22): %d von %d Bestandscoins mit Wert%s" % (len(_mit), len(_z22), "" if _mit else
+                        " - am NB ab 12/2026 (90 T Mengenhistorie) oder nach USB-Ergaenzung"))
+                  for r in _mit:
+                      print("      %-8s Klasse %s · %+.1f %% · Fuenftel %s" % (r[0], r[1], 100 * (__import__("math").exp(r[2]) - 1), r[3] or "-"))
+                  for r in sa.get("verw_rhythmus") or []:            # P22c
+                      print("      Rhythmus %-8s %s · naechste um %s · je Freigabe %s" % r)
+                  _uz = __import__("agent.umlauf_zusatz", fromlist=["stand"]).stand(os.path.join(DATEN, "umlaufmenge_cg.db"))   # P22b
+                  print("    Umlauf-Zusatz (P22b, Coins ausserhalb Binance): %s" % (
+                      ("%s · %s bis %s · ok: %s" % (_uz.get("je_urteil"), _uz.get("von"), _uz.get("bis"), ", ".join(_uz.get("ok") or [])))
+                      if _uz.get("tabelle") else "noch nicht angelegt (erster Lauf des Jobs externe_reihen)"))
             except Exception as _e22:                                  # noqa: BLE001
                 print("    Verwaesserung 90 T (P22): nicht lesbar (%s)" % type(_e22).__name__)
     except Exception as ex:                                      # noqa: BLE001

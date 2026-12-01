@@ -300,7 +300,9 @@ def pruefungen() -> list:
             with open(q, "wb") as f:
                 f.write(b"x")
             os.utime(q, (alt_t, alt_t))
-        for q in __import__("pathlib").Path(B).glob("asset_lage_2026-11-*.db.gz"):
+        # 01.12.2026: ALLE Staende altern, nicht nur "2026-11-*" - der Name traegt den echten Tag, am 01.12. fiel die eigene
+        # Sicherung aus dem Muster und blieb "juenger als 6 Tage" (Pruefstand mit festem Datum gegen echte Uhr)
+        for q in __import__("pathlib").Path(B).glob("asset_lage_*.db.gz"):
             os.utime(q, (alt_t, alt_t))
         b3 = EX._asset_lage_backup(ordner=B, daten=J, jetzt=datetime.now(timezone.utc))
         anzahl = len(list(__import__("pathlib").Path(B).glob("asset_lage_*.db.gz")))

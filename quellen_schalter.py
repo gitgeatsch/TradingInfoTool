@@ -12,6 +12,10 @@ noch die Kerzen und das Nachladen fuer den Portfoliowert (G22 Weg 3).
 Nutzer 30.11.2026: *"W3-a: eigene Kerzen"* (E-211, Voranalyse §24.14) - ``yahoo_wertpapierkurse`` AUS: die Tageskerzen der
 Wertpapiere entstehen aus den eigenen Bitpanda-Kursen (``agent/bitpanda_tageskerzen.py``). Damit holt der Betrieb nichts mehr von
 Yahoo; SPY, Futures, Hedge-Indizes, Kurslueckenrueckfall und Kursangaben-Pruefung entfallen mit.
+Nutzer 01.12.2026: *"P-b sofort"* (E-212, Voranalyse §24.15) - ``coingecko_umlauf_verlauf`` AUS: der freie Umlauf von CoinGecko
+wird nur noch als Tageswert gehalten (24-h-Zwischenspeicher, CoinGecko § 6.1); B4 nimmt den Umlauf des Stichtags auch fuer die
+Vormonate (gemessen 0,2 % anderes Fuenftel); der Erstabruf der Zusatz-Coins (365 T) und die Verwaesserung (90 T) entfallen, die
+NB-Reihe wird gekuerzt (``agent/umlauf_cache.py``).
 
 WARUM EINE EIGENE DATEI UND NICHT config.yaml: ``config.load_config()`` liest einmal je Prozess und haelt den Stand bis zum
 Neustart. Am Notebook gibt es keinen automatischen Neustart - ein Schalter in config.yaml wirkte erst nach dem naechsten
@@ -19,7 +23,7 @@ Handgriff. ``Basisinfos/quellen_schalter.yaml`` wird JE AUFRUF gelesen (wie ``re
 
 VORGABE BEI FEHLENDER DATEI ODER DEFEKTEM INHALT: ROT-Quellen AUS (sonst liefe ein verbotener Abruf still wieder an),
 Yahoo-Kerzen der Wertpapiere AUS (seit E-211; Ersatz eigene Bitpanda-Tageskerzen - vorher AN, sonst stuende der Portfoliowert
-still), Yahoo-Momentkurse AUS (Ersatz Bitpanda, E-207 K4). Ein unbekannter Name ist ein Programmierfehler -> KeyError.
+still), Yahoo-Momentkurse AUS (Ersatz Bitpanda, E-207 K4), CoinGecko-Umlaufverlauf AUS (E-212). Ein unbekannter Name ist ein Programmierfehler -> KeyError.
 """
 from __future__ import annotations
 
@@ -28,7 +32,12 @@ import os
 
 logger = logging.getLogger(__name__)
 
-PFAD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Basisinfos", "quellen_schalter.yaml")
+# E-212 (01.12.2026): NUR fuer die Suite - ein Pruefstand in einem EIGENEN Prozess (p22*_pruefstand.py) bekommt so die Wegwerf-
+# Schalterdatei der aufrufenden Pruefung. Im Betrieb ist sie nie gesetzt - ist sie es doch, steht beim Import eine WARNUNG im Log.
+PRUEF_UMGEBUNG = "TIT_PRUEF_QUELLEN_SCHALTER"
+PFAD = os.environ.get(PRUEF_UMGEBUNG) or os.path.join(os.path.dirname(os.path.abspath(__file__)), "Basisinfos", "quellen_schalter.yaml")
+if os.environ.get(PRUEF_UMGEBUNG):
+    logger.warning("Quellen-Schalter: Pruefpfad aus %s aktiv (%s) - im Betrieb darf das nie stehen", PRUEF_UMGEBUNG, PFAD)
 
 # Name -> (Vorgabe, Abruf). Die Vorgabe gilt nur, wenn die Datei fehlt oder den Schluessel nicht traegt.
 VORGABE: dict[str, tuple[bool, str]] = {
@@ -40,6 +49,8 @@ VORGABE: dict[str, tuple[bool, str]] = {
     "yahoo_zinskurve": (False, "lagebild_reihen: ^TNX/^IRX -> macro_snapshot; live get_zinskurve (E-205)"),
     "yahoo_wertpapierkurse": (False, "Kerzen der Wertpapiere bei Yahoo - aus heisst: eigene Bitpanda-Tageskerzen (E-211 W3-a)"),
     "yahoo_momentkurse": (False, "refresh_securities_prices: Momentkurse der Wertpapiere - Ersatz Bitpanda (E-207 K4)"),
+    "coingecko_umlauf_verlauf": (False, "externe_reihen: Umlauf-VERLAUF von CoinGecko (Zusatz-Coins 365 T, Verwaesserung 90 T) - "
+                                        "aus heisst: nur Tageswert, NB-Reihe gekuerzt (E-212 P-b)"),
 }
 
 
@@ -94,6 +105,8 @@ def maengel(pfad: str | None = None) -> list[str]:
     Fuer Statusseite und Suite: ohne das zeigte eine fehlende oder kaputte Datei dasselbe Bild wie die gueltige (die Vorgabe),
     und ein vertippter Schluessel (``finra_leerverkaeufe``) bliebe still wirkungslos (Gegenpruefung 29.11.)."""
     pfad = pfad or PFAD
+    if os.environ.get(PRUEF_UMGEBUNG) and pfad == os.environ.get(PRUEF_UMGEBUNG):    # E-212 (Gegenpruefung 01.12.): sichtbar machen
+        return ["Pruefpfad %s aktiv (%s) - nicht die Betriebsdatei" % (PRUEF_UMGEBUNG, pfad)]
     if not os.path.exists(pfad):
         return ["Datei fehlt"]
     inhalt = lade(pfad)

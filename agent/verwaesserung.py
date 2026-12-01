@@ -28,6 +28,13 @@ import numpy as np
 import pandas as pd
 
 TAGE = 90
+
+
+def aktiv() -> bool:
+    """E-212 P-b (01.12.2026): die Verwaesserung braucht 90 Tage Umlauf-VERLAUF - mit ``coingecko_umlauf_verlauf`` AUS gibt es ihn
+    nicht (CoinGecko § 6.2), und jeder Eingang hier schweigt: keine Faktzeile, keine Ablage, keine Statuszeile."""
+    from agent import umlauf_cache as _UC
+    return _UC.verlauf_an()
 MIN_ZELLE = 10                    # wie B4: ein Fuenftel nur in Klassen mit >= 10 Coins mit Wert
 MESSLAGE = ("Verwässerung = wie stark die Umlaufmenge in 90 Tagen gewachsen ist (Freigaben, Ausgabe). Fakt, nicht Teil der Regel. "
             "Gemessen 01–06/2026: das geringste Fünftel lag 90 Tage später +5,8 Prozentpunkte über seiner Klasse (belegt), das "
@@ -75,6 +82,8 @@ def fuenftel_je_klasse(z: pd.DataFrame) -> tuple:
 
 def speichere(c: sqlite3.Connection, stichtag: str, z: pd.DataFrame, reihen: dict) -> int:
     """Am B4-Stichtag: Verwaesserung fuer das ganze Universum ``z`` (sym, kl) - schreibt nur verw_universum / verw_grenzen."""
+    if not aktiv():                                          # E-212: keine Ablage ohne Umlauf-Verlauf
+        return None
     schema(c)
     z = z[["sym", "kl"]].copy()
     z["v"] = [wert(reihen.get(s), stichtag) for s in z.sym]
@@ -180,6 +189,8 @@ ZUSATZ_VERMERK = "angewandt, nicht auf diesem Coin gemessen – außerhalb der B
 def fakt(ordner: str, symbol: str, heute: date | None = None, reihen: dict | None = None, zusatz: set | None = None) -> dict | None:
     """Die Verwaesserung eines Coins als Fakt: {'heute', 'fuenftel', 'klasse', 'stichtag', 'v_stichtag', 'q_stichtag', 'text'} oder
     {'text': Grund} wenn nichts da ist. ``symbol`` = Bestand- oder Binance-Symbol (Zuordnung wie B4). Scheitert nie."""
+    if not aktiv():                                          # E-212: keine Faktzeile ohne Umlauf-Verlauf
+        return {"symbol": symbol, "text": None, "aus": True}
     try:
         heute = heute or datetime.now(timezone.utc).date()
         b = _binance(symbol)
@@ -251,6 +262,8 @@ def _de(s: str) -> str:
 
 def mailteil(ordner: str, symbol: str, heute: date | None = None) -> dict:
     """Fuer die REGEL0-Signalmail (Muster ``ankuendigung``): {'ein': Zeile, 'technik': [(k, v)]}."""
+    if not aktiv():                                          # E-212: kein Mailteil ohne Umlauf-Verlauf
+        return {}
     f = fakt(ordner, symbol, heute)
     return {"ein": f["text"], "technik": [("Verwässerung", "Fakt, nicht Teil der Regel (P22) · " + MESSLAGE)]}
 
@@ -258,6 +271,8 @@ def mailteil(ordner: str, symbol: str, heute: date | None = None) -> dict:
 def stand_bestand(ordner: str, bestand_reihen: dict) -> list:
     """Statusseite: Bestandscoins im staerksten Fuenftel am letzten Stichtag. ``bestand_reihen``: {Bestandsymbol: Binance-Symbol}.
     -> [(Symbol, Prozent-Text, Klasse, Stichtag)]."""
+    if not aktiv():                                          # E-212
+        return []
     p = _ablage(ordner)
     if not os.path.exists(p):
         return []
@@ -291,6 +306,8 @@ def text_stichtag(v: float | None, q: int | None, rh_text: str | None = None) ->
 
 def rhythmus_bestand(ordner: str, bestand_reihen: dict, heute=None, reihen: dict | None = None) -> list:
     """Statusseite/Teilexport (P22c): Bestandscoins mit lebendem Rhythmus -> [(Symbol, Art, naechste, je Freigabe %)] nach Termin."""
+    if not aktiv():                                          # E-212
+        return []
     reihen = alle_reihen(ordner)[0] if reihen is None else reihen
     heute = heute or datetime.now(timezone.utc).date()
     aus = []

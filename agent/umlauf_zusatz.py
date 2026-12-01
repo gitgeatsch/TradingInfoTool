@@ -72,6 +72,10 @@ def pflege(ziel: str, watchlist, http=None, heute: dt.date | None = None, pause:
     pause = HU._PAUSE[0] if pause is None else pause
     heute = heute or dt.datetime.now(dt.timezone.utc).date()
     erg = {"kandidaten": 0, "erstabruf": [], "fehler": [], "tageswert": 0, "ohne_wert": 0}
+    from agent import umlauf_cache as _UC                    # E-212 P-b: ohne Umlauf-Verlauf kein Abruf (auch kein Nebenweg)
+    if not _UC.verlauf_an():
+        erg["grund"] = "Umlauf-Verlauf aus (quellen_schalter %s, E-212)" % _UC.SCHALTER
+        return erg
     if not os.path.exists(ziel):
         erg["grund"] = "%s fehlt" % ziel
         return erg

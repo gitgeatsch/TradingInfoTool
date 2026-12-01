@@ -28,6 +28,13 @@ SMTP_TIMEOUT_SECONDS = 15
 
 _INLINE_IMAGE_CID = "liquiditaetszonen-chart"
 
+# E-212 (01.12.2026): Nennung nach den CoinGecko-API-Bedingungen 4.1.3 - Pflicht, solange irgendein CoinGecko-Wert laeuft (Kurs-
+# Rueckfall, ID-Suche, Umlauf fuer die B4-Klassen). Steht unter JEDER Mail: eine Auswahl "nur Mails mit CoinGecko-Werten" muesste
+# jeden Mailbau kennen und veraltete still, sobald ein neuer dazukommt.
+NENNUNG_TEXT = "Powered by CoinGecko (https://www.coingecko.com)"
+NENNUNG_HTML = ('<p style="font-size:11px;color:#666666;margin-top:16px;">Powered by '
+                '<a href="https://www.coingecko.com" style="color:#666666;">CoinGecko</a></p>')
+
 
 def html_mit_bildern(html: str, bild_tags: str) -> str:
     """O25 (04.10.2026): jedes Bild an seine Stelle ``{{BILD:i}}``; ein Bild ohne Stelle kommt ans Ende, eine Stelle ohne
@@ -106,7 +113,7 @@ def send_notification_email(
         )
         msg = MIMEMultipart("related")
         alternative = MIMEMultipart("alternative")
-        alternative.attach(MIMEText(body, "plain", "utf-8"))
+        alternative.attach(MIMEText(body.rstrip("\n") + "\n\n" + NENNUNG_TEXT + "\n", "plain", "utf-8"))
         # `html` (04.10.2026, O25): eine Mail mit EIGENEM Aufbau (REGEL0) bringt ihr HTML mit; die Bilder stehen dort, wo
         # `{{BILD:i}}` steht - der Rest unten wie bisher. Ohne `html` bleibt alles wie zuvor (der Text als <pre>).
         inhalt = html_mit_bildern(html, bild_tags) if html else render_detail_html(body) + bild_tags
@@ -116,7 +123,7 @@ def send_notification_email(
             "<meta name=\"supported-color-schemes\" content=\"light\">"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
             "</head><body style=\"background:#ffffff;color:#1a1a1a;margin:0;padding:12px;\">"
-            + inhalt +
+            + inhalt + NENNUNG_HTML +
             "</body></html>"
         )
         alternative.attach(MIMEText(html_body, "html", "utf-8"))
