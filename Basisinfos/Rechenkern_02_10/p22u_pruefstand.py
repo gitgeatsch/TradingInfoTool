@@ -57,7 +57,18 @@ shutil.copy("data/umlaufmenge_cg.db", QUELLE)
 q_vor = summe(QUELLE)
 ZIEL = T / "nb" / "data" / "umlaufmenge_cg.db"
 ZIEL.parent.mkdir(parents=True)
-shutil.copy(USB, ZIEL)
+if USB.exists():
+    shutil.copy(USB, ZIEL)
+else:
+    # E-212 (01.12.2026, Nutzer: "Ja, loeschen"): die NB-Kopie im Austauschordner ist geloescht - nachgestellt wie
+    # baue_nb_umlaufmenge.py sie gebaut hat: Desktop-Reihe ab dem NB-Beginn 08.09.2026, Marke _nur_betrieb (hinweis, tage, gebaut_am)
+    shutil.copy(QUELLE, ZIEL)
+    _z = sqlite3.connect(str(ZIEL))
+    _z.execute("DELETE FROM umlaufmenge WHERE datum < '2026-09-08'")
+    _z.execute("CREATE TABLE _nur_betrieb (hinweis TEXT, tage INTEGER, gebaut_am TEXT)")
+    _z.execute("INSERT INTO _nur_betrieb VALUES ('Pruefstand-Ersatz E-212 (BETRIEBSKOPIE)', 14, '2026-09-22')")
+    _z.commit()
+    _z.close()
 # NB-Tage 23.09.-14.10. nachstellen (wie der Tagesjob sie geschrieben haette)
 c = sqlite3.connect(str(ZIEL))
 syms = [r[0] for r in c.execute("SELECT DISTINCT symbol FROM umlaufmenge")]
@@ -190,7 +201,13 @@ pruefe("U7", z7.get("form") == "betriebskopie" and str(z7.get("aelteste_daten", 
 echt = EN.finde_quelle()
 t9 = EN.pruefen(echt, ZIEL) if echt else {}
 ae = __import__("extract_notebook_diagnose")._austausch_eingang().get("umlauf_ergaenzung", {})
-pruefe("U9", echt is not None and "Claude_Austauschordner" in str(echt) and t9.get("pruefsumme_ok") and t9.get("bis_exklusiv") == nb_beginn
+# E-212 (01.12.2026, Nutzer: "Ja, loeschen"): die Ergaenzung mit CoinGecko-Historie ist im Austauschordner GELOESCHT - dann gilt:
+# nichts gefunden, und die Diagnose meldet "nicht vorhanden" (bietet nichts an). Liegt sie wieder dort, gilt die alte Pruefung.
+if echt is None:
+    pruefe("U9", ae.get("vorhanden") is False,
+           "E-212: Ergaenzung im Austauschordner geloescht - finde_quelle None, Diagnose austausch_eingang %s" % ae)
+else:
+  pruefe("U9", echt is not None and "Claude_Austauschordner" in str(echt) and t9.get("pruefsumme_ok") and t9.get("bis_exklusiv") == nb_beginn
        and ae.get("vorhanden") and ae.get("pruefsumme_ok"),
        "gefunden %s · %s Zeilen · Pruefsumme %s · bis vor %s · Diagnose austausch_eingang: vorhanden %s, Pruefsumme %s" % (
            echt, t9.get("zeilen"), t9.get("pruefsumme_ok"), t9.get("bis_exklusiv"), ae.get("vorhanden"), ae.get("pruefsumme_ok")))

@@ -3302,3 +3302,5 @@ Prüflücken (Bytes mit Nachkommastellen, Endmarke als Code). Volle Suite 3.779 
 **Offen, eigene Fragen:** Kopien mit Historie außerhalb der Kürzung — im Austauschordner `umlauf_ergaenzung.db` (7,7 MB) und
 `umlaufmenge_cg.db` (22.09.), am NB ggf. `data/umlaufmenge_cg.vor_ergaenzung_*.db` (zeigt der Export); die Desktop-Messbasis
 (wie K5). Löschen nur auf Nutzer-Ja. **Wirksam am NB erst nach Pull und Neustart** (NB-Kontrolle K-UML-1).
+
+**Nachtrag 01.12. (Nutzer: *„Ja, löschen“*):** die beiden Kopien im Austauschordner sind gelöscht (Drive-Papierkorb ~30 Tage); die Prüfstände p22u/p22, die sie lasen, stellen die NB-Kopie jetzt aus der Desktop-Reihe nach. Offen bleiben NB-Sicherungen des Einspielers (Export) und die Desktop-Messbasis.

@@ -275,6 +275,14 @@ D8 = os.path.join(T, "diag")
 os.makedirs(os.path.join(D8, "data"))
 shutil.copy("K:/My Drive/Claude_Austauschordner/umlaufmenge_cg.db" if os.path.exists("K:/My Drive/Claude_Austauschordner/umlaufmenge_cg.db")
             else UML_Q, os.path.join(D8, "data", "umlaufmenge_cg.db"))
+# E-212 (01.12.2026): die NB-Kopie im Austauschordner ist geloescht (Nutzer-Ja) - der Ersatz aus der Desktop-Reihe bekommt die
+# Marke der NB-Betriebskopie, sonst prueft V8 die Desktop-Form statt der NB-Form
+_m8 = sqlite3.connect(os.path.join(D8, "data", "umlaufmenge_cg.db"))
+if not _m8.execute("SELECT 1 FROM sqlite_master WHERE name='_nur_betrieb'").fetchone():
+    _m8.execute("CREATE TABLE _nur_betrieb (hinweis TEXT, tage INTEGER, gebaut_am TEXT)")      # wie baue_nb_umlaufmenge.py
+    _m8.execute("INSERT INTO _nur_betrieb VALUES ('Pruefstand-Ersatz E-212 (BETRIEBSKOPIE)', 14, '2026-09-22')")
+    _m8.commit()
+_m8.close()
 shutil.copy(KOPIE_Q, os.path.join(D8, "data", "messdaten.db"))
 code = ("import sys, json; sys.path.insert(0, %r); import extract_notebook_diagnose as E; "
         "print(json.dumps([ (z['groesse'], z.get('form'), z.get('grund'), z.get('behalte_tage'), z.get('juengste_daten')) "

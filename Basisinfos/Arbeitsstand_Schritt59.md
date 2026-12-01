@@ -1087,6 +1087,8 @@ Behoben am 26.10.: Wegwerf (`p82_gegenprobe`), Kontrollen (K-SP-6 neu befristet,
 
 - **01.12. E-212 committet und gepusht** (`66736032`; Nutzer: *„Ja, committen + pushen“*). K-UML-1 verknüpft. **NB-Pull vorbereitet:** Anleitung `NB_Pull_E212_01_12.txt` im Austauschordner (793df243 → 66736032 oder neuer; App vor dem Pull beenden; erwartet beim ersten externe_reihen-Lauf die Zeile „Umlauf nur Tageswert (E-212)“ – Kürzung unwiderruflich).
 
+- **01.12. Historien-Kopien im Austauschordner gelöscht** (Nutzer: *„Ja, löschen“*): `umlauf_ergaenzung.db` (7,7 MB, CoinGecko-Historie ab 09/2025) und `umlaufmenge_cg.db` (NB-Kopie 22.09.); Google Drive hält sie noch rund 30 Tage im Papierkorb. Vorher zwei Prüfstände umgestellt, die sie lasen: p22u (U9 prüft jetzt „gelöscht, Diagnose bietet nichts an“; die NB-Kopie wird aus der Desktop-Reihe nachgestellt), p22 V8 (Ersatz trägt die Marke `_nur_betrieb`). Paket Verwaesserung 13/13, Umlaufcache 24/24. Offen: NB-Sicherungen des Einspielers (zeigt der nächste Export), Desktop-Messbasis (wie K5).
+
 ## Feste Regeln für die Zusammenarbeit (Kurzform)
 
 - Schritt für Schritt: Voranalyse → Abstimmung → bauen → prüfen → gegenprüfen → Doku → Commit nur auf Ja → NB-Kontrolle
