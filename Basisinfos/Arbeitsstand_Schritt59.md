@@ -1085,6 +1085,8 @@ Behoben am 26.10.: Wegwerf (`p82_gegenprobe`), Kontrollen (K-SP-6 neu befristet,
 
 - **01.12. E-212 P-b gebaut** (Nutzer: *„P-b sofort“*): `agent/umlauf_cache.py`, Schalter `coingecko_umlauf_verlauf` aus; B4 nimmt den Umlauf des Stichtags (C5, Mehrheitsriegel); NB-Betriebskopie auf den Tageswert gekürzt, Zusatz und Verwässerungsablage geleert (unwiderruflich); Verwässerung in allen Mails/Statusseite/Teilexport aus; „Powered by CoinGecko“ unter jeder Mail und auf der Statusseite. Paket `Umlaufcache` 24, 25 Mutationen je rot, Probe NB-Kopie 5.603 → 374, Gegenprüfung (9 Befunde) eingearbeitet. Volle Suite 3.779 Prüfungen, 3 rot (die bekannten: Rückverweis 260 Dokumente, O54, AERO-Messreihe), Standard-DB grün. NB-Kontrolle K-UML-1. Offen (Nutzerfrage): Historien-Kopien im Austauschordner/NB, Desktop-Messbasis.
 
+- **01.12. E-212 committet und gepusht** (`66736032`; Nutzer: *„Ja, committen + pushen“*). K-UML-1 verknüpft. **NB-Pull vorbereitet:** Anleitung `NB_Pull_E212_01_12.txt` im Austauschordner (793df243 → 66736032 oder neuer; App vor dem Pull beenden; erwartet beim ersten externe_reihen-Lauf die Zeile „Umlauf nur Tageswert (E-212)“ – Kürzung unwiderruflich).
+
 ## Feste Regeln für die Zusammenarbeit (Kurzform)
 
 - Schritt für Schritt: Voranalyse → Abstimmung → bauen → prüfen → gegenprüfen → Doku → Commit nur auf Ja → NB-Kontrolle

@@ -835,7 +835,7 @@ kontrollen:
     titel: "E-212 P-b: CoinGecko-Umlauf nur Tageswert (coingecko_umlauf_verlauf false), Verwaesserung aus, Nennung Powered by CoinGecko"
     seit: "2026-12-01"
     paket: Umlaufcache
-    commit: ""
+    commit: 66736032
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log 'Umlauf nur Tageswert (E-212): geloescht ~6.000+ Werte, ... Zusatz, bleiben ~374 · Verwaesserungsablage N Zeilen geleert' beim ersten externe_reihen-Lauf (Start oder 06:35), danach taeglich ~374 Werte; keine Zeile 'Umlauf-Zusatz:' mehr; freier_umlauf.e212: verlauf_an false, betriebskopie true, zeilen = symbole, aeltester >= Vortag, umlaufmenge_zusatz 0, verw_universum 0, sicherungen (falls genannt: Nutzerfrage Loeschen); keine Auffaelligkeit 'Umlauf E-212'; Spot-Abbau-Lauf 01.12. 'fertig' (oder schon vor dem Pull fertig) ohne 'abbau umlauf'; Mails ohne Verwaesserungszeile, mit 'Powered by CoinGecko' am Ende; Statusseite 'Quelle CoinGecko: Umlauf-Verlauf + Verwaesserung (E-212)' = aus und 'Powered by CoinGecko' am Seitenende; Teilexport 'Verwaesserung 90 T (P22): AUS (E-212 ...)'"
     faellig_bis: "2026-12-08"
