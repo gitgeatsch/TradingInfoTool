@@ -1707,6 +1707,56 @@ Nichts entschieden, nichts gebaut.
 
 **Entschieden und gebaut 01.12. (E-212; Nutzer: *„P-b sofort“*):** P-b wie oben. Aus der Gegenprüfung dazu: B4 nimmt einen Umlauf bis 31 T nach dem Stichtag (NB-Pause) und rechnet nicht, wenn die Mehrheit keinen hat; der Einspieler der Historie ist gesperrt; abgeleitete Kennzahlen der Zuordnung geleert. Offen: Historien-Kopien im Austauschordner und am NB, Desktop-Messbasis (wie K5). Wirksam nach dem NB-Pull.
 
+### 24.16 Strom B: die CoinGecko-Tageshistorie `price_history` (02.12.2026; Nutzer: *„Ja, Voranalyse“*)
+
+**Anlass:** NB-Export 02.12. — in §24.13 war für Strom B **B1 Abschalten** empfohlen, entschieden wurde nur Strom A (K5-a, E-209:
+`price_cache`) und Strom C (E-212). `price_history` wächst weiter. CoinGecko § 6.2 verbietet das Speichern, § 6.1 erlaubt nur einen
+24-h-Zwischenspeicher.
+
+**Bestand (gemessen):**
+
+| | NB (Sicherung 02.12. 05:07, nur lesend auf D:, danach entfernt) | Desktop (`data/tradinginfotool.db`, nur lesend) |
+|---|---|---|
+| Zeilen · Coins | **87.489** · 235 | 21.430 · 60 |
+| Zeitraum | 07.07.2025 – 01.12.2026, letzter Abruf 01.12. 00:04 UTC | 07.07.2025 – 19.07.2026 (seither kein Schreiber) |
+| Schreiber | `refresh_history_job` täglich (`api/history.backfill_all`, `market_chart` USD + EUR je Coin = 2 Aufrufe × 64), Erstbefüllung beim Start (`main.py`), Nachhollauf durch den Staleness-Watchdog | – |
+
+**Leser — im Code gesucht (`get_price_history`, `FROM price_history`), je gegen den Betrieb gehalten:**
+
+| Leser | läuft am NB? | Wirkung einer leeren Tabelle |
+|---|---|---|
+| `portfolio_historie._eur_kurse_je_symbol` → `schreibe_tageswert` (**Portfoliowert, Z-3-Index**), `compute_hedge_wirksamkeit` (Statusseite) | **ja** — aber nur **Lückenfüller** nach `price_history_ohlc` | **keine messbare:** von 39 Beständen hatte in 14 Tagen nur **EURCV** Kurse allein aus `price_history` — und EURCV ist Cash-Äquivalent (zählt 1,0). Die Lücken der Wertpapiere (3–4 Tage) sind Wochenenden, nicht `price_history` ⚠️ §24.13 („nur `price_history_ohlc.close`“) war hier **ungenau** |
+| `ui/charts.py` (GUI-Reiter Chart) | ja, wenn die GUI geöffnet wird | **Chart leer** („Keine historischen Daten verfügbar“) — einziger echter Verlust |
+| `marktscan`, Backward-Tracking (Spot/Hebel), `pipeline`/`hebel_pipeline` (BTC-Relativwert) | **nein** — Log: „Marktscan deaktiviert“, „Backward-Tracking übersprungen – alte Kette stillgelegt (E-166)“, „Hebel-Screening deaktiviert“ | keine; bei einer Wiederbelebung der alten Kette fehlten ihnen die Reihen |
+| `marktrang.schnitte()` (dritte Quelle) | nur über die alte Rollenkette (`rollen_lauf`) | keine |
+| `agent/datenfrische.py` | prüft `price_history` **nicht** | keine Datenfrische-Mail |
+
+**Ersatz für den Chart, gemessen:** 45 von 46 Krypto-Werten der Watchlist haben am NB eigene Börsenkerzen in `price_history_ohlc`
+mit ≥ 200 Tagen und frisch (Ausnahme AERO, 139 Tage).
+
+**Wege:**
+
+| | Inhalt | Auswirkung | Aufwand |
+|---|---|---|---|
+| **B1 (Empfehlung)** | Schalter `coingecko_kurshistorie` (aus) in `quellen_schalter.yaml`: kein `refresh_history`, keine Erstbefüllung, **keine Frische-Prüfung der Historie** (Start und Staleness-Watchdog setzen sonst bei leerer Tabelle alle 15 min einen Nachhollauf an); `price_history` am **Betriebsgerät** leeren (`secure_delete`, wie E-209/E-212); **Desktop** ebenso; der Chart zeigt statt „keine Daten“ den Grund (abgeschaltet, E-n) | erfüllt § 6; täglich 128 CoinGecko-Aufrufe weniger; Portfoliowert/Z-3 unverändert (gemessen); **GUI-Chart der Krypto-Werte leer** | klein |
+| B1+C | wie B1, dazu der GUI-Chart aus `price_history_ohlc` (eigene Börsenkerzen, 45/46) | wie B1, aber der Chart bleibt — aus Daten ohne Speicherverbot | klein bis mittel (GUI-Code, Prüfung) |
+| B3 | Kürzen auf 24 h statt Abschalten | Aufrufe laufen weiter für einen Wert, den niemand braucht; Chart trotzdem leer | – (kein sinnvoller Weg) |
+| B4 | bis P3 lassen | Verstoß bleibt und wächst täglich (~64 Zeilen, je Watchlist-Coin eine) | keiner |
+
+**Gegenprüfung** (unabhängig, nur Code, ohne meine Schlüsse im Auftrag): dieselben Schreiber und Leser, dieselbe Lage der Schalter
+(marktscan/hebel_screening aus, alte Kette stillgelegt), Z-3 nur Lückenfüller, Datenfrische unabhängig, Chart leer. **Neu und
+eingearbeitet:** der Staleness-Watchdog (`_history_data_is_stale`, alle 15 min) und die Startprüfung würden bei leerer Tabelle
+dauernd `refresh_history` nachholen — B1 muss diese Prüfung mit abschalten. Die Frage der Gegenprüfung „wie viele Bestände hängen
+nur an `price_history`?“ ist oben gemessen: keiner außer EURCV (Cash-Äquivalent). `marktrang.schnitte()` wird außer von der
+stillgelegten Rollenkette nicht gerufen (`potential.py` liest nur `UMSCHLAG_GROESSEN`).
+
+**Unwiderruflich bei B1/B1+C:** die Historie seit 07.2025 ist danach am NB weg; die rotierenden Sicherungen tragen sie noch bis zu
+sieben Exporte lang. Nachrechnen alter Befunde mit `price_history` geht danach nur aus Börsenkerzen (Messbasis).
+
+**Entschieden 02.12.2026: B1** (Nutzer: *„B1 Abschalten“*) → **E-214**, gebaut: Schalter `coingecko_kurshistorie` aus, Sperre in
+`api/history`, Job leert am Betriebsgerät (`secure_delete` + Neuanlage der leeren Tabelle), Frische still, keine Erstbefüllung,
+Chart mit Grund, Diagnose `kurshistorie_e214`; Desktop-Tabelle geleert. Paket `Kurshistorie`, NB-Kontrolle K-KH-1.
+
 ## 25. Altcode-Bestandsaufnahme — und die Frage Umbau oder Neubau (29.11.2026)
 
 Nutzer 29.11.: *„nach dem Punkt Datenquellen abschalten sollten wir uns überlegen ob ein weiterer Umbau des Systems sinnvoll ist oder wir

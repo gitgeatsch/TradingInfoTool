@@ -3324,3 +3324,46 @@ Nutzer 02.12.: *„Ja, G7 abschließen“* → Voranalyse [`Voranalyse_G7_Messpl
 - Nicht gewählt: b) nur Doku, ohne Registereintrag.
 
 **Betrieb:** keine Änderung, kein NB-Pull nötig.
+
+# E-214 · B1: CoinGecko-Kurshistorie `price_history` abgeschaltet und geleert (02.12.2026)
+
+Nutzer 02.12.: *„Ja, Voranalyse“* → [`Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md`](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md) §24.16 → *„B1 Abschalten“*.
+
+**Anlass:** NB-Export 02.12. — Strom B (CoinGecko `market_chart` → `price_history`) war in §24.13 nur empfohlen, nie entschieden;
+am NB 87.489 Zeilen (235 Coins, seit 07.2025), täglich weiter. CoinGecko § 6.2 verbietet das Speichern.
+
+**Entschieden und gebaut (B1 von B1 / B1+C / B4):**
+- Schalter `coingecko_kurshistorie: false` (`Basisinfos/quellen_schalter.yaml`, Vorgabe AUS). Sperre an der **Quelle**:
+  `api/history.backfill_history` und `backfill_all` holen nichts (auch nicht über Marktscan, alte Pipeline, GUI-Knöpfe).
+- Job `refresh_history`: kein Abruf; leert `price_history` am **Betriebsgerät** (`leere_price_history`: nur wenn der Schalter
+  **ausdrücklich** `false` steht und die Schalterdatei keine Mängel hat — eine beim Pull fehlende Datei löscht nichts —;
+  `secure_delete`, je Coin ein Commit, danach die leere Tabelle per DROP + CREATE mit identischem Schema neu — sonst blieben Reste
+  aus früheren Seitenteilungen in den Bytes —, WAL-Checkpoint mit geprüftem Ergebnis; erst dann die Marke `price_history_gesaeubert_am`,
+  bis dahin wiederholt jeder Lauf die Säuberung; kein VACUUM). Nach dem Start läuft er einmal sofort.
+- Frische-Prüfung der Historie (Start und Staleness-Watchdog) still — sonst Nachhollauf alle 15 min (Gegenprüfung der Voranalyse).
+- `main.py`: keine Erstbefüllung aus CoinGecko. GUI-Chart: Grund „abgeschaltet (E-214)“ statt „keine Daten“. Statusseite: Klartext.
+  NB-Diagnose: Abschnitt `kurshistorie_e214`, Auffälligkeit, wenn am Betriebsgerät noch Zeilen stehen.
+- **Desktop:** `price_history` (21.430 Zeilen bis 19.07.) am 02.12. mit derselben Funktion geleert, integrity ok.
+- **Unwiderruflich:** die Historie seit 07.2025 ist nach dem ersten Lauf am NB weg; die rotierenden Sicherungen tragen sie noch bis
+  zu sieben Exporte lang.
+
+**Folgen (gemessen, §24.16):** Portfoliowert/Z-3 und Absicherungsanzeige unverändert (kein Bestand hing an `price_history`, EURCV ist
+Cash-Äquivalent); täglich 128 CoinGecko-Aufrufe weniger; GUI-Chart der Krypto-Werte leer (B1+C nicht gewählt).
+
+**Geprüft:** Paket `Kurshistorie` 20 (Sperre mit Gegenprobe AN; Leeren nur ausdrücklich AUS + Betriebsgerät, fehlende Datei löscht
+nicht; `secure_delete` am Seiteneffekt im WAL-Modus — Datei und `-wal` — mit Gegenprobe; Schema/Index/integrity nach dem Neuanlegen;
+Abbruch nach den DELETEs wird nachgeholt; belegter Checkpoint setzt keine Marke; Frische still mit Gegenprobe; Job leert nur am
+Betriebsgerät; Sofortstart als Funktion; GUI/Diagnose/Statusseite/main als Codestelle); **12 Mutationen, jede rot**; Paket
+`Quellenschalter` 35 (zehn Schalter). **Probe gegen eine Wegwerfkopie der NB-Sicherung 02.12. (WAL, endgültiger Code):** 87.489
+Zeilen in 1,0 s, Marke gesetzt, integrity ok, Folgelauf 0 in 4 ms, andere Tabellen unverändert, 8 Stichproben auch in den Bytes weg.
+**Unabhängige Gegenprüfung des Codes:** nichts Schweres; drei mittlere eingearbeitet (Löschen nur bei ausdrücklichem AUS,
+Säuberung mit Marke und geprüftem Checkpoint, Prüfung im WAL-Modus), zwei leichte (Chart nur bei Krypto, Logtext). Bekannt, nicht
+geändert: alte freie Seiten aus der Zeit VOR E-214 (am NB 26.450 Seiten, ~108 MB, vor allem aus K5-a) erreicht nur ein VACUUM —
+`price_history` wurde vorher nie gelöscht, die Stichproben sind dort nicht zu finden; Textsuche statt Funktionsprüfung bleibt für
+GUI, Diagnose, Statusseite und `main.py` (laufen ohne Scheduler/GUI nicht); bei einer Wiederbelebung der alten Kette meldeten
+Spot-/Hebel-Pipeline „Historie veraltet“.
+**Volle Suite** 3.795 Prüfungen, 4 rot: die zwei bekannten (Rückverweis Anleitung, O54), dazu zwei aus diesem Bau, beide behoben und
+einzeln nachgeprüft — „Sofortstart“ lief noch gegen einen Zwischenstand (jetzt Kurshistorie 20/20), das Paket räumte mit
+`rmtree(ignore_errors=True)` auf statt über `wegwerf` (jetzt Wegwerf 8/8).
+
+**Betrieb:** wirkt am NB erst nach Pull und Neustart (NB-Kontrolle K-KH-1).

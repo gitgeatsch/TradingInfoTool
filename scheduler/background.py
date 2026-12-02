@@ -390,7 +390,23 @@ def refresh_securities_prices_job(client, conn_factory, watchlist_provider) -> b
 
 
 def refresh_history_job(client, conn_factory, watchlist_provider) -> None:
-    """`watchlist_provider` siehe refresh_prices_job()-Docstring (2026-07-23)."""
+    """`watchlist_provider` siehe refresh_prices_job()-Docstring (2026-07-23).
+
+    E-214 B1 (02.12.2026): mit Schalter `coingecko_kurshistorie` AUS holt der Job nichts und leert `price_history` am
+    Betriebsgeraet (einmalig; danach 0 Zeilen, ein COUNT je Lauf)."""
+    import api.history as _AH
+    if not _AH.aktiv():
+        conn = conn_factory()
+        try:
+            n = _AH.leere_price_history(conn)
+            logger.info("Historie-Refresh aus (E-214, quellen_schalter %s): kein CoinGecko-Abruf; price_history %s",
+                        _AH.SCHALTER, "nicht angefasst (nicht als Betriebsgeraet erkannt, oder Schalter nicht ausdruecklich aus / Schalterdatei mit Maengeln)" if n is None else "%d Zeilen geleert" % n)
+        except Exception as exc:
+            logger.exception("Kurs-Historie: Leeren fehlgeschlagen")
+            _notify_job_failure("refresh_history", f"price_history leeren fehlgeschlagen (E-214): {exc}")
+        finally:
+            conn.close()
+        return
     watchlist = watchlist_provider()
     conn = conn_factory()
     try:
@@ -5641,6 +5657,14 @@ def _log_job_event(event) -> None:
         _notify_job_failure(event.job_id, _misfire_text(event))
 
 
+def _history_job_sofort(history_stale: bool) -> bool:
+    """Soll refresh_history gleich nach dem Start laufen? Bei veralteter Historie (Nachholen) - und mit Schalter
+    `coingecko_kurshistorie` AUS immer (E-214 B1: er holt dann nichts und leert price_history am Betriebsgeraet, statt erst
+    24 h nach dem Neustart)."""
+    import api.history as _AH
+    return bool(history_stale) or not _AH.aktiv()
+
+
 def _history_data_is_stale(conn, watchlist) -> bool:
     """Betriebssicherheit (2026-07-12): staleness-bewusster Vorab-Check fuer den
     sofortigen ersten refresh_history-Lauf nach einem Neustart - vermeidet einen
@@ -5649,8 +5673,14 @@ def _history_data_is_stale(conn, watchlist) -> bool:
     statt bis zu 24 Std. auf den naechsten Intervall-Takt zu warten. Ein einzelnes
     stalles Asset genuegt, weil der Job ohnehin alle Assets in einem Lauf
     aktualisiert. Bei einem Fehler im Check selbst (z.B. DB-Problem) sicherer
-    Default False - kein unbeabsichtigter sofortiger Kontingent-Verbrauch."""
+    Default False - kein unbeabsichtigter sofortiger Kontingent-Verbrauch.
+
+    E-214 B1 (02.12.2026): mit Schalter `coingecko_kurshistorie` AUS immer False - sonst saehe der Watchdog die leere Tabelle
+    alle 15 min als veraltet und setzte jedes Mal einen Nachhollauf an (Gegenpruefung 02.12.)."""
     try:
+        import api.history as _AH
+        if not _AH.aktiv():
+            return False
         for asset in watchlist:
             if asset.coingecko_id is None:
                 continue
@@ -6074,9 +6104,11 @@ def build_scheduler(
     # next_run_time anlegen und er liefe NIE mehr (live geprueft). Das kwarg muss
     # bei "nicht veraltet" deshalb komplett WEGGELASSEN werden, nicht auf None
     # gesetzt werden.
+    # E-214 B1: mit Schalter AUS laeuft der Job einmal gleich nach dem Start - er holt nichts und leert price_history am
+    # Betriebsgeraet (sonst erst 24 h nach dem Neustart)
     history_job_kwargs = (
         {"next_run_time": datetime.now(), "misfire_grace_time": _IMMEDIATE_START_MISFIRE_GRACE_SECONDS}
-        if history_stale else {}
+        if _history_job_sofort(history_stale) else {}
     )
     scheduler.add_job(
         refresh_history_job,

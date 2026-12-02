@@ -35796,6 +35796,201 @@ class _schalter_an:
         return False
 
 
+def paket_kurshistorie() -> None:
+    """E-214 B1 (02.12.2026, Nutzer: *"B1 Abschalten"*, Voranalyse Scheideweg §24.16): die CoinGecko-Tageshistorie
+    (``market_chart`` -> ``price_history``) wird nicht mehr geholt und am Betriebsgeraet geleert (CoinGecko § 6.2).
+
+    Geprueft an Wegwerf-DBs und gestellten Clients (kein Netz, keine Betriebs-DB): Sperre an der QUELLE (backfill_history,
+    backfill_all) mit Gegenprobe Schalter AN; Leeren nur mit Schalter AUS und nur am Betriebsgeraet, mit ``secure_delete`` am
+    Seiteneffekt (Bytes) samt Gegenprobe; Frische-Pruefung still (sonst Nachhollauf alle 15 min); Job holt nichts und leert;
+    Start, Erstbefuellung, Chart und Diagnose an ihrer Codestelle."""
+    P = "Kurshistorie"
+    import os as _os
+    import sqlite3 as _sq
+    import tempfile as _tf
+
+    import yaml as _y
+
+    import api.history as _AH
+    import wegwerf as _W
+    import quellen_schalter as _QS
+    from database import db as _DB
+    from database.models import PriceHistoryPoint as _PHP
+    from scheduler import background as _BG
+
+    _roh = _y.safe_load(open(_os.path.join("Basisinfos", "quellen_schalter.yaml"), encoding="utf-8")) or {}
+    pruefe(P, "E-214: Schalter coingecko_kurshistorie steht in der Datei auf false und die Vorgabe ist AUS",
+           _roh.get("coingecko_kurshistorie") is False and _QS.VORGABE["coingecko_kurshistorie"][0] is False, str(_roh.get("coingecko_kurshistorie")))
+    pruefe(P, "api.history.aktiv() liest den Betriebsstand: AUS", _AH.aktiv() is False)
+
+    class _Client:
+        def __init__(self):
+            self.aufrufe = 0
+
+        def get_market_chart(self, cid, waehrung, tage):
+            self.aufrufe += 1
+            return {"prices": [[1764460800000, 100.5], [1764547200000, 101.25]]}
+
+    class _Asset:
+        symbol, coingecko_id = "PRUEF", "pruef-coin"
+
+    _t = _tf.mkdtemp(prefix="kurshistorie_")
+    try:
+        def _db(name, zeilen=0, wal=False):
+            pfad = _os.path.join(_t, name)
+            c = _sq.connect(pfad)
+            c.row_factory = _sq.Row
+            if wal:
+                c.execute("PRAGMA journal_mode=WAL")                 # wie am NB (Gegenpruefung 02.12.)
+            _DB.init_db(c)
+            if zeilen:
+                _DB.upsert_price_history_points(c, [_PHP(coingecko_id="cg%d" % (i // 28), date="2026-01-%02d" % (1 + i % 28),
+                                                         price_usd=1234.56789 + i, price_eur=0.98765 + i, fetched_at="MARKE_KH_%05d" % i)
+                                                    for i in range(zeilen)])
+                c.commit()
+            return pfad, c
+
+        # 1. Sperre an der Quelle
+        _p1, _c1 = _db("q.db")
+        _cl = _Client()
+        _r = _AH.backfill_history(_cl, _c1, _Asset())
+        _alle = _AH.backfill_all(_cl, _c1, [_Asset(), _Asset()])
+        pruefe(P, "Schalter AUS: backfill_history holt nichts (0 Abrufe), degradiert mit Grund E-214; backfill_all liefert []",
+               _cl.aufrufe == 0 and _r.degraded and _r.reason == _AH.GRUND_AUS and _alle == []
+               and _c1.execute("SELECT COUNT(*) FROM price_history").fetchone()[0] == 0, "%s %s %s" % (_cl.aufrufe, _r, _alle))
+        with _schalter_an("coingecko_kurshistorie"):
+            _r2 = _AH.backfill_history(_cl, _c1, _Asset())
+        pruefe(P, "Gegenprobe Schalter AN: derselbe Aufruf holt (2 Abrufe USD/EUR) und speichert - die Sperre ist das Einzige, was haelt",
+               _cl.aufrufe == 2 and not _r2.degraded and _c1.execute("SELECT COUNT(*) FROM price_history").fetchone()[0] == 2,
+               "%s %s" % (_cl.aufrufe, _r2))
+        _c1.close()
+
+        # 2. Leeren: nur Schalter AUS, nur Betriebsgeraet, secure_delete am Seiteneffekt
+        _p2, _c2 = _db("leer.db", 400, wal=True)
+        _nb = _AH.leere_price_history(_c2, betrieb=False)
+        _bleibt = _c2.execute("SELECT COUNT(*) FROM price_history").fetchone()[0]
+        with _schalter_an("coingecko_kurshistorie"):
+            _an = _AH.leere_price_history(_c2, betrieb=True)
+        pruefe(P, "nicht am Betriebsgeraet bzw. mit Schalter AN wird NICHT geleert (None, 400 Zeilen bleiben)",
+               _nb is None and _an is None and _bleibt == 400 and _c2.execute("SELECT COUNT(*) FROM price_history").fetchone()[0] == 400,
+               "%s %s %s" % (_nb, _an, _bleibt))
+        _schema_vor = [tuple(r) for r in _c2.execute("SELECT type, name, sql FROM sqlite_master WHERE tbl_name='price_history' ORDER BY name")]
+        _n = _AH.leere_price_history(_c2, betrieb=True)
+        _schema_nach = [tuple(r) for r in _c2.execute("SELECT type, name, sql FROM sqlite_master WHERE tbl_name='price_history' ORDER BY name")]
+        _ok_integ = _c2.execute("PRAGMA integrity_check").fetchone()[0]
+        _DB.upsert_price_history_points(_c2, [_PHP(coingecko_id="x", date="2026-01-01", price_usd=1.0, price_eur=1.0, fetched_at="t")])
+        _schreibbar = _c2.execute("SELECT COUNT(*) FROM price_history").fetchone()[0]
+        _c2.execute("DELETE FROM price_history")
+        _c2.commit()
+        pruefe(P, "nach dem Leeren: Tabelle mit identischem Schema samt Schluessel-Index neu angelegt, integrity ok, wieder beschreibbar",
+               _schema_vor == _schema_nach and len(_schema_nach) >= 2 and _ok_integ == "ok" and _schreibbar == 1,
+               "%s / %s / %s / %s" % (_schema_vor, _schema_nach, _ok_integ, _schreibbar))
+        _rest = _c2.execute("SELECT COUNT(*) FROM price_history").fetchone()[0]
+        _sd = _c2.execute("PRAGMA secure_delete").fetchone()[0]
+        _n0 = _AH.leere_price_history(_c2, betrieb=True)
+        _marke = _c2.execute("SELECT value FROM meta WHERE key=?", (_AH.META_GESAEUBERT,)).fetchone()
+        _c2.close()
+        _bytes = open(_p2, "rb").read() + (open(_p2 + "-wal", "rb").read() if _os.path.exists(_p2 + "-wal") else b"")
+        pruefe(P, "Schalter AUS + Betriebsgeraet: alle 400 Zeilen geloescht, Folgelauf 0, secure_delete danach zurueckgesetzt",
+               _n == 400 and _rest == 0 and _n0 == 0 and _sd == 0, "%s %s %s %s" % (_n, _rest, _n0, _sd))
+        pruefe(P, "secure_delete am Seiteneffekt (WAL wie am NB): keine Marke MARKE_KH_ mehr in Datei UND -wal; Marke 'gesaeubert' gesetzt",
+               b"MARKE_KH_" not in _bytes and _marke is not None, "%s %s" % (_bytes.count(b"MARKE_KH_"), _marke))
+        # fehlende Schalterdatei: aktiv() faellt auf AUS (kein Abruf) - geloescht wird trotzdem NICHT
+        _p6, _c6 = _db("ohne_datei.db", 30)
+        _fehlt = _os.path.join(_t, "gibt_es_nicht.yaml")
+        _nf = _AH.leere_price_history(_c6, betrieb=True, schalter_pfad=_fehlt)
+        pruefe(P, "Schalterdatei fehlt: Abruf gesperrt (aktiv False), aber KEIN Loeschen (None, 30 Zeilen bleiben) - nur ausdruecklich false loescht",
+               _AH.aktiv(_fehlt) is False and _nf is None and _c6.execute("SELECT COUNT(*) FROM price_history").fetchone()[0] == 30, str(_nf))
+        _c6.close()
+        # Abbruch nach den DELETEs (Tabelle leer, nicht neu angelegt, keine Marke): der Folgelauf saeubert trotzdem
+        # realistisch: der Abbruch kommt NACH den DELETEs, die schon mit secure_delete liefen (ein DELETE ohne secure_delete gibt
+        # es in diesem Ablauf nicht - dessen freie Seiten erreichte nur ein VACUUM, siehe E-214)
+        _p7, _c7 = _db("abbruch.db", 400, wal=True)
+        _c7.execute("PRAGMA secure_delete = ON")
+        _c7.execute("DELETE FROM price_history")
+        _c7.commit()
+        _vorher7 = (open(_p7, "rb").read() + open(_p7 + "-wal", "rb").read()).count(b"MARKE_KH_")
+        _n7 = _AH.leere_price_history(_c7, betrieb=True)
+        _m7 = _c7.execute("SELECT value FROM meta WHERE key=?", (_AH.META_GESAEUBERT,)).fetchone()
+        _c7.close()
+        _nach7 = open(_p7, "rb").read().count(b"MARKE_KH_") + (open(_p7 + "-wal", "rb").read().count(b"MARKE_KH_") if _os.path.exists(_p7 + "-wal") else 0)
+        pruefe(P, "Abbruch nach den DELETEs: Folgelauf auf leerer Tabelle legt sie neu an, Marken weg, 'gesaeubert' gesetzt",
+               _vorher7 > 0 and _n7 == 0 and _nach7 == 0 and _m7 is not None, "%s %s %s %s" % (_vorher7, _n7, _nach7, _m7))
+        # belegter Checkpoint (ein Leser haelt einen Schnappschuss): keine Marke, der naechste Lauf wiederholt
+        _p8, _c8 = _db("belegt.db", 100, wal=True)
+        _leser = _sq.connect(_p8)
+        _leser.execute("BEGIN")
+        _leser.execute("SELECT COUNT(*) FROM meta").fetchone()
+        _AH.leere_price_history(_c8, betrieb=True)
+        _m8a = _c8.execute("SELECT value FROM meta WHERE key=?", (_AH.META_GESAEUBERT,)).fetchone()
+        _leser.rollback()
+        _leser.close()
+        _n8 = _AH.leere_price_history(_c8, betrieb=True)
+        _m8b = _c8.execute("SELECT value FROM meta WHERE key=?", (_AH.META_GESAEUBERT,)).fetchone()
+        _c8.close()
+        pruefe(P, "Checkpoint belegt (offener Leser): Saeuberung unvollstaendig, KEINE Marke; nach dem Leser holt der naechste Lauf sie nach",
+               _m8a is None and _n8 == 0 and _m8b is not None, "%s %s %s" % (_m8a, _n8, _m8b))
+        _p3, _c3 = _db("gegen.db", 400)
+        _c3.execute("PRAGMA secure_delete = OFF")
+        _c3.execute("DELETE FROM price_history")
+        _c3.commit()
+        _c3.close()
+        pruefe(P, "Gegenprobe: dasselbe DELETE OHNE secure_delete laesst die Marke in den Bytes stehen (der Test sieht es)",
+               b"MARKE_KH_" in open(_p3, "rb").read())
+
+        # 3. Frische-Pruefung: sonst saehe der Watchdog die leere Tabelle als veraltet
+        _p4, _c4 = _db("frisch.db")
+        _still = _BG._history_data_is_stale(_c4, [_Asset()])
+        with _schalter_an("coingecko_kurshistorie"):
+            _laut = _BG._history_data_is_stale(_c4, [_Asset()])
+        _c4.close()
+        pruefe(P, "Frische-Pruefung der Historie mit Schalter AUS still (False) - Gegenprobe AN: leere Tabelle gilt als veraltet (True)",
+               _still is False and _laut is True, "%s %s" % (_still, _laut))
+
+        # 4. Der Job: holt nichts, leert am Betriebsgeraet
+        _p5, _c5 = _db("job.db", 50)
+        _c5.close()
+
+        def _fab(p=_p5):
+            c = _sq.connect(p)
+            c.row_factory = _sq.Row
+            return c
+
+        _cl5 = _Client()
+        _alt_ibg = _AH._ist_betriebsgeraet
+        try:
+            _AH._ist_betriebsgeraet = lambda: False
+            _BG.refresh_history_job(_cl5, _fab, lambda: [_Asset()])
+            _nachdesktop = _fab().execute("SELECT COUNT(*) FROM price_history").fetchone()[0]
+            _AH._ist_betriebsgeraet = lambda: True
+            _BG.refresh_history_job(_cl5, _fab, lambda: [_Asset()])
+            _nachnb = _fab().execute("SELECT COUNT(*) FROM price_history").fetchone()[0]
+        finally:
+            _AH._ist_betriebsgeraet = _alt_ibg
+        pruefe(P, "Job refresh_history mit Schalter AUS: 0 Abrufe; nicht am Betriebsgeraet bleibt die Tabelle (50), am Betriebsgeraet leer (0)",
+               _cl5.aufrufe == 0 and _nachdesktop == 50 and _nachnb == 0, "%s %s %s" % (_cl5.aufrufe, _nachdesktop, _nachnb))
+    finally:
+        _W.aufraeumen(_t)
+
+    # 5. Codestellen, die ohne Scheduler/GUI nicht laufen
+    _bg = _quelltext("scheduler/background.py")
+    with _schalter_an("coingecko_kurshistorie"):
+        _sof_an = (_BG._history_job_sofort(False), _BG._history_job_sofort(True))
+    _sof_aus = (_BG._history_job_sofort(False), _BG._history_job_sofort(True))
+    pruefe(P, "Start: mit Schalter AUS laeuft refresh_history immer sofort (leeren statt 24 h warten); AN nur bei veralteter Historie",
+           _sof_aus == (True, True) and _sof_an == (False, True) and "if _history_job_sofort(history_stale) else {}" in _bg,
+           "%s %s" % (_sof_aus, _sof_an))
+    _mn = open("main.py", encoding="utf-8").read()
+    pruefe(P, "main.py: keine Erstbefuellung aus CoinGecko mit Schalter AUS", "db.is_history_first_run(conn) and _AH.aktiv():" in _mn)
+    _ch = open(_os.path.join("ui", "charts.py"), encoding="utf-8").read()
+    pruefe(P, "GUI-Chart zeigt den Grund (E-214) statt 'keine Daten'", "self._render_no_data(_AH.GRUND_AUS)" in _ch)
+    _dg = open("extract_notebook_diagnose.py", encoding="utf-8").read()
+    pruefe(P, "NB-Diagnose: Abschnitt kurshistorie_e214 mit Auffaelligkeit, wenn am Betriebsgeraet noch Zeilen stehen",
+           'aus["kurshistorie_e214"] = _AH214.stand(conn)' in _dg and "Kurs-Historie E-214: Schalter aus, aber price_history" in _dg)
+    _sv = open(_os.path.join("remote", "server.py"), encoding="utf-8").read()
+    pruefe(P, "Statusseite: Klartext fuer den Schalter", "quelle_coingecko_kurshistorie:" in _sv)
+
+
 def paket_umlaufcache() -> None:
     """E-212 P-b (01.12.2026, Nutzer: *"P-b sofort"*; Voranalyse_Scheideweg §24.15): der freie Umlauf von CoinGecko nur noch als
     TAGESWERT (CoinGecko § 6.1), B4 nimmt den Umlauf des Stichtags (C5), Verwaesserung und Zusatz-Coins aus, die NB-Betriebskopie
@@ -36380,14 +36575,15 @@ def paket_quellenschalter() -> None:
 
     _soll = {"yahoo_etf_bestand": False, "yahoo_fundamentaldaten": False, "finra_leerverkauf": False,
              "yahoo_spx_historie": False, "yahoo_screener_automatik": False, "yahoo_zinskurve": False,
-             "yahoo_wertpapierkurse": False, "yahoo_momentkurse": False, "coingecko_umlauf_verlauf": False}
+             "yahoo_wertpapierkurse": False, "yahoo_momentkurse": False, "coingecko_umlauf_verlauf": False,
+             "coingecko_kurshistorie": False}
     _ist = _QS.stand()
-    pruefe(P, "E-204/E-205/E-207 K4/E-211 W3-a/E-212: Datei-Stand = Entscheidung (alle neun aus; Kerzen aus eigenen Bitpanda-Kursen, Umlauf nur Tageswert) - Wiedereinschalten nur mit neuer Entscheidung",
+    pruefe(P, "E-204/E-205/E-207 K4/E-211 W3-a/E-212/E-214: Datei-Stand = Entscheidung (alle zehn aus; Kerzen aus eigenen Bitpanda-Kursen, Umlauf nur Tageswert) - Wiedereinschalten nur mit neuer Entscheidung",
            _ist == _soll, str(_ist))
     _roh = _QS.lade()
     pruefe(P, "jeder Schalter steht AUSDRUECKLICH in der Datei (nicht nur ueber die Vorgabe)",
            all(isinstance(_roh.get(k), bool) for k in _soll), str(sorted(k for k in _soll if not isinstance(_roh.get(k), bool))))
-    pruefe(P, "VORGABE kennt genau diese neun Schalter", set(_QS.VORGABE) == set(_soll), str(sorted(_QS.VORGABE)))
+    pruefe(P, "VORGABE kennt genau diese zehn Schalter", set(_QS.VORGABE) == set(_soll), str(sorted(_QS.VORGABE)))
     _t = _tf.mkdtemp(prefix="quellenschalter_")
     _echt = _QS.PFAD
     try:
@@ -37089,7 +37285,8 @@ PAKETE = {"0": paket_0, "1": lambda: (paket_1(), paket_1_schema()),
           "Kursquelle": _ohne_statusbuchung(paket_kursquelle),
           "Z3Meldung": _ohne_statusbuchung(paket_z3meldung),
           "Tageskerzen": _ohne_statusbuchung(paket_tageskerzen),
-          "Umlaufcache": _ohne_statusbuchung(paket_umlaufcache)}
+          "Umlaufcache": _ohne_statusbuchung(paket_umlaufcache),
+          "Kurshistorie": _ohne_statusbuchung(paket_kurshistorie)}
 
 
 class _Mitschnitt:

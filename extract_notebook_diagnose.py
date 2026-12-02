@@ -1845,6 +1845,17 @@ def _terminmarkt_und_umlaufmenge(conn) -> dict:
         except Exception as _e3:                             # noqa: BLE001
             _ff["e212"] = {"fehler": f"{type(_e3).__name__}: {_e3}"}
         aus["freier_umlauf"] = _ff
+        # E-214 B1 (02.12.2026): CoinGecko-Kurshistorie aus - price_history muss am Betriebsgeraet leer sein (Nachweis K-KH-1)
+        try:
+            import api.history as _AH214
+            from api.bitpanda_kurse import ist_betriebsgeraet as _ibg214
+            aus["kurshistorie_e214"] = _AH214.stand(conn)
+            if not aus["kurshistorie_e214"]["aktiv"] and aus["kurshistorie_e214"]["zeilen"] and _ibg214():
+                auffaellig.append("Kurs-Historie E-214: Schalter aus, aber price_history haelt noch %d Zeilen (juengster %s) - "
+                                  "der Job refresh_history leert nicht" % (aus["kurshistorie_e214"]["zeilen"],
+                                                                           aus["kurshistorie_e214"]["juengster"]))
+        except Exception as _e4:                             # noqa: BLE001
+            aus["kurshistorie_e214"] = {"fehler": f"{type(_e4).__name__}: {_e4}"}
     except Exception as exc:                                 # noqa: BLE001
         aus["freier_umlauf"] = {
             "nicht_verfuegbar": f"{type(exc).__name__}: {exc}"}

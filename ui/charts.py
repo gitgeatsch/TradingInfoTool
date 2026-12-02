@@ -197,6 +197,13 @@ class ChartWindow(tk.Toplevel):
         finally:
             conn.close()
 
+        # E-214 B1 (02.12.2026): CoinGecko-Kurshistorie abgeschaltet - den GRUND zeigen statt "veraltet"/"keine Daten"
+        import api.history as _AH
+        if not history and self._asset.coingecko_id and not _AH.aktiv():
+            self._staleness_label.config(text="")
+            self._render_no_data(_AH.GRUND_AUS)
+            return
+
         if is_history_stale(last_date):
             age_text = f"letzter Tag: {last_date}" if last_date else "keine Daten vorhanden"
             self._staleness_label.config(text=f"⚠ Historie veraltet ({age_text})")
@@ -224,14 +231,14 @@ class ChartWindow(tk.Toplevel):
 
         self._render_chart(dates, closes, currency, ohlc_history)
 
-    def _render_no_data(self) -> None:
+    def _render_no_data(self, text: str = "Keine historischen Daten verfügbar") -> None:
         for ax in (self._ax_price, self._ax_rsi, self._ax_macd):
             ax.clear()
         self._apply_chart_theme()
         self._ax_price.text(
             0.5,
             0.5,
-            "Keine historischen Daten verfügbar",
+            text,
             ha="center",
             va="center",
             color=theme.chart_price_line_color(),

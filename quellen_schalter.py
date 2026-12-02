@@ -16,6 +16,9 @@ Nutzer 01.12.2026: *"P-b sofort"* (E-212, Voranalyse §24.15) - ``coingecko_umla
 wird nur noch als Tageswert gehalten (24-h-Zwischenspeicher, CoinGecko § 6.1); B4 nimmt den Umlauf des Stichtags auch fuer die
 Vormonate (gemessen 0,2 % anderes Fuenftel); der Erstabruf der Zusatz-Coins (365 T) und die Verwaesserung (90 T) entfallen, die
 NB-Reihe wird gekuerzt (``agent/umlauf_cache.py``).
+Nutzer 02.12.2026: *"B1 Abschalten"* (E-214, Voranalyse §24.16) - ``coingecko_kurshistorie`` AUS: die CoinGecko-Tageshistorie
+(``market_chart`` -> ``price_history``) wird nicht mehr geholt und am Betriebsgeraet geleert (CoinGecko § 6.2); Portfoliowert/Z-3
+nahmen sie nur als Lueckenfueller (gemessen: kein Bestand betroffen), der GUI-Chart der Krypto-Werte bleibt leer.
 
 WARUM EINE EIGENE DATEI UND NICHT config.yaml: ``config.load_config()`` liest einmal je Prozess und haelt den Stand bis zum
 Neustart. Am Notebook gibt es keinen automatischen Neustart - ein Schalter in config.yaml wirkte erst nach dem naechsten
@@ -23,7 +26,7 @@ Handgriff. ``Basisinfos/quellen_schalter.yaml`` wird JE AUFRUF gelesen (wie ``re
 
 VORGABE BEI FEHLENDER DATEI ODER DEFEKTEM INHALT: ROT-Quellen AUS (sonst liefe ein verbotener Abruf still wieder an),
 Yahoo-Kerzen der Wertpapiere AUS (seit E-211; Ersatz eigene Bitpanda-Tageskerzen - vorher AN, sonst stuende der Portfoliowert
-still), Yahoo-Momentkurse AUS (Ersatz Bitpanda, E-207 K4), CoinGecko-Umlaufverlauf AUS (E-212). Ein unbekannter Name ist ein Programmierfehler -> KeyError.
+still), Yahoo-Momentkurse AUS (Ersatz Bitpanda, E-207 K4), CoinGecko-Umlaufverlauf AUS (E-212), CoinGecko-Kurshistorie AUS (E-214). Ein unbekannter Name ist ein Programmierfehler -> KeyError.
 """
 from __future__ import annotations
 
@@ -51,6 +54,8 @@ VORGABE: dict[str, tuple[bool, str]] = {
     "yahoo_momentkurse": (False, "refresh_securities_prices: Momentkurse der Wertpapiere - Ersatz Bitpanda (E-207 K4)"),
     "coingecko_umlauf_verlauf": (False, "externe_reihen: Umlauf-VERLAUF von CoinGecko (Zusatz-Coins 365 T, Verwaesserung 90 T) - "
                                         "aus heisst: nur Tageswert, NB-Reihe gekuerzt (E-212 P-b)"),
+    "coingecko_kurshistorie": (False, "refresh_history / Erstbefuellung: CoinGecko-Tageshistorie (market_chart -> price_history) - "
+                                      "aus heisst: kein Abruf, Tabelle am Betriebsgeraet geleert (E-214 B1)"),
 }
 
 

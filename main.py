@@ -337,7 +337,9 @@ def main() -> None:
 
     coingecko_client = CoinGeckoClient(api_key=coingecko_api_key)
 
-    if db.is_history_first_run(conn):
+    # E-214 B1 (02.12.2026): mit Schalter coingecko_kurshistorie AUS keine Erstbefuellung aus CoinGecko (und keine Marke)
+    import api.history as _AH
+    if db.is_history_first_run(conn) and _AH.aktiv():
         results = backfill_all(coingecko_client, conn, watchlist)
         degraded = [r for r in results if r.degraded]
         logger.info(

@@ -26,3 +26,6 @@ yahoo_momentkurse: false        # refresh_securities_prices (15 min) und Server-
 
 # --- E-212 P-b (01.12.2026): CoinGecko-Umlauf nur als Tageswert (24-h-Zwischenspeicher, CoinGecko § 6.1) -> Verlauf AUS ---
 coingecko_umlauf_verlauf: false # aus = kein Erstabruf 365 T (umlauf_zusatz), keine Verwaesserung, NB-Reihe auf den juengsten Wert gekuerzt; B4 nimmt den Umlauf des Stichtags, Nutzer: "P-b sofort"
+
+# --- E-214 B1 (02.12.2026): CoinGecko-Tageshistorie (market_chart -> price_history) nicht speichern (CoinGecko § 6.2) -> AUS ---
+coingecko_kurshistorie: false   # aus = kein refresh_history-Abruf, keine Erstbefuellung, keine Frische-Pruefung der Historie; price_history am Betriebsgeraet geleert (secure_delete); GUI-Chart Krypto leer, Nutzer: "B1 Abschalten"

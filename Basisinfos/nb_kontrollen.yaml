@@ -732,6 +732,7 @@ kontrollen:
     nachweis: "Nach dem Pull und Neustart, naechster NB-Export: llm_kontingent.heute_je_quelle ohne gemini-Zeile bzw. anzahl 0 an jedem Tag nach dem Pull; llm_aufrufe_heute gemini 0; naechste REGEL0-Signalmail OHNE Block PRUEFUNG DURCH DIE ROLLEN; Mail kommt weiter"
     faellig_bis: "2026-12-20"
     status: offen
+    teilbeleg_02_12: "NB-Export 02.12. 06:08 (NB auf 3674aa29): llm_aufrufe_heute alle 0, llm_kontingent.heute_je_quelle leer; Gegenweg DB-Sicherung 02.12. 05:07: api_health gemini letzter Erfolg 26.11. 21:10 UTC (vor dem Pull). Seit 01.12. 01:19 keine REGEL0-Signalmail - Mailteil weiter offen (Nutzerblick AVAX 01.12. 01:19)"
     teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): llm_aufrufe_heute alle 0; llm_kontingent.taeglich_verlauf letzter Gemini-Tag 26.11. (vor dem Pull), keiner am 29./30.11. Offen: naechste REGEL0-Signalmail ohne Block PRUEFUNG DURCH DIE ROLLEN (seit dem Pull keine Signalmail)"
   - id: K-ANK-AUS-1
     titel: "E-203: Binance-Ankuendigungen abgeschaltet (regel0_betrieb.yaml ankuendigung_aktiv false) - kein Abruf von binance.com/bapi mehr"
@@ -831,6 +832,15 @@ kontrollen:
     status: erfuellt
     erfuellt_am: "2026-12-01"
     beleg: "NB-Export 01.12.: 'price_cache gekuerzt (K5-a): 730289 Zeilen ...' 30.11. 07:17, danach 01.12. 03:19 3392 Zeilen (Abstand > 20 h); kein 'kuerzen fehlgeschlagen'; Sicherung 01.12. 05:57: quick_check ok, price_cache nur bitpanda 8.767 Zeilen ab 29.11. 20:30 (+1 Altzeile), gz 192 statt 238 MB (30.11.)"
+  - id: K-KH-1
+    titel: "E-214 B1: CoinGecko-Kurshistorie aus (coingecko_kurshistorie false), price_history am NB geleert"
+    seit: "2026-12-02"
+    paket: Kurshistorie
+    commit: ""
+    art: manuell
+    nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log kurz nach dem Start 'Kurs-Historie CoinGecko geleert (E-214 B1): ~87.500 Zeilen ... Tabelle neu angelegt, Checkpoint vollstaendig - gesaeubert' und 'Historie-Refresh aus (E-214 ...): ... Zeilen geleert', danach je Lauf '0 Zeilen geleert'; KEINE Warnung 'Saeuberung UNVOLLSTAENDIG' (falls doch: der naechste Lauf wiederholt, im Folge-Export pruefen); keine Zeile 'Historie-Refresh: n/m Assets aktualisiert' mehr; keine Logzeile 'Staleness-Watchdog: Kurs-Historie ... Nachhol-Lauf'; Diagnose kurshistorie_e214: aktiv false, zeilen 0; keine Auffaelligkeit 'Kurs-Historie E-214'; api_health coingecko ohne neue market_chart-Fehler; Statusseite 'Quelle CoinGecko: Kurs-Historie price_history (E-214)' = aus; keine Fehlermail refresh_history; Z-3-Mail/Portfoliowert unveraendert"
+    faellig_bis: "2026-12-09"
+    status: offen
   - id: K-UML-1
     titel: "E-212 P-b: CoinGecko-Umlauf nur Tageswert (coingecko_umlauf_verlauf false), Verwaesserung aus, Nennung Powered by CoinGecko"
     seit: "2026-12-01"
@@ -840,6 +850,8 @@ kontrollen:
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log 'Umlauf nur Tageswert (E-212): geloescht ~6.000+ Werte, ... Zusatz, bleiben ~374 · Verwaesserungsablage N Zeilen geleert' beim ersten externe_reihen-Lauf (Start oder 06:35), danach taeglich ~374 Werte; keine Zeile 'Umlauf-Zusatz:' mehr; freier_umlauf.e212: verlauf_an false, betriebskopie true, zeilen = symbole, aeltester >= Vortag, umlaufmenge_zusatz 0, verw_universum 0, sicherungen (falls genannt: Nutzerfrage Loeschen); keine Auffaelligkeit 'Umlauf E-212'; Spot-Abbau-Lauf 01.12. 'fertig' (oder schon vor dem Pull fertig) ohne 'abbau umlauf'; Mails ohne Verwaesserungszeile, mit 'Powered by CoinGecko' am Ende; Statusseite 'Quelle CoinGecko: Umlauf-Verlauf + Verwaesserung (E-212)' = aus und 'Powered by CoinGecko' am Seitenende; Teilexport 'Verwaesserung 90 T (P22): AUS (E-212 ...)'"
     faellig_bis: "2026-12-08"
     status: offen
+    teilbeleg_02_12: "NB-Export 02.12. 06:08 (NB auf 3674aa29, 72 h Log; Gegenweg DB-Sicherung 02.12. 05:07 nur lesend auf D:, danach entfernt): Log 01.12. 07:31 'Umlauf nur Tageswert (E-212): geloescht 163111 Werte, 5684 Zusatz, bleiben 373 · Verwaesserungsablage 356 Zeilen geleert' (mehr als die ~6.000 der Probe, weil am NB seit 15.10. die Ergaenzung ab 09/2025 lag), 02.12. 06:04 erneut bleiben 373; keine Zeile 'Umlauf-Zusatz' seit dem Pull (letzte 30.11.); keine Warnung 'KEINE Marke'; freier_umlauf.e212: verlauf_an false, betriebskopie true, zeilen = symbole 373, aeltester = juengster 2026-12-02, umlaufmenge_zusatz 0, abruf_zusatz 0, verw_universum 0; job_laeufe externe_reihen 02.12. 05:05 UTC. OFFEN: Sicherung umlaufmenge_cg.vor_ergaenzung_20261015_043159.db am NB (Auffaelligkeit, Nutzerfrage Loeschen); Spot-Abbau Stichtag 01.12. lief am 01.12. 'frueh', Rechnung erst 02.12. 07:25 (nach dem Export); Mails: 'Powered by CoinGecko' im Log nicht sichtbar - Nutzerblick (Bitpanda-Mails 01.12. 11:01/15:01 nach dem Pull); Statusseite und Teilexport nicht im Export"
+    loeschen_02_12: "Nutzer 02.12.: 'Ja, loeschen' - umlaufmenge_cg.vor_ergaenzung_20261015_043159.db loescht der Nutzer am NB von Hand (Remove-Item, App beendet). Nachweis im naechsten Export: freier_umlauf.e212.sicherungen leer, keine Auffaelligkeit 'Umlauf E-212: Sicherungen'"
   - id: K-W3A-1
     titel: "E-211 W3-a: Wertpapier-Tageskerzen aus den eigenen Bitpanda-Kursen, Yahoo-Kerzen aus (yahoo_wertpapierkurse false)"
     seit: "2026-11-30"

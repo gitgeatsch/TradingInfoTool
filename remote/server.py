@@ -919,6 +919,7 @@ const SCHALTER_TEXT = {
   quelle_yahoo_wertpapierkurse: ["Quelle Yahoo: Wertpapier-Kerzen (E-211 W3-a)", "AN", "aus (eigene Bitpanda-Kerzen)"],
   quelle_yahoo_momentkurse: ["Quelle Yahoo: Momentkurse Wertpapiere (E-207 K4)", "AN", "aus (Bitpanda)"],
   quelle_coingecko_umlauf_verlauf: ["Quelle CoinGecko: Umlauf-Verlauf + Verwässerung (E-212)", "AN", "aus (nur Tageswert)"],
+  quelle_coingecko_kurshistorie: ["Quelle CoinGecko: Kurs-Historie price_history (E-214)", "AN", "aus (nicht gespeichert)"],
   quelle_datei_in_ordnung: ["Schalterdatei quellen_schalter.yaml", "in Ordnung", "FEHLER"],
 };
 function renderSchalter(sch) {
