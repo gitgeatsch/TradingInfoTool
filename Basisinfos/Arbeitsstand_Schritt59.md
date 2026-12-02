@@ -1089,6 +1089,12 @@ Behoben am 26.10.: Wegwerf (`p82_gegenprobe`), Kontrollen (K-SP-6 neu befristet,
 
 - **01.12. Historien-Kopien im Austauschordner gelöscht** (Nutzer: *„Ja, löschen“*): `umlauf_ergaenzung.db` (7,7 MB, CoinGecko-Historie ab 09/2025) und `umlaufmenge_cg.db` (NB-Kopie 22.09.); Google Drive hält sie noch rund 30 Tage im Papierkorb. Vorher zwei Prüfstände umgestellt, die sie lasen: p22u (U9 prüft jetzt „gelöscht, Diagnose bietet nichts an“; die NB-Kopie wird aus der Desktop-Reihe nachgestellt), p22 V8 (Ersatz trägt die Marke `_nur_betrieb`). Paket Verwaesserung 13/13, Umlaufcache 24/24. Offen: NB-Sicherungen des Einspielers (zeigt der nächste Export), Desktop-Messbasis (wie K5).
 
+- **01.12. NB-Pull E-212 erledigt** (Nutzer: *„Pull am NB erledigt“*): NB auf `e6670640` (laut Ablauf `NB_Pull_E212_01_12.txt`), App neu gestartet; der CoinGecko-Umlauf wird ab jetzt nur als Tageswert gehalten, die Kürzung lief beim ersten externe_reihen-Lauf (unwiderruflich). Erwartet im Log „Umlauf nur Tageswert (E-212): …, bleiben ~374“, keine „Umlauf-Zusatz“-Zeile mehr; Mails ohne Verwässerung, mit „Powered by CoinGecko“. Nachweis K-UML-1 im nächsten NB-Export; weiter offen K-Z3-1 (Folgetage) und die Mailteile K-LLM-AUS-1, K-ANK-AUS-1, K-KURS-3 (REGEL0-Mail AVAX 01.12. 01:19).
+
+### Stand 01.12.2026 — P1: Gesamtplan gestrafft
+
+- **01.12. Gesamtplan gestrafft** (Nutzer: *„Gesamtplan straffen“*): 24.933 → rund 23.100 Zeichen (Grenze 25.000), nur Form. Alle Verweisziele, Schalternamen und Überschriften gleich; §1a als Liste statt Tabelle (Historienzitate 21.10./23.–25.10. nur noch in der alten Fassung); Linktexte in §5 kurz, Ziele gleich; §4.2/§5.3/§6/§7 knapper. **Zustand nachgezogen:** E-202/E-203 am NB seit 29.11. (vorher „wirkt mit dem nächsten Pull“), E-212 am NB seit 01.12., G11 → Erledigt (entfällt, E-212), G13 Rest erledigt (K-W3-S2 ✔ 30.11.), §4.3 ohne den stillgelegten Prüfblock. Alte Fassung: `git show e6670640:Basisinfos/Gesamtplan.md`. Geprüft: Abgleich alt/neu auf Links, Kennungen, Schalter, Zahlen, Zitate, Überschriften; **Gegenprüfung** (unabhängige Zeile-für-Zeile-Lesung): zwei Lücken gefunden und behoben (K-LLM-AUS-1/K-ANK-AUS-1 als offene Mailteile in §2, G21 „im System gänzlich anders zu handhaben“), Tabellen formal intakt. Paket `Gesamtplan` bis auf den bekannten Rückverweis (Anleitung) grün; `REGISTER_Dokumente.md` unverändert aktuell. Nichts committet.
+
 ## Feste Regeln für die Zusammenarbeit (Kurzform)
 
 - Schritt für Schritt: Voranalyse → Abstimmung → bauen → prüfen → gegenprüfen → Doku → Commit nur auf Ja → NB-Kontrolle
