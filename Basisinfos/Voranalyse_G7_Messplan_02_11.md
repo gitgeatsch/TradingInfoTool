@@ -649,3 +649,52 @@ Gegenprobe: dieselbe Menge wie im Auflösungslauf (§11.3).
 | ausgewiesen | **zweimal:** auf a allein (gilt für den Betrieb) und auf b (kann das Urteil trennen) — je Arm HANDEL (entscheidet) und TAG (Auskunft), beide Richtungen (§11.1) |
 | Budget | ≈ 2.379 Aufrufe ≈ 5 Gemini-Tage, dazu A4 (Ü7) in eigenem Modelltopf |
 | ⚠ nicht ändern | die Datei wird nicht neu gezogen; eine andere Menge wäre eine neue Messung (R-R11) |
+
+---
+
+## 12. Abschluss G7 — Voranalyse (02.12.2026, P1 nach E-206)
+
+**Auftrag (Nutzer 02.12.):** *„Ja, G7 abschließen“*. Keine Messung — P1 heißt abschließen (E-206).
+
+### 12.1 Ergebnis je Stufe (aus den Ergebnisdateien nachgesehen, nicht aus der Doku übernommen)
+
+| Stufe | Ergebnis | Datei |
+|---|---|---|
+| 0c Vergleichsarm ohne LLM | 15 Befunde nach Vorab-Regel, über jeder Nullwelt — **Hinweise**, bewusst **nicht registriert** (§7.3) | `g7_voranalyse.txt` |
+| 2 S1 | Stat +0,209, Band −0,166/+0,165, p 0,988 → **trägt nicht**; Lesart Scheideweg §3.1: **verkehrt** (hängt an den Zuständen, nicht am LLM) | `g7_stufe2_s1s3.txt` |
+| 2 S3 | 3 Blöcke → **KEIN BEFUND** | `g7_stufe2_s1s3.txt` |
+| 2 S8 | 7 < 20 Blöcke → **KEIN BEFUND**; kein Stufe-5-Lauf, Arm „Termin ≤ 1 T“ vorgemerkt (E-178) | `g7_stufe2_s8.txt` |
+| 2 S7/S7w | t +0,18, p 0,464 (23 Blöcke) → **nicht trennbar**; LLM nicht besser als die Typ-Regel | `g7_s7_messung.txt` |
+| 2 S2/S4 | Auskunftssichten (Wochenhorizont, S1-2) — **nie gegen Kurse gemessen**, nur Eingabe von Stufe 3 | Stufe 1 §4.6 |
+| 3 finales LLM | a (903) p 0,483 · b (2.379) p 0,359 → **trägt nicht**; Messung genau einmal, im Code gesperrt (`finales_llm.messung`: eingefrorene SHA, eine Messung je Prompt) | `g7_stufe3_messung.txt` |
+| Ursachen P-U5 | Bedenken sagen das Risiko `b24` nicht voraus (b p 0,484, a p 0,783) | Scheideweg-Voranalyse §5 |
+| 4 / 5 | **entfallen**: Stufe 4 nur bei Befund in Stufe 2 (keiner); Stufe 5 als eigener Weg entfällt (E-194), für S8 kein Lauf (E-178) | – |
+
+### 12.2 Was beim Abschluss noch fehlt — geprüft
+
+| # | Befund | Prüfweg |
+|---|---|---|
+| A-1 | ⚠️ **Kein G7-Ergebnis steht im Befundregister.** `bestand.BEFUNDE` (1.294 Einträge) und `REGISTER_Befunde.md` kennen weder Stufe 2 noch Stufe 3 noch P-U5. Der Gesamtplan §3 sagt aber: *was gilt, steht im Register*. Vorbild G16 (Wale, `G16-wale-*`) | zwei Wege: `bestand.BEFUNDE` per Python, `REGISTER_Befunde.md` per Textsuche |
+| A-2 | **Hinweise ohne Messung** — 0c (15), S7 „nur Meldungen < 24 h“ (eine von zehn Auskunftszeilen), S3-Vergleichsarm (12 Blöcke), Arm „Termin ≤ 1 T“ (E-178), Funding/Carry als Risikomerkmal (P-U5, 2.681). Sie stehen bereits in der Scheideweg-Voranalyse (W-III, §5, Tabelle Ereignis · Einstieg) und gehen als **Eingang** in die P2-Liste — dort entschieden, nicht hier | Textsuche Scheideweg-Voranalyse |
+| A-3 | **Offen vermerkt, nicht widerlegt:** U4 (Modell) und U7 (Zeitraum/Regime); 2025 auf gpt-oss bleibt **reserviert** für eine künftige Rolle mit eigener Vorabfestlegung (E-194) | E-194 |
+| A-4 | **Nichts läuft mehr:** kein Python-Prozess; die zwei Claude-Aufgaben `g7-laufwache-taeglich` und `g7-kontingent-pruefung-06-11` sind **aus** (bleiben gespeichert) | Prozessliste, Aufgabenliste 02.12. |
+| A-5 | **Daten bleiben:** `data/_g7/` (Gutachten 29,8 MB, finales LLM 16,4 MB, Zustände 5,3 MB, Sicherungen auch auf Y:) — Grundlage für R-R11 und für P2/P3; **kein Aufräumen vor P3** (E-206) | Dateiliste |
+| A-6 | **Code bleibt** (`agent/finales_llm.py`, `agent/gutachten_pruefer.py`, `g7_*`-Werkzeuge, Pakete der Suite) — kein Altcode-Aufräumen vor P3 (E-206) | E-206 |
+| A-7 | **Gesamtplan:** G7 von §5.1 nach §5.3; §4.0 Stufe II „läuft (G7 Stufe 1–2)“ und Stufe III „G7 Stufe 3“ sind überholt → „gemessen: trägt nicht“; §5.2 bleibt als Nachschlagetabelle | Gesamtplan 02.12. |
+
+**Nicht Teil von G7:** die GDELT-Probe am NB (K-GD-1, K1 verfehlt → Weg c neu vorlegen) gehört zu G4/G8b und damit zu **P3**.
+
+### 12.3 Zur Abstimmung — eine Frage
+
+**Wie wird G7 abgeschlossen?**
+
+| | Inhalt | Auswirkung |
+|---|---|---|
+| **a (Empfehlung)** | Doku (A-2 bis A-7) **und** die G7-Ergebnisse ins Befundregister: je ein Eintrag `G7-s1`, `G7-s3`, `G7-s8`, `G7-s7`, `G7-st3-a`, `G7-st3-b`, `G7-pu5` mit Zahlen, Quelle und Basis aus den Ergebnisdateien; 0c-Hinweise **nicht** (wie §7.3 festgelegt) | Jede künftige Arbeit (P2-Liste, W-Wege, Neubau) findet im Register, dass Sicht-Gutachten und finales LLM auf diesen Fragen **nicht tragen** — und auf welcher Basis. R-R11 greift dann auch hier: wer es umstoßen will, muss erst reproduzieren. Aufwand ~1 Paket, Register neu erzeugen, Suite-Pakete `Register`/`Abbildung` |
+| b | nur Doku, kein Registereintrag | schneller; das Ergebnis steht aber nur in Voranalysen und im Gesamtplan §5.2 — genau die Streulage, die das Register am 06.09. beenden sollte |
+
+### 12.4 Entschieden 02.12.2026: a (Nutzer: *„a: mit Register“*) — E-213
+
+Gebaut: sieben Einträge in `bestand.py` (`G7-s1`, `G7-s3`, `G7-s8`, `G7-s7`, `G7-st3-a`, `G7-st3-b`, `G7-pu5`), Register neu erzeugt
+(`REGISTER_Befunde.md` +28 Zeilen, Selbstprüfung des Registers grün), Pakete `Register` 15/15 und `Abbildung` 10/10. Gesamtplan: G7
+nach §5.3, §4.0 Stufen I–III und §5.2 Stufen 4/5 nachgezogen. **G7 ist abgeschlossen.**

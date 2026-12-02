@@ -4421,6 +4421,34 @@
 
 - Quelle: Messplan_Wale_29_10.md §18-§19; p105_wale_f4_breit (--abgleich/--selbsttest/--messung), p105b_wale_f4_breit_gegenprobe
 
+**G7-s1** — G7 Stufe 2, Sicht S1 Krypto gesamt (LLM-Sicht-Gutachten): Hauptgroesse zustand >= auffaellig gegen Breite tief_s H = 3 (einseitig unten) TRAEGT NICHT - Stat +0,209, Nullpunkt -0,001, Band -0,166/+0,165, p 0,988, 333 Tage, Anteil auffaellig 60 %, 22 Bloecke. Lesart Scheideweg §3.1: VERKEHRT (entgegen der Frage, ueber dem oberen Band) - kein Signal, kein Gegenbefund. Vergleichsarm ohne LLM (Zahl auffaelliger Zustaende, gleiche Rate) +0,214, gepaart D -0,005 (p 0,53): das Gutachten fuegt der Zaehlung NICHTS hinzu; die Umkehr haengt an den ZUSTAENDEN, nicht am LLM (U10). Weg b nicht trennbar (319 von 335 Tagen mit Weg-b-Zeile)
+
+- Quelle: Voranalyse_G7_Stufe1_04_11.md §4/§4.2/§4.3; Rechenkern_02_10/g7_stufe2_s1s3.py -> g7_stufe2_s1s3.txt (Werkzeug 5baa332976f75137); Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md U10
+
+**G7-s3** — G7 Stufe 2, Sicht S3 Risikoappetit: KEIN BEFUND - nur 3 Bloecke mit auffaellig (eine Phase 04.03.-08.04.2026, 34 Tage), Mindestmass 20 Bloecke verfehlt; Hauptgroesse (zustand gegen BTC tief_s H = 3) nur als Auskunft +0,240. Der Vergleichsarm ohne LLM zeigt auf 12 Bloecken -0,903 (Auskunft) - ein HINWEIS, der eine eigene Vorab-Messung braeuchte, kein Befund
+
+- Quelle: Voranalyse_G7_Stufe1_04_11.md §4.2/§4.3; Rechenkern_02_10/g7_stufe2_s1s3.txt
+
+**G7-s8** — G7 Stufe 2, Sicht S8 Termine: KEIN BEFUND - zustand >= auffaellig nur an 7 Tagen (2,1 %, 7 Bloecke < 20), das LLM urteilt fast nur vor FOMC auffaellig (6 von 7), CPI/NFP (Faktor ~1,1x) normal; im Zeitraum nur 8 FOMC-Termine. Auskunft gegen BTC |ertrag_s| H = 1: +0,170 (Band -0,416/+0,678, p 0,231). Lesart: mit dieser Frage NICHT MESSBAR, nicht widerlegt; auch ein Jahr mehr bringt hoechstens 9-10 Bloecke -> kein Stufe-5-Lauf; Arm 'Termin <= 1 T' ohne LLM nur VORGEMERKT (E-178), nicht gemessen. Termin bleibt Fakt in Mail/Statusseite (O52)
+
+- Quelle: Voranalyse_G7_Stufe1_04_11.md §4.4; Rechenkern_02_10/g7_stufe2_s8.py -> g7_stufe2_s8.txt (Werkzeug 1911312f3c48df43); Rechenkern_02_10/scheideweg_s8_zaehlung.txt; E-178
+
+**G7-s7** — G7 Stufe 2, Sicht S7 Ereignisse je Asset (Form d, Hauptarm): NICHT TRENNBAR - Urteil wirkung je Asset gegen Asset ertrag_s H = 3, t (stuetzt - belastet) +0,18, Grenze P96,5 +4,16, p 0,464, 23 Bloecke, 418 stuetzt / 394 belastet auf 63 Assets. Wort-Arm S7w t -0,27 (p 0,563); Typ-Regel ohne LLM mit gleicher Rate t +0,00 (p 0,566); das LLM ist NICHT besser als die Typ-Regel (D +0,18, Rang 0,55). Holm-Zeile: keiner der vier Haupttests traegt. Auskunft, nie hochgestuft: nur Meldungen < 24 h t +3,11 (Rang 0,982) - eine von zehn Auskunftszeilen, HINWEIS
+
+- Quelle: Voranalyse_G7_Stufe1_04_11.md §4.1/§4.5; Voranalyse_G7_S7_Anlage_05_11.md; Rechenkern_02_10/g7_s7_anlage.py --messen -> g7_s7_messung.txt (57a0cbffdca70abc); zweiter Weg g7_stufe2_s7_gegenprobe.py -> .txt (t, Rang, P96,5 gleich)
+
+**G7-st3-a** — G7 Stufe 3, finales LLM je REGEL0-Einstieg, Menge a (903 gemailte Einstiege, Betrieb): TRAEGT NICHT - Bedenken >= 1 gegen 0 auf ertrag_s 24 h (Arm HANDEL, einseitig unten): Stat +0,0102, Band -0,3064 ... +0,2423, p unten 0,483, 204 Tage / 23 Bloecke, Anteil Bedenken 78,7 %. Lesart: nicht trennbar, nicht widerlegt. Arm TAG (Auskunft) -0,033 traegt nicht. Messung B5 genau EINMAL (15.11. 08:54 UTC), im Code gesperrt (finales_llm.messung: messung_sha eingefroren 3159f80d90e7, eine Messung je Prompt-SHA)
+
+- Quelle: Voranalyse_G7_Stufe3_finales_LLM_08_11.md §9/§10; E-174, E-175; Rechenkern_02_10/g7_stufe3_messung.txt; gegengerechnet g7_stufe3_messung_gegen.py (12 Groessen ohne Abweichung) + _gegen_auskunft.py
+
+**G7-st3-b** — G7 Stufe 3, finales LLM, Menge b (alle 2.379 REGEL0-Einstiege, Trennfaehigkeit): TRAEGT NICHT - Stat -0,0333, Band -0,1370 ... +0,1222, p unten 0,359, 321 Tage / 23 Bloecke, Anteil Bedenken 76,8 %. Auflösung (P-U1): jede Wirkung ab 0,2 sigma (~0,94 % je Handel) waere im Arm HANDEL zu 98 % gefunden worden (Arm TAG 79 %); 0,1 sigma nicht ausgeschlossen. Lesart: nicht trennbar. Damit trennt das finale LLM die REGEL0-Einstiege nicht nach dem 24-h-Ertrag
+
+- Quelle: Voranalyse_G7_Stufe3_finales_LLM_08_11.md §10; Rechenkern_02_10/g7_stufe3_messung.txt; Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md §5 (P-U1)
+
+**G7-pu5** — Ursachenpruefung zu G7 Stufe 3 (P-U5, Hauptgroesse vorab festgelegt): die Bedenken des finalen LLM sagen das RISIKO b24 (-5 % vor +5 % binnen 24 h) NICHT voraus - b: Anteil 0,219 / 0,219, Stat +0,0003, Band -0,043/+0,046, p oben 0,484; a: 0,131 / 0,161, Stat -0,031, p oben 0,783 (mit Bedenken sogar seltener in -5 %). U5 (falsche Zielgroesse) damit NICHT belegt. Offen vermerkt, nicht geprueft: U4 Modell, U7 Zeitraum (E-194; 2025 auf gpt-oss nur fuer eine kuenftige Rolle reserviert)
+
+- Quelle: Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md §5.1 und Gegenrechnung; Rechenkern_02_10/scheideweg_fall4_ursachen.py -> .txt; E-194
+
 ## ○ WAS OFFEN IST
 
 **2.145-zeit** — ⚠️ ABER `schnitt` haelt ueber die ZEIT nicht durch: erste Haelfte +0,3483 (nur 17 Bloecke), zweite +0,0375 (Trennschaerfe 0,10 - untermaechtig, nicht widerlegt). KANDIDAT, kein registrierungsreifer Befund

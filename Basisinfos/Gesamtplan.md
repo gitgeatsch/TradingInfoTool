@@ -77,9 +77,9 @@ Offene **Kontrollen am NB** stehen nur in [`nb_kontrollen.yaml`](nb_kontrollen.y
 
 | Stufe | Inhalt | Stand |
 |---|---|---|
-| **I Dashboard** | Fakten, Ampeln, Einordnung je Markt und Asset | teils im Betrieb (Makro-Lage, Season-Ampel, Statusseite); Unterbau der Asset-Karte jetzt, Anzeige mit Bewertung nach G7 (G19, E-171) |
-| **II Bewertung** | LLM-Gutachten je Sicht | läuft (G7 Stufe 1–2) |
-| **III Signale** | trägt die Bewertung — deterministisch und/oder über das LLM — für **unsere Signale**? | REGEL0/Hebel: G7 Stufe 3 + **Gesamtkonzept G18** |
+| **I Dashboard** | Fakten, Ampeln, Einordnung je Markt und Asset | teils im Betrieb (Makro-Lage, Season-Ampel, Statusseite); Unterbau der Asset-Karte gebaut, Anzeige mit Bewertung → P3 (G19, E-171) |
+| **II Bewertung** | LLM-Gutachten je Sicht | gemessen 12/2025–10/2026: keine Sicht trägt (G7, Register `G7-s*`) |
+| **III Signale** | trägt die Bewertung — deterministisch und/oder über das LLM — für **unsere Signale**? | finales LLM je REGEL0-Einstieg trägt nicht (`G7-st3-a/-b`); offen: **Gesamtkonzept G18** |
 | **Ausweichregel** | was nicht trägt, bleibt **Information** in Dashboard und Mail — nie Auslöser, nie Gewicht | gilt für jede Stufe (z. B. G16 Wale, Makro K1–K9) |
 
 | Strang | Umfang | Wann |
@@ -146,7 +146,6 @@ Offene **Kontrollen am NB** stehen nur in [`nb_kontrollen.yaml`](nb_kontrollen.y
 | **G21** | **Strang 3 Multiasset** — Eckpunkte | offen bis der Krypto-Ansatz trägt (E-169); im System gänzlich anders zu handhaben | Eckpunkte in G18 §8 → Zielbild **P2** |
 | **G22** | **Datenquellen im Rahmen ihrer Bedingungen** ([Rechtslage](Rechtslage_KI_Dienste_YouTube_28_11.docx) §11, [Voranalyse](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md) §24.10–15) | ✔ aus: Binance, FINRA, Yahoo ganz (E-203–E-205, E-208, E-211) · ✔ Kurse + Kerzen Bitpanda (E-207, E-211) · ✔ Umlauf CoinGecko nur Tageswert (E-212) | ✔ K4, K5-a, W3-a NB ✔; E-212 am NB seit 01.12.; **P1:** K-UML-1 |
 | **G23** | **Kleinpunkte zum Abschluss** | ✔ Z-3: Mail nur bei Neuem (E-210) · doppeltes `paket_haltedauer` · `referenz_spy` in `bestand.py` · rote Prüfungen O54, AERO/ASTER, Anleitung · `refresh_history` je Neustart · Wertpapier ohne Bitpanda-Zuordnung: nur Log | **P1:** je beheben oder als bekannt führen; K-Z3-1 |
-| **G7** | **Messplan**: Faktentreue der Prüfer und Wert der Sichten im Rückspiel | Stufen 0–3 ✔ (2.464 Gutachten; keine Sicht, nicht das finale LLM trägt) · je Stufe: **§5.2** · Grundlagen §4.2 | **P1:** abschließen — Stufen 4/5 laufen nur bei Befund in 2/3 |
 | **G8** | **NB-Bündel** | entschieden **b** (03.11.): **G8a** = S-2 (E-166) + G14 (E-167) + Z-1 (E-168) · **G8b** = Bau B1–B6, Ebenen 2/3, GDELT am NB, S7 live, Wal-Fünftel ([Voranalyse G8](Voranalyse_G8_NB_Buendel_03_11.md), [Bauplan B1–B6](Bauplan_Dashboard_A3_A4_28_10.md); Rest: Arbeitsstand 29.11.) | **P1:** ✔ K-W3-S2; K-G14-1 offen, nur Nutzerblick · G8b → **P3** |
 | **G4** | **Lücken schließen** | ✔ Nachweis S1–S4, S7, S8 ([Voranalyse Lücken](Voranalyse_Luecken_Prompt_Gesamtplan_28_10.md) A2) · ✔ ein Abrufer `api/sichten_quellen.py`, Desktop 7/7 · Grenzen: HY (ICE) ab 10/2023; GDELT-API live hält nicht (K-GD-1), Rohdaten gangbar | → **P3** (NB-Einbau mit G8b; S5/S6 siehe G5) |
 | **G5** | **ECOS-Schlüssel** (Bank of Korea) | nice to have (Korea-Anleihe täglich, amtliches M2 für S5); Anmeldung vermutlich nur mit koreanischer Handynummer | → **P3**, erst bei S5 |
@@ -163,14 +162,15 @@ Offene **Kontrollen am NB** stehen nur in [`nb_kontrollen.yaml`](nb_kontrollen.y
 | 1 | Sicht-Gutachten je Tag, Dez. 2025 – Okt. 2026 | ✔ 10.11.: alle 7 Sichten, 2.464, 0 unlesbar (§4.6) |
 | 2 | Wert je Sicht gegen die Zielgröße und den Vergleichsarm 0c | ✔ 09.11.: S1 **verkehrt** (Lesart Scheideweg §3.1, 17.11.), S7 **trägt nicht**, S3, S8 KEIN BEFUND → keiner trägt |
 | 3 | finales LLM je REGEL0-Einstieg, Menge b (903+1.532, `g7_stufe3_menge_b.csv`) | ✔ 15.11. (E-174, [Voranalyse Stufe 3](Voranalyse_G7_Stufe3_finales_LLM_08_11.md) §10): **trägt nicht** auf a (p 0,48) und b (p 0,36) |
-| 4 | Beitrag je Sicht mit/ohne | nur bei Befund in Stufe 2 |
-| 5 | zweiter Weg: Groq gpt-oss auf 2025 (G3) — für H = 7/10 (S2/S4) und als Bestätigung | nur für das, was in Stufe 2/3 trug |
+| 4 | Beitrag je Sicht mit/ohne | entfällt (kein Befund in Stufe 2) |
+| 5 | zweiter Weg: Groq gpt-oss auf 2025 (G3) | entfällt als eigener Weg (E-194), für S8 kein Lauf (E-178); reserviert für eine künftige Rolle |
 
 ### 5.3 Erledigt
 
 | # | Punkt | Ergebnis | Rest offen |
 |---|---|---|---|
 | **G1–G3** | Plan · Sichten-Reihenfolge · Modellwahl | ✔ 28./29.10. (*„G2 und G3 wie empfohlen“*): S1–S4, S7, S8 zuerst, S5/S6 danach; Gemini (Schlüssel 2) Dez. 2025 – Okt. 2026, Groq gpt-oss 2025 als zweiter Weg (G7 Stufe 5) | – |
+| **G7** | Messplan: Faktentreue der Prüfer und Wert der Sichten im Rückspiel | ✔ abgeschlossen 02.12. ([Messplan](Voranalyse_G7_Messplan_02_11.md) §12): Stufen 0–3 gemessen, keine Sicht und nicht das finale LLM trägt; Stufen 4/5 entfallen; Ergebnisse im Register `G7-s1`, `-s3`, `-s8`, `-s7`, `-st3-a`, `-st3-b`, `-pu5`; je Stufe §5.2 | Hinweise ohne Messung (0c, S7 < 24 h, Termin ≤ 1 T) → Eingang P2-Liste; U4/U7 offen (E-194) |
 | **G9** | Binance-Ankündigungen und A1 Ereignis-Leser | ✔ geladen 28.10. (6.276 Meldungen ab 01/2023) · A1 `agent/ereignisse.py` (Weg b, Prompt 3) fertig 04.11. (25.561 Ereignisse) · [Voranalyse A1](Voranalyse_A1_Ereignisleser_01_11.md), Laufzeit §8 | Stufe 1 weist Weg b getrennt aus · Nutzer: Gegenprüfung der Handeinordnung (V4, drei Dateien) |
 | **G11** | Verwässerung am NB | entfällt: aus seit E-212 (CoinGecko-Bedingungen) | – |
 | **G13** | S-2 Jobs der alten Kette | ✔ 03.11. (E-166): Jobs überspringen sich, Thesen/Marktscan im Zweifel aus · [Voranalyse S-2](Voranalyse_S2_Jobs_alte_Kette_03_11.md) | – (K-W3-S2 ✔ 30.11.) |

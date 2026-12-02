@@ -3304,3 +3304,23 @@ Prüflücken (Bytes mit Nachkommastellen, Endmarke als Code). Volle Suite 3.779 
 (wie K5). Löschen nur auf Nutzer-Ja. **Wirksam am NB erst nach Pull und Neustart** (NB-Kontrolle K-UML-1).
 
 **Nachtrag 01.12. (Nutzer: *„Ja, löschen“*):** die beiden Kopien im Austauschordner sind gelöscht (Drive-Papierkorb ~30 Tage); die Prüfstände p22u/p22, die sie lasen, stellen die NB-Kopie jetzt aus der Desktop-Reihe nach. Offen bleiben NB-Sicherungen des Einspielers (Export) und die Desktop-Messbasis.
+
+# E-213 · G7 abgeschlossen, Ergebnisse ins Befundregister (02.12.2026)
+
+Nutzer 02.12.: *„Ja, G7 abschließen“* → Voranalyse [`Voranalyse_G7_Messplan_02_11.md`](Voranalyse_G7_Messplan_02_11.md) §12 → *„a: mit Register“*.
+
+**Entschieden (a von 2):**
+- **G7 ist abgeschlossen.** Stufen 0–3 gemessen, keine Sicht (S1 verkehrt, S3/S8 KEIN BEFUND, S7 nicht trennbar) und nicht das finale
+  LLM (a p 0,483, b p 0,359) trägt; P-U5: die Bedenken sagen auch das Risiko `b24` nicht voraus. Stufe 4 entfällt (kein Befund in
+  Stufe 2), Stufe 5 als eigener Weg entfällt (E-194), für S8 kein Lauf (E-178). S2/S4 waren Auskunftssichten und wurden nie gegen
+  Kurse gemessen.
+- **Ins Befundregister** (`bestand.py`, erzeugt `REGISTER_Befunde.md`): `G7-s1`, `G7-s3`, `G7-s8`, `G7-s7`, `G7-st3-a`, `G7-st3-b`,
+  `G7-pu5` — Zahlen aus den Ergebnisdateien, je mit Quelle und Basis. Damit gilt R-R11: wer eines davon umstoßen will, reproduziert
+  es zuerst. Die 15 Hinweise aus 0c bleiben **nicht registriert** (Messplan §7.3).
+- **Hinweise ohne Messung** (0c, S7 „nur Meldungen < 24 h“, S3-Vergleichsarm, Arm „Termin ≤ 1 T“, Funding/Carry als Risikomerkmal)
+  gehen als **Eingang** in die P2-Liste; entschieden wird dort. U4 (Modell) und U7 (Zeitraum) bleiben offen vermerkt (E-194).
+- **Bleibt, wie es ist:** Daten `data/_g7/` (Sicherungen auch auf Y:), Code (`agent/finales_llm.py`, `agent/gutachten_pruefer.py`,
+  `g7_*`-Werkzeuge) — kein Aufräumen vor P3 (E-206). Die zwei Claude-Aufgaben der G7-Läufe sind aus und bleiben gespeichert.
+- Nicht gewählt: b) nur Doku, ohne Registereintrag.
+
+**Betrieb:** keine Änderung, kein NB-Pull nötig.
