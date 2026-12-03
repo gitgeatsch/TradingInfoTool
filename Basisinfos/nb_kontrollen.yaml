@@ -832,11 +832,20 @@ kontrollen:
     status: erfuellt
     erfuellt_am: "2026-12-01"
     beleg: "NB-Export 01.12.: 'price_cache gekuerzt (K5-a): 730289 Zeilen ...' 30.11. 07:17, danach 01.12. 03:19 3392 Zeilen (Abstand > 20 h); kein 'kuerzen fehlgeschlagen'; Sicherung 01.12. 05:57: quick_check ok, price_cache nur bitpanda 8.767 Zeilen ab 29.11. 20:30 (+1 Altzeile), gz 192 statt 238 MB (30.11.)"
+  - id: K-G23-1
+    titel: "E-215 C: Log-Meldungen als Fehlermail mit Handlung (Wertpapier ohne Bitpanda-Zuordnung, Kuerzen fehlgeschlagen)"
+    seit: "2026-12-03"
+    paket: G23Meldungen
+    commit: ""
+    art: manuell
+    nachweis: "Nach Pull UND Neustart, naechster NB-Export: Kursjob laeuft ohne Stacktrace ('Bitpanda-Kurse: ... zugeordnet' alle 15 min wie vorher); KEINE Mail 'Wertpapier ohne Bitpanda-Kurs - Zuordnung pruefen', solange 'ohne Zuordnung' 0 bzw. unveraendert ist; keine Mail 'Kuerzen ... fehlgeschlagen' bei gelungenem K5-a/E-212-Lauf. Ereignis (falls es kommt): eine Mail je geaenderter Liste bzw. Fehlschlag, mit Handlung"
+    faellig_bis: "2026-12-10"
+    status: offen
   - id: K-KH-1
     titel: "E-214 B1: CoinGecko-Kurshistorie aus (coingecko_kurshistorie false), price_history am NB geleert"
     seit: "2026-12-02"
     paket: Kurshistorie
-    commit: ""
+    commit: 3b6c29c3
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log kurz nach dem Start 'Kurs-Historie CoinGecko geleert (E-214 B1): ~87.500 Zeilen ... Tabelle neu angelegt, Checkpoint vollstaendig - gesaeubert' und 'Historie-Refresh aus (E-214 ...): ... Zeilen geleert', danach je Lauf '0 Zeilen geleert'; KEINE Warnung 'Saeuberung UNVOLLSTAENDIG' (falls doch: der naechste Lauf wiederholt, im Folge-Export pruefen); keine Zeile 'Historie-Refresh: n/m Assets aktualisiert' mehr; keine Logzeile 'Staleness-Watchdog: Kurs-Historie ... Nachhol-Lauf'; Diagnose kurshistorie_e214: aktiv false, zeilen 0; keine Auffaelligkeit 'Kurs-Historie E-214'; api_health coingecko ohne neue market_chart-Fehler; Statusseite 'Quelle CoinGecko: Kurs-Historie price_history (E-214)' = aus; keine Fehlermail refresh_history; Z-3-Mail/Portfoliowert unveraendert"
     faellig_bis: "2026-12-09"

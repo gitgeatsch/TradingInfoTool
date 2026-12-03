@@ -12,8 +12,8 @@
 
 | | Kandidat | Form | Zustand | Umbauseite | letzte Messung | Registrierungsbasis |
 |---|---|---|---|---|---|---|
-| ○ | **`referenz_spy (relative Staerke)`** | regler | offen | ✔ nach | 18.09. | ⚠️ KEINE - nie gemessen |
-| ○ | **`fundamental_wachstum (Aktien)`** | regler | offen | ✔ nach | 18.09. | ⚠️ KEINE - nie gemessen |
+| ✖ | **`referenz_spy (relative Staerke)`** | regler | traegt nicht | ✔ nach | 03.12. | 2.483-referenz (20.09.2026): Betriebsfunktion rollen_eingabe.relative_staerke, SPY ab 1993, Menge 20 %, H20 |
+| ○ | **`fundamental_wachstum (Aktien)`** | regler | offen | ✔ nach | 03.12. | ⚠️ KEINE - nie gemessen |
 | ○ | **`stablecoin_kapital`** | regler | offen | ✔ nach | 18.09. | ⚠️ KEINE - nie gemessen |
 | ○ | **`optionsmarkt_dvol_skew`** | regler | offen | ✔ nach | 18.09. | ⚠️ KEINE - nie gemessen |
 | ✔ | **`funding`** | regler | traegt | ✔ nach | 11.09. | H20 · 2.369 Kalendertage · 290 Symbole · 6,3 Jahre |
@@ -41,23 +41,29 @@
 
 ---
 
-## ○ `referenz_spy (relative Staerke)`
+## ✖ `referenz_spy (relative Staerke)`
 
 **Hypothese:** Ein Wert, der besser laeuft als der breite Markt, laeuft weiter besser - relative Staerke gegen den S&P-500-ETF ueber 30 und 90 Tage.
 
 | | |
 |---|---|
 | **Form** | regler |
-| **Registrierungsbasis** | ⚠️ KEINE - nie gemessen |
-| **Wert** | - |
-| **Live** | agent/rollen_eingabe.relative_staerke -> Block `referenz` im BC-Faktentext (LAEUFT, ungemessen) |
-| **Zustand** | **offen** |
-| **Umbauseite** | ✔ **nach** dem Messstandard (letzte Messung 18.09.) |
+| **Registrierungsbasis** | 2.483-referenz (20.09.2026): Betriebsfunktion rollen_eingabe.relative_staerke, SPY ab 1993, Menge 20 %, H20 |
+| **Wert** | 30 T +0,0308 R (Band -0,0120 bis +0,1408) · 90 T +0,0513 R (Band -0,0401 bis +0,3587) - nicht trennbar |
+| **Live** | keiner mehr: der Leser (Rolle BC, alte Kette) ist stillgelegt (E-164), der SPY-Abruf ist aus (E-211) |
+| **Zustand** | **traegt nicht** |
+| **Umbauseite** | ✔ **nach** dem Messstandard (letzte Messung 03.12.) |
 
 **Die Messkette:**
 
 - **18.09.** — ⚠️ REGISTRIERT, WEIL SIE LAEUFT: die Groesse steht seit dem Umbau in der Faktenlage von Rolle BC, ohne je gemessen worden zu sein (2.459-ungemessen). Aufnahme war Verfuegbarkeit, nicht Messung - genau das verbietet R-R4/P1
 - **18.09.** — Nicht stillgelegt: sie laeuft LIVE, und eine Eingabeaenderung mitten in der Basislinie teilt die Messung. Entscheidung gehoert zu Schritt 33
+- **20.09.** — GEMESSEN (2.483-referenz): TRAEGT NICHT - im Querschnittsrang rangidentisch mit der reinen Kursrendite (0,999999), der Marktabzug kuerzt sich weg
+- **03.12.** — Register nachgezogen (G23, E-215): stand bis hier als 'nie gemessen, laeuft' - der Leser ist seit E-164 stillgelegt, SPY seit E-211 aus
+
+**Die Loesungsspur** — *kein Beitrag faellt ohne Grund:*
+
+> Gefallen, weil relative Staerke gegen einen fuer ALLE Werte gleichen Tagesmarkt im Querschnitt nichts anderes ist als die Kursrendite (2.483-referenz). Versucht: 30 und 90 Tage. Offen: ein Massstab, der je Asset verschieden wirkt (Treiber-Empfindlichkeit, Katalog W-XVIII F1) - nur mit eigener Vorabfestlegung
 
 ⚠️ Benchmark ist der S&P-500-ETF - fuer Krypto ein fremder Massstab. Vor einer Messung klaeren, gegen WAS verglichen werden soll.
 
@@ -72,13 +78,14 @@
 | **Form** | regler |
 | **Registrierungsbasis** | ⚠️ KEINE - nie gemessen |
 | **Wert** | - |
-| **Live** | agent/rollen_eingabe.fundamentaldaten -> Block `fundamental` im BC-Faktentext, nur Aktien (LAEUFT, ungemessen) |
+| **Live** | keiner mehr: der Leser (Rolle BC, alte Kette) ist stillgelegt (E-164), der Yahoo-Abruf der Fundamentaldaten ist aus (E-204) |
 | **Zustand** | **offen** |
-| **Umbauseite** | ✔ **nach** dem Messstandard (letzte Messung 18.09.) |
+| **Umbauseite** | ✔ **nach** dem Messstandard (letzte Messung 03.12.) |
 
 **Die Messkette:**
 
 - **18.09.** — ⚠️ REGISTRIERT, WEIL SIE LAEUFT (2.459-ungemessen). Fuer Aktien gibt es ohnehin keine Messbasis - die Groesse gehoert damit in die Multiasset-Schiene
+- **03.12.** — Register nachgezogen (G23, E-215): 'LAEUFT' stimmte nicht mehr - Leser stillgelegt (E-164), Abruf aus (E-204); ungemessen bleibt sie
 
 ⚠️ Nicht-Krypto: keine Messbasis vorhanden (§ 1a). Eine Messung braucht zuerst eine eigene Basis.
 

@@ -125,15 +125,36 @@ idx03 = pd.date_range("2003-01-01", pd.Timestamp(HEUTE), freq="D")
 S03 = ML.scores(roh03, idx03)
 sel03 = (st >= pd.Timestamp("2011-04-01")) & (st <= idx03[-1])
 quote = []
+# ⚠️ G23 (03.12.2026, E-215, Nutzer: *"a) Urteil auf Kanalebene"*): die feste 95-%-Quote wurde mit jeder FRED-Revision knapper (02.12.:
+# 166/175 = 94,9 % -> rot). Gegengerechnet: an ALLEN 11 abweichenden Stichtagen (2012/13, 2022-04) waren alle Einzelkanaele gleich, nur
+# "Gesamt" wich um eine Stufe ab - der Gesamtscore wird ueber ein Fenster der Vorjahre gerangt, fruehere Revisionen wirken dort nach.
+# Jetzt urteilt M2 auch in der ganzen Historie wie im vollen Fenster AUF KANALEBENE; die Quote bleibt Auskunft.
+fenster03, revision03, fehler03 = [], [], []
 for name in ("Gesamt lang", "Gesamt kurz"):
     e = B["echt"][B["namen"].index(name)][sel03]
     m = S03[name].reindex(st[sel03]).values
     ok = np.isfinite(e) & np.isfinite(m)
     quote.append((name, int((e[ok] == m[ok]).sum()), int(ok.sum())))
-m2.append("ganze Historie ab 2011-04: " + " · ".join("%s %d von %d" % q for q in quote))
-pruefe("M2", all(g >= 0.95 * n for _, g, n in quote) and not fehler2,
-       "FRED-API gegen fredgraph.csv vom 14.10. (Unterschied nur durch Datenrevisionen erwartet; Soll >= 95 %%) - ab %s: %s · "
-       "Abweichungen im vollen Fenster: Revision %s · NICHT erklaert %s" % (ab.date(), " · ".join(m2), revision or "keine", fehler2 or "keine"))
+    for i in np.where(ok & (e != m))[0]:
+        t = st[sel03][i]
+        anders = []
+        for k in kanaele:
+            if k not in S03:
+                continue
+            _ke, _km = B["echt"][B["namen"].index(k)][sel03][i], S03[k].reindex([t]).values[0]
+            if np.isfinite(_ke) != np.isfinite(_km) or (np.isfinite(_ke) and _ke != _km):
+                anders.append(k)
+        # Gegenpruefung 03.12.: Fensterwirkung nur VOR dem vollen Fenster (danach gilt exakte Gleichheit wie oben)
+        ziel = (fenster03 if t < ab else fehler03) if not anders else (
+            revision03 if all(k.startswith(REVIDIERT) for k in anders) else fehler03)
+        ziel.append("%s %s: %s" % (name, t.date(), anders))
+m2.append("ganze Historie ab 2011-04 (Auskunft): " + " · ".join("%s %d von %d" % q for q in quote))
+# ... und eine Untergrenze, damit ein Fehler in der GESAMT-Aggregation (alle Kanaele gleich, Gesamt falsch) nicht unbegrenzt als
+# Fensterwirkung durchgeht (Gegenpruefung 03.12.): mindestens 90 % der Stichtage gleich
+pruefe("M2", not fehler2 and not fehler03 and all(g >= 0.90 * n for _, g, n in quote),
+       "FRED-API gegen fredgraph.csv vom 14.10. - Urteil auf KANALEBENE (E-215): ab %s: %s · volles Fenster: Revision %s, NICHT erklaert %s · "
+       "ganze Historie: Fensterwirkung (alle Kanaele gleich) %d, Revision %d, NICHT erklaert %s"
+       % (ab.date(), " · ".join(m2), revision or "keine", fehler2 or "keine", len(fenster03), len(revision03), fehler03 or "keine"))
 
 # ══ M3 lage_aus ═══════════════════════════════════════════════════════════════════════════════════════════════════════════════
 d = ML.lage_aus(roh, HEUTE)

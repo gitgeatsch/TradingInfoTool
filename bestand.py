@@ -173,11 +173,10 @@ KANDIDATEN = (
                    "weiter besser - relative Staerke gegen den S&P-500-ETF "
                    "ueber 30 und 90 Tage."),
         form="regler",
-        basis="⚠️ KEINE - nie gemessen",
-        wert="-",
-        live="agent/rollen_eingabe.relative_staerke -> Block `referenz` im "
-             "BC-Faktentext (LAEUFT, ungemessen)",
-        zustand="offen",
+        basis="2.483-referenz (20.09.2026): Betriebsfunktion rollen_eingabe.relative_staerke, SPY ab 1993, Menge 20 %, H20",
+        wert="30 T +0,0308 R (Band -0,0120 bis +0,1408) · 90 T +0,0513 R (Band -0,0401 bis +0,3587) - nicht trennbar",
+        live="keiner mehr: der Leser (Rolle BC, alte Kette) ist stillgelegt (E-164), der SPY-Abruf ist aus (E-211)",
+        zustand="traegt nicht",
         kette=(
             ("18.09.", "⚠️ REGISTRIERT, WEIL SIE LAEUFT: die Groesse steht "
                        "seit dem Umbau in der Faktenlage von Rolle BC, ohne "
@@ -187,7 +186,14 @@ KANDIDATEN = (
             ("18.09.", "Nicht stillgelegt: sie laeuft LIVE, und eine "
                        "Eingabeaenderung mitten in der Basislinie teilt die "
                        "Messung. Entscheidung gehoert zu Schritt 33"),
+            ("20.09.", "GEMESSEN (2.483-referenz): TRAEGT NICHT - im Querschnittsrang rangidentisch mit der reinen "
+                       "Kursrendite (0,999999), der Marktabzug kuerzt sich weg"),
+            ("03.12.", "Register nachgezogen (G23, E-215): stand bis hier als 'nie gemessen, laeuft' - der Leser ist seit "
+                       "E-164 stillgelegt, SPY seit E-211 aus"),
         ),
+        loesung=("Gefallen, weil relative Staerke gegen einen fuer ALLE Werte gleichen Tagesmarkt im Querschnitt nichts "
+                 "anderes ist als die Kursrendite (2.483-referenz). Versucht: 30 und 90 Tage. Offen: ein Massstab, der je "
+                 "Asset verschieden wirkt (Treiber-Empfindlichkeit, Katalog W-XVIII F1) - nur mit eigener Vorabfestlegung"),
         warnung="Benchmark ist der S&P-500-ETF - fuer Krypto ein fremder "
                 "Massstab. Vor einer Messung klaeren, gegen WAS verglichen "
                 "werden soll."),
@@ -199,13 +205,15 @@ KANDIDATEN = (
         form="regler",
         basis="⚠️ KEINE - nie gemessen",
         wert="-",
-        live="agent/rollen_eingabe.fundamentaldaten -> Block `fundamental` "
-             "im BC-Faktentext, nur Aktien (LAEUFT, ungemessen)",
+        live="keiner mehr: der Leser (Rolle BC, alte Kette) ist stillgelegt (E-164), der Yahoo-Abruf "
+             "der Fundamentaldaten ist aus (E-204)",
         zustand="offen",
         kette=(
             ("18.09.", "⚠️ REGISTRIERT, WEIL SIE LAEUFT (2.459-ungemessen). "
                        "Fuer Aktien gibt es ohnehin keine Messbasis - die "
                        "Groesse gehoert damit in die Multiasset-Schiene"),
+            ("03.12.", "Register nachgezogen (G23, E-215): 'LAEUFT' stimmte nicht mehr - Leser stillgelegt (E-164), "
+                       "Abruf aus (E-204); ungemessen bleibt sie"),
         ),
         warnung="Nicht-Krypto: keine Messbasis vorhanden (§ 1a). Eine "
                 "Messung braucht zuerst eine eigene Basis."),

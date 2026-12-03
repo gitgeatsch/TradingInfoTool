@@ -261,8 +261,9 @@ def refresh_prices_job(client, conn_factory, watchlist_provider) -> bool:
         try:
             import api.bitpanda_kurse as _BK
             _BK.kuerze_price_cache(conn)
-        except Exception:                                  # noqa: BLE001
+        except Exception as _exc_k:                        # noqa: BLE001
             logger.exception("price_cache kuerzen fehlgeschlagen")
+            _melde_kuerzen("price_cache (K5-a, E-209)", str(_exc_k))
     except Exception as exc:
         logger.exception("Preis-Refresh fehlgeschlagen")
         _notify_job_failure("refresh_prices", f"Preis-Refresh fehlgeschlagen: {exc}")
@@ -272,6 +273,57 @@ def refresh_prices_job(client, conn_factory, watchlist_provider) -> bool:
         refresh_prices_lock.release()
         _job_started_at.pop("refresh_prices", None)
     return True
+
+
+META_ZUORDNUNG_GEMELDET = "kursquelle_wertpapier_ohne_zuordnung_gemeldet"
+
+
+def _wertpapiere_ohne_zuordnung(ohne_zuordnung: dict, watchlist) -> dict:
+    """Nur die WERTPAPIERE aus der Liste ohne Zuordnung (Krypto hat OKX/CoinGecko als Rueckfall)."""
+    import api.bitpanda_kurse as BK
+
+    klasse = {str(getattr(a, "symbol", "") or "").upper(): a for a in watchlist}
+    return {s: g for s, g in (ohne_zuordnung or {}).items()
+            if str(s).upper() in klasse and not BK.ist_krypto(klasse[str(s).upper()])}
+
+
+def _zuordnung_meldung(wp: dict, gemeldet: dict) -> str | None:
+    """G23 (03.12.2026, E-215, Nutzer: *"a) Fehlermail mit Handlung"*): ein WERTPAPIER ohne eindeutige Bitpanda-Zuordnung bekommt
+    keinen Kurs (fuer Wertpapiere gibt es seit K4 keinen Rueckfall) - das stand bis hier nur im Log. Text nur, wenn die Wertpapier-
+    Liste NICHT leer ist und sich gegenueber dem zuletzt GEMELDETEN Stand geaendert hat. -> Text oder None."""
+    if not wp or wp == (gemeldet or {}):
+        return None
+    return ("Diese Wertpapiere haben keine eindeutige Bitpanda-Zuordnung und bekommen deshalb KEINEN Kurs "
+            "(Portfoliowert/Z-3 schreiben sie hoechstens 4 Tage fort, danach 'ohne Kurs'):\n\n%s\n\n"
+            "Handlung: Zuordnung pruefen - Watchlist-Symbol gegen das Symbol bei Bitpanda halten; weicht die Schreibweise ab, "
+            "gehoert sie als Alias in importer/bitpanda_bestand.SYMBOL_ALIAS (Code-Aenderung, mit Claude). "
+            "Diese Mail kommt erst wieder, wenn sich die Liste aendert."
+            % "\n".join("- %s: %s" % kv for kv in sorted(wp.items())))
+
+
+def _melde_zuordnung(conn, bericht, watchlist) -> None:
+    """Gegenpruefung 03.12.: (a) bei einem Katalog-/Portfolioausfall (`bericht.fehler`) nichts tun - sonst kippte die Liste kurz
+    und meldete beim naechsten gesunden Lauf erneut; (b) der gemeldete Stand wird ERST nach erfolgreichem Versand gespeichert -
+    sonst ginge eine Mail in der Sperrfrist fuer immer verloren; (c) eigener try - ein Fehler hier darf die Kurse nie verwerfen."""
+    import json
+
+    try:
+        if bericht is None or bericht.fehler:
+            return
+        wp = _wertpapiere_ohne_zuordnung(bericht.ohne_zuordnung, watchlist)
+        r = conn.execute("SELECT value FROM meta WHERE key = ?", (META_ZUORDNUNG_GEMELDET,)).fetchone()
+        gemeldet = json.loads(r[0]) if r and r[0] else {}
+        text = _zuordnung_meldung(wp, gemeldet)
+        if text is None and wp == gemeldet:
+            return
+        if text is not None and not _notify_job_failure("kursquelle_zuordnung", text,
+                                                         betreff="TradingInfoTool: Wertpapier ohne Bitpanda-Kurs - Zuordnung pruefen"):
+            return                                                   # nicht versendet (Sperrfrist/aus) -> naechster Lauf versucht es
+        conn.execute("INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)",
+                     (META_ZUORDNUNG_GEMELDET, json.dumps(wp, ensure_ascii=False, sort_keys=True)))
+        conn.commit()
+    except Exception:                                                # noqa: BLE001
+        logger.exception("Zuordnungs-Meldung (E-215) fehlgeschlagen - Kurse davon unberuehrt")
 
 
 def _kurse_holen(client, conn, watchlist) -> list:
@@ -298,6 +350,7 @@ def _kurse_holen(client, conn, watchlist) -> list:
             if bericht.ohne_zuordnung and _neu:
                 logger.warning("Bitpanda-Kurse ohne eindeutige Zuordnung: %s",
                                "; ".join("%s (%s)" % kv for kv in sorted(bericht.ohne_zuordnung.items())))
+            _melde_zuordnung(conn, bericht, watchlist)
         except Exception:                                  # noqa: BLE001
             logger.exception("Bitpanda-Kurse fehlgeschlagen - Rueckfall OKX/CoinGecko fuer Krypto")
             bp, bericht = [], None
@@ -2180,12 +2233,15 @@ def externe_reihen_job(conn_factory) -> None:
                             if _ibg(_os.path.dirname(_os.path.abspath(_ziel))):
                                 logger.warning("Umlauf (E-212): %s traegt am Betriebsgeraet KEINE Marke _nur_betrieb - nicht gekuerzt, "
                                                "der Verlauf waechst weiter. Datei pruefen (baue_nb_umlaufmenge.py)", _ziel)
+                                _melde_kuerzen("Umlauf umlaufmenge_cg.db (E-212)",
+                                               "%s traegt am Betriebsgeraet keine Marke _nur_betrieb - nicht gekuerzt" % _ziel)
                         logger.info("Umlauf nur Tageswert (E-212): %s · Verwaesserungsablage %s",
                                     ("geloescht %d Werte, %d Zusatz, bleiben %d" % (_k["umlauf"], _k["zusatz"], _k["bleiben"]))
                                     if _k is not None else "nicht gekuerzt (keine Betriebskopie)",
                                     ("%d Zeilen geleert" % _a) if _a is not None else "unberuehrt")
                     except Exception as exc:                 # noqa: BLE001
                         logger.warning("Umlauf kuerzen (E-212) fehlgeschlagen: %s", exc)
+                        _melde_kuerzen("Umlauf umlaufmenge_cg.db (E-212)", str(exc))
                 else:
                     # P22b (15.10.2026): Zusatz-Coins ausserhalb Binance - eigene Tabelle, nur fuer die Verwaesserung (Spot §57)
                     try:
@@ -3026,7 +3082,8 @@ def force_release_lock(job_name: str) -> bool:
 _last_failure_email_sent: dict[str, float] = {}
 
 
-def _notify_job_failure(job_id: str, fehler_text: str, betreff: str | None = None) -> None:
+def _notify_job_failure(job_id: str, fehler_text: str, betreff: str | None = None,
+                        sperrfrist_minuten: int | None = None) -> bool:
     """E-Mail-Benachrichtigung bei Job-Fehlschlag, mit Cooldown (U-8, 2026-07-12).
 
     WICHTIGER FUND beim Bauen: der globale EVENT_JOB_ERROR-Listener (siehe
@@ -3046,12 +3103,13 @@ def _notify_job_failure(job_id: str, fehler_text: str, betreff: str | None = Non
     config_dict = config_module.load_config()
     email_cfg = config_dict.get("benachrichtigung", {}).get("email", {})
     if not email_cfg.get("aktiv", False):
-        return
+        return False
     empfaenger = email_cfg.get("empfaenger")
     if not empfaenger:
-        return
+        return False
 
-    cooldown_minuten = email_cfg.get("job_ausfall_cooldown_minuten", 60)
+    # E-215 (03.12.2026): eigene Sperrfrist je Aufrufer moeglich (Kuerzen: 24 h); -> True nur, wenn wirklich versendet
+    cooldown_minuten = sperrfrist_minuten or email_cfg.get("job_ausfall_cooldown_minuten", 60)
     last_sent = _last_failure_email_sent.get(job_id)
     # Bugfix (2026-07-12, bei der Verifikation gefunden): time.monotonic() zaehlt
     # unter Windows ab Systemstart - ein 0.0-Default fuer "noch nie gesendet"
@@ -3060,7 +3118,7 @@ def _notify_job_failure(job_id: str, fehler_text: str, betreff: str | None = Non
     # unterdruecken. None statt 0.0 als Default macht "noch nie gesendet"
     # explizit und umgeht den Cooldown-Check in diesem Fall komplett.
     if last_sent is not None and time.monotonic() - last_sent < cooldown_minuten * 60:
-        return
+        return False
 
     if send_notification_email(
         betreff or f"TradingInfoTool: Job '{job_id}' fehlgeschlagen",       # P11d: eigener Betreff, wenn es kein Fehler ist
@@ -3069,6 +3127,23 @@ def _notify_job_failure(job_id: str, fehler_text: str, betreff: str | None = Non
         empfaenger,
     ):
         _last_failure_email_sent[job_id] = time.monotonic()
+        return True
+    return False
+
+
+KUERZEN_MELDUNG_SPERRFRIST_MINUTEN = 24 * 60     # Gegenpruefung 03.12.: der Kursjob laeuft alle 15 min - sonst stuendlich eine Mail
+
+
+def _melde_kuerzen(was: str, fehler: str) -> None:
+    """G23 (03.12.2026, E-215, Nutzer: *"a) Fehlermail mit Handlung"*): ein Fehlschlag beim Kuerzen fremder Daten (CoinGecko-/
+    Yahoo-Speicherverbot) stand bis hier nur im Log. Jetzt ueber den Fehlermail-Weg (Sperrfrist je Art), mit Handlung."""
+    try:
+        _notify_job_failure("kuerzen:" + was, "Kuerzen %s fehlgeschlagen: %s\n\nHandlung: Log und naechsten NB-Export pruefen - "
+                            "solange es scheitert, waechst der fremde Datenbestand weiter (CoinGecko § 6.2)." % (was, fehler),
+                            betreff="TradingInfoTool: Kuerzen %s fehlgeschlagen - pruefen" % was,
+                            sperrfrist_minuten=KUERZEN_MELDUNG_SPERRFRIST_MINUTEN)
+    except Exception:                                                # noqa: BLE001
+        logger.exception("Meldung 'Kuerzen fehlgeschlagen' nicht versendet")
 
 
 def _record_job_failure_for_backoff(job_id: str) -> None:

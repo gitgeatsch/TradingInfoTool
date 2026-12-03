@@ -3367,3 +3367,40 @@ einzeln nachgeprüft — „Sofortstart“ lief noch gegen einen Zwischenstand (
 `rmtree(ignore_errors=True)` auf statt über `wegwerf` (jetzt Wegwerf 8/8).
 
 **Betrieb:** wirkt am NB erst nach Pull und Neustart (NB-Kontrolle K-KH-1).
+
+# E-215 · G23 Kleinpunkte abgeschlossen (03.12.2026)
+
+Nutzer 02.12.: *„G23 Kleinpunkte“* (Voranalyse 02.12., entschieden 03.12.) → [`Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md`](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md) §26 →
+A *„a) Benannte Ausnahme“*, B *„a) Urteil auf Kanalebene“*, C *„a) Fehlermail mit Handlung“*.
+
+**Ohne Entscheidung behoben (Fakt):**
+- **Doppeltes `paket_haltedauer`:** die erste Definition (Befund 2.445, 11 Prüfungen) wurde seit 18.10. von der zweiten (E1–E3)
+  überschrieben und lief nie → `paket_haltedauer_messung`, Paket `HaltedauerMessung` (13 grün). Neu: AST-Wache gegen doppelte
+  Funktions- und Paketnamen der Suite.
+- **Kandidatenregister:** `referenz_spy` stand als „nie gemessen, läuft“ → Basis 2.483-referenz, **trägt nicht**, Leser stillgelegt
+  (E-164), SPY aus (E-211), Lösungsspur; `fundamental_wachstum` ebenso „läuft“ → Leser stillgelegt, Yahoo-Abruf aus (E-204), bleibt
+  ungemessen. Nicht geändert: `stablecoin_kapital` nennt Rolle G/BC als Leser — `agent/positionierung` hat weitere Leser, eigene Prüfung.
+- **Entfallen:** `refresh_history` je Neustart (seit E-214 kein Abruf); AERO/ASTER-Messreihe (am 02.12. nicht mehr rot).
+
+**Entschieden und gebaut:**
+- **A** Rückverweis-Prüfung (Paket `Gesamtplan`): benannte Ausnahme für **genau** `Anleitung_Probesitzung_04_11.md` (Nutzervorgabe: nie
+  öffnen, nie committen); jede andere fehlende Datei bleibt rot; eine zweite Prüfung hält die Ausnahme auf genau eine Datei (am NB fehlt
+  sie — beide Zustände richtig).
+- **B** O54 M2: auch die ganze Historie urteilt auf **Kanalebene** — erklärt sind Stichtage mit gleichen Kanälen (Gesamtscore weicht nur
+  durch die Fensterwirkung früherer Revisionen ab) oder nur revidierten abweichenden Kanälen; rot bleibt jeder nicht revidierte Kanal;
+  Fensterwirkung gilt nur VOR dem vollen Fenster, und mindestens 90 % der Stichtage müssen gleich sein (sonst ginge ein Fehler der
+  Gesamt-Aggregation unbegrenzt durch). Stand 03.12.: Fensterwirkung 10, Revision 1, nicht erklärt 0; Gegenprobe ohne Revisionsliste → rot.
+- **C** Fehlermail mit Handlung über `_notify_job_failure` (gibt jetzt zurück, ob versendet; Sperrfrist je Aufrufer möglich):
+  **Wertpapier ohne Bitpanda-Zuordnung** — nur Wertpapiere (Krypto hat OKX/CoinGecko), nur wenn sich die Liste gegenüber dem zuletzt
+  **gemeldeten** Stand ändert (eigene Marke, erst nach erfolgreichem Versand gespeichert; bei Katalog-/Portfolioausfall nichts), eigener
+  `try` (die Kurse bleiben unberührt); Handlung: Alias in `importer/bitpanda_bestand.SYMBOL_ALIAS`. **Kürzen fehlgeschlagen** für
+  `price_cache` (K5-a) und Umlauf (E-212: Ausnahme und fehlende Marke), Sperrfrist 24 h, eigener `try`.
+
+**Geprüft:** Pakete `HaltedauerMessung` 13, `Gesamtplan` 20, `G23Meldungen` 9, `Register` 15, O54 8/8 (Paket `Makro`); **10 Mutationen,
+jede rot**. **Unabhängige Gegenprüfung:** kein harter Fehler; vier mittlere eingearbeitet (Zuordnungsmail: Katalogausfall, Verlust in der
+Sperrfrist, eigener `try`; Kürzen-Mail 24 h + `try`; O54 Fensterwirkung nur vor dem vollen Fenster + 90 %-Untergrenze), leicht: AST auch
+`async def`. **Volle Suite** 3.819 Prüfungen, 1 rot — Paket `Protokoll` verlangte vom 18.09. „die zwei laufenden (referenz_spy,
+fundamental_wachstum) bleiben zustand offen“; der Grund (Eingabe der Rolle BC während der Basislinie) ist mit E-164 entfallen → die
+Prüfung verlangt jetzt den heutigen Zustand, abgeleitet aus der Stilllegung (Protokoll 60/60). Die bekannten Rot (Rückverweis, O54) sind grün.
+
+**Betrieb:** C wirkt am NB erst nach Pull und Neustart (NB-Kontrolle K-G23-1); A, B und das Register betreffen nur Suite und Doku.

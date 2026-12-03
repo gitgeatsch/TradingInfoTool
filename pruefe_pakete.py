@@ -21617,8 +21617,11 @@ def paket_gebuehrengrenze() -> None:
            "er kostet")
 
 
-def paket_haltedauer() -> None:
+def paket_haltedauer_messung() -> None:
     """Befund 2.445 - die Haltedauer der Mail gegen die eigenen Reihen.
+
+    ⚠️ G23 (03.12.2026, E-215): hiess bis dahin wie das E1-E3-Paket ``paket_haltedauer`` weiter unten und wurde seit dem 18.10.
+    von ihm UEBERSCHRIEBEN - diese 11 Pruefungen liefen sechs Wochen nie. Jetzt eigener Name und eigenes Paket.
 
     ⚠️ DIE VORGESCHICHTE: die Mail nennt "Haltedauer etwa 25 Handelstage",
     der Nutzer erwartete 3-5 Tage. Ich hatte daraus VOR der Messung einen
@@ -21630,9 +21633,20 @@ def paket_haltedauer() -> None:
     Dieses Paket bewacht die Tagesrechnung selbst - an KONSTRUIERTEN Reihen,
     deren Antwort vorher feststeht - und dass der Code-Kopf das
     Messergebnis traegt statt eines offenen Punkts."""
-    P = "Haltedauer"
+    P = "HaltedauerMessung"
     import pathlib
     import numpy as _np
+
+    # G23 (E-215): die Ursache selbst bewachen - eine zweite Definition gleichen Namens ueberschreibt still die erste
+    import ast as _ast
+    _baum = _ast.parse(pathlib.Path(__file__).read_text(encoding="utf-8"))
+    _defs = [n.name for n in _baum.body if isinstance(n, (_ast.FunctionDef, _ast.AsyncFunctionDef, _ast.ClassDef))]
+    _dop = sorted({d for d in _defs if _defs.count(d) > 1})
+    _pk = next((n.value for n in _baum.body if isinstance(n, _ast.Assign) and any(getattr(t, "id", "") == "PAKETE" for t in n.targets)), None)
+    _schl = [k.value for k in getattr(_pk, "keys", []) if isinstance(k, _ast.Constant)]
+    _dopk = sorted({k for k in _schl if _schl.count(k) > 1})
+    pruefe(P, "⚠️ keine Funktion der Suite ist doppelt definiert und kein Paketname doppelt (sonst laeuft die erste nie)",
+           not _dop and not _dopk and len(_schl) > 100, "Funktionen %s · Pakete %s · %d Pakete" % (_dop, _dopk, len(_schl)))
 
     _w = pathlib.Path("messe_haltedauer.py")
     pruefe(P, "⚠️⚠️ das Messwerkzeug gibt es", _w.exists(),
@@ -31917,11 +31931,17 @@ def paket_protokoll() -> None:
             "fundamental_wachstum (Aktien)"} <= _namen9,
            "was nicht im Kandidatenblatt steht, wird beim naechsten Mal "
            "wieder uebersehen: %s" % sorted(_namen9)[:6])
-    pruefe(P, "die zwei LAUFENDEN bleiben unangetastet (Eingabe waehrend der Messung)",
-           all(k.zustand == "offen" for k in _BE9.KANDIDATEN
-               if k.name.startswith(("referenz_spy", "fundamental_wachstum"))),
-           "eine Eingabeaenderung mitten in der Basislinie teilt die Messung "
-           "- ihre Entscheidung gehoert zu Schritt 33")
+    # G23 (03.12.2026, E-215): bis hier "die zwei LAUFENDEN bleiben unangetastet (zustand offen)" - der Grund (Eingabe der Rolle BC
+    # waehrend der Basislinie) ist mit E-164 entfallen, referenz_spy ist seit 20.09. gemessen (2.483-referenz). Jetzt wird geprueft,
+    # dass das Register den HEUTIGEN Zustand traegt - abgeleitet aus dem Code (Stilllegung), nicht aufgezaehlt.
+    from scheduler import rollen_job as _RJ9
+    _k9 = {k.name.split(" ")[0]: k for k in _BE9.KANDIDATEN if k.name.startswith(("referenz_spy", "fundamental_wachstum"))}
+    pruefe(P, "die zwei frueher LAUFENDEN: Register folgt der Stilllegung (E-164) - referenz_spy gemessen und traegt nicht, fundamental_wachstum offen, beide ohne Leser",
+           _RJ9.ALTE_KETTE_STILLGELEGT is True and len(_k9) == 2
+           and _k9["referenz_spy"].zustand == "traegt nicht" and "2.483-referenz" in _k9["referenz_spy"].basis
+           and _k9["fundamental_wachstum"].zustand == "offen"
+           and all(k.live.startswith("keiner mehr") for k in _k9.values()),
+           "%s" % {n: (k.zustand, k.live[:40]) for n, k in _k9.items()})
 
     pruefe(P, "⚠️ `zellen()` liefert die Gesperrten nur AUF ANFRAGE (Vorgabewert unveraendert)",
            "mit_gesperrten: bool = False" in _qak and '"gesperrt": True' in _qak,
@@ -35162,9 +35182,16 @@ def paket_gesamtplan() -> None:
     # Nutzer 28.10.: *"weitere Zentraldokumente, Messplaene und Regelwerke ... die Verweise, damit nichts verloren geht"* - darum JEDES
     # Dokument, nicht nur die verlinkten. ZEILENTREUE Dokumente (anderswo mit Zeilennummer zitiert) tragen den Verweis am ENDE.
     ohne, verschoben = [], []
+    # G23 (03.12.2026, E-215, Nutzer: *"a) Benannte Ausnahme"*): GENAU diese Datei ist gesperrt - Nutzervorgabe: nie oeffnen, nie
+    # committen; sie kann den Rueckverweis also nie von uns bekommen. Jede andere fehlende Datei bleibt rot.
+    _gesperrt = {"Anleitung_Probesitzung_04_11.md": "Nutzervorgabe: nie oeffnen, nie committen"}
+    _ausgenommen = []
     for m in _DK.dokumente():
         n = _os.path.basename(m)
         if n.startswith("REGISTER_") or n == "Gesamtplan.md":
+            continue
+        if n in _gesperrt:
+            _ausgenommen.append(n)
             continue
         t = open(m, encoding="utf-8").read()
         if n in _DK.ZEILENTREU:
@@ -35174,8 +35201,11 @@ def paket_gesamtplan() -> None:
                 verschoben.append(n)
         elif "](Gesamtplan.md)" not in t[:3000]:
             ohne.append(n)
-    pruefe(P, "⚠️ JEDES Dokument unter Basisinfos/ traegt den Rueckverweis auf Gesamtplan.md (%d Dokumente)" % len(_DK.dokumente()),
-           not ohne, ", ".join(ohne[:8]))
+    pruefe(P, "⚠️ JEDES Dokument unter Basisinfos/ traegt den Rueckverweis auf Gesamtplan.md (%d Dokumente, benannte Ausnahme: %s)"
+           % (len(_DK.dokumente()), ", ".join("%s - %s" % (k, v) for k, v in _gesperrt.items())), not ohne, ", ".join(ohne[:8]))
+    # am NB liegt die Anleitung nicht (nicht im Repo) - dort nimmt die Ausnahme nichts aus; beide Zustaende sind richtig
+    pruefe(P, "die benannte Ausnahme ist genau EINE Datei und nimmt nichts anderes aus (Desktop: sie liegt da, NB: sie fehlt)",
+           len(_gesperrt) == 1 and set(_ausgenommen) <= set(_gesperrt), "ausgenommen: %s" % (_ausgenommen or "keine (Datei fehlt)"))
     pruefe(P, "⚠️ zeilentreue Dokumente: der Verweis steht am ENDE, keine Zeile verschoben", not verschoben, ", ".join(verschoben))
     pruefe(P, "das Dokumenten-Register ist aktuell (python dokumente.py)",
            _os.path.exists(_DK.ZIEL) and open(_DK.ZIEL, encoding="utf-8").read() == _DK.erzeuge())
@@ -35794,6 +35824,92 @@ class _schalter_an:
             os.environ[_QS.PRUEF_UMGEBUNG] = self._env
         wegwerf.aufraeumen(self._t)
         return False
+
+
+def paket_g23_meldungen() -> None:
+    """G23 (03.12.2026, E-215, Nutzer: *"a) Fehlermail mit Handlung"*): was bis hier nur im Log stand, kommt als Mail mit Handlung -
+    ein Wertpapier ohne eindeutige Bitpanda-Zuordnung (nur Wertpapiere, nur bei GEAENDERTEM gemeldetem Stand, nicht bei Katalog-
+    ausfall, Stand erst nach Versand gespeichert) und ein Fehlschlag beim Kuerzen fremder Daten (K5-a price_cache, E-212 Umlauf;
+    Sperrfrist 24 h). Geprueft an den Hilfsfunktionen mit gestelltem Versand und Wegwerf-DB im Speicher (keine Mail, kein Netz)."""
+    P = "G23Meldungen"
+    import json as _json
+    import sqlite3 as _sq
+
+    from scheduler import background as _BG
+
+    class _A:
+        def __init__(self, sym, k):
+            self.symbol, self.assetklasse = sym, k
+
+    class _Ber:
+        def __init__(self, ohne, fehler=None):
+            self.ohne_zuordnung, self.fehler = ohne, fehler
+
+    _wl = [_A("WPQ", "aktie"), _A("ETQ", "etf"), _A("KRQ", "krypto"), _A(None, "aktie")]
+    _wp = _BG._wertpapiere_ohne_zuordnung({"WPQ": "mehrdeutig", "KRQ": "fehlt"}, _wl)
+    _t = _BG._zuordnung_meldung(_wp, {})
+    pruefe(P, "nur Wertpapiere (Krypto hat Rueckfall); Text nennt das Wertpapier, die Folge und die Handlung; Watchlist mit Symbol None bricht nicht",
+           _wp == {"WPQ": "mehrdeutig"} and bool(_t) and "WPQ: mehrdeutig" in _t and "KRQ" not in _t and "SYMBOL_ALIAS" in _t, repr(_t))
+    pruefe(P, "kein Text bei gleichem gemeldetem Stand und bei leerer Liste",
+           _BG._zuordnung_meldung(_wp, dict(_wp)) is None and _BG._zuordnung_meldung({}, {"WPQ": "x"}) is None)
+
+    _c = _sq.connect(":memory:")
+    _c.execute("CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT)")
+    _gemeldet = lambda: (lambda r: _json.loads(r[0]) if r else None)(            # noqa: E731
+        _c.execute("SELECT value FROM meta WHERE key=?", (_BG.META_ZUORDNUNG_GEMELDET,)).fetchone())
+    _rufe, _antwort = [], [False]
+    _alt = _BG._notify_job_failure
+    try:
+        _BG._notify_job_failure = lambda job, text, betreff=None, sperrfrist_minuten=None: _rufe.append(job) or _antwort[0]
+        _BG._melde_zuordnung(_c, _Ber({"WPQ": "fehlt"}, fehler="Katalog nicht erreichbar"), _wl)
+        _a1 = (len(_rufe), _gemeldet())
+        _BG._melde_zuordnung(_c, _Ber({"WPQ": "fehlt"}), _wl)                       # Versand scheitert (Sperrfrist)
+        _a2 = (len(_rufe), _gemeldet())
+        _antwort[0] = True
+        _BG._melde_zuordnung(_c, _Ber({"WPQ": "fehlt"}), _wl)                       # naechster Lauf: versendet
+        _a3 = (len(_rufe), _gemeldet())
+        _BG._melde_zuordnung(_c, _Ber({"WPQ": "fehlt", "KRQ": "x"}), _wl)           # nur Krypto dazu: Wertpapiere gleich
+        _a4 = (len(_rufe), _gemeldet())
+        _BG._melde_zuordnung(_c, _Ber({}), _wl)                                     # behoben: still gespeichert
+        _a5 = (len(_rufe), _gemeldet())
+        _BG._melde_zuordnung(_c, _Ber({"WPQ": "fehlt"}, fehler="Portfolio nicht erreichbar"), _wl)
+        _BG._melde_zuordnung(_c, _Ber({"WPQ": "fehlt"}), _wl)                       # kommt wieder: neue Mail
+        _a6 = (len(_rufe), _gemeldet())
+        _BG._notify_job_failure = lambda *a, **k: 1 / 0
+        _BG._melde_zuordnung(_c, _Ber({"ETQ": "neu"}), _wl)                         # Fehler im Mailweg
+        _a7 = "kein Abbruch"
+    except Exception as _e:                                                      # noqa: BLE001
+        _a7 = "Abbruch %r" % _e
+    finally:
+        _BG._notify_job_failure = _alt
+    pruefe(P, "Katalogausfall: nichts gemeldet, nichts gespeichert", _a1 == (0, None), str(_a1))
+    pruefe(P, "Versand scheitert (Sperrfrist): Stand NICHT gespeichert - der naechste Lauf meldet", _a2 == (1, None) and _a3 == (2, {"WPQ": "fehlt"}),
+           "%s %s" % (_a2, _a3))
+    pruefe(P, "gleiche Wertpapier-Liste (nur Krypto geaendert): keine Mail; behoben: still gespeichert; kommt es wieder: neue Mail; "
+              "Ausfall dazwischen kippt nichts", _a4 == (2, {"WPQ": "fehlt"}) and _a5 == (2, {}) and _a6 == (3, {"WPQ": "fehlt"}),
+           "%s %s %s" % (_a4, _a5, _a6))
+    pruefe(P, "ein Fehler im Mailweg bricht den Kursjob nicht (eigener try)", _a7 == "kein Abbruch", _a7)
+
+    _gesendet = []
+    try:
+        _BG._notify_job_failure = lambda job, text, betreff=None, sperrfrist_minuten=None: _gesendet.append(
+            (job, text, betreff, sperrfrist_minuten))
+        _BG._melde_kuerzen("price_cache (K5-a, E-209)", "database is locked")
+        _BG._notify_job_failure = lambda *a, **k: 1 / 0
+        _BG._melde_kuerzen("price_cache (K5-a, E-209)", "x")
+        _k2 = "kein Abbruch"
+    except Exception as _e:                                                      # noqa: BLE001
+        _k2 = "Abbruch %r" % _e
+    finally:
+        _BG._notify_job_failure = _alt
+    pruefe(P, "Kuerzen fehlgeschlagen: Fehlermail mit eigenem Schluessel, Betreff, Handlung und 24-h-Sperrfrist; Fehler im Mailweg bricht nichts",
+           len(_gesendet) == 1 and _gesendet[0][0] == "kuerzen:price_cache (K5-a, E-209)" and "Handlung" in _gesendet[0][1]
+           and "fehlgeschlagen" in (_gesendet[0][2] or "") and _gesendet[0][3] == 24 * 60 and _k2 == "kein Abbruch",
+           "%s %s" % (_gesendet, _k2))
+    _q = _quelltext("scheduler/background.py")
+    pruefe(P, "angebunden: Kursjob ruft _melde_zuordnung, K5-a und E-212 (Ausnahme UND fehlende Marke) melden das Kuerzen",
+           "_melde_zuordnung(conn, bericht, watchlist)" in _q and '_melde_kuerzen("price_cache (K5-a, E-209)", str(_exc_k))' in _q
+           and _q.count('_melde_kuerzen("Umlauf umlaufmenge_cg.db (E-212)"') == 2)
 
 
 def paket_kurshistorie() -> None:
@@ -37204,7 +37320,7 @@ PAKETE = {"0": paket_0, "1": lambda: (paket_1(), paket_1_schema()),
           "Plan": paket_plan,
           "Abbildung": paket_abbildung,
           "Gebuehrengrenze": paket_gebuehrengrenze,
-          "Haltedauer": paket_haltedauer,
+          "HaltedauerMessung": paket_haltedauer_messung,   # G23 (E-215): war doppelt "Haltedauer" -> paket_haltedauer
           "Mailrichtung": paket_mailrichtung,
           "Mailstraffung": paket_mailstraffung,
           "GuiKette": paket_guikette,
@@ -37286,7 +37402,8 @@ PAKETE = {"0": paket_0, "1": lambda: (paket_1(), paket_1_schema()),
           "Z3Meldung": _ohne_statusbuchung(paket_z3meldung),
           "Tageskerzen": _ohne_statusbuchung(paket_tageskerzen),
           "Umlaufcache": _ohne_statusbuchung(paket_umlaufcache),
-          "Kurshistorie": _ohne_statusbuchung(paket_kurshistorie)}
+          "Kurshistorie": _ohne_statusbuchung(paket_kurshistorie),
+          "G23Meldungen": _ohne_statusbuchung(paket_g23_meldungen)}
 
 
 class _Mitschnitt:

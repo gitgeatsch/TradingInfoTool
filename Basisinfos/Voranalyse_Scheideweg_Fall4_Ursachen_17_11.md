@@ -1865,3 +1865,45 @@ Mailfrage; S-5 als Begriff gehört in das Zielbild (Katalog §20). Kein Anlagera
 Nichts entschieden, nichts gebaut.
 
 **Entschieden und gebaut 30.11. (E-210; Nutzer: *„Z3-a: nur Neues“*):** wie oben, dazu aus der Gegenprüfung *erneut über der Schwelle nach einer Erholung* — sonst bliebe ein zweiter Einbruch ohne das alte Tief still. Wirksam nach dem NB-Pull.
+
+## 26. G23 Kleinpunkte zum Abschluss von P1 (02.12.2026; Nutzer: *„G23 Kleinpunkte“*)
+
+Je Punkt am Code bzw. an der Suite festgestellt (volle Suite 02.12., 3.795 Prüfungen); „beheben“ oder „als bekannt führen“ (E-206).
+
+| # | Punkt | Befund (geprüft) | Vorschlag |
+|---|---|---|---|
+| K1 | ✔ Z-3-Mail täglich | erledigt mit E-210 (K-Z3-1 läuft) | – |
+| K2 | doppeltes `paket_haltedauer` | `pruefe_pakete.py` definiert die Funktion **zweimal** (Z. 21620 Befund 2.445 „Haltedauer der Mail gegen die eigenen Reihen“, Z. 22945 E1–E3 Positionsführung); die zweite überschreibt die erste — **11 Prüfungen laufen seit 18.10. nie**. Einzeln ausgeführt: **11/11 grün** | **beheben** (Fakt): die erste als `paket_haltedauer_messung`, Paket `HaltedauerMessung` |
+| K3 | `referenz_spy` in `bestand.py` | Kandidatenregister: *„basis KEINE – nie gemessen“, „live … LAEUFT, ungemessen“, zustand offen* — dabei gemessen 20.09. (**2.483-referenz: trägt nicht**, rangidentisch zur Kursrendite), der Leser `rollen_eingabe` (Rolle BC, alte Kette) ist stillgelegt (E-164), SPY kommt seit E-211 nicht mehr | **beheben** (Fakt): Basis 2.483-referenz, zustand „traegt nicht“, live „stillgelegt (E-164), SPY aus (E-211)“ |
+| K4 | `refresh_history` verschiebt sich je Neustart | entfällt: der Job holt seit E-214 nichts mehr | – |
+| K5 | rote Prüfung AERO/ASTER-Messreihe | in der Suite 02.12. **nicht mehr rot** (erledigt sich mit der Datenlänge) | – |
+| K6 | rote Prüfung Rückverweis „260 Dokumente“ | einzig fehlend: `Anleitung_Probesitzung_04_11.md` — **gesperrte Datei** (Nutzervorgabe: nie öffnen, nie committen; nicht im Repo). Die Prüfung kann sie nie grün sehen | **Entscheidung A** |
+| K7 | rote Prüfung O54 (M2) | Langzeitquote 166/175 (94,9 %) unter 95 %. Gegengerechnet 02.12.: an allen **11** abweichenden Stichtagen (2012/13, 2022-04) sind **alle Einzelkanäle gleich**, nur „Gesamt“ weicht um eine Stufe ab — der Gesamtscore wird über ein Fenster der Vorjahre gerangt, frühere FRED-Revisionen wirken dort nach. **Kein Rechenfehler.** Das volle Fenster (ab 13.02.2026) ist 8/8 gleich | **Entscheidung B** |
+| K8 | Wertpapier ohne Bitpanda-Zuordnung: nur Log | `merke_ohne_zuordnung` + `logger.warning` bei geänderter Liste; ein Wertpapier ohne Zuordnung bekommt keinen Kurs (Stand 02.12.: 0 betroffen) | **Entscheidung C** |
+| K9 | Fehlschlag des Kürzens (K5-a `price_cache`) nur im Log | `logger.exception("price_cache kuerzen fehlgeschlagen")` ohne Meldung; gleiche Art: Umlauf-Kürzung E-212 (Warnung im Log, Diagnose zeigt es). E-214 meldet per Fehlermail | **Entscheidung C** (gleiche Frage) |
+
+**Entscheidung A — Rückverweis der gesperrten Anleitung**
+
+| | Inhalt | Auswirkung |
+|---|---|---|
+| **a (Empfehlung)** | die Prüfung kennt die gesperrte Datei als **benannte Ausnahme** (Name + Grund „Nutzervorgabe: nie öffnen“), jede andere fehlende Datei bleibt rot | Suite grün; die Ausnahme ist sichtbar und gilt nur für diese eine Datei |
+| b | du setzt den Verweis selbst in die Datei | die Prüfung bleibt unverändert und wird grün; die Datei ändert sich |
+| c | als bekannt rot lassen | jede Suite zeigt weiter ein bekanntes Rot — verdeckt neue |
+
+**Entscheidung B — O54 Langzeitvergleich**
+
+| | Inhalt | Auswirkung |
+|---|---|---|
+| **a (Empfehlung)** | M2 urteilt in der ganzen Historie wie im vollen Fenster **auf Kanalebene**: ein Stichtag gilt als erklärt, wenn alle Kanäle gleich sind (Gesamt weicht nur durch die Fensterwirkung) oder nur revidierte Kanäle abweichen; rot bleibt jeder Stichtag mit einem **nicht revidierten** abweichenden Kanal | Suite grün; ein echter Rechenfehler in einem Kanal fällt weiter auf; die Quote steht als Auskunft daneben |
+| b | als bekannt rot lassen | wie A c |
+
+**Entscheidung C — Meldungen, die heute nur im Log stehen (K8, K9)**
+
+| | Inhalt | Auswirkung |
+|---|---|---|
+| **a (Empfehlung)** | über den bestehenden Fehlermail-Weg (`_notify_job_failure`, mit Sperrfrist): Wertpapier ohne Bitpanda-Zuordnung **nur bei geänderter Liste** mit Handlung „Zuordnung prüfen“; Kürzen fehlgeschlagen (K5-a) mit Handlung „Log/Export prüfen“ | jede Mail ist eine Handlung; keine Flut (nur Änderung bzw. Fehlschlag, Sperrfrist) |
+| b | nur Statusseite (Zeile in der Betriebskarte) | sichtbar nur beim Hinsehen |
+| c | als bekannt führen | bleibt nur im Log (Regel „Information nie nur ins Log“ verletzt) |
+
+**Entschieden 03.12.2026: A a, B a, C a** (Nutzer) → **E-215**, gebaut mit K2/K3; Pakete `HaltedauerMessung`, `G23Meldungen`, O54 neu
+gefasst; NB-Kontrolle K-G23-1.
