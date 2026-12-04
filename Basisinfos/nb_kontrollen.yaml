@@ -836,7 +836,7 @@ kontrollen:
     titel: "E-215 C: Log-Meldungen als Fehlermail mit Handlung (Wertpapier ohne Bitpanda-Zuordnung, Kuerzen fehlgeschlagen)"
     seit: "2026-12-03"
     paket: G23Meldungen
-    commit: ""
+    commit: 80920ad5
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Kursjob laeuft ohne Stacktrace ('Bitpanda-Kurse: ... zugeordnet' alle 15 min wie vorher); KEINE Mail 'Wertpapier ohne Bitpanda-Kurs - Zuordnung pruefen', solange 'ohne Zuordnung' 0 bzw. unveraendert ist; keine Mail 'Kuerzen ... fehlgeschlagen' bei gelungenem K5-a/E-212-Lauf. Ereignis (falls es kommt): eine Mail je geaenderter Liste bzw. Fehlschlag, mit Handlung"
     faellig_bis: "2026-12-10"
