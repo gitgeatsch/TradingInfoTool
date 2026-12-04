@@ -405,6 +405,7 @@ kontrollen:
     faellig_bis: "2026-12-31"
     status: offen
     teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): im Fenster keine B1-, B3- oder B4-Mail - Ereignis steht aus, Frist verlaengert"
+    teilbeleg_04_12: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): im Fenster keine B1-, B3- oder B4-Mail - Ereignis steht aus"
   - id: K-O21-2
     titel: "M1/B1: naechste REGEL0-Signalmail hat 'Messstand im Betrieb deine gemailten Signale ...' und 'Deine Hebel-Trades seit 03.10.: ...' (Ergebnis zum Schlusskurs, Hinweis EURCV)"
     seit: "2026-10-17"
@@ -438,7 +439,9 @@ kontrollen:
     nachweis: "beim naechsten Nachholen (Neustart ueber einen Stundenwechsel oder Stillstand): Log 'REGEL0-Rechnung: nachgeholt: ...', Mail mit Betreff 'TradingInfoTool: REGEL0 nachgeholt (n Std.) - Rechnung erfolgreich', Text 'Kein Fehler'; KEINE Mail 'Job regel0_rechnung fehlgeschlagen' im selben Lauf. REGEL0-ERGEBNIS traegt veraltet_gemeldet / nachholen_ausgelassen / nachgeholt_signale"
     faellig_bis: "2026-12-15"
     neu_befristet: "17.11.2026: Frist 15.11. ohne Ereignis verstrichen (Ereigniskontrolle, kein Mangel - vermerk_17_11). Der naechste Neustart ueber einen Stundenwechsel kommt spaetestens mit dem Pull G8a; neue Frist 15.12."
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-12-04"
+    beleg: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): 04.12. 15:09 'REGEL0-Rechnung: nachgeholt: 2026-12-04 09:00, 2026-12-04 10:00' (bis 3 h zurueck, N-1), Mail 'REGEL0 nachgeholt (2 Std.) - Rechnung erfolgreich', KEINE Mail 'Job regel0_rechnung fehlgeschlagen'; REGEL0-ERGEBNIS mit veraltet_gemeldet false, nachholen_ausgelassen [], nachgeholt_signale 0; Nachlader 14:08 36.797 neue Stunden, 0 Symbolfehler"
     vermerk_17_11: "NB-Export 17.11. 06:46 (NB auf 100b8696): Frist 15.11. verstrichen OHNE Ereignis - 72/72 REGEL0-ERGEBNIS 14.11. 06:00 bis 17.11. 05:00 ohne Stundenluecke, nachgeholt immer [], kein Neustart, keine Log-Luecke > 20 min. Kein Mangel, nur kein Anlass; neue Frist mit dem naechsten Pull (G8a, Neustart ueber einen Stundenwechsel)"
   - id: K-SP-4
     titel: "P19 Season-Ampel: Job season_ampel laeuft taeglich 07:30 fehlerfrei, Stufe heute 'ungewohnt', KEINE Mail (Schalter aus); Zeile in B1/B3/B4"
@@ -560,7 +563,9 @@ kontrollen:
     art: ereignis
     nachweis: "erste echte REGEL0-Signalmail nach dem Pull: Zeile 'Beleg' vor 'Gefahr je Stufe' (Text) und im HTML"
     faellig_bis: "2026-12-31"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-12-04"
+    beleg: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): Mailteil per NACHBAU (Nutzer 04.12.: 'die Mailteile ebenfalls pruefen du hast alle informationen vorliegen'): Code am NB = 80920ad5 und Schalterdateien versioniert und unveraendert (git_stand.geaendert leer) - REGEL0-Signalmail mit der echten Verdrahtung aus _regel0_mails gebaut (Wegwerf-Ablage, gestellte Kurse, echter send_notification_email mit gestelltem SMTP): Zeile 'Beleg: REGEL0-Plus in der Messung NICHT robust ...' vor 'Gefahr je Stufe' im Text und im HTML (unbedingt angehaengt, VORBEHALT; Code seit 26.10. unveraendert an dieser Stelle). Echte Signalmails seit 03.10.: regel0_messstand.gemailt n = 134 an 28 Tagen. NICHT GESEHEN: die verlangte ECHTE Mail (nur Nachbau) -> K-BLICK-1"
     teilbeleg_27_10: "NB-Export 27.10. 13:28: Pull-Neustart 07:32; letzte REGEL0-Signalmail BEAMX 06:09 (VOR dem Pull), danach keine (neu_schalter_an 0) - noch nicht pruefbar"
     teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): im Fenster keine REGEL0-Signalmail - Ereignis steht aus, Frist verlaengert"
   - id: K-DVOL-1
@@ -583,6 +588,7 @@ kontrollen:
     nachweis: "erste B1-, B3-, B4- oder C1-Mail nach dem Pull: Zeile 'Makro ... · Stand TT.MM.' endet mit genau einem Punkt"
     faellig_bis: "2026-12-31"
     status: offen
+    teilbeleg_04_12: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): im Fenster keine B1-, B3-, B4- oder C1-Mail - Ereignis steht aus"
   - id: K-W3-S1
     titel: "W-3 S-1: alte Spot-Kette fest stillgelegt - Log 'Alte Spot-Kette STILLGELEGT' je Umlauf, H15/Abgleich laufen, Statusseite Schalter 'stillgelegt', Terminmarkt-Waechter ohne Fehlalarm"
     seit: "2026-10-27"
@@ -616,6 +622,7 @@ kontrollen:
     faellig_bis: "2026-12-31"
     status: offen
     teilbeleg_06_11: "NB-Export 06.11. 07:32 (72-h-Fenster seit 03.11. 07:40, drei Neustarts): kein Traceback aus staleness_watchdog (alle 10 Tracebacks sind drei Netzfehler beim Preis-Refresh 04.11. 09:23 / 23:18, 06.11. 01:34 DNS); kein 'Totalausfall' - der Ausfall-Fall ist noch nicht eingetreten"
+    teilbeleg_04_12: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): kein Traceback aus staleness_watchdog; kein 'Totalausfall' - der Fall ist nicht eingetreten (der 30,6-h-Stillstand war die Anwendung selbst, nicht das Netz: Mail '30.6 STUNDEN STILLSTAND' 14:17)"
   - id: K-WL-3
     titel: "CANTON aus der Kernposition (Nutzer 01.11.: nicht versorgbar, nicht auf Binance): nach dem Pull steht CANTON mit rolle taktisch; ASTER und MON kommen mit 400 Tagen von selbst in die Betriebsreihen"
     seit: "2026-11-01"
@@ -690,6 +697,7 @@ kontrollen:
     teilbeleg_17_11: "NB-Export 17.11. 06:46 (NB auf 100b8696): kern_hebel_luecke = []; 72/72 REGEL0-ERGEBNIS mit schalter_fehler = []; Gegenprobe DB-Sicherung 17.11.: asset_hebel_settings BTC/ETH/SOL = 1. Offen weiter nur der Nutzerblick (Statusseite, GUI-Rueckfrage)"
     teilbeleg_04_11: "NB-Export 04.11. 07:38 (NB auf e776ada0, Neustart 03.11. 22:53): kern_hebel_luecke = []; REGEL0-ERGEBNIS seit dem Neustart 10 von 10 mit schalter_fehler = []; seit dem Neustart kein ERROR/Traceback (nur WARNING AERO ohne Watchlist-Eintrag und einmal Statusaufbau 15 s). Offen nur: Statusseite ohne rote Zeile 'Kernwert ohne REGEL0/Hebel' und GUI-Rueckfrage beim Klick auf den BTC-Hebel-Schalter (Nutzerblick)"
     teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log) (NB auf 0422e46c): kern_hebel_luecke = []; REGEL0-ERGEBNIS mit schalter_fehler = []; keine Fehlermail dazu. Offen weiter nur der Nutzerblick (Statusseite, GUI-Rueckfrage)"
+    teilbeleg_04_12: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): kern_hebel_luecke = []; 44/44 REGEL0-ERGEBNIS mit schalter_fehler = []; keine Fehlermail dazu. Offen weiter nur der Nutzerblick (Statusseite, GUI-Rueckfrage)"
   - id: K-AL-1
     titel: "G19 B2/B4 (E-171): Job asset_lage nach dem Pull vorhanden, Schalter AUS, nichts geschrieben"
     seit: "2026-11-07"
@@ -731,7 +739,9 @@ kontrollen:
     art: manuell
     nachweis: "Nach dem Pull und Neustart, naechster NB-Export: llm_kontingent.heute_je_quelle ohne gemini-Zeile bzw. anzahl 0 an jedem Tag nach dem Pull; llm_aufrufe_heute gemini 0; naechste REGEL0-Signalmail OHNE Block PRUEFUNG DURCH DIE ROLLEN; Mail kommt weiter"
     faellig_bis: "2026-12-20"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-12-04"
+    beleg: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): llm_aufrufe_heute alle 0, llm_kontingent.heute_je_quelle leer, letzter Gemini-Tag 26.11. (vor dem Pull) - an jedem Tag seither 0; Mail kommt weiter (AVAX 01.12. 01:19, Export 02.12.). Mailteil per NACHBAU (Nutzer 04.12.: 'die Mailteile ebenfalls pruefen du hast alle informationen vorliegen'): Code am NB = 80920ad5 und Schalterdateien versioniert und unveraendert (git_stand.geaendert leer) - REGEL0-Signalmail mit der echten Verdrahtung aus _regel0_mails gebaut (Wegwerf-Ablage, gestellte Kurse, echter send_notification_email mit gestelltem SMTP): mail_block false, schatten false -> pruefung None, kein Block PRUEFUNG DURCH DIE ROLLEN (Text und HTML); Gegenprobe: mit Block wird die Pruefung rot. NICHT GESEHEN: eine echte Signalmail (nur Nachbau) -> K-BLICK-1"
     teilbeleg_02_12: "NB-Export 02.12. 06:08 (NB auf 3674aa29): llm_aufrufe_heute alle 0, llm_kontingent.heute_je_quelle leer; Gegenweg DB-Sicherung 02.12. 05:07: api_health gemini letzter Erfolg 26.11. 21:10 UTC (vor dem Pull). Seit 01.12. 01:19 keine REGEL0-Signalmail - Mailteil weiter offen (Nutzerblick AVAX 01.12. 01:19)"
     teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): llm_aufrufe_heute alle 0; llm_kontingent.taeglich_verlauf letzter Gemini-Tag 26.11. (vor dem Pull), keiner am 29./30.11. Offen: naechste REGEL0-Signalmail ohne Block PRUEFUNG DURCH DIE ROLLEN (seit dem Pull keine Signalmail)"
   - id: K-ANK-AUS-1
@@ -742,7 +752,9 @@ kontrollen:
     art: manuell
     nachweis: "Nach dem Pull, naechster NB-Export: Schalterstand ankuendigung_aktiv aus (Statusseite 'Binance-Ankuendigungen (O29)': aus); Teilexport BINANCE-ANKUENDIGUNGEN ohne neue Laeufe nach dem Pull (der Job kehrt bei Schalter aus STILL zurueck, ohne Logzeile); REGEL0-Signalmail ohne Ankuendigungszeile, Mail kommt weiter"
     faellig_bis: "2026-12-20"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-12-04"
+    beleg: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): binance_ankuendigungen_job stuendlich, kehrt in ~20 ms ohne Logzeile zurueck (kein Abruf). Mailteil per NACHBAU (Nutzer 04.12.: 'die Mailteile ebenfalls pruefen du hast alle informationen vorliegen'): Code am NB = 80920ad5 und Schalterdateien versioniert und unveraendert (git_stand.geaendert leer) - REGEL0-Signalmail mit der echten Verdrahtung aus _regel0_mails gebaut (Wegwerf-Ablage, gestellte Kurse, echter send_notification_email mit gestelltem SMTP): ankuendigung_aktiv false -> mailteile_aus_ablage None, keine Ankuendigungszeile; Gegenprobe mit Zeile rot. NICHT GESEHEN: Statusseite 'Binance-Ankuendigungen (O29)': aus, Teilexport BINANCE-ANKUENDIGUNGEN (ersetzt durch das Log) -> K-BLICK-1"
     teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): binance_ankuendigungen_job laeuft stuendlich und kehrt in ~15 ms ohne Logzeile zurueck (kein Abruf). Offen: Statusseite (Nutzerblick) und REGEL0-Signalmail ohne Ankuendigungszeile (seit dem Pull keine Signalmail)"
   - id: K-QUELLEN-AUS-1
     titel: "E-204: Yahoo ETF-Stueckzahl, Fundamentaldaten, S&P-Historie, Screener-Automatik und FINRA abgeschaltet (Basisinfos/quellen_schalter.yaml)"
@@ -797,7 +809,9 @@ kontrollen:
     art: manuell
     nachweis: "Naechste REGEL0-Signalmail: Zeile 'Bitpanda ... USD, Binance ... (Abweichung ...)' statt 'nicht gegengeprueft', Kurs jetzt EUR vorhanden; keine Logzeile 'REGEL0-Mail: Live-Kurse nicht abrufbar'; Ampel 'bitpanda' (alter Katalog) ohne neue Abrufe, Ampel 'bitpanda_public' gruen; hebel_screening_job ohne Stacktrace 'v3/assets'"
     faellig_bis: "2026-12-20"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-12-04"
+    beleg: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): Ampel 'bitpanda' (alter Katalog) letzter Abruf 29.11. 20:24 UTC - seither keiner; 'bitpanda_public' gruen (04.12. 14:32 UTC); keine Logzeile 'REGEL0-Mail: Live-Kurse nicht abrufbar', kein 'v3/assets', kein 'nicht gegengeprueft'; Exporte 30.11./02.12./04.12. decken 27.11.-04.12. lueckenlos. Mailteil per NACHBAU (Nutzer 04.12.: 'die Mailteile ebenfalls pruefen du hast alle informationen vorliegen'): Code am NB = 80920ad5 und Schalterdateien versioniert und unveraendert (git_stand.geaendert leer) - REGEL0-Signalmail mit der echten Verdrahtung aus _regel0_mails gebaut (Wegwerf-Ablage, gestellte Kurse, echter send_notification_email mit gestelltem SMTP): Zeile 'Bitpanda ... USD, Binance AVAXUSDT ... (Abweichung ...)' und 'Kurs jetzt ... EUR (Bitpanda, beim Versand)'; Gegenprobe ohne Live-Kurs rot. GRENZE: der Nachbau nutzt gestellte Kurse und prueft damit NICHT den Live-Abruf ueber die neue Schnittstelle; der ist nur indirekt belegt (Kursjob 64/64 alle 15 min ueber api.bitpanda_kurse, keine Zeile 'Live-Kurse nicht abrufbar' seit 29.11.). Die AVAX-Mail 01.12. selbst nicht gelesen (Gmail-Anbindung nicht verbunden) -> K-BLICK-1"
     teilbeleg_30_11: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): Ampel 'bitpanda' (alter Katalog) letzter Abruf 29.11. 20:24 UTC, vor dem Neustart - seither keiner; Ampel 'bitpanda_public' gruen; keine Logzeile 'REGEL0-Mail: Live-Kurse nicht abrufbar', kein Stacktrace 'v3/assets'. Offen: naechste REGEL0-Signalmail mit Abgleichzeile"
   - id: K-KURS-4
     titel: "E-207 K8: Ablaufdatum des Bitpanda-Hauptschluessels von Bitpanda gemerkt (einmal je Tag)"
@@ -832,6 +846,15 @@ kontrollen:
     status: erfuellt
     erfuellt_am: "2026-12-01"
     beleg: "NB-Export 01.12.: 'price_cache gekuerzt (K5-a): 730289 Zeilen ...' 30.11. 07:17, danach 01.12. 03:19 3392 Zeilen (Abstand > 20 h); kein 'kuerzen fehlgeschlagen'; Sicherung 01.12. 05:57: quick_check ok, price_cache nur bitpanda 8.767 Zeilen ab 29.11. 20:30 (+1 Altzeile), gz 192 statt 238 MB (30.11.)"
+  - id: K-BLICK-1
+    titel: "Nutzerblick-Reste der am 04.12. erfuellten Kontrollen (Statusseite, Teilexport, echte Mail) - nichts geht still verloren"
+    seit: "2026-12-04"
+    paket: Kontrollen
+    commit: ""
+    art: manuell
+    nachweis: "Gegenpruefung 04.12.: neun Kontrollen am 04.12. per Export, DB-Sicherung und Mail-NACHBAU erfuellt; offen sind nur Teile, die ein Mensch sehen muss: (1) Statusseite: 'Kurs-Historie (E-214)' aus, 'Quelle CoinGecko: Umlauf-Verlauf + Verwaesserung (E-212)' aus und 'Powered by CoinGecko' am Seitenende, 'Binance-Ankuendigungen (O29)' aus, Z-3-Karte; (2) Teilexport 'Verwaesserung 90 T (P22): AUS' und BINANCE-ANKUENDIGUNGEN ohne neue Laeufe; (3) die naechste ECHTE REGEL0-Signalmail: ohne Pruefblock, ohne Ankuendigung, mit Zeile 'Bitpanda ... USD, Binance ... (Abweichung ...)' (Live-Abruf) und 'Kurs jetzt ... EUR', mit 'Beleg' vor 'Gefahr je Stufe', 'Powered by CoinGecko' am Ende; (4) die Mail 'Z-3 AUSGELOEST' 01.12. mit Umstellungshinweis und Tief 24,1 % am 20.11.; (5) naechster Export: Portfoliowert 03.12. ohne fortgeschriebene Kurse (Tief 24,8 % echt?). Weg: Nutzerblick oder Gmail-Anbindung neu verbinden"
+    faellig_bis: "2026-12-31"
+    status: offen
   - id: K-G23-1
     titel: "E-215 C: Log-Meldungen als Fehlermail mit Handlung (Wertpapier ohne Bitpanda-Zuordnung, Kuerzen fehlgeschlagen)"
     seit: "2026-12-03"
@@ -840,7 +863,9 @@ kontrollen:
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Kursjob laeuft ohne Stacktrace ('Bitpanda-Kurse: ... zugeordnet' alle 15 min wie vorher); KEINE Mail 'Wertpapier ohne Bitpanda-Kurs - Zuordnung pruefen', solange 'ohne Zuordnung' 0 bzw. unveraendert ist; keine Mail 'Kuerzen ... fehlgeschlagen' bei gelungenem K5-a/E-212-Lauf. Ereignis (falls es kommt): eine Mail je geaenderter Liste bzw. Fehlschlag, mit Handlung"
     faellig_bis: "2026-12-10"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-12-04"
+    beleg: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): nach dem Neustart 7 von 7 Kursjobs 'Bitpanda-Kurse: 64 zugeordnet, 64 mit Kurs, 0 ohne Zuordnung' ohne Stacktrace; keine Mail 'Wertpapier ohne Bitpanda-Kurs', keine 'Kuerzen ... fehlgeschlagen'; K5-a 14:04 und E-212 14:03 gelungen; keine Logzeile 'Zuordnungs-Meldung (E-215) fehlgeschlagen'. Gegenweg DB-Sicherung 04.12. 14:40 (nur lesend, Kopie auf D:, danach entfernt): meta kursquelle_wertpapier_ohne_zuordnung_gemeldet fehlt (nichts gemeldet, nichts gespeichert - richtig bei leerer Liste); price_cache seit Neustart nur bitpanda (64 Symbole). Ereignisfall (geaenderte Liste, Fehlschlag) nicht eingetreten - geprueft im Paket G23Meldungen"
   - id: K-KH-1
     titel: "E-214 B1: CoinGecko-Kurshistorie aus (coingecko_kurshistorie false), price_history am NB geleert"
     seit: "2026-12-02"
@@ -849,7 +874,9 @@ kontrollen:
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log kurz nach dem Start 'Kurs-Historie CoinGecko geleert (E-214 B1): ~87.500 Zeilen ... Tabelle neu angelegt, Checkpoint vollstaendig - gesaeubert' und 'Historie-Refresh aus (E-214 ...): ... Zeilen geleert', danach je Lauf '0 Zeilen geleert'; KEINE Warnung 'Saeuberung UNVOLLSTAENDIG' (falls doch: der naechste Lauf wiederholt, im Folge-Export pruefen); keine Zeile 'Historie-Refresh: n/m Assets aktualisiert' mehr; keine Logzeile 'Staleness-Watchdog: Kurs-Historie ... Nachhol-Lauf'; Diagnose kurshistorie_e214: aktiv false, zeilen 0; keine Auffaelligkeit 'Kurs-Historie E-214'; api_health coingecko ohne neue market_chart-Fehler; Statusseite 'Quelle CoinGecko: Kurs-Historie price_history (E-214)' = aus; keine Fehlermail refresh_history; Z-3-Mail/Portfoliowert unveraendert"
     faellig_bis: "2026-12-09"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-12-04"
+    beleg: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): Log 02.12. 07:57 'Kurs-Historie CoinGecko geleert (E-214 B1): 87489 Zeilen ... 235 Coins, Tabelle neu angelegt, Checkpoint vollstaendig - gesaeubert' + 'Historie-Refresh aus ... 87489 Zeilen geleert', 04.12. 14:02 '0 Zeilen geleert'; keine 'UNVOLLSTAENDIG', keine 'Assets aktualisiert', kein Staleness-Nachhollauf, keine Fehlermail refresh_history; kurshistorie_e214 aktiv false, zeilen 0; api_health coingecko letzter Erfolg 01.12. 00:04 (vor dem Pull); Z-3 laeuft weiter (Index 03.12. 81,56). Gegenweg DB-Sicherung 04.12. 14:40 (nur lesend, Kopie auf D:, danach entfernt): price_history 0 Zeilen, Marke price_history_gesaeubert_am 02.12. 06:57 UTC. NICHT GESEHEN: Statusseite 'Kurs-Historie (E-214)' = aus -> K-BLICK-1"
   - id: K-UML-1
     titel: "E-212 P-b: CoinGecko-Umlauf nur Tageswert (coingecko_umlauf_verlauf false), Verwaesserung aus, Nennung Powered by CoinGecko"
     seit: "2026-12-01"
@@ -858,7 +885,9 @@ kontrollen:
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Log 'Umlauf nur Tageswert (E-212): geloescht ~6.000+ Werte, ... Zusatz, bleiben ~374 · Verwaesserungsablage N Zeilen geleert' beim ersten externe_reihen-Lauf (Start oder 06:35), danach taeglich ~374 Werte; keine Zeile 'Umlauf-Zusatz:' mehr; freier_umlauf.e212: verlauf_an false, betriebskopie true, zeilen = symbole, aeltester >= Vortag, umlaufmenge_zusatz 0, verw_universum 0, sicherungen (falls genannt: Nutzerfrage Loeschen); keine Auffaelligkeit 'Umlauf E-212'; Spot-Abbau-Lauf 01.12. 'fertig' (oder schon vor dem Pull fertig) ohne 'abbau umlauf'; Mails ohne Verwaesserungszeile, mit 'Powered by CoinGecko' am Ende; Statusseite 'Quelle CoinGecko: Umlauf-Verlauf + Verwaesserung (E-212)' = aus und 'Powered by CoinGecko' am Seitenende; Teilexport 'Verwaesserung 90 T (P22): AUS (E-212 ...)'"
     faellig_bis: "2026-12-08"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-12-04"
+    beleg: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): freier_umlauf.e212 sicherungen [] (Sicherung geloescht), verlauf_an false, betriebskopie true, 373 = 373, aeltester = juengster 04.12., Zusatz/Verwaesserung 0; taeglich 'Umlauf nur Tageswert ... bleiben 373' (02./03./04.12.); keine 'Umlauf-Zusatz', keine 'KEINE Marke'; Spot-Abbau Stichtag 01.12. 'fertig' 02.12. 07:25 ohne 'abbau umlauf'. Nennung: es gibt EINEN Mailweg (send_notification_email, einzige SMTP-Stelle), alle 9 Mails im Fenster liefen darueber; Mailteil per NACHBAU (Nutzer 04.12.: 'die Mailteile ebenfalls pruefen du hast alle informationen vorliegen'): Code am NB = 80920ad5 und Schalterdateien versioniert und unveraendert (git_stand.geaendert leer) - REGEL0-Signalmail mit der echten Verdrahtung aus _regel0_mails gebaut (Wegwerf-Ablage, gestellte Kurse, echter send_notification_email mit gestelltem SMTP): 'Powered by CoinGecko' am Ende von Text UND HTML, keine Verwaesserungszeile (verwaesserung.aktiv false). NICHT GESEHEN: Statusseite (Schalterzeile, Nennung am Seitenende), Teilexport 'Verwaesserung 90 T: AUS', eine echte Mail mit der Nennung (nur Nachbau) -> K-BLICK-1; Code: Paket Umlaufcache"
     teilbeleg_02_12: "NB-Export 02.12. 06:08 (NB auf 3674aa29, 72 h Log; Gegenweg DB-Sicherung 02.12. 05:07 nur lesend auf D:, danach entfernt): Log 01.12. 07:31 'Umlauf nur Tageswert (E-212): geloescht 163111 Werte, 5684 Zusatz, bleiben 373 · Verwaesserungsablage 356 Zeilen geleert' (mehr als die ~6.000 der Probe, weil am NB seit 15.10. die Ergaenzung ab 09/2025 lag), 02.12. 06:04 erneut bleiben 373; keine Zeile 'Umlauf-Zusatz' seit dem Pull (letzte 30.11.); keine Warnung 'KEINE Marke'; freier_umlauf.e212: verlauf_an false, betriebskopie true, zeilen = symbole 373, aeltester = juengster 2026-12-02, umlaufmenge_zusatz 0, abruf_zusatz 0, verw_universum 0; job_laeufe externe_reihen 02.12. 05:05 UTC. OFFEN: Sicherung umlaufmenge_cg.vor_ergaenzung_20261015_043159.db am NB (Auffaelligkeit, Nutzerfrage Loeschen); Spot-Abbau Stichtag 01.12. lief am 01.12. 'frueh', Rechnung erst 02.12. 07:25 (nach dem Export); Mails: 'Powered by CoinGecko' im Log nicht sichtbar - Nutzerblick (Bitpanda-Mails 01.12. 11:01/15:01 nach dem Pull); Statusseite und Teilexport nicht im Export"
     loeschen_02_12: "Nutzer 02.12.: 'Ja, loeschen' - umlaufmenge_cg.vor_ergaenzung_20261015_043159.db loescht der Nutzer am NB von Hand (Remove-Item, App beendet). Nachweis im naechsten Export: freier_umlauf.e212.sicherungen leer, keine Auffaelligkeit 'Umlauf E-212: Sicherungen'"
   - id: K-W3A-1
@@ -880,7 +909,9 @@ kontrollen:
     art: manuell
     nachweis: "Nach Pull UND Neustart: erste Pruefung 06:30 schickt GENAU EINE Mail 'Z-3 AUSGELOEST' mit Umstellungshinweis und Tief 24,1 % am 20.11.; an den Folgetagen keine Z-3-Mail, solange der Index nicht unter 82,355 faellt (dann 'NEUES TIEF'); Log taeglich 'Z-3: Rueckschlag ... Episode seit Hoch 2026-10-16, tiefster 24,1% am 2026-11-20 - keine neue Information, keine Mail (E-210)'; NB-Export z3_status.episode_zustand = aktiv, hoch_am 2026-10-16, gemeldet_tief_prozent ~24,06; Statusseite Z-3 unveraendert"
     faellig_bis: "2026-12-07"
-    status: offen
+    status: erfuellt
+    erfuellt_am: "2026-12-04"
+    beleg: "NB-Export 04.12. 15:41 (NB auf 80920ad5, git sauber, 72 h Log ab 01.12. 15:45; Neustart 04.12. 14:02 nach Stillstand ab 03.12. 07:46 = 30,3 h Log-Luecke, Mail '30.6 STUNDEN'): 02.12. und 03.12. 06:30 'Z-3: Rueckschlag 23,1/22,9 % ... tiefster 24,1% am 2026-11-20 - keine neue Information, keine Mail (E-210)'; 04.12. 14:04 (nachgeholt) neues Tief 24,8 % am 03.12. -> GENAU EINE Mail 'Z-3 NEUES TIEF - Rueckschlag 24.8 %' - so vorgesehen (Index unter 82,355); z3_status.episode_zustand aktiv, hoch_am 2026-10-16, gemeldet 24,79 % am 03.12., vorher 24,06 % am 20.11. Gegenweg DB-Sicherung 04.12. 14:40 (nur lesend, Kopie auf D:, danach entfernt): Index 03.12. 81,5601, Hoch 108,4485 am 16.10. -> 24,79 %. Die Mail 'Z-3 AUSGELOEST' 01.12. ist laut Export 02.12. versendet; ihr INHALT (Umstellungshinweis, Tief 24,1 % am 20.11.) NICHT gesehen, ebenso die Statusseite Z-3 -> K-BLICK-1. VORBEHALT: der Portfoliowert 03.12. wurde nach dem Stillstand mit '13 Kurse fortgeschrieben' gerechnet (Vortage 0) - die 24,8 % beruhen teils auf fortgeschriebenen Kursen; ob das Tief echt ist, im naechsten Export pruefen (Index 03.12. erneut, fortgeschrieben 0)"
   - {id: K1-K14, titel: "Kontrollen nach den Pulls 15.-17.09. (Kursreihen-Job 05:30, Tageswert, Portfoliowert-Job, Schlusskurs-Rueckfall, Hebelstufen, Cash, ETF-Knoepfe, Gruppe)", seit: "2026-09-15", art: manuell, status: erfuellt, erfuellt_am: "2026-09-23", beleg: "Befunde 2.541-2.543; Memory 23.09.: 'Kontrollliste aus dem 15.09. vollstaendig abgearbeitet' (K6 nicht faellig geworden - kein Hebelsignal der alten Kette; abgeloest durch K-S7-4)"}
   - {id: K17-K18, titel: "Kontrollen 18.09.", seit: "2026-09-17", art: manuell, status: erfuellt, erfuellt_am: "2026-09-18", beleg: "Basisinfos: 'K17/K18 BESTAETIGT 18.09.'"}
   - {id: K19, titel: "Tabelle fuehrung_lauf entsteht, Empfehlungen und gepruefte Positionen", seit: "2026-09-18", art: manuell, status: erfuellt, erfuellt_am: "2026-10-10", beleg: "Prod-Sicherung 10.10. 05:14: fuehrung_lauf 4.098 Zeilen, 19.09. bis 09.10."}

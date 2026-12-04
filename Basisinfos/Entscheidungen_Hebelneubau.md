@@ -3404,3 +3404,63 @@ fundamental_wachstum) bleiben zustand offen“; der Grund (Eingabe der Rolle BC 
 Prüfung verlangt jetzt den heutigen Zustand, abgeleitet aus der Stilllegung (Protokoll 60/60). Die bekannten Rot (Rückverweis, O54) sind grün.
 
 **Betrieb:** C wirkt am NB erst nach Pull und Neustart (NB-Kontrolle K-G23-1); A, B und das Register betreffen nur Suite und Doku.
+
+# E-216 · P2-Zuschnitt 1 „schlank“: keine Messung in P2, W-XI ungemessen in den Grundsatz (04.12.2026)
+
+Nutzer 04.12.: *„1 schlank“* · Anlass: Scheideweg-Voranalyse §27 (P2-Vorlage, gegengeprüft: zwei harte Fehler in Zeile R — eine
+REGEL0-Messung ist in P2 nicht zulässig — und sechs mittlere, alle eingearbeitet).
+
+**Entschieden (1 von 4) — die Liste von P2 (E-206 *„Liste und Frist werden vor Beginn festgelegt“*):**
+- **N** Nutzung (Leistungsliste Muss/Soll/Kann) · **F** F-B und E-132: dürfen Regeln aus der Marktlage gewählt werden (eigene
+  Entscheidung, keine Messung) · **O** Oberfläche, Dashboard am Handy (Recherche, Abstimmung, Ansicht als Entwurf, kein Bau) · **E**
+  Eckpunkte G20 Spot und G21 Multiasset · **M** W-XIX Marktlage außerhalb Krypto als **Recherche und Voranalyse** — beschreibende
+  Statistik, keine Hypothesenprüfung, Szenarien nur auf Daten vor 01.12. (E-200), Datenlage je Quelle zuerst · **R** REGEL0-Wiedervorlage
+  (E-199) **nur als Voranalyse**: Widerspruch E-157/E-199 auflösen, „breiter Tag“ nicht aus REGEL0 (K-b), zulässiger Datenweg und
+  Blockzahl (E-170 F-C: Daten ab 25.10.; K-b: 2020–23), Tabelle *Signale am Tag* reproduzieren, brutto · **K** Rang und Auswahl aus dem
+  Ideenkatalog §20 / W-XVIII (gemessen erst nach dem Grundsatz, E-198) · **H** Kriterien für P3 und Haltepunkt (vorgelegt am Ende von
+  P2, festgelegt im Grundsatz, E-197).
+- **Keine Messung in P2.** Keine wäre entscheidbar: R ≈ 2 Blöcke auf dem Datenweg nach E-170 F-C, auf dem Weg K-b (2020–23) begrenzt
+  E-157 (27–28 Episoden); W-XI braucht erst eine neue Positivkontrolle.
+- **Präzisierung zu E-193** (Auswahl aus den E-206-Kandidaten): W-XI (Prüfweg Q5 je Wert) geht wie in E-193 entschieden ungemessen als
+  Option in den Grundsatz, wird **nicht in P2 gemessen**, sondern
+  als erste Messung nach dem Grundsatz vorgelegt; die Reserve (SOL, Q4 F2/B2, Q5 je Wert) bleibt gesperrt.
+- **Mindestziel W-I Stufe A** bleibt nach E-206 in **P3** (nicht vorgezogen).
+- **G7-Hinweise** (E-213) eingeordnet: 0c und S7 < 24 h → Eingang für K; Termin ≤ 1 T und Funding/Carry → W-IV (Rückstand);
+  S3-Vergleichsarm → Rückstand.
+- Rückstand wie E-206: W-IV, W-XII bis W-XVII; U4/U7 (E-194).
+- Nicht gewählt: 1+A (Stufe A vorziehen), 2 voll (W-XI messen), 3 nur Abstimmung.
+
+**Offen, je als eigene Frage:** Frist (Vorschlag 08.01.2027), Reihenfolge (Vorschlag N → F → O → E, M parallel, R nach N, K und H zum
+Schluss). **Betrieb unverändert.**
+
+# E-217 · P2-Frist: Freitag, 08.01.2027 (04.12.2026)
+
+Nutzer 04.12.: *„ok dein vorschlag sollte passen - warum genau haben wir die frist?“* · Anlass: Scheideweg-Voranalyse §27.4.
+
+**Entschieden (a von 3):** P2 (Liste E-216) endet am **Freitag, 08.01.2027**. Was bis dahin nicht trägt, gilt **für den Grundsatz** als
+„trägt nicht“ (E-206); unfertige Recherche oder Voranalyse geht mit dem erreichten Stand in den Grundsatz.
+
+**Warum es die Frist gibt** (Erläuterung auf die Nutzerfrage, aus E-206 — kein eigener Entscheid):
+- **Anlass:** Nutzer 29.11. *„ok das ganze ist nun etwas chaotisch - bringen wir das in struktur“*; die Frist war Teil der Einschätzung,
+  die mit *„Ja, eintragen“* angenommen wurde.
+- **Grund:** das Projekt hat sich bisher in Messungen verloren (*„wir scheitern am Potential, weil wir nur messen“*). Ohne festes Ende
+  erzeugt jede Antwort eine neue Frage — P2 würde zur Endlosschleife, und der Grundsatz (Umbau oder Neubau) käme nie.
+- **Wirkung:** die Frist macht aus offener Forschung eine **Entscheidungsgrundlage mit Stichtag** und verhindert, dass das Ziel während
+  der Arbeit verschoben wird (Liste und Frist **vor** Beginn, wie Vorabfestlegungen bei Messungen).
+- **Grenze — was sie NICHT bedeutet:** „trägt nicht“ am Stichtag heißt *trägt nicht für den Grundsatz*, **nicht verworfen**. Die Regel
+  *kein Abbruch ohne Ursache und Lösungssuche* (Nutzer 25.10.) bleibt: ein Punkt, der nicht fertig wird, geht mit Stand und Grund in den
+  Grundsatz bzw. in den Rückstand und kann in P3 wieder aufgenommen werden.
+
+Nicht gewählt: b 23.12.2026 (ohne Puffer), c 31.01.2027 (mehr Raum für die Schleife). **Offen:** Reihenfolge. **Betrieb unverändert.**
+
+# E-218 · P2-Reihenfolge: N → F → O → E, M parallel, R nach N, K und H zum Schluss (04.12.2026)
+
+Nutzer 04.12.: *„Ja, so“* · Anlass: Scheideweg-Voranalyse §27.5.
+
+**Entschieden (a von 2):** **N** Nutzung → **F** F-B-Frage → **O** Oberfläche → **E** Eckpunkte G20/G21; **M** W-XIX-Recherche
+parallel dazu (keine Abhängigkeit); **R** REGEL0-Voranalyse nach N (die Leistungsliste sagt, wofür REGEL0 gebraucht würde); **K**
+Katalog-Auswahl und **H** Kriterien P3 + Haltepunkt zum Schluss, vor der Frist 08.01.2027 (E-217). Grund: Nutzerhinweis E-206
+(*in P2 zuerst Nutzung und Oberfläche*).
+
+Nicht gewählt: b Marktlage zuerst. **Damit ist P2 vollständig festgelegt (E-216 Liste, E-217 Frist, E-218 Reihenfolge).** Nächster
+Schritt: **N Nutzung** — Vorlage Frage für Frage. **Betrieb unverändert.**

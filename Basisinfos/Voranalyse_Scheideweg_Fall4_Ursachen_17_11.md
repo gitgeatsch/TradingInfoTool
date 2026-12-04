@@ -1907,3 +1907,92 @@ Je Punkt am Code bzw. an der Suite festgestellt (volle Suite 02.12., 3.795 Prüf
 
 **Entschieden 03.12.2026: A a, B a, C a** (Nutzer) → **E-215**, gebaut mit K2/K3; Pakete `HaltedauerMessung`, `G23Meldungen`, O54 neu
 gefasst; NB-Kontrolle K-G23-1.
+
+## 27. P2-Vorlage — Liste und Frist (04.12.2026, nichts entschieden)
+
+**Anlass:** E-206 — *„Liste und Frist werden vor Beginn festgelegt (eigene Vorlage); was bis zur Frist nicht trägt, gilt als ‚trägt
+nicht‘.“* Nutzer 04.12. (Chat): *„… dann weiter“* nach dem NB-Export. **Gegenprüfung 04.12.** (zweite Instanz an den Quellen): zwei
+harte Fehler in Zeile R (Messung in P2 nicht zulässig: E-170 F-C, K-b, E-157; E-200 falsch wiedergegeben), sechs mittlere (R nur Ast a,
+Ort von W-XI offen, W-I Stufe A fehlte, F-B-Frage fehlte, Prüfzeit bei M fehlte, G7-Hinweise unvollständig), sieben leichte — alle
+eingearbeitet, die Kernstellen an der Quelle nachgelesen.
+
+⚠️ **Begriff:** „P2“ meint hier die **Phase** aus E-206 (29.11.), nicht den Scheideweg-**Punkt** P2 vom 24.11. (Signal-Landkarte), auf
+den sich E-188/E-197 beziehen.
+
+### 27.1 P1 — Stand
+
+| Teil aus E-206 | Stand |
+|---|---|
+| NB-Pull E-202–E-205, Kontrollen K-LLM-AUS-1, K-ANK-AUS-1, K-QUELLEN-AUS-1, K-ZINS-AUS-1 | ✔ (30.11. und 04.12.; bei K-LLM-AUS-1/K-ANK-AUS-1 der Mailteil per Nachbau, die Statusseite nicht gesehen) |
+| G8a-Kontrollen K-W3-S2, K-G14-1 · G11 | K-W3-S2 ✔ · **K-G14-1 nur noch dein Blick** (Statusseite ohne rote Zeile „Kernwert ohne REGEL0/Hebel“; GUI: Klick auf den Hebel-Schalter von BTC fragt nach, mit Nein abbrechen) · G11 entfällt (E-212) |
+| G22 Weg 3 und Weg 4 | ✔ E-207–E-209, E-211, E-212, E-214 (am NB nachgewiesen bis 04.12.) |
+| G7 abschließen | ✔ E-213 |
+| G23 Kleinpunkte | ✔ E-210, E-215 (am NB nachgewiesen 04.12.) |
+
+**P1 ist abgeschlossen bis auf K-G14-1 (dein Blick)** — K-G14-1 steht selbst in der E-206-Liste. Offen bleiben außerdem K-BLICK-1 (Statusseite, Teilexport, echte Mail aus den Kontrollen vom 04.12.) und die Ereignis-Kontrollen, die erst
+bei einem Ereignis prüfbar sind (u. a. K-SP-5, K-DA-1, K-AL-2; Liste nur in `nb_kontrollen.yaml`). Am NB dazu: Stillstand
+**03.12. 07:46 → 04.12. 14:02 (Log-Lücke 30,3 h; die Mail nennt 30.6)** — falls die App für den Pull beendet war, gehört das hierher; und täglich je eine Mail
+„Position ohne Watchlist-Eintrag“ für MSFT, XOM, UNI (deine Entscheidung, ob sie in die Watchlist kommen).
+
+### 27.2 Die Kandidaten — und ob sie die Antwort „Umbau oder Neubau, mit welchem Ziel“ ändern
+
+Prüffrage je Zeile (E-206: *„Nur was die Antwort auf ‚Umbau oder Neubau, mit welchem Ziel‘ ändern kann“*). Wenn nicht: Rückstand oder P3.
+
+| # | Kandidat (Quelle) | Was beantwortet wird | Form | ändert die Antwort? | Aufwand (Sitzungen) |
+|---|---|---|---|---|---|
+| **N** | **Nutzung** — was leistet das System (E-206 Nutzerhinweis, E-197, E-169) | Leistungsliste Muss/Soll/Kann: Signale je Strategie × Phase × Assetklasse, Mindestziel Dashboard + Mail mit/ohne LLM (W-I A/B/C), die drei Stränge | Abstimmung, Frage für Frage, keine Messung | **ja, am stärksten** — sie ist das Ziel, an dem Umbau und Neubau gemessen werden | 2 |
+| **F** | **F-B und E-132 — dürfen Regeln aus der Marktlage gewählt werden?** (§22 „Zu entscheiden“, E-170 F-B) | welche Änderung von F-B (*kein Deckel aus Markt oder Makro*) und E-132 (*Zyklus nie Auslöser*) nötig wäre, mit welcher Auswirkung — eigene Entscheidung | Vorlage + Entscheidung, keine Messung | **ja** — sie bestimmt, ob „mehrere Regeln je Lage“ (E-169) aus der Marktlage wählen dürfen | 1 |
+| **O** | **Oberfläche** — Dashboard am Handy (E-206 Nutzerhinweis) | Form: Statusseite wie heute · Web-App vom NB über Tailscale (am Handy wie eine App, kostenfrei) · native App · Mail allein · Messenger-Bot (Bedingungen zu prüfen) — je Aufwand, Kosten 0, Sicherheit | Recherche + Abstimmung + Ansicht als Entwurf (kein Bau) | **ja** — eine Handy-Oberfläche verlangt einen sauberen Datenteil, der heute in GUI, Statusseite und Mails verstreut ist | 1–2 |
+| **E** | **Eckpunkte Spot (G20) und Multiasset (G21)** (E-169, G18 §8) | was die beiden Stränge im Zielbild leisten sollen — nur Eckpunkte, keine Regeln | Abstimmung | **ja** — sie bestimmen, wie breit der Rahmen wird | 1 |
+| **M** | **W-XIX Marktlage außerhalb Krypto** (§22, Nutzervorgabe 28.11.) | Ursachen 2025/26 geordnet, je Horizont (Hebel kurz, Spot Zyklus); Bärenmarkt-Statistik auf E-132/E-134; Ereignis-Ketten (Fed/CPI, Yen-Carry, Treasury, Immobilien, Banken, Stablecoins) | **Recherche + Voranalyse**, Datenlage je Quelle zuerst (Bedingungen, robots.txt; Yahoo ist aus, E-204/E-211); **beschreibende Statistik, keine Hypothesenprüfung**; Szenarien nur auf Daten **vor 01.12.** (E-200, §22) | **teilweise** — das Phasenbild ist Inhalt des Mindestziels (Fakt, ohne Messung); welche Ereignisse messbar sind, geht als Liste in P3 | 3–4 |
+| **R** | **REGEL0-Wiedervorlage** (E-199) | Ast a „wann anwenden“ — **als Voranalyse, nicht als Messung:** (1) Widerspruch E-157 (*„Ballungstage … nur 27–28 getrennte Episoden ⇒ Marktphasenfrage, nicht entscheidbar“*) gegen E-199 (*„offene, messbare Spur“*) auflösen; (2) Definition „breiter Tag“ **nicht aus REGEL0** (K-b); (3) Datenweg und Blockzahl: E-170 F-C erlaubt die Spur nur **auf Daten ab 25.10.** (bis 30.11. ≈ 37 Tage ≈ 2 Blöcke → KEIN BEFUND sicher), K-b nur **2020–23**; (4) Tabelle *Signale am Tag* zuerst reproduzieren (R-R11), **brutto** (Regel 2) | Voranalyse; eine Messung erst, wenn sie ≥ 20 Blöcke auf einem zulässigen Datenweg zeigt (eigene Vorabfestlegung, Selbsttest mit Ballung, eigenes Ja). ⚠️ REGEL0-nahe Regeln sind **auf der Prüfzeit nicht blind** (E-200, M0) — keine saubere Bestätigung möglich | **teilweise (nur Ast a)** — Ast b braucht W-XII/W-XIV/W-XV (Rückstand) und W-XVIII F3 (gemessen erst nach dem Grundsatz); die REGEL0-**Rechnung** zählt nach E-206 ohnehin zu den übernommenen Teilen | 1 |
+| **K** | **Ideenkatalog §20 / W-XVIII** (E-198) | Rang und Auswahl der Vorhaben, mit denen das neue System beginnt (Vorschlag §20.6: F3 Hebel-Aufbau, F2 Börsen-Ereignisse; §20.6 Bedarf 5 schlägt höchstens **zwei gleichzeitig** vor — ein Vorschlag, kein Entscheid) | nur Rang und Auswahl; **gemessen wird erst nach dem Grundsatz** (E-198) | **ja, als Auswahl** (was das neue System zuerst können muss) | 1 |
+| **H** | **Kriterien für P3 und Haltepunkt** (E-206, E-197) | Zielbild erfüllt · Übernahmeanteil · Verflechtung Mess-/Betriebscode · Aufwand · Risiko für den Betrieb; dazu der Halt: **vorgelegt am Ende von P2, festgelegt im Grundsatz**; am Halt gilt Ursachenanalyse → Lösung (Fassung n+1) → erst dann Einfrieren als Möglichkeit, Entscheid bei dir (E-197) | Abstimmung am Ende von P2 | **ja** — ohne sie ist P3 nicht entscheidbar | 1 |
+| **Q** | **W-XI mit Prüfweg Q5 je Wert** (E-193) | Trendzustand als Drift-Information im Spot; vorher **Positivkontrolle für den Rang des Endvermögens** (gibt es noch nicht) — erreicht sie die Stufe nicht, ist der Weg nicht entscheidbar und das echte Ergebnis wird **nicht angesehen**; ab 2023 gesondert | Messung; Reserve (SOL, Q4 F2/B2, Q5 je Wert) nur einmal nutzbar, endet vor dem Stichtag | **nein** — ein Befund ändert eine Spot-Regel, nicht die Bauform | 3–5 |
+
+**Der Ort von Q — Präzisierung zu E-193** (*„geht als **messbare Option** in den Grundsatz-Durchgang; keine Messung, keine
+Vorabfestlegung jetzt“*): Q geht wie entschieden **ungemessen als Option in den Grundsatz**; E-206 hatte W-XI zusätzlich als
+P2-Kandidaten genannt — in Zuschnitt 1 und 3 wird es **nicht in P2 gemessen**, sondern als erste Messung nach dem Grundsatz vorgelegt;
+die Reserve bleibt gesperrt.
+
+**Mindestziel W-I Stufe A** (Befund-Karte): E-197 nannte sie *„seit P2 (24.11.) fällig und noch nicht gebaut“*, E-198 *„kann
+unabhängig gebaut werden“*, §20.6 Bedarf 1 *„Mindestziel zuerst“* — E-206 legte danach B1 (= Stufe A) aus G19 **nach P3**. Damit gilt
+heute: das Mindestziel kommt **erst in P3**. Ein **Vorziehen** von Stufe A in P2 ist als eigene Alternative vorgelegt (27.3, Zuschnitt
+1+A) — mit dem Haken, dass bei einem Neubau Bauarbeit am alten Rahmen verloren sein kann (Grund des E-206-Satzes *kein Altcode-Aufräumen
+vor P3*).
+
+**In den Rückstand, nicht in P2** (wie E-206): W-IV, W-XII bis W-XVII; U4/U7 (E-194). **Die fünf G7-Hinweise ohne Messung** (E-213:
+0c-Zustände, S7 nur Meldungen < 24 h, S3-Vergleichsarm, Arm „Termin ≤ 1 T“, Funding/Carry als Risikomerkmal) werden in P2 **je
+eingeordnet**, nicht gemessen: 0c und S7 < 24 h → Eingang für **K** (neue Information, F-B-konform); Termin ≤ 1 T und Funding/Carry →
+**W-IV** (Rückstand, Risikoweg E-196); S3-Vergleichsarm → Rückstand (G7-Methodik, kein eigener Weg).
+
+### 27.3 Zuschnitte
+
+| | Liste | Aufwand | Auswirkung |
+|---|---|---|---|
+| **1 (Empfehlung) schlank** | N, F, O, E, M (ohne Messung), R (Voranalyse), K, H — Q als Option in den Grundsatz, ungemessen | ≈ 11–13 Sitzungen | alles, was die Antwort ändert; **keine** Messung in P2 (keine wäre entscheidbar: R ≈ 2 Blöcke, Q braucht erst eine neue Positivkontrolle) |
+| 1+A | wie 1, dazu **W-I Stufe A** (Befund-Karte) als erstes Stück Mindestziel | ≈ 14–16 | du bekommst früher etwas Nutzbares; Bau am heutigen Rahmen — bei einem Neubau teils verloren |
+| 2 voll | wie 1, dazu **Q gemessen** (mit neuer Positivkontrolle) | ≈ 14–18 | genau die Gefahr aus E-206 (*„wir scheitern … weil wir nur messen“*); Q ändert die Bauform nicht |
+| 3 nur Abstimmung | N, F, O, E, K, H | ≈ 7–8 | am schnellsten; M und R wandern nach P3 — entschieden wird dann ohne Phasenbild und ohne geklärte REGEL0-Spur |
+
+**Entschieden 04.12.2026: Zuschnitt 1 „schlank“** (Nutzer: *„1 schlank“*) → **E-216**. Frist und Reihenfolge folgen je als eigene Frage.
+
+### 27.4 Frist (eigene Entscheidung nach dem Zuschnitt)
+
+Vorschlag zu Zuschnitt 1: **Freitag, 08.01.2027** — ≈ 5 Wochen, mit Puffer für die Feiertage. Was bis dahin nicht trägt, gilt als
+„trägt nicht“ (E-206); unfertige Recherche geht mit dem erreichten Stand in den Grundsatz. Alternativen: 23.12.2026 (knapp, ohne
+Puffer) · 31.01.2027.
+
+**Entschieden 04.12.2026: 08.01.2027** (Nutzer: *„ok dein vorschlag sollte passen“*) → **E-217**, dort auch das Warum der Frist und ihre
+Grenze („trägt nicht“ heißt *für den Grundsatz*, nicht verworfen).
+
+### 27.5 Reihenfolge (eigene Entscheidung nach der Frist)
+
+Vorschlag: **N → F → O → E** zuerst (E-206 Nutzerhinweis: in P2 zuerst Nutzung und Oberfläche), **M** als Recherche parallel dazu
+(keine Abhängigkeit), **R** nach N (die Leistungsliste sagt, wofür REGEL0 gebraucht würde), **K** und **H** zum Schluss.
+
+Gegenvorschlag (im Chat vorgelegt): **b** Marktlage zuerst.
+
+**Entschieden 04.12.2026: so** (Nutzer: *„Ja, so“*) → **E-218**. P2 ist damit festgelegt (E-216 bis E-218); nächster Schritt N.
+
+⚠️ **Keine Anlageberatung:** Alles hier betrifft Bau und Betrieb des Systems; was du mit deinen Positionen tust, entscheidest du.
