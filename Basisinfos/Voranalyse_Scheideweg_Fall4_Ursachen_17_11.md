@@ -2793,3 +2793,56 @@ Sturz in der Zone wird es selten. „Trifft 4 von 5 Böden“ wäre überzogen: 
 und es sind 3–4 Bärenmärkte. AZ-4 eignet sich nicht als Zeitmarke. **Nichts wird daraus eingestellt** (Siegel).
 
 **Entschieden 07.12.2026:** **Fassung 1 bleibt** → **E-230** (Nutzer: *„Fassung 1 bleibt“*). Kein Nachjustieren nach dem Blick auf 2018.
+
+### 27.15 N, Frage 9 — woher kommt das Mehr im Absturz? (Vorlage 07.12.2026, gegengeprüft; 9 a entschieden → E-231)
+
+**Warum jetzt:** von den vier offenen Punkten aus E-229 (Töpfe · ETH/SOL · Herkunft · Prüfmaßstab) **vorgezogen**, weil die Herkunft den
+Vergleich der Einstiegszelle (E-226) bestimmt und die Töpfe-Frage danach kleiner wird. Nach Gegenprüfung **in drei Schalter zerlegt** —
+je eine Entscheidung (9 a, 9 b, 9 c).
+
+**Was feststeht:**
+- **E-227:** der Sparplan **pausiert** im Bullenmarkt; offen blieb, was mit den ausgesetzten Raten geschieht. Die **Pause-Regel** selbst ist
+  noch offen (Vorschlag: Rang q, §27.13 d) — davon hängt ab, wie groß ein Topf aus Pause-Raten würde.
+- **E-68 D2 (b)** *„Geld für den nächsten Boden“* und **E-69:** Teilverkauf, wenn die starke Überhitzung kippt (K1), und Rückkauf in der Zone
+  (q ≤ 0,20 / 0,10 / 0,05, je ein Drittel, Rest nach 12 Monaten — Spot §12.11) — beides **Hinweis**, Ausführung beim Nutzer; nicht gebaut (E-148).
+- **E-226:** Lesart **K2** (*„ja stärker investieren“* = zusätzliches Geld) ist *„bei Gelegenheit zu bestätigen“*; **„K1 umverteilen“ ist
+  dort nicht gewählt** (Vergleich „DCA mit gleichem Kapital“ = Umverteilen = Fassung 3, trägt nicht).
+- Wo geparktes Geld wartet, entscheidet der Nutzer (er tauscht oft in EURCV, E-122). Steuer und Kosten sind nachgelagert, kein Wahlkriterium (Regel 2).
+- **Gemessen, nur verwandt** (Spot-Voranalyse; dieselben Zyklen; der Prüfmaßstab für seltene Ereignisse ist offen):
+  - **Die Pause nur im Bullenmarkt ist ungemessen** (E-227). Verwandt: Fassung 2 — *das ganze Kapital wartet auf die Zone* — trägt nicht
+    (BTC Start 2017: Zufallszonen 0,59 ×, echte Zone 0,82 × DCA; vorn in 3 von 7 Starts, §8.9). Fassung 3 — *Rate gewichten, immer kaufen* —
+    trägt nicht (BTC 3 von 8, §8.11).
+  - **Teilverkauf:** Fassung 1 (bei *überhitzt*) BTC 0,87 · 1,00 · 1,01 · 0,98 · 0,98 · 1,00 Stück ÷ Halten, zu früh (§12.6). **K1** (beim
+    *Kippen*, E-69) BTC 0,99 · 1,16 · 1,14 · 1,01 · 1,00 · 1,00 — nie spürbar schlechter, 2017/2021 bis +16 %, nach der Regel nicht stimmig,
+    praktisch **ein** Ereignis (2021); Verkäufe nur 2017 und 2021, **seit 2023 bis 04.10.2026 keiner** (§12.9).
+  - **Euro in der Zone gegen Euro an beliebigen Tagen** (F2-H1): seit 2017 nicht gestützt (BTC 180 T +19 Pp Rang 0,65, 365 T +9 Pp; ETH
+    −69/−244 Pp); ab 2023 als Auskunft BTC +37 Pp (Rang 0,94) — gemessen an Zonentagen, nicht am Boden nach E-229 (Zone + Sturz).
+
+**9 a — was geschieht mit den Raten, die im Bullenmarkt pausieren?**
+- **A1 (Empfehlung, aus Aufbau und Nutzerbild, nicht aus Messung) — sie sammeln sich und werden am Boden eingesetzt** (über die Stufen und
+  die Bestätigung). *Wirkung:* entspricht *„sparpläne laufen nicht im bullenmarkt weiter … in seltenen Absturzphasen, das maximum
+  herausholen“*; **ändert E-226: das ist Umverteilen über die Zeit (K1-nah), nicht K2** — der Vergleich wird *bedingter Plan gegen DCA ohne
+  Bedingung, gleiches eingezahltes Kapital* (Zielgröße, Bewertung des am Stichtag noch wartenden Geldes und die 12-Monats-Regel sind beim
+  Messplan festzulegen). Wartekosten entstehen im System; die Pause selbst ist ungemessen, verwandt trägt Fassung 2 nicht. Die Größe des
+  Topfs hängt an der Pause-Regel (offen).
+- **A2 — sie bleiben außen vor** (das Geld bleibt beim Nutzer, z. B. für andere Zwecke). *Wirkung:* keine Wartekosten im System; das „Mehr“
+  am Boden muss dann aus dem Teilverkauf (9 b) oder zusätzlichem Geld (9 c) kommen; Vergleich der Einstiegszelle: Euro in der Zone gegen
+  Euro an beliebigen Tagen (F2-H1, nicht gestützt). Die Lesart K2 aus E-226 bliebe möglich.
+
+**Entschieden 07.12.2026:** **9 a = A1** → **E-231** (Nutzer: *„ja A1“*). Pause-Raten sammeln sich und werden am Boden eingesetzt; ändert E-226 (Umverteilen statt K2 für diese Raten).
+
+**9 b — wohin geht der Erlös eines Teilverkaufs (K1)?** (nach 9 a)
+- **B1 — in denselben Boden-Topf** wie die Pause-Raten · **B2 — eigener Topf** nach E-69 (Rückkauf in Dritteln, Rest nach 12 Monaten) ·
+  **B3 — kein Teilverkauf** (ändert E-68 D2 (b) und E-69). *Wirkung je nachdem:* seit 2023 gab es keinen K1-Verkauf — ein Topf allein aus dem
+  Teilverkauf wäre für den Boden 2026 leer gewesen.
+
+**9 c — kommt am Boden zusätzliches Geld von außen dazu (Lesart K2)?** (nach 9 a/9 b)
+- **C1 — ja** · **C2 — nein.** *Wirkung:* bei Ja meldet das System „Maximum jetzt“, die Höhe entscheidet der Nutzer; dessen Wartekosten
+  liegen außerhalb des Systems. Bei Nein ist die Lesart K2 aus E-226 damit beantwortet.
+
+**Danach:** Frage 10 Töpfe (was hängt an den q-Stufen, was an der Bestätigung — auch bei einem Topf offen) · Frage 11 ETH/SOL · Frage 12
+Prüfmaßstab für seltene Ereignisse.
+
+*Gegenprüfung 07.12. eingearbeitet:* die Pause war als gemessen dargestellt (E-227: ungemessen) — berichtigt; die erste Empfehlung „ein Topf“
+hätte die Lesart K2 nebenbei entschieden — jetzt offen als Wirkung von A1 („ändert E-226“); EURCV aus der Empfehlung genommen, Steuer als
+nachgelagert; drei Schalter statt vier gemischter Möglichkeiten; Vergleich je Möglichkeit ergänzt; Drittel nach Spot §12.11.

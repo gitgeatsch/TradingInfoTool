@@ -3655,6 +3655,8 @@ Boden gegen Euro an beliebigen Tagen“ ist F2-H1. Neu prüfbar ist sie nur **vo
 Nicht gewählt: K1 umverteilen · SP1b Ziel-Stufen aller Zellen sofort · SP2 Sparplan als Zelle · SP3 nur Information · SP4 keine Zeile
 Spot Kern. **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N, Frage 8 (woran das System den Boden erkennt).**
 
+*(Sparplan und Herkunft geändert durch E-227 und E-231: Sparplan bedingt; Pause-Raten werden umverteilt statt K2, Vergleich für sie DCA mit gleichem Kapital.)*
+
 **Nachtrag 07.12.2026 — Nutzerbild, noch NICHT entschieden:** *„ich stelle mir das so vor - für dich zur info BTC war am 04.12.26 bei ca 41K Dollar sparpläne laufen nicht im bullenmarkt weiter bzw. durch z.B. kaufen und DCA bis max 70 k und in seltenen Absturzphasen, das maximum herausholen.“*
 - **Was das Bild sagt:** der Sparplan selbst wird **bedingt** — er pausiert im Bullenmarkt, läuft unter einer Obergrenze (Beispielzahl
   70.000 $, keine Prüfvorgabe) und holt in seltenen Absturzphasen das Maximum heraus. **Offen bleibt, woher das Mehr kommt** (ausgesetzte
@@ -3699,6 +3701,8 @@ bzw. durch z.B. kaufen und DCA bis max 70 k und in seltenen Absturzphasen, das m
 Nicht gewählt: P2 E-226 unverändert · P3 Pause nur als Information.
 *Berichtigt 07.12. nach Gegenprüfung: Prüfmaßstab, „Ändert“, Heute-Stufe, Offen-Liste; Wechselmail als offene Frage.*
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **§27.13 c Wechselmail, dann N Frage 8 b.**
+
+*(Offen-Punkt „was mit dem Geld in der Pause geschieht“ beantwortet durch E-231: sammeln und am Boden einsetzen.)*
 
 # E-228 · §27.13 c: Wechselmail des bedingten Sparplans als Hinweis mit Vorbehalt — ausdrückliche Ausnahme von E-223/E-224 (WM1) (07.12.2026)
 
@@ -3760,3 +3764,36 @@ Nutzer 07.12.: *„Fassung 1 bleibt“* · Anlass: Scheideweg-Voranalyse §27.14
 Nicht gewählt: Fassung 2 jetzt vorlegen.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: offene Punkte aus E-229 (Töpfe, ETH/SOL, Herkunft des Mehr,
 Prüfmaßstab), dann das Füllen der Zellen.
+
+# E-231 · N Frage 9 a: Raten, die im Bullenmarkt pausieren, sammeln sich und werden am Boden eingesetzt (A1) (07.12.2026)
+
+Nutzer 07.12.: *„ja A1“* · Vorlage: Scheideweg-Voranalyse §27.15 (gegengeprüft; drei Schalter 9 a/9 b/9 c).
+
+**Entschieden:**
+- Die Raten, die der bedingte Sparplan im Bullenmarkt **aussetzt** (E-227), **sammeln sich** und werden **am Boden eingesetzt** — über die
+  q-Stufen und die Kapitulationsbestätigung (E-229, Fassung 1 nach E-230; **was an den Stufen und was an der Bestätigung hängt, bleibt
+  offen — Frage 10**). Das System gibt **Hinweise**, Ausführung beim Nutzer; wo das Geld wartet, entscheidet der Nutzer (Kosten/Steuer
+  nachgelagert, Regel 2).
+- **Wartekosten entstehen im System** (anders als bei A2): das gesammelte Geld ist im Bullenmarkt nicht investiert.
+- **Vergleich der Zelle:** bedingter Plan gegen **DCA ohne Bedingung bei gleichem eingezahltem Kapital** (Nullpunkt E-227). Beim
+  Messplan festzulegen: Zielgröße, Bewertung des am Stichtag noch wartenden Geldes, Regel für nicht eingesetzte Reste (z. B.
+  12-Monats-Regel wie Spot §12.11).
+- **Begründung aus Aufbau und Nutzerbild, nicht aus Messung:** die Pause selbst ist **ungemessen**; verwandt tragen **Fassung 2** (*das
+  ganze Kapital wartet auf die Zone*; BTC Start 2017 0,82 × DCA, §8.9) und **Fassung 3** (*Rate gewichten*; BTC 3 von 8, §8.11) nicht.
+  Das steht als **Heute-Stufe** ehrlich in der Zelle; in P2 wird nicht gemessen (E-216), vorwärts erst nach dem Bau (E-200 B).
+- Die **Größe** des Topfs hängt an der **Pause-Regel** (offen; Vorschlag Rang q, AN3, §27.13 b/d).
+
+**Ändert E-226** (für die Pause-Raten): (i) *„ja stärker investieren“* ist hier **Umverteilen über die Zeit, K1-nah** (vgl. Lesart
+„K1 Umverteilen“ in E-226), nicht Lesart K2; (ii) die Einstiegszelle *„mit zusätzlichem Geld (Reserve), über den Sparplan hinaus“* gilt
+für diese Raten nicht — sie speist sich aus den gesammelten Raten; (iii) der Vergleich ist für diese Raten **DCA mit gleichem Kapital** —
+entgegen E-226 (*„nicht DCA mit gleichem Kapital — das wäre Umverteilen (= Fassung 3) … trägt nicht“*); das ist bewusst so, die
+Heute-Stufe sagt es. Ob am Boden **zusätzlich** Geld von außen kommt (Lesart K2), bleibt offen (**9 c**).
+**Beantwortet aus E-227:** Offen-Punkt *„was mit dem Geld in der Pause geschieht“* — erledigt; *„woher das Mehr kommt“* — zum Teil
+(9 b, 9 c offen). *„K2 ruht, bis die Herkunft geklärt ist“* gilt nur noch für das Zusatzgeld (9 c); *„Vergleiche je Herkunft aus E-226
+gelten weiter“* ist für die Pause-Raten durch den Vergleich oben ersetzt. E-229 „Offen: Herkunft des Mehr“ ist damit nur zum Teil erledigt.
+
+Nicht gewählt: A2 (Pause-Raten bleiben außen vor).
+*Gegenprüfung 07.12. eingearbeitet:* Wartekosten als eigene Wirkung, Fassung 3, Umkehr des E-226-Vergleichs benannt, Aufteilung Stufen/
+Bestätigung offen (Frage 10), Rückverweise in E-226/E-227.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **9 b** (wohin geht der Erlös eines Teilverkaufs K1: B1 derselbe Topf ·
+B2 eigener Topf nach E-69 · B3 kein Teilverkauf), dann 9 c, dann Fragen 10–12.
