@@ -941,6 +941,13 @@ Rückschau ist.
 [Au79 11.11.](https://martyau79.substack.com/p/11nov2026-traditional-markets-and) ·
 [Au79 07.11.](https://martyau79.substack.com/p/07nov2026-traditional-markets-and)
 
+### 20.7 Nachträge aus N (07.12.2026, nichts gemessen — K44 schon an den Daten angesehen, §27.13 f; Form verkürzt)
+
+| # | Idee | Kern | Zelle | Daten | Stand |
+|---|---|---|---|---|---|
+| K44 | **Kanal (Nachbau aus dem Nutzerbild)** | Kurs ÷ einfacher 550-Tage-Schnitt, Bänder ÷ 1,5 und ÷ 2; an den Bärenmarkt-Tiefs 2015/2018/2022 beschreibend 0,39–0,45 | Spot Kern · Einstieg (Boden) | Kurs ✓ (am NB fehlen 50 T) | Messkandidat, E-229; Beschreibung §27.14; 2026 kein Test |
+| K45 | **Kapitulationszählung** | k von n verfügbaren Marken (Umsatz, Funding, Breite, Fear & Greed) am Zehntel der eigenen Geschichte, neben dem Sturz in der Zone | Spot Kern · Einstieg (Bestätigung) | Umsatz ab 2017, F&G ab 2018, Funding ab 2019, Breite ab 2020 | sichtbar, sperrt nichts bis vorwärts belegt, E-229; §27.14 |
+
 ## 21. Teilentscheid REGEL0 am Scheideweg (Vorabfestlegung §3.4), im Detail (28.11.2026, nichts entschieden)
 
 **Weg:** eigene Durchsicht (Vorabfestlegung Scheideweg §1, §3.2–§3.4; E-136, E-138, E-139, E-140, E-141, E-169, E-170 F-B, E-197;
@@ -1995,4 +2002,750 @@ Gegenvorschlag (im Chat vorgelegt): **b** Marktlage zuerst.
 
 **Entschieden 04.12.2026: so** (Nutzer: *„Ja, so“*) → **E-218**. P2 ist damit festgelegt (E-216 bis E-218); nächster Schritt N.
 
+**Prüfung 05.12.2026 — ist N der beste erste Punkt?** (Nutzer: *„prüfe und empfehle ob die Nutzung der beste erste punkt ist“*;
+eigene Durchsicht + unabhängige zweite Instanz an den Quellen, beide mit demselben Kernergebnis, Kernstellen nachgelesen):
+
+- **N bleibt zuerst.** N ist die Wurzel: O, E, R, K und H brauchen die Leistungsliste als Eingang; dazu der Nutzerhinweis E-206
+  (*„Vor allem die Nutzung also was leistet das System“*).
+- **Befund 1 — „Phase“ ist mehrdeutig:** E-206 (P3-Kriterium) schreibt *„Strategie × Marktphase × Assetklasse, E-197“*; die
+  Signal-Landkarte und die Nutzervorgabe 24.11. meinen **Einstieg · Führung · Ausstieg**; dazu Projektphasen P1–P3 und G15
+  Hebel-Phasen. Liest man „Marktphase“, setzt N ein Ja bei F voraus → **erste Frage in N: was „Phase“ meint.**
+- **Befund 2 — „Lage“ ist doppelt belegt:** E-169 *„mehrere Regeln, je nach Lage gewählt“* gegen E-170 F-B *„langsame Marktlage … nur
+  Information“*. → Die Leistungsliste wird **neutral zu F** formuliert; Punkte, die eine Regelwahl aus der Marktlage voraussetzen,
+  tragen den Vermerk **„hängt an F“** (sonst Nacharbeit nach F).
+- **Befund 3 — F braucht M:** die F-B-Frage war ursprünglich Teil der W-XIX-Voranalyse (§22: *„Lösungswege, F-B-Frage) kommt
+  **vor** dem Grundsatz“*); E-218 nennt M *„keine Abhängigkeit“* — das gilt nur in eine Richtung (M braucht nichts, F braucht M).
+  Wird F vor einem M-Zwischenstand entschieden, kann M den Entscheid wieder öffnen (z. B. Ereignisroute FOMC/CPI).
+  → **Vorlage an den Nutzer:** M sofort parallel beginnen und F erst nach einem M-Zwischenstand (Reihenfolge N → O → E → F) —
+  eine Änderung von E-218, daher eigene Entscheidung.
+  **Entschieden 05.12.2026** (Nutzer: *„Ja, F nach M“*) → **E-219**: N → O → E → F (F nach M-Zwischenstand), M sofort parallel.
+- **Überschneidungen:** N ↔ E (N enthält „die drei Stränge“ → N legt Muss/Soll/Kann je Strang fest, E nur die Eckpunkte darüber
+  hinaus); M ↔ K (§20.1 Marktphase-Recherche 28.11., K29/K40 → M baut darauf auf); R ↔ F (E-157 *„Marktphasenfrage“*).
+- **Nicht geprüft:** Voranalyse G18 §8 und §20.6 im vollen Wortlaut, Wortlaut E-187/E-188, verfügbare Sitzungen bis 08.01.
+
 ⚠️ **Keine Anlageberatung:** Alles hier betrifft Bau und Betrieb des Systems; was du mit deinen Positionen tust, entscheidest du.
+
+### 27.6 N, Frage 1 — was „Phase“ und „Marktphase“ meinen (Vorlage 05.12.2026, nichts entschieden)
+
+**Anlass:** Nutzer 05.12. zu A/B: *„finde option B etwas stimmiger“* — und: *„von welcher reden wir Makro? Gesamtmarkt, Finanzmarkt,
+Regionen, Zinsen, etc. denke hier müssen wir schärfen und definieren“*. **Gegenprüfung** (zweite Instanz an den Quellen) des ersten
+Entwurfs: drei harte Fehler, vier mittlere, alle eingearbeitet und an der Quelle nachgelesen —
+(1) „Krypto-Welle 86 Wendepunkte → Statistik möglich“ war überholt: E-151 *„72 Regimewechsel in 12 Jahren“*, E-153 *„Fakt im Lagebild,
+kein Auslöser … Kein weiterer Trendfilter“*; ab 2023 nur ≈ 10 Wenden; (2) „Rezession stärkste Größe“ gilt laut E-135 T3 für den
+**Nasdaq**, nicht für BTC; (3) „≈ 3 Zyklen“ sind **BTC**-Zyklen, keine Makrozyklen; (4) Makro nur als „Treiber“ mit dem
+Auflösungsargument wäre genau der Reflex, den du am 28.11. gerügt hast (§22: *„Ein Auflösungsproblem ist ein Lösungsproblem“*);
+(5) Treiberliste ohne Immobilien, Treasury-Finanzierung, Bankenstress (Nachtrag §22); (6) Hebel ↔ Welle passt nicht (Trade ≤ 24 h, die
+Welle ist dort konstant = Regimefilter, Fall L2-a); (7) „kausal“ ist durch 2.599 nicht gestützt — die Phase ist **Fakt**, keine Begründung.
+
+**Drei Fragen, die die Definition beantwortet:** wessen Phase · welcher Horizont · wann bekannt.
+
+**Vorschlag V1 — „Marktphase“ besteht aus zwei gleichrangigen Kennzeichnungen:**
+
+| Kennzeichnung | Bezug | Zustände (Vorschlag, Schwellen aus M) | heute (Recherche §20.1, gerundet) |
+|---|---|---|---|
+| **Kryptophase** | Krypto-Gesamtmarkt, BTC als Leitwert; definiert über den **Kursrückgang** vom Rekord, nie über den Halving-Kalender (Regel 1, E-132) | Aufwärts · Bärenmarkt · Übergang (Boden/Erholung — braucht eine eigene Definition) | Bärenmarkt seit 06.10.2025, ≈ −53 % |
+| **Makrolage** | alles außer Krypto (Nutzer 28.11.) | **Geldpolitik:** Straffung · neutral · Lockerung — **Risikoappetit:** Risk-on · Risk-off | Straffung (Fed erhöhte 16.09.), Risk-off (systematischer Risikoabbau) |
+
+**Treiber der Makrolage** (vollständige Liste, Quelle §20/§22): Fed/Zins, Netto-Liquidität/Dollar, Treasury-Finanzierung (QRA,
+Treasury-Konto), Aktien/KI (Nasdaq, SOX), Volatilität/Kredit (VIX, Spreads), Bankenstress, Immobilien (US-Hypothekenzins, Gewerbe,
+China), Yen-Carry (USD/JPY, BoJ), Energie/Geopolitik (Öl, Krieg, Zölle), Edelmetalle, Stablecoins als T-Bill-Nachfrager.
+**Regionen** sind **keine eigene Achse**, sondern Herkunft dieser Treiber (USA: Fed, ETF, Dollar · Japan: BoJ, Yen · China: Immobilien,
+PBoC · EU nachrangig); freie Daten je Region sind vorhanden (§22).
+
+**Je Horizont:**
+
+| Strategie | Phase, die passt | langsame Phasen |
+|---|---|---|
+| **Spot** (Monate, Zyklus) | Kryptophase + Makrolage | — |
+| **Hebel** (≤ 24 h) | **Tageszustand** (G7-Sichten) und **Ereignisse** — auch Makro-Termine (FOMC, CPI, BoJ, QRA) | nur als **Information** (E-151/E-153: Regimefilter nicht entscheidbar) |
+
+**Was sie ist und was nicht:** ein **Fakt** im Phasenbild (Dashboard, Mail) — keine Begründung (Regel 4), keine Vorhersage
+(2.599: nicht vorab erkennbar; Erkennung nur mit Verzug). Ob sie **Regeln wählen** darf, entscheidet **F** (nach M-Zwischenstand,
+E-219); bis dahin Vermerk „hängt an F“. Gemessen wird die Makrolage **je Ereignis** (viele Fälle), nicht je Zyklus (§22 Lösungswege).
+
+**Beschreibende Zusatzkennzeichen (Kann):** Volatilitätsregime, Breite, BTC-Dominanz (Niveau über CMC-Wochen ab 2017 zu prüfen;
+2.672: keine belegte Sperre), Kopplung BTC–Nasdaq (E-135 T4: *„BTC löst sich 2026 vom Nasdaq“*).
+
+**Folge für Option B (das Raster):** Strategie × Handlungsphase × Assetklasse × Marktphase — je Strategie nur die passende Phase;
+in N wird je Marktphase nur eingetragen, **wo die Leistung abweicht** (z. B. Bärenmarkt: Dauer/Tiefe als Rückblick-Statistik;
+Straffung: Terminkalender), sonst wird das Raster zu groß.
+
+**Alternativen:** V2 nur Kryptophase (Makro nur Treiber — erster Entwurf, widerspricht 28.11.) · V3 nur Makrolage (die Signale betreffen
+Krypto-Assets; der Kryptozyklus fiele heraus).
+
+**Entschieden 05.12.2026:** B (Raster Strategie × Handlungsphase × Assetklasse × Marktphase) und **V1** (Kryptophase +
+Makrolage) → **E-220**. Option A (im Chat vorgelegt, hier zur Nachprüfbarkeit): *Phase heißt Einstieg · Führung · Ausstieg;
+das Raster ist Strategie × Handlungsphase × Assetklasse, die Marktphase erscheint nur als Information (Phasenbild).*
+Nachgeschärft nach Gegenprüfung: beim Hebel füllen Tageszustand und Ereignisse die Zelle, sie gehören nicht zur Definition der
+Marktphase (E-170 F-B „neue Information“); Beleg „Makrolage beim Hebel nur Information“ zusätzlich E-133. Nächster Schritt: N, Frage 2.
+
+### 27.7 N, Frage 2 — welche Strategien bilden die Strategie-Achse (Vorlage 05.12.2026, nichts entschieden)
+
+**Weg:** eigene Durchsicht + unabhängige zweite Instanz (eigener Entwurf aus §10, §11, §20, E-148, E-169, E-189, E-190, E-197, G20/G21);
+Kernaussagen an der Quelle nachgelesen (E-169 F2/F3, E-190).
+
+| Kandidat | Horizont | Belegstand | Nutzerstand |
+|---|---|---|---|
+| **Hebel Long** (REGEL0) | Stunden bis 24 h | Einstieg TN/NE (E-139, E-173, E-181, E-184, E-213) · Schutz ATR trägt (2.681) · TP/SL gepaart NIE (W-XII) | Strang 1 zuerst (E-169); läuft, Wiedervorlage E-199 |
+| **Hebel Short** | ≤ 24 h | Einstieg TN, echte Richtung (2.696) · Führung/Ausstieg NIE | **zurückgestellt** (E-189) |
+| **Spot Kern** BTC/ETH/SOL | Monate–Jahre | Kaufzeitpunkte TN (E-59–E-64, E-132) · Trendallokation NE (E-126) | Sparplan führt der Nutzer (E-148, K-4); immer zugelassen |
+| **Spot Alt** | Wochen–Monate | Einstieg TN, Ordnung T · **B4 Abbau T** (E-107) · **B1 Mitnahme ×3 T** (E-100) | läuft; Umsetzung erst, wenn Hebel trägt (E-169 F2, G20) |
+| **Multiasset** | je Klasse | keine Messbasis; Kurse aller Klassen erst ab E-207 | offen, „gänzlich anders zu handhaben“ (E-169 F3, G21) |
+
+**Keine eigene Zeile:** **Ereignis** ist ein Auslösertyp quer zu den Strategien (Spot Alt: B3 Upbit-Listing E-103; Hebel: Makro-Termine,
+E-220) · **Risiko** (Z-3, W-IV) liegt quer · **W-XIII** prüft Spot über einen Zyklus (Robustheit, E-190), ist keine eigene Strategie ·
+**eigene Strategien** (W-XVIII, E-197) sind eine Quelle für Kandidaten, die in vorhandene Zellen fallen (Auswahl in K).
+
+**Möglichkeiten:**
+- **S1 (Empfehlung):** Zeilen Hebel Long · Spot Kern · Spot Alt; Hebel Short sichtbar als „zurückgestellt“; Multiasset als Platzhalter
+  (Inhalt in E); Ereignis und Risiko quer. *Wirkung:* gleicher Schnitt wie die Landkarte §10 — die vorhandenen Belege lassen sich
+  direkt einsortieren; Kern und Alt bleiben getrennt, weil dort Verschiedenes trägt (Alt: B1/B4; Kern: nichts als Regel).
+- **S2:** die drei Stränge aus E-169: Hebel · Spot · Multiasset. *Wirkung:* schlanker, aber Spot mischt Kern (Takt-nah) und Alt (B1/B4
+  tragen) in einer Zelle — was trägt, verwischt.
+- **S3:** wie S1, dazu Ereignis als eigene Zeile (wie §10). *Wirkung:* doppelt mit der Hebel-Zelle (E-220) und der F-Frage (E-170 F-B).
+
+**Für später notiert (nicht Teil dieser Frage):** „Assetklasse“ ist doppelt belegt (Krypto-Klassen Kern/Alt H/M/S gegen G21
+Aktien/ETF/Metalle) → Frage 3 · der Sparplan ist ein Takt und darum kein Signal (Regel 1) · Hebel-Horizont uneinheitlich (G18 §8
+„24 h bis Tage“ gegen ≤ 24 h) · „Meide“/„Risiko“ aus §20 passen nicht in Einstieg/Führung/Ausstieg · E-169 F2 (Spot erst, wenn Hebel
+trägt) betrifft die Umsetzung, nicht die Leistungsliste.
+
+**Entschieden 06.12.2026:** **S1** → **E-221**. Nächster Schritt: N, Frage 3 (Assetklasse).
+
+### 27.8 N, Frage 3 — was „Assetklasse“ auf der Achse meint (Vorlage 06.12.2026, nichts entschieden)
+
+**Weg:** eigener Entwurf, Gegenprüfung durch zweite Instanz an den Quellen (sechs Berichtigungen eingearbeitet, an der Quelle
+nachgelesen: `agent/spot_abbau.py` Z. 8–16, `api/bitpanda_kurse.py` Z. 73, `config.py` Z. 72).
+
+**Das Problem:** das Wort ist doppelt belegt — in der Landkarte §10 meint es **Krypto-Klassen** (BTC/ETH/SOL · Altcoins ·
+gepoolt), bei G21 die **großen Klassen**. Für diese gibt es schon ein Schema im Code: `config.py` `assetklasse: krypto | aktien |
+etf | rohstoffe` (vom Betrieb genutzt). Bitpanda zählt die Gruppe `index` zu **Krypto** (`api/bitpanda_kurse.py` Z. 73).
+
+**Was feststeht und nicht zur Wahl steht:**
+- **H/M/S beim Spot** ist im Betrieb definiert (`agent/spot_abbau.py`, B4): Marktwert-Rang (Umlauf × Schluss) **innerhalb des
+  B4-Universums** (Binance-Spot + gehaltene Coins außerhalb Binance, ohne Kern, Stablecoins, Sonderwerte) — **H** Rang ≤ 30 an t, t−1M
+  und t−2M und ≥ 730 Tage seit dem ersten Kurs · **M** ≤ 100 · **S** Rest; **ohne Umlauf gilt die Umsatz-Klasse**; seit E-212 der
+  Umlauf des Stichtags auch für die Vormonate.
+- **Beim Hebel ist anders gemessen worden:** Kern · Top 30 (CMC-Rang, zeitrichtig, E-151) · gepoolt (≈ Altcoins, dort liegt fast der
+  ganze Befund, §10). H/M/S beim Hebel ist nur **vorgemerkt** (W-XIV, E-191, nach CMC-Rang — andere Quelle, anderes Universum als B4).
+- **Einzelasset ist keine Achse:** je Asset 2–3 Einstiege im Median (§10 Punkt 3). Die Bewertung **je Asset samt Gründen** gehört in
+  die Mail (Regel 3: dort erwünscht). **Regel 3:** die Klasse ist Geltungsbereich, kein Asset-Rang.
+
+**Möglichkeiten:**
+- **A1 (Empfehlung) — je Zeile der Geltungsbereich, in dem dort gemessen wird bzw. der Betrieb läuft:**
+
+  | Zeile | Klassen |
+  |---|---|
+  | Hebel Long | Kern BTC/ETH/SOL · Altcoins gepoolt (der Befund) · darunter H/M/S als W-XIV vorgemerkt (CMC-Rang) |
+  | Spot Kern | eine Klasse |
+  | Spot Alt | H · M · S nach B4 (Umsatz-Klasse als Ersatz) |
+  | Multiasset (Platzhalter) | bestehendes Schema: Aktien · ETF · Rohstoffe/Metalle — Inhalt in E |
+
+  *Wirkung:* knüpft an das an, was gemessen ist (Hebel) und was läuft (Spot B4, Schema `config.py`); die Leistungsliste kann
+  ausdrücken, dass eine Regel je Klasse verschieden wirkt — z. B. B1 Mitnahme ×3: H +8,7 · M −3,2 · S +7,8 Pp (Spot-Voranalyse §31.6;
+  ⚠️ gemessen mit Umlauf Stufe 3, Vorgriff vor 21.09.2025 — nur Beschreibung).
+- **A2 — nur die großen Klassen** (Krypto · Aktien · ETF · Rohstoffe): Krypto ist **eine** Klasse. *Wirkung:* einfacher, aber Kern
+  gegen Altcoins und H/M/S sind nicht mehr ausdrückbar; W-XIV hätte keine Zelle.
+- **A3 — zwei getrennte Achsen:** Klasse (Krypto · Aktien · …) **und** Größe (Kern · H · M · S). *Wirkung:* begrifflich am saubersten,
+  aber das Raster wächst; für Multiasset gibt es nur Momentwerte der Größe (Yahoo `marketCap`, ohne Historie, Abschaltung geplant K4)
+  — die Achse bliebe dort praktisch leer.
+
+**Entschieden 06.12.2026:** **A1** → **E-222**; dazu Nutzervorgabe Short: Hebel Short wird aktive Zeile mit Richtungsschalter (bestehender
+Schalter `hebel_richtung_modus` wird übernommen; Bitpanda-Krypto-Short für 2026 nicht bestätigt, Hilfeseite: „future update“).
+
+### 27.9 N, Frage 4 — was in einer Zelle „Leistung“ heißt (Vorlage 06.12.2026, entschieden: L1 → E-223)
+
+**Warum vor dem Füllen:** das Raster steht (E-220–E-222). Bevor Zellen gefüllt werden, muss feststehen, **was** eine Zelle verspricht —
+sonst ist das P3-Kriterium *„Zielbild erfüllt“* (E-206) nicht prüfbar.
+
+**Was es schon gibt (nicht zur Wahl):**
+- **Drei Stufen der Bewertung** (E-187): A gemessene Befunde · B Rückblick-Statistik je Lage und Asset gegen Schnitt und Band ·
+  C LLM-Aufbereitung (ungeprüft gekennzeichnet, urteilt nicht über die Zukunft).
+- **Ausweichregel** (E-169): was nicht trägt, bleibt Information in Dashboard und Mail — nie Auslöser, nie Gewicht.
+- **Nutzer 24.11.:** Signale bleiben Ziel, feiner je Strategie und Assetebene; *„…kann ich nicht sagen das System wird ohne Signale auskommen“*. **E-197 (28.11.):**
+  Mindestziel Dashboard als Funktion, mit Information per Mail, **mit und ohne LLM-Bewertung**.
+- **CLAUDE.md:** *„Ein Fakt ist kein Signal“*; Regel 4 *„Ein Fakt ist keine Begründung“*. **Nutzervorgaben:** *jede Mail eine
+  Handlung* (Information nur als Zusatz einer Handlung) · *Information nie nur in die GUI* (Mail-Zusatz oder Statusseite).
+
+**Leistungsstufen einer Zelle:** **Signal** (Auslöser mit gemessener Begründung) · **Bewertung** (Potential, Rückblick-Statistik —
+ohne Auslöser) · **Information** (Fakten, Phasenbild) · leer. ⚠️ Bewertung und Information erscheinen **nie als eigene Mail und nie
+nur in der GUI** — als Zusatz einer Handlungsmail oder auf der Statusseite/Dashboard.
+
+**Möglichkeiten:**
+- **L1 (Empfehlung) — je Zelle ZIEL-Stufe und HEUTE-Stufe, dazu Muss/Soll/Kann, Prüfmaßstab und „ausführbar“:** das Ziel darf „Signal“ sein, auch wenn heute nichts
+  trägt; bis es trägt, liefert die Zelle nach der Ausweichregel Bewertung oder Information (E-169, E-187). *Wirkung:* Signale bleiben sichtbar als
+  Ziel (24.11.), und zugleich ist ablesbar, was am ersten Tag geliefert wird — P3 kann beides prüfen (Rahmen für das Ziel, Inhalt
+  für heute). Je Zelle steht dazu, **woran** „trägt“ gemessen wird (Messnorm; laufende Signale zusätzlich beschreibend, E-170 F-A — kein Urteil) und ob sie **ausführbar** ist
+  (Hebel Short: nein, solange Bitpanda kein Krypto-Short anbietet — Ziel „Signal“ und Stellung `nur_long` passen so zusammen).
+- **L2 — nur Muss/Soll/Kann je Zelle**, die Stufe ergibt sich später aus der Messung. *Wirkung:* knapper, aber offen, ob in einer Zelle
+  ein Signal oder nur Information gemeint ist — „Zielbild erfüllt“ bleibt unprüfbar.
+- **L3 — nur die HEUTE-Stufe** (Signal nur, wo es trägt). *Wirkung:* ehrlich, aber fast jede Zelle wäre Information; getragen sind
+  heute nur Spot Alt B1/B4, der ATR-Schutz beim Hebel und die **Ordnung** des Fortbestands bei Spot Alt (E3, §10 Tabelle) — Signale
+  gäbe es, aber nicht das Ziel vom 24.11. (*feiner je Strategie und Assetebene*); offene Zellen hätten keinen Rahmen.
+
+**Muss/Soll/Kann (Vorschlag, gilt für alle Möglichkeiten):** **Muss** = ohne das erfüllt kein Umbau/Neubau das Zielbild (P3-Kriterium) ·
+**Soll** = gehört zum Zielbild, darf später kommen · **Kann** = nur wenn Aufwand gering.
+
+**Entschieden 06.12.2026:** **L1** → **E-223** (Nutzer: *„L1 Ziel + Heute“*); die Muss/Soll/Kann-Fassung oben ist mit übernommen.
+Nächster Schritt: N, Frage 5.
+
+### 27.10 N, Frage 5 — braucht die Handlungsphase ein „Meiden“? (Vorlage 06.12.2026, gegengeprüft, entschieden: M1 → E-224)
+
+**Warum jetzt:** offen aus §27.7 (*„Meide“/„Risiko“ aus §20 passen nicht in Einstieg/Führung/Ausstieg*). **Risiko** ist erledigt — es
+läuft quer (E-221). **Meiden** nicht: der Katalog führt es in der Spalte *Zelle* bei vielen Ideen (§20.2: K2, K3, K4, K7, K8, K9, K17,
+K29, K30, K36, K37, K38, K39, K40; §20.3: K41). §19.1 (nach Bilanz Gesamt B.3): *was trägt, liegt im Querschnitt und auf der
+Meide- und Ausstiegsseite — als **Schadensbegrenzung**, nicht als Rendite-Vorsprung*; *im Zeitpunkt des Einstiegs trägt nichts*.
+Mit L1 (E-223) braucht jede Zelle **eine** Heute-Stufe — darum muss vor dem Füllen klar sein, wo „nicht einsteigen“ steht.
+
+**Was „Meiden“ heißt:** eine Lage, in der ein Einstieg **unterbleiben** soll (Kaufsperre), **ohne** dass ein Bestand da ist.
+*Eigene Abgrenzung für das Raster:* wer einen Bestand verkauft oder abbaut, steht in Führung/Ausstieg (B3 Upbit-Listing → „X
+verkaufen“, E-103; B4 Abbau; B1 Mitnahme) — der bisherige Sprachgebrauch fasst B1/B3/B4 als **„Führung“** (E-102, G18 §8); die
+Ordnung des Fortbestands ist Information, kein Kaufsignal (§19.1).
+
+**Was auf der Meideseite heute belegt ist — ehrlich:** was laut §19.1 trägt (B1, B4, Ordnung, ATR), liegt auf Führung, Ausstieg und
+Schutz, **nicht** bei einer Kaufsperre ohne Bestand. Dort gibt es genau eine registrierte Regel: **`oi_aenderung`** — Register
+*trägt*, nach dem Messstandard (letzte Messung 11.09.), registriert auf `bewegung_r` H20 = **20 Handelstage** (dort auf H5 = 5 Tage nicht tragend, Kandidatenregister 06.09.); auf `barriere` trägt sie im Richtungskanal H1–H5 Tage (D3); auf der **24-h-Stundengeometrie ohne Befund** (2.665) — *Berichtigung 06.12. nach Gegenprüfung zu §27.11: H20/H5 sind Tage*; live war sie Einstiegssperre im alten Weg (`agent/rollen_gate.py`:
+*sperrt das OBERSTE Fünftel · nur Einstieg · nicht bei Bestand*). Dazu **funding Vortag ≥ P95** als Sperre (2.665, hält; Prüfung
+außerhalb des Suchzeitraums fehlt, 2022 nicht prüfbar, 2.666). **Grenzen:** 20 Handelstage gegen das Hebel-Messfenster 24 h (auf
+24 h ohne Befund) · die alte Kette ist stillgelegt (E-164) · ein Querschnitts-Fünftel ist beim Hebel R3-nah (Schwellen selbstbezogen je
+Asset, §20 Regeln). Eine Meide-Spalte schafft also den **Platz**, nicht den Inhalt — ob dort etwas trägt, ist F/K und die Messung im
+Grundsatz.
+
+**Für jede Möglichkeit gilt:** ein Meide-Eintrag **unterdrückt** einen Einstieg nur, wenn seine Heute-Stufe **Signal** ist; als
+Bewertung/Information **kennzeichnet** er nur (E-169: nie Auslöser, nie Gewicht). Er ist keine eigene Mail über Werte, die man nicht
+hält — Zusatz der Einstiegsmail und Statusseite.
+
+**Möglichkeiten:**
+- **M1 (Empfehlung) — Meiden als eigene Handlungsphase vor dem Einstieg:** Meiden · Einstieg · Führung · Ausstieg. *Wirkung:* der
+  Katalog nennt „Meide“ schon als eigene Zelle — die Ideen lassen sich ohne Umbenennung einsortieren; die Einstiegszelle bleibt bei
+  *„wann handeln“*, Ziel- und Heute-Stufe bleiben je Zelle eindeutig. Das Raster wächst um eine Spalte.
+- **M2 — Einstieg mit zwei Unterzeilen „Auslöser“ und „Sperre“**, jede mit eigener Ziel- und Heute-Stufe. *Wirkung:* inhaltlich
+  fast gleich wie M1, keine neue Spalte; die Sperre ist an den Einstieg gebunden (wo es keine Einstiegsregel gibt, z. B. Spot Kern,
+  hängt sie in der Luft), und die Katalogspalte „Meide“ müsste übersetzt werden.
+- **M3 — Meiden quer wie Risiko** (keine Spalte, je Zeile ein Vermerk). *Wirkung:* keine Ziel-Stufe je Strategie; die Ideen sind aber
+  strategiegebunden (Hebel: OI, Funding; Spot Alt: Upbit-Warnhinweis, Liquiditätsschwund) — passt schlecht.
+- **M4 — „Abwehrseite“: Meiden und Ausstieg zusammen** (Gruppierung wie §19.1). *Wirkung:* weniger Spalten, aber eine Zelle mischt
+  Handlungen mit Bestand (verkaufen, eigene Mail) und ohne Bestand (nur Zusatz) — und Heute-Stufen, die verschieden sind (B3/B4
+  tragen, Kaufsperre kaum).
+- **M5 — jetzt nicht festlegen**, beim Füllen bzw. in K entscheiden. *Wirkung:* das Füllen beginnt sofort, aber die Frage kommt beim
+  ersten Katalogeintrag „Meide“ wieder, dann ohne Raster.
+
+**Beim Füllen zu beachten:** beim Spot Kern wäre ein Meide-Eintrag eine Handlung (*Sparrate aussetzen*) — das berührt E-148 (Raten-Mail
+und Klima-Ampel nicht gebaut) und E-132 (Kaufzeitpunkte Kern tragen nicht).
+
+**Danach noch offen vor dem Füllen** (aus §27.7): Hebel-Horizont (G18 §8 *„24 h bis Tage“* gegen REGEL0 24 h) · Spot Kern: der
+Sparplan ist ein Takt und darum kein Signal (Regel 1, E-148).
+
+**Entschieden 06.12.2026:** **M1** → **E-224** (Nutzer: *„M1 eigene Spalte“*). Handlungsphase: Meiden · Einstieg · Führung · Ausstieg.
+
+### 27.11 N, Frage 6 — der Horizont der Hebel-Zeilen (Vorlage 06.12.2026, gegengeprüft, entschieden: HZ1 → E-225)
+
+**Warum jetzt:** offen aus §27.7 (G18 §8 *„24 h bis Tage“* gegen ≤ 24 h). Ohne Horizont ist der Prüfmaßstab einer Hebel-Zelle
+(E-223) nicht bestimmt — „trägt“ heißt immer „trägt auf Horizont H“.
+
+**Zwei Größen, die bisher vermischt wurden (Gegenprüfung):**
+- **Messfenster** = über welchen Zeitraum nach dem Einstieg gemessen wird, ob die Regel trägt → der **Prüfmaßstab** der Zelle.
+- **Haltedauer** = wie lange die Position im Betrieb offen bleibt → gehört zu **Führung und Ausstieg** der Regel.
+
+**Was feststeht:**
+- **E-6 (27.09.):** das Hebel-**Messfenster** ist **24 Stunden** (sechs Fenster 6–120 h gemessen, Optimum H12–H24, obere Kante
+  gewählt). Wörtlich: *„H24 ist das Messfenster, nicht die Haltedauer. Die Positionsführung darf weiter 0–5 Tage laufen.“* Dazu
+  Nutzervorgabe (2.642): der Horizont ist *kein Eingang der Bewertung, sondern ein Messfenster*.
+- **REGEL0 im Betrieb:** Haltedauer 24 h ohne Ziel und Stop — Betriebsregel über Schritt7 §23.68, nicht aus E-6 (G18 §1;
+  `agent/regel0_mail.py`, `regel0_messstand.REGEL_H = 24`). Erinnerungen bei 24 h und 72 h (E-123).
+- **E-170 F-B übernimmt G18 §4:** *Führung und Ausstieg je Regel* — *„REGEL0: 24 h; Ereignisregel: eigener Ausstieg“*. Vorgemerkt:
+  TP/SL gepaart W-XII (E-189), Ereignis-Ausstieg W-XV (E-192).
+- **Länger halten, gemessen (§23.68, als Fakt in der Mail):** 2025–26 kostete jeder weitere Tag über 24 h 0,3–0,4 %, 2024 umgekehrt —
+  *vorab nicht erkennbar*. **Liquidationsnähe bei 5x:** 0,4–0,6 % der Einstiege binnen 24 h, **12–13 % binnen 7 Tagen**; die
+  ATR-Hebelstufe zielt auf die *„erste Liquidation binnen 24 h“* (`agent/regel0_rechnung.py`, Modell K6/2.681) — eine mehrtägige Regel braucht eine eigene Stufe.
+- **Messbarkeit:** Blöcke = Tage ÷ max(15 T, 3×H); auf einem Zeitraum von ≈ 1 Jahr ist beim Hebel nur bis **H = 5 Tage** messbar, mit zwei Zeiträumen bis H = 7–10 (G7-Messplan G7-1; *Berichtigung 06.12. nach Gegenprüfung: vorher absolut formuliert*).
+
+**Möglichkeiten:**
+- **HZ1 (Empfehlung) — Messfenster je Regel, vorab im Messplan festgelegt, Vorgabe 24 h, Obergrenze 5 Tage; Haltedauer je Regel aus
+  ihrem Ausstieg:** REGEL0 bleibt 24/24 h; eine Ereignis- oder Meide-Regel darf ein längeres Fenster haben, wenn es **vor** der
+  Messung festgelegt ist (kein Suchen des besten H — Suchpreis). Mehrtägig heißt: eigene ATR-Stufe für die Liquidation binnen H.
+  *Wirkung:* setzt E-6 (Messfenster ≠ Haltedauer) und E-170/G18 §4 zusammen um; G18 §8 *„24 h bis Tage“* bleibt als Rahmen;
+  Ereignisregeln, W-XII und W-XV haben Platz. Kosten längeren Haltens bleiben nachgelagert (Regel 2), die Liquidationsgefahr ist
+  dagegen Schutz und Teil der Regel.
+- **HZ2 — Messfenster fest 24 h für alle Hebel-Regeln, Haltedauer je Regel:** E-6 wörtlich plus G18 §4. *Wirkung:* einheitlich, alle
+  bisherigen Hebel-Messungen passen; eine Regel, deren Wirkung sich über Tage entfaltet (z. B. Ereignisse, OI-Aufbau: auf 24 h ohne
+  Befund, auf 1–5 Tagen im Richtungskanal tragend), würde am falschen Fenster gemessen.
+- **HZ3 — Messfenster und Haltedauer fest 24 h (die REGEL0-Form für alle):** *Wirkung:* am einfachsten; **ändert E-170/G18 §4**
+  (Ereignisregel mit eigenem Ausstieg) und widerspricht E-6 (*Führung 0–5 Tage*); G18 §8 *„bis Tage“* wäre zu streichen.
+- **HZ4 — zwei Hebel-Zeilen „kurz (≤ 24 h)“ und „mehrtägig (bis 5 T)“:** *Wirkung:* der Unterschied ist sichtbar, aber das Raster
+  wächst um zwei Zeilen (Long und Short), die mehrtägige wäre heute fast leer; inhaltlich leistet HZ1 dasselbe je Zelle.
+
+Regel 1 ist nicht berührt: eine Haltedauer ist eine Ausstiegsregel, kein Einstiegsauslöser.
+
+**Danach offen vor dem Füllen:** Spot Kern — der Sparplan ist ein Takt und darum kein Signal (Regel 1, E-148).
+
+**Entschieden 06.12.2026:** **HZ1** → **E-225** (Nutzer: *„HZ1 je Regel vorab“*). Messfenster je Regel vorab (Vorgabe 24 h, bis 5 T),
+Haltedauer aus dem Ausstieg der Regel; Haltedauer über 24 h = eigene ATR-Stufe (Liquidation binnen der Haltedauer).
+
+### 27.12 N, Frage 7 — Spot Kern: wo steht der Sparplan im Raster? (Vorlage 06.12.2026, gegengeprüft, entschieden: K2 (Lesart) → E-226)
+
+**Warum jetzt:** offen aus §27.7 (*„der Sparplan ist ein Takt und darum kein Signal (Regel 1)“*). Die Zeile Spot Kern steht (E-221,
+eine Klasse E-222). Ohne Klärung würde beim Füllen der Sparplan selbst als Einstieg eingetragen.
+
+**Was feststeht:**
+- **Regel 1:** der Takt ist nie Signalgeber (Verstoß: *„alle 14 Tage kaufen“*). Für den Spot abgestimmt (Spot §8.10, E-64): *„Der
+  Kauftag ist der **Zuflusstag**, also eine Kapitaltatsache. Das Klima bestimmt nur das **Wie viel**.“* — eine Lage, die am
+  Ratentermin wirkt, verletzt Regel 1 nicht.
+- **Der Sparplan läuft beim Nutzer** — monatlich je Asset ein kleiner Betrag, noch nicht 70/20/10 (E-148). **Nicht gebaut:** Raten-Mail,
+  Ausgleich über die Raten, Klima-Ampel/K1 im Betrieb. Gebaut nur K-4 = Kern aus der alten Spot-Kette (E-148, gebaut E-152; *nicht*
+  das K-4 „echter Boden“ aus E-61). Für REGEL0 und Hebel ist der Kern immer zugelassen.
+- **Kaufseite, gemessen:** gegen regelmäßiges Kaufen gewinnt **keine** Klima-Regel — weder Warten (F2) noch Gewichten der Rate nach dem
+  Klima (F3: BTC in 3 von 8 Starts ≥ DCA, ETH in 4 von 8; Nullwelt Start 2017 Rang 0,000, Start 2021 0,75), alle Epochen (Spot §8.11).
+  Spot §10.2: *„Regelmäßiges Kaufen ist damit die **begründete Grundlage** der Kaufseite“*. Drei Blicke auf dieselben Daten — eine
+  weitere Kaufregel dort wäre Kurvenanpassung; ein neuer Anlauf braucht *neue Daten* oder *eine andere Frage* (§8.11). REGEL0 als
+  Kaufzeitpunkt geplanter Käufe trägt nicht (E-132); die Trendallokation BTC ↔ EURCV trägt nicht (E-126).
+- **Verkaufsseite:** K1 (*„Die starke Überhitzung kippt (…) – Teilverkauf erwägen“*) und der Rückkauf in der Zone sind als **Hinweis**
+  beschlossen, nie automatisch (E-69). Gemessen über 2–3 Zyklen, die Wirkung hängt praktisch an **einem** Ereignis (2021) (Spot §12.9).
+  Nicht gebaut (E-148). K1 im ETF-Markt ist nur vorwärts prüfbar, nicht Teil von W-XIII (E-190). Der Zyklus bleibt Fakt (E-132).
+- **Messbarkeit:** unter der Messnorm braucht der Spot lange Prüfzeiten (Spot-Einstieg H = 20 T ≈ 3,3 Jahre, H = 90 T ≈ 15 Jahre, §23).
+- **Vorgaben:** je Zelle Ziel- und Heute-Stufe, Prüfmaßstab Messnorm (E-223); *„…kann ich nicht sagen das System wird ohne Signale
+  auskommen“* (24.11.); Spot braucht Einstieg **und** Führung je Bestand (08.10., E-85); Spot K-5: *Erfolg gegen DCA mit gleichem
+  Kapital* (E-61).
+
+**Lesart (Folgerung, keine Entscheidung):** der Sparplan ist weder Signal noch Zelle, sondern der **Nullpunkt** der Zeile — so wie beim
+Hebel die Drift. Prüfmaßstab bleibt die Messnorm (E-223); verglichen wird gegen **regelmäßiges Kaufen mit gleichem Kapital** (K-5), bei
+Führung und Ausstieg gegen **Halten ohne Verkauf** (so gemessen in Spot §12.9).
+
+**Möglichkeiten:**
+- **SP1 (Empfehlung) — Sparplan als Grundlinie und Nullpunkt, außerhalb der Zellen:** der Nutzer führt ihn weiter, das System meldet ihn
+  nicht (keine Raten-Mail, E-148). Die Zellen der Zeile tragen nur, was das System **über den Sparplan hinaus** begründen soll —
+  Meiden: Rate aussetzen oder verringern · Einstieg: Zusatzkauf · Führung: Gewichtung BTC/ETH/SOL · Ausstieg: Teilverkauf und Rückkauf
+  (K1). Ziel-Stufen erst beim Füllen. *Wirkung:* Regel 1 gewahrt; der Kern kann ein Signal-Ziel haben — realistisch am ehesten im
+  Ausstieg (K1 offen). Meiden/Einstieg über das **Klima** sind der gemessene Weg F2/F3 (trägt nicht, dreimal angesehen) — dort nur mit
+  **neuer Information**, nicht mit dem Klima. Unter der Messnorm ist ein Kern-Signal auf Sicht kaum erreichbar (Prüfzeit Jahre). Ein
+  Meide- oder Einstiegssignal zur Rate wäre faktisch eine bedingte Raten-Mail und berührt E-148 (so schon E-224).
+- **SP1b — wie SP1, aber Ziel-Stufen jetzt festlegen:** Meiden und Einstieg Ziel **Information** (gemessen, drei Blicke), Führung und
+  Ausstieg Ziel **Signal** (K1, Gewichtung offen). *Wirkung:* ehrlicher Rahmen sofort; legt aber vor dem Füllen fest, was E-223 dem
+  Füllen zuordnet, und schließt ein Kauf-Signal mit neuer Information vorab aus.
+- **SP2 — Sparplan als Einstiegszelle („Nutzerhandlung“), die Lage gewichtet die Rate am Termin** (Fassung 3, E-64). *Wirkung:* bildet
+  ab, was der Nutzer tut; mit Regel 1 vereinbar (Takt = Zufluss, §8.10). Aber der Nullpunkt steht selbst in der Zelle — der Vergleich
+  gegen das regelmäßige Kaufen fehlt, und das Gewichten ist gemessen und schlägt es nicht (§8.11): die Zelle hätte heute ein Ziel ohne
+  Weg.
+- **SP3 — Spot Kern nur Information** (Ziel-Stufe Information in allen Zellen): Klima, Zyklus, K1 als Fakt, nie ein Signal. *Wirkung:*
+  am einfachsten, deckt sich mit E-69 (K1 nur Hinweis), E-148 und Spot §8.11 (*„Das Ob bleibt beim Nutzer“*); das System behält
+  Signale über Hebel und Spot Alt. Schließt aber für den Kern ein Signal-Ziel aus, auch für die offene Verkaufsseite (K1).
+- **SP4 — keine Zeile Spot Kern;** der Kern nur in den Hebel-Zeilen, der Sparplan ganz außerhalb. *Wirkung:* kleineres Raster; ändert
+  E-221 (S1) und E-222; Teilverkauf (E-68 D2) und Rückkauf (E-69) hätten keinen Platz.
+
+**Nutzer 07.12.2026** (Frage nicht verstanden, dazu die fachliche Haltung): *„denke der Sparplan DCA sollte vor allem primär in einem
+tiefen bärenmarkt - siehe aktuell erfolgen sind gerade vor tagen in einen bodenbereich gefallen hier sollte maximales DCA erfolgen also
+gewichteter kauf am Boden.“*
+
+**Einordnung (nichts entschieden):** damit ist die Raster-Frage inhaltlich beantwortet — der gewichtete Bodenkauf ist die
+**Einstiegszelle** der Zeile Spot Kern, über den Sparplan hinaus, Ziel **Signal** (Form SP1). Offen ist, **woher das Mehr am Boden
+kommt**, denn davon hängt der Prüfmaßstab ab:
+- **K1 umverteilen** — gleiche Summe, in teuren Zeiten weniger, am Boden mehr: das ist **Fassung 3** (E-64), Maßstab DCA mit gleichem
+  Kapital — gemessen, trägt nicht. *Woran* (Spot §8.11): das Klima war in den stärksten Anstiegsjahren am teuersten (2017 q 0,90 bei
+  +1296 %, 2021, 2024) und hielt dort Geld zurück; am Boden 2022 kaufte es viel, während der Kurs weiter fiel. Der Trend über ein Jahr
+  ist bei Krypto stärker als die Rückkehr zum Mittel; das Klima gewinnt nur an den seltenen Wendepunkten.
+- **K2 zusätzliches Geld am Boden** — die Rate läuft unverändert weiter, am Boden kommt eine **Reserve** dazu (z. B. aus dem
+  Teilverkauf bei Überhitzung, E-68 D2 (b) *„Geld für den nächsten Boden“*, Rückkauf E-69). Maßstab: ein Euro am Boden gegen einen
+  Euro an beliebigen Tagen. Bisher nur der Zonen-Ertrag gemessen (F2-H1, seit 2017 nicht gestützt: BTC 180 T +19 Pp Rang 0,65; ab
+  2023 als Auskunft +37 Pp Rang 0,94) und das Messer-Risiko (F2-H2: nach Zonenbeginn bei BTC in 2 von 4 Episoden noch −20 % und mehr).
+  *Berichtigung 07.12. nach Gegenprüfung:* das ist **nicht** die „andere Frage“ aus §8.11 — „Euro am Boden gegen Euro an beliebigen
+  Tagen“ ist genau F2-H1, gemessen und nicht gestützt; neu prüfbar nur vorwärts. Gemessen wird nicht in P2 (E-216).
+- Was feststeht: das Klima **beschreibt** die Böden gut (Zone an den echten Böden 3 von 4, auch 2026; §8.11) — als Fakt in der Mail.
+
+**Danach:** alle aus §27.7 offenen Punkte sind entschieden — das Füllen der Zellen beginnt (je Zeile, Belege aus §10 und §20).
+
+**Entschieden 07.12.2026:** **K2** (als K2 gelesen) → **E-226** (Nutzer: *„ja stärker investieren“*). Sparplan = Grundlinie; Einstiegszelle
+Spot Kern = gewichteter Kauf am Boden mit zusätzlichem Geld; Ziel Signal nur als Einordnung; Vergleich je Herkunft der Reserve.
+
+### 27.13 N, Frage 8 — woran erkennt das System den Boden? (Vorlage 07.12.2026, gegengeprüft; neu gefasst in §27.13 b, nichts entschieden)
+
+Nutzer 07.12.: *„wie messen wir den boden es gibt hier realised und weitere marken die man anwenden kann um die bodennähe zu messen -
+der Zeitraum bisher war 4 Jahre je Zyklus was sich ändern könnte aber die Bodenbereiche sollte das System kennen.“*
+
+**Warum jetzt:** die Einstiegszelle aus E-226 braucht ein Bodenmaß; ohne es ist die Zelle nicht prüfbar.
+
+**Was das System schon kennt — zwei Bodenmaße** (Spot-Voranalyse, 05./06.10.2026; gemessen, im Betrieb nicht gebaut, E-148):
+- **Zone A** (§8.6): A1 MVRV-Perzentil ≤ 20 % · A2 Drawdown vom Allzeithoch in Einheiten der Jahresschwankung, Perzentil ≥ 80 % · A3
+  Kurs ÷ 200-Wochen-Schnitt, Perzentil ≤ 20 % · *Zone an* = 2 von 3. Perzentile im **wachsenden Fenster** ab 2013, keine festen Schwellen.
+- **Klima q** (§8.10, E-64): Mittel derselben drei Perzentile, 0 = billig wie nie. Darauf der beschlossene **Rückkauf in der Zone**
+  (E-69, Spot §12, Fall b2): **gestaffelt, ⅓ bei q ≤ 0,20 / 0,10 / 0,05**, Rest nach 12 Monaten ohne tiefere Stufe — als Hinweis.
+- **Der realisierte Preis steckt in beiden:** MVRV = Marktwert ÷ realisierter Marktwert = Kurs ÷ Realized Price (CoinMetrics frei,
+  `CapMVRVCur`; Realized Price = `PriceUSD` ÷ MVRV).
+- **Wende B und Klima-Ampel** (§8.3/§8.6): B1 Breitensprung · B2 über dem 200-Tage-Schnitt mit steigender Steigung · B3 höheres Tief;
+  Ampel *Kapitulation · Bodenbildung läuft · Wende bestätigt · Aufwärtstrend · überhitzt*.
+- **Geltung:** das Klima kommt aus BTC und gilt für den ganzen Kern (E-64; ETH mit eigenem q gleichwertig, 0,94–1,04). Daten am Desktop
+  nur BTC/ETH (`data/_spot/coinmetrics.db`, Stand **04.10.2026**); **SOL ohne MVRV**. Am NB fehlt die CoinMetrics-Historie ab 2013
+  (für A1–A3), die Betriebskopie hat 500 Tage (Spot §10.4).
+
+**Was gemessen ist — ehrlich:**
+- **Böden** aus den Daten gefunden (§8.7): 15.12.2018 · 12.03.2020 · 20.07.2021 · 09.11.2022 · 30.06.2026 *vorläufig*. Zone an bei
+  **3 von 4** (nicht 07.2021, Zwischentief). ⚠️ **Boden 2026 offen:** laut §20.1 (Recherche 28.11., Nachrichtenzahlen, ungeprüft) lag
+  das Tief bei ≈ 55.100–55.700 $ am **21.11.** — unter dem Schluss vom 30.06. (58.525 $) und binnen 180 Tagen; der 30.06. wäre dann ein
+  Zwischentief. Ob die Zone heute an ist, ist **ungeprüft** (Daten bis 04.10.; Nachladen = Abruf, Nutzerentscheid).
+- **Die Frage von E-226 ist gemessen** (§8.9 **F2-H1**, Zone-Tage gegen alle Tage seit 2017): **nicht gestützt** — BTC 180 T +19 Pp
+  (Rang 0,65), 365 T +9 Pp (0,60); ETH −69 Pp (0,33) und −244 Pp (0,23). Ab 2023 als Auskunft BTC +37/+67 Pp (0,94).
+  Die höheren Zahlen aus §8.7 (2018 +152 Pp … 2026 +36 Pp) rechnen im Zyklusfenster „Tief ±365 T“ — **mit Vorgriff** (E-62).
+- **Fallendes Messer** (F2-H2): nach Zonenbeginn bei BTC in 2 von 4 Episoden noch −20 % und mehr (2018 −30 %, 2022 −46 %), bei ETH in
+  8 von 11. 2021: eine Zone im Juni 2022 kostete −23 % über 180 T (§8.7).
+- **Wende:** 3 von 4 binnen 120 T, dann 30–78 T und +46 bis +99 % nach dem Tief; 2018 erst nach 154 T; 2026 nach 65 T bei +39 %.
+  Fehlalarm 2 von 11. Folgeertrag an Wendetagen nur in 1 von 4 über dem aller Tage (H4).
+- **Feste Schwellen 2026:** MVRV < 1 und Kurs unter Realized Price (~53.100 $) haben **nicht** ausgelöst (MVRV 1,10, §8.2). Der
+  **200-Wochen-Schnitt wurde dagegen unterschritten** (30.06.: Kurs ÷ 200-W-Schnitt 0,94; nachgerechnet 07.12. aus `coinmetrics.db`).
+  Drawdown −54 % statt −77 bis −87 % an den Zyklusböden 2018/2022. Laut §8.2/§16.1: feste Schwellen veralten, Ausschläge (Pi Cycle,
+  MVRV, Mayer, Puell) werden je Zyklus kleiner — Quelle ist **ein** nicht begutachteter Text (arXiv 2607.26188), der zugleich die
+  Halving-Zeitstruktur für stabil hält und einen Boden 05.10.–16.11.2026 vorhersagt (Auskunft).
+- **Mehrfachtesten:** drei Blicke auf dieselben Zyklen (§8.11); ein neuer Lauf dort ist Beschreibung (E-63). Unabhängig nur **vorwärts**
+  (Boden 2026 ff.) und teilweise ETH.
+- ⚠️ **Messnorm:** bei H = 180 T ist ein Block 540 T — weniger als 20 Blöcke, also **nie ein Befund**. Ein Ziel „Signal“ (E-226) ist mit der
+  Messnorm für den Bodenkauf **nicht erreichbar**; die Heute-Stufe bliebe Bewertung oder Information — außer es gilt ein eigener
+  Prüfmaßstab für seltene Ereignisse (Ereignis vorab, Zustand bewerten, einen Zyklus auslassen, §8.2). Das ist eine **eigene Frage**.
+
+**Weitere Marken** (Nutzerhinweis „und weitere“), nach Datenlage (`api/onchain.py`, geprüft 08.07.2026):
+- **aus freien Daten herleitbar:** Realized Price (Kurs ÷ MVRV) · NUPL = 1 − 1/MVRV — als Perzentil **gleich A1**, bringt nichts Neues ·
+  Mayer-Multiple (Kurs ÷ 200-Tage-Schnitt, aus dem Kurs).
+- **Lücke ohne Ersatz:** SOPR.
+- **ungeprüft:** Realized Price der Kurz- und Langfristhalter, Puell, Hash Ribbons — Datenquellen-Inventar vor jedem Bau, nur kostenfrei,
+  robots.txt und Bedingungen vorab.
+
+**Möglichkeiten:**
+- **BM1 (Empfehlung) — die q-Stufen aus E-69 sind das Bodenmaß für Einstieg und Rückkauf:** ⅓ bei q ≤ 0,20 / 0,10 / 0,05; q enthält den
+  Realized Price (über MVRV), Drawdown und 200-W-Schnitt; weitere Marken nur als zusätzliche Bestandteile im selben Perzentil-Schema
+  (Kandidaten in den Katalog §20, Datenlage vorab). *Wirkung:* **ein** Bodenmaß im System statt zwei; schließt an den beschlossenen
+  Rückkauf an (passt zur Reserve aus dem Teilverkauf); die Staffel mildert das Messer-Risiko; Lage statt Kalender, kein fester Wert.
+  Dagegen: als Euro-am-Boden-Regel ungemessen; der Teilverkauf-Rückkauf hängt an einem Ereignis (§12.9); nachweisbar nur vorwärts.
+- **BM2 — Zone A (2 von 3) als Bodenmaß:** wie in §8.6. *Wirkung:* die einfachere An/Aus-Aussage, an 3 von 4 Böden an; aber gemessen und
+  **nicht gestützt** (F2-H1), keine Staffel, und neben den q-Stufen des Rückkaufs ein zweites Bodenmaß.
+- **BM3 — klassische feste Schwellen** (Kurs unter Realized Price, MVRV < 1, 200-Wochen-Schnitt unterschritten). *Wirkung:* verständlich,
+  verbreitet; 2026 hätten Realized Price und MVRV **nicht**, der 200-W-Schnitt **schon** ausgelöst; Schwellen sind an 3–4 Zyklen angepasst.
+- **BM4 — Bodenfenster aus dem 4-Jahres-Zyklus** (Zeit seit Halving oder Hoch). *Wirkung:* einfach; der Kalender wäre Auslöser —
+  verstößt gegen Regel 1 und bricht, wenn sich der Rhythmus ändert. Zulässig nur als Fakt in der Mail.
+- **BM5 — Zone und Wende gestaffelt:** ein Teil der Reserve in der Zone, der Rest bei bestätigter Wende (vgl. F2-V3). *Wirkung:* mildert
+  das Messer-Risiko; der Wende-Teil kommt 30–78 T und +46 bis +99 % nach dem Tief (H4: 1 von 4). Nur bei der Wende zu kaufen wäre kein
+  Bodenkauf mehr.
+
+**Danach offen:** (1) **Prüfmaßstab für seltene Ereignisse** — sonst bleibt „Signal“ beim Bodenkauf unerreichbar · (2) Herkunft und
+Einsatz der Reserve (beim Füllen) · (3) die Lesart K2 kurz bestätigen (E-226).
+
+#### 27.13 b Neufassung nach dem Nutzerbild (07.12.2026, gegengeprüft, nichts entschieden)
+
+Nutzer 07.12.: *„ich stelle mir das so vor - für dich zur info BTC war am 04.12.26 bei ca 41K Dollar sparpläne laufen nicht im bullenmarkt weiter bzw. durch z.B. kaufen und DCA bis max 70 k und in seltenen Absturzphasen, das maximum herausholen.“*
+
+**Was sich damit ändert:** der Sparplan selbst wird bedingt — das widerspricht E-226 (Sparplan *keine Zelle*, *keine Raten-Mail* E-148,
+SP2 nicht gewählt). Darum zuerst **Frage 8 a** (bedingter Sparplan ja/nein), danach **Frage 8 b** (woran Pause und Absturz hängen).
+Offen bleibt zusätzlich, woher das Mehr im Absturz kommt (ausgesetzte Raten · zusätzliches Geld · ausgesetzte Raten bleiben außerhalb).
+
+**Zahlen** (`data/_spot/coinmetrics.db`, nur lesend, nachgerechnet und gegengerechnet 07.12.; Daten bis **04.10.2026**):
+- Realized Price am 04.10. ≈ **53.700 $**. 70.000 $ ≈ 1,30 × Realized Price ≈ 1,06 × 200-Wochen-Schnitt ≈ −44 % vom Rekord (124.824 $,
+  06.10.2025). 41.000 $ (04.12., Nutzerangabe, nicht nachgeprüft) wären **bei unverändertem Realized Price** ≈ 0,76 × (im Absturz kann er
+  sinken). §27.13 nannte das Tief vom 21.11. (≈ 55 k, §20.1) — laut Nutzerangabe (41 k am 04.12.) überholt; der Boden 2026 ist offen.
+- **MVRV-Tief an den Böden:** 2015 0,56 · 2018 0,69 · 2020 0,88 · 2022 0,75 · Juni 2026 1,10 — keine stetige Folge.
+- **MVRV am Kurshoch:** 2013 4,72 · 2017 4,43 · 11.2021 2,85 · 12.2024 2,68 · 10.2025 2,29 — die Hochs werden deutlich kleiner.
+- **Tage mit MVRV ≤ 1,3:** seit 2015 27 %, seit 2023 nur **17 %** (≤ 1,0: 14 % · ≤ 0,8: 2,6 % seit 2015). Rückwirkend hätte 1,3 × die
+  Pause schon am **17.03.2023 bei 27.450 $** begonnen.
+- Realized Price am Boden 2022 ≈ 20.900 $ — eine feste Dollargrenze verliert ihren Sinn von Zyklus zu Zyklus.
+
+**Gemessen** (Spot §8.9, §8.11): Pause ≈ Fassung 2 (warten), Stufen am Zuflusstag ≈ Fassung 3 (gewichten) — **beide tragen nicht** gegen
+DCA mit gleichem Kapital; Ursache: in den stärksten Anstiegsjahren war es am teuersten (q 2017 0,90, 2021 0,79, 2024 0,65), dort hätte die
+Pause Geld zurückgehalten. Ob ein breiteres Fenster weniger Wartekosten hat, ist **Vermutung** (seit 2023 ist es kaum breiter). Neu
+prüfbar nur vorwärts (E-63); nicht in P2 (E-216).
+
+**Frage 8 a — soll der Sparplan selbst bedingt werden?** — *entschieden 07.12.: **P1** → **E-227** (Nutzer: „P1 ja, bedingt“)*
+- **P1 (Empfehlung) — ja, als E-227:** Meiden = Rate aussetzen im Bullenmarkt · Einstieg = Rate darunter, Maximum im Absturz (E-224 sah
+  *„Sparrate aussetzen“* schon vor). Nullpunkt bleibt **DCA ohne Bedingung**. Eine Mail nur beim **Wechsel** (aussetzen · wieder
+  aufnehmen · Maximum), sonst Statusseite (E-223, *jede Mail eine Handlung*). *Wirkung:* bildet die Nutzerstrategie ab; ändert E-226
+  und E-148 (bedingte Raten-Mail); Heute-Stufe ehrlich: gemessen trägt die Pause nicht — das steht in der Zelle.
+- **P2 — nein, E-226 bleibt:** Sparplan unverändert, nur der Bodenkauf zusätzlich. *Wirkung:* nichts ändert sich an E-148; das Nutzerbild
+  „Pause im Bullenmarkt“ hat keinen Platz.
+- **P3 — die Pause als Information:** das System zeigt Phase und Grenzen auf der Statusseite, aussetzen entscheidet der Nutzer selbst.
+  *Wirkung:* E-148 bleibt (keine Raten-Mail); kein Signal für die Pause, nur für das Maximum im Absturz (E-226).
+
+#### 27.13 c Die Wechselmail (Vorlage 07.12.2026, nach Gegenprüfung von E-227, entschieden: WM1 → E-228)
+
+**Warum:** E-227 sieht eine eigene Mail beim Wechsel vor (aussetzen · wieder aufnehmen · Maximum). Laut **E-224** unterdrückt ein
+Meide-Eintrag einen Einstieg nur, wenn seine Heute-Stufe **Signal** ist; laut **E-223** erscheinen Bewertung und Information *„nie als
+eigene Mail“* (Ausweichregel E-169: nie Auslöser). Die Heute-Stufe der Pause ist **nicht** Signal (verwandte Messungen tragen nicht, die
+Pause selbst ist ungemessen). Das stand in der Vorlage P1 nicht.
+
+**Möglichkeiten:**
+- **WM1 (Empfehlung) — Ausnahme für Spot Kern, ausdrücklich:** eigene Mail beim Wechsel als **Hinweis mit Vorbehalt** (*„gemessen nicht
+  belegt“*), wie der K1-Hinweis aus E-69; der Nutzer führt die Rate ohnehin selbst. *Wirkung:* bildet E-227 so ab, wie entschieden; die
+  Ausnahme von E-223/E-224 steht offen in E-227; keine Mail je Rate, nur beim Wechsel (selten).
+- **WM2 — Regel bleibt:** der Wechsel steht auf der Statusseite und als Zusatz der nächsten Handlungsmail; eine eigene Mail erst, wenn die
+  Heute-Stufe vorwärts Signal erreicht. *Wirkung:* E-223/E-224 unverändert; ein Wechsel kann bis zur nächsten Handlungsmail unbemerkt
+  bleiben (bei einer Monatsrate meist rechtzeitig, aber nicht sicher).
+
+**Entschieden 07.12.2026:** **WM1** → **E-228** (Nutzer: *„ja WM1 mit vorbehalt“*).
+
+**Frage 8 b — woran hängen Pause und Absturz?** (nach 8 c; nach Gegenprüfung neu gefasst) — *ergänzt durch §27.13 d*
+
+Für alle gilt: **kein Wert ist in P2 messbar** (E-216), und die Messnorm gibt bei 4–5 Zyklen nie einen Befund. Die Grenzwerte entstehen
+als **Beschreibung** auf der Historie (E-63) und werden vorwärts geprüft; die Heute-Stufe bleibt bis dahin Information. 70.000 $ und 1,3
+sind Beispielzahlen, keine Prüfvorgabe. Am NB gibt es **keinen MVRV-Lader** (Spot Z. 3019) — jede MVRV- oder q-Fassung braucht ihn;
+q dazu die Historie ab 2013 (`coinmetrics.db`, 860 KB, einmalig kopierbar).
+
+- **AN3 (Empfehlung) — q für Pause und Absturz** (Rang im wachsenden Fenster, E-64; Absturz an den Rückkauf-Stufen ⅓ bei q ≤ 0,20 /
+  0,10 / 0,05 aus E-69). *Wirkung:* das einzige Maß, das schon beschlossen und gemessen ist (F3) — die Heute-Stufe ist bekannt; passt
+  sich den schrumpfenden Ausschlägen selbst an; ein Lagemaß, keine Regelwahl aus der Marktphase, hängt also nicht an F. Dagegen: im
+  ETF-Markt lag q selten hoch (Mittel 2024 0,65, 2025 0,69; nie über 0,90) — eine Pause griffe dort selten; die Rückkauf-Stufen b2 waren
+  gemessen nicht besser als Halten (BTC 0,87–1,01, Spot §12.6).
+- **AN1 — Pause an der Kryptophase aus E-220, Absturz an den q-Stufen.** *Wirkung:* „Bullenmarkt“ als Wort; aber **hängt an F**
+  (E-220/E-219), die Kryptophase hat **noch keine Schwellen** (aus M) — heute nicht bestimmbar; „Aufwärts“ über den Rückgang vom Rekord
+  heißt nahe am Rekord, nicht „über 70 k“ (70 k = −44 %). Der q-Teil braucht dieselbe Historie wie AN3.
+- **AN2 — Vielfaches des Realized Price** (Pause über k ×, Maximum unter 1 × und tiefer). *Wirkung:* anschaulich, in Dollar umrechenbar;
+  feste Vielfache veralten (Hochs 4,72 → 2,29); „unter 1 ×“ hätte 2026 bis 04.10. nicht ausgelöst (Tief 1,10; seit 2023 nur 0,9 % der Tage
+  ≤ 1,0) — BM3-Familie.
+- **AN4 — 200-Wochen-Schnitt** (Pause über k ×). *Wirkung:* aus dem Kurs, braucht aber 1.400 Tage (NB-Betriebskopie hat 500); 2026 an 25
+  Tagen unterschritten, am Boden 2018 **nicht** (Tief 1,005) — als Absturzmaß hätte es diesen Boden verpasst.
+- **AN5 — feste Dollargrenze.** *Wirkung:* am einfachsten; ist von Grund auf eine Nutzerwahl (gegen *„Schwelle ist Messung“*) und muss je
+  Zyklus nachgeführt werden.
+- **AN6 — Mayer-Multiple** (Kurs ÷ 200-Tage-Schnitt). *Wirkung:* aus 500 Tagen am NB rechenbar, ohne CoinMetrics; misst eher den Trend
+  als die Bewertung, Schwellen ebenfalls fest.
+- Ausgeschlossen: Kalender (Regel 1, BM4).
+
+**Auch offen:** gilt die BTC-Grenze für ETH und SOL (Klima aus BTC, E-64; SOL ohne MVRV) · Prüfmaßstab für seltene Ereignisse · was mit
+dem Geld in der Pause geschieht.
+
+#### 27.13 d Frage 8 b mit Kapitulation — wie wird der Bodenbereich eingegrenzt? (Vorlage 07.12.2026, gegengeprüft, nichts entschieden)
+
+Nutzer 07.12.: *„ja WM1 mit vorbehalt - wichtig wäre die bestätigung über eine kapitulation welche bisher in fast allen bärenmärkten der fall war - dies ist zwar keine 100 prozentige sicherheit aber ziel sollte sein den Bodenbereich sauber einzugrenzen.“*
+
+**Was „Kapitulation“ im System bisher heißt:** die Klima-Ampel nennt *Kapitulation* = A an, B2 und B3 aus (Spot §8.6) — ein **Zustand**,
+kein Ereignis. Beim Hebel war Kapitulation als Umsatzspitze im Stundenfall gemessen (Schritt7 §23.18, N-b, −4,0 Pp, nicht gewählt) —
+anderer Horizont. Ein Kapitulations-**Ereignis** für den Spot-Boden ist **nicht gemessen**.
+
+**Beschreibung auf der Historie** (`data/_spot/coinmetrics.db`, nur lesend, 07.12., von der Gegenprüfung unabhängig nachgerechnet; Daten
+bis 04.10.2026; **nachträglich, keine Prüfung, die Grenze 3 σ ist nach dem Blick gesetzt**). *Sturz* = Tagesrendite oder 7-Tage-Rendite
+≤ −3 σ, σ = Standardabweichung der log-Tagesrenditen der 365 Tage davor (Woche × √7). Seit 2015:
+
+| Bedingung | Episoden (Abstand > 30 T) |
+|---|---|
+| Sturz allein | **28** — viele mitten im Zyklus (2021, Juni 2026 …) |
+| Sturz **und** Kurs unter dem Realized Price (MVRV < 1) | **6** — alle in Bärenphasen (Tabelle) |
+| Sturz in der q-Zone (q ≤ 0,20), ohne MVRV-Schwelle (*nur Gegenprüfung*) | **9** (dazu 2022-05, 2026-02, 2026-06); bei q ≤ 0,10: 5 |
+
+| erster Auslösetag (Sturz und MVRV < 1) | MVRV an dem Tag | danach noch bis zum Tief |
+|---|---|---|
+| 13.01.2015 | 0,71 | −22 % |
+| 18.08.2015 | 0,77 | −3 % |
+| 19.11.2018 | 0,98 | **−34 %** |
+| 12.03.2020 | 0,88 | 0 % |
+| 13.06.2022 | 0,96 | **−29 %** |
+| 08.11.2022 | 0,88 | −15 % |
+
+- **Die Beobachtung des Nutzers hält beschreibend:** die Bärenmärkte 2015, 2018, 2022 und der Sturz 2020 hatten eine Kapitulation in
+  diesem Sinn; das Zwischentief 2021 und das Tief Juni 2026 (bis 04.10.) nicht. Nach der Bodendefinition §8.4 (Böden 2018, 2020, 2021,
+  2022) ist das **3 von 4** — dieselbe Zahl wie „Zone an 3 von 4“.
+- **Sie grenzt die Bärenphase ein, nicht das Tief:** 2018 ging es nach dem ersten Auslösetag noch −34 %, 2022 noch −29 % weiter. Ein
+  „Maximum“ auf einmal wäre dort zu früh verbraucht → **die Staffel nach der Bestätigung ist Pflicht**, nicht Kann.
+- **MVRV < 1 ist eine feste Schwelle** — die Art, die bei BM3/AN2 als veraltend abgelehnt ist (Tiefs 0,56 · 0,69 · 0,88 · 0,75 · 2026
+  1,10). An 96 % der Tage mit MVRV < 1 lag q ohnehin ≤ 0,20; ein relatives Maß (q-Stufe) leistet fast dasselbe, ohne festen Wert.
+- **Zusammenspiel mit E-69:** im Juni 2026 lag q bei 0,07–0,08 — die Rückkauf-Hinweise hätten schon ausgelöst, eine MVRV-<-1-Bedingung
+  nicht. Ohne Klärung widersprächen sich die Mails.
+- ⚠️ **Vorwärtstest:** die Daten enden am 04.10.; laut Nutzer lag BTC am 04.12. bei ≈ 41.000 $ (bei unverändertem Realized Price ≈ 0,76 ×).
+  Werden die Grenzwerte erst **nach** dem Nachladen gesetzt, ist der Boden 2026 als einziger unabhängiger Test verbraucht. → Grenzwerte
+  **vor** dem Nachladen als Beschreibungsregel festschreiben, oder ausdrücklich festhalten, dass 2026 nicht als Test zählt.
+- **Weitere Merkmale** (Kandidaten, Datenlage vorab): Umsatzspitze, Funding stark negativ und OI-Einbruch, Liquidationen (Binance erst
+  ≈ 2019/2020), Marktbreite (erst ab 2020, steckt schon in B1), Miner-Kapitulation (Hash Ribbons, ungeprüft). SOPR ist nicht frei.
+
+**Möglichkeiten (Absturz und Maximum; die Pause bleibt beim Rang q, AN3, als Vorschlag):**
+- **KB1 (Empfehlung) — Zone und Kapitulation, relativ:** die Rückkauf-/Kaufstufen nach q (E-69) laufen als Staffel weiter; die
+  **Kapitulation** = Sturz ≥ k σ **in der q-Zone** bestätigt den Bodenbereich und gibt die **übrigen Stufen** frei — gestaffelt, weil das
+  Tief noch folgen kann. MVRV < 1 steht als Fakt in der Mail. *Wirkung:* bildet die Nutzervorgabe ab, ohne feste Schwelle; E-69 bleibt
+  ohne Widerspruch; beschreibend 9 Episoden seit 2015 (bei q ≤ 0,10: 5), davon auch 2022-05, 2026-02, 2026-06 — es löst öfter aus als
+  KB2. Grenzwerte (k σ, q-Stufen) sind Messung und werden vor dem Nachladen festgeschrieben.
+- **KB2 — Sturz und Kurs unter dem Realized Price (MVRV < 1):** *Wirkung:* am schärfsten auf die Bärenphasen (6 Episoden seit 2015, alle
+  im Bärenmarkt), anschaulich; aber feste Schwelle (veraltet, wenn die Tiefs steigen), bis 04.10.2026 nicht ausgelöst, und Widerspruch zu
+  den E-69-Stufen, der geregelt werden müsste.
+- **KB3 — MVRV < 1 allein:** *Wirkung:* einfach; breit (14 % der Tage seit 2015, oft Monate), feste Schwelle.
+- **KB4 — Sturz allein:** *Wirkung:* aus dem Kurs allein; 28 Episoden seit 2015, viele mitten im Zyklus — grenzt nicht ein.
+- **KB5 — ohne Kapitulation, nur q** (AN3): *Wirkung:* ein Maß, schon beschlossen; die Nutzervorgabe hätte keinen Platz.
+
+**Danach offen:** Grenzwerte festschreiben (vor dem Nachladen) · weitere Kapitulationsmerkmale in den Katalog §20 · ETH/SOL · Herkunft des
+Mehr · Prüfmaßstab für seltene Ereignisse · robots.txt und Bedingungen der CoinMetrics-Schnittstelle vor dem Bau eines NB-Laders.
+
+#### 27.13 e Kombination aus Zone und den wichtigsten Marken (Vorlage 07.12.2026, gegengeprüft, nichts entschieden)
+
+Nutzer 07.12.: *„Stelle mir eine kombination aus der Zone und den wichtigsten Marken vor.“* (Antwort auf §27.13 d, keine Wahl KB1–KB5.)
+
+**Datenlage je Marke für BTC** (am Desktop nur lesend nachgesehen 07.12., gegengeprüft). *Böden* = §8.7: 2018-12, 2020-03, 2022-11, dazu
+2015-01; *Gegenfälle* = Sturz ohne Kapitulation: 2021-07, 2026-06 (der einzige unabhängige Test).
+
+| Gruppe | Marke | Quelle (frei) | ab | Böden | Gegenfälle |
+|---|---|---|---|---|---|
+| **Bewertung** (= Zone, q) | Kurs ÷ Realized Price (MVRV-Rang) · Kurs ÷ 200-W-Schnitt · Rückgang in σ | CoinMetrics `coinmetrics.db` | 2011 (200 W: 2014; Rang 2015 dünn) | alle | beide |
+| **Kapitulation** | Kurssturz Tag/Woche in σ | Kurs | 2011 | alle | beide |
+| | Umsatzspitze (Vorbehalt: Binance wuchs 2017/18 stark) | `messdaten.db` | 08.2017 | 2018, 2020, 2022 | beide |
+| | Funding stark negativ | `funding_historie.db` | 09.2019 | 2020, 2022 | beide |
+| | Marktbreite (steckt auch in B1, der Wende) | `messdaten.db`; `altcap.db` ab 2010 (nur heutige Werte → Grundgesamtheit verzerrt) | belastbar 2020 | 2020, 2022 | beide |
+| | Fear & Greed | `tradinginfotool.db` (alternative.me) | 02.2018 | 2018, 2020, 2022 | beide |
+| | OI / Taker (marktweit Altcoins) | `terminmarkt_historie.db` | BTC 09.2023 · Alt 12.2021 | (2022 marktweit) | 2026 |
+| | aktive Adressen · DVOL · ETF-Flüsse | `onchain_historie.db` 2013 · `_dvol` 2021 · `_etf` nur 2026 | — | teils | teils |
+| | Miner (Hash Ribbons, Puell) | CoinMetrics, nicht geladen (K-2 geplant), **ungeprüft** | — | — | — |
+| *keine Historie / nicht frei* | Liquidationen · SOPR · Realized Price je Halterdauer | — | — | — | — |
+
+**Was daraus folgt:**
+- Nur **Zone und Sturz** decken alle Böden ab, auch 2015. Jede Zusatzmarke deckt 2–3 Böden, dafür beide Gegenfälle.
+- **Jede Grenze ist eine freie Größe.** Eine Zählregel ist auch eine Gewichtung (gleiche Gewichte plus Schwelle); ihre Grenzen wären an
+  denselben 2–4 Böden angepasst wie Gewichte. Ihr Vorteil ist nur: **weniger freie Größen, vorab und einheitlich gesetzt** — z. B. für
+  jede Marke dasselbe Perzentil der eigenen Geschichte, festgeschrieben **vor** dem Nachladen nach dem 04.10. (§27.13 d).
+- Eine Und-Bedingung liefert eine **Teilmenge** von KB1 (≤ 9 Episoden). Ob dabei vor allem **Fehlalarme** wegfallen, ist ungezählt und nur
+  an 2–4 Böden und den Gegenfällen zählbar.
+- **Spannung zu „Achsen sind Gewichte, keine Blocker“:** eine Zusatzmarke als Ja/Nein-Freigabe *sperrt* den Rest der Staffel. Das ist nur
+  zulässig, wenn es offen gewählt wird; *„Einzelbeitrag schwach, die Kombination ist die Anwendung“* spricht eher für eine abgestufte,
+  sichtbare Kombination.
+- **Am NB** fehlt für „gegen die eigene Geschichte“ die Geschichte (Funding nur Symbolliste, Betriebskopie 500 Tage, Breite über 398
+  statt 517 Symbole, kein MVRV-Lader). Nichts davon in P2 messbar (E-216).
+
+**Möglichkeiten:**
+- **KM5 (Empfehlung) — Zone und Sturz entscheiden; die Kapitulationsmarken zählen sichtbar mit:** Regel wie KB1 (Sturz in der q-Zone,
+  Staffel). Dazu eine **gleich gewichtete Zählung „k von n verfügbaren“** Kapitulationsmarken (Umsatz, Funding, Breite als Rang, Fear &
+  Greed), jede mit derselben Perzentilgrenze, **vor dem Nachladen festgeschrieben**; sie steht in jeder Mail und wird ab dem Boden 2026
+  **vorwärts mitgeschrieben, ohne Nachjustieren**. Sperren darf sie erst, wenn sie vorwärts belegt ist. *Wirkung:* die Kombination ist
+  sichtbar und wird ehrlich geprüft; keine ungemessene Sperre; alle Böden einschließlich 2015 bleiben beschreibbar.
+- **KM1 — Zone + Sturz + mindestens eine Zusatzmarke als Freigabe:** *Wirkung:* die Kombination entscheidet sofort mit; aber auf der
+  Historie bestätigt sie 2015 **nie** (keine Zusatzmarke), 2018 nur über den Umsatz, ab 2020 über drei Marken — je Boden ungleich streng;
+  bei Ausfall einer Quelle ist offen, ob „fehlt“ als „nicht erfüllt“ zählt; die Grenzen sind an 2–4 Böden angepasst; eine ungemessene
+  Sperre.
+- **KM2 — gleich gewichteter Rang-Mittelwert der Kapitulationsmarken** (gebaut wie q, E-64), Freigabe ab einer Stufe. *Wirkung:* keine
+  geschätzten Gewichte, abgestuft statt Ja/Nein; eine freie Grenze; Historie wie KM1 nur ab 2017/2019.
+- **KM3 — alle Marken müssen zustimmen.** *Wirkung:* am strengsten; hängt an der kürzesten Reihe (Funding ab 2019); fällt eine Quelle aus,
+  bestätigt nichts mehr.
+- **KM4 — Zone und Sturz entscheiden, die Marken stehen nur als Text in der Mail** (= KB1). *Wirkung:* am einfachsten; die Marken
+  werden nicht gezählt und nicht vorwärts geprüft.
+
+**Danach offen:** je Topf festlegen, was an q und was an der Bestätigung hängt (E-69 Rückkauf aus der Teilverkaufs-Reserve gegen E-227
+Maximum des Sparplans, E-228) · die Grenzen (vor dem Nachladen) · Geschichte am NB · Fear & Greed und ETF-Flüsse: robots.txt und
+Bedingungen vor automatischem Abruf · ETH/SOL · Herkunft des Mehr · Prüfmaßstab für seltene Ereignisse.
+
+#### 27.13 f Bildbeispiel des Nutzers: Kanal mit Stufen — Analyse, Messkandidat, verbesserter Vorschlag (07.12.2026, gegengeprüft, entschieden: KM6 + Kanal → E-229)
+
+Nutzer 07.12. (mit Bild, BTC-Langfristchart): *„anbei ein beispiel der Stufen bitte analysieren und danach für die messung vorsehen und
+den Vorschlag verbessern“*. Das Bild liegt nicht im Repo (Nutzeranhang); Titel und Quelle stehen nicht darauf.
+
+**Was das Bild zeigt:** BTC auf logarithmischer Achse ab ≈ Okt./Nov. 2013 bis ≈ **Mitte November 2026**, Kerzen mit Dochten; eine weiße
+**Mittellinie**, je Seite zwei **Bänder** in fester Breite. Markiert: die Tiefs **2015, 2018, 2022 und 2026** am unteren violetten Band —
+die Dochte 2015/2018/2022 reichen etwas darunter. Nicht markiert: der Docht März 2020 (berührte das Band auch) und das Zwischentief 2021.
+Nach oben: 2013, 2017 und April 2021 weit über dem oberen Band, Nov. 2021 am Band, **2025 innerhalb** — die Ausschläge nach oben schrumpfen
+(wie die MVRV-Hochs, §27.13 b).
+
+**Bauart — aus dem Bild nachgebaut (Gegenprüfung über Pixel, von mir an den Daten nachgerechnet):**
+- Die Mittellinie ist ein **einfacher gleitender Schnitt über ≈ 550 Tage** (≈ 1,5 Jahre), **kausal**: sie dreht ≈ ½ Jahr nach den
+  Kurswenden (Wendepunkte im Bild bei 06.2022, 11.2023, 05.2026 = Wendepunkte des 550-T-Schnitts; zentrierte Schnitte passen nicht).
+  Die Wellen sind **nicht** periodisch (Abstände 3,95 / 3,45 / 3,6 Jahre) — **kein Zyklusmodell**, kein Kalender.
+- Die Bänder sind **runde feste Vielfache**: **÷ 1,5 und × 1,5** (blau), **÷ 2 und × 2** (violett).
+- **Kurs ÷ 550-T-Schnitt** (Tagesschluss, `coinmetrics.db`, nur lesend):
+
+| 2015-01 | 2018-12 | 2022-06 | 2022-11 | 2020-03 | *2021-07* | 2026-06 | 2026-10-04 |
+|---|---|---|---|---|---|---|---|
+| 0,39 | 0,45 | 0,43 | 0,42 | 0,69 (Docht ≈ 0,53) | *1,27* | 0,63 | 0,97 |
+
+- An den **Bärenmarkt-Tiefs 2015, 2018, 2022** lag der Kurs **gleichmäßig bei 0,39–0,45** — unter dem ÷-2-Band, ohne Trend. Das markierte
+  Tief **2026** ist **nicht** der 30.06. (dort am blauen Band, 0,63), sondern der Sturz nach dem 04.10. bis ans violette Band (≈ 0,50 laut
+  Bild). Der 550-T-Schnitt lag am 04.10. bei ≈ 88.800 $.
+- *Berichtigt nach Gegenprüfung:* die erste Fassung hatte mit einem Log-Schnitt über 365 T gerechnet (Tiefs 0,36 → 0,66 „steigend“) und
+  daraus „nachträglich gelegt / nicht kausal“ gefolgert — das war die falsche Bauart und der falsche Punkt 2026. **Nachträglich ist nur
+  die Auswahl** der markierten Berührungen (2020 nicht markiert) und die Wahl der Länge durch den Autor, der die Tiefs kannte.
+- **Einordnung:** der Kanal steht zwischen **Mayer-Multiple** (Kurs ÷ 200-Tage-Schnitt, AN6) und **A3** (Kurs ÷ 200-W-Schnitt), näher an
+  Mayer (Korrelation der Log-Verhältnisse seit 2015: 0,89 bzw. 0,83, Gegenprüfung).
+- ⚠️ **Das Bild enthält Kurse nach dem 04.10.** — für den Kanal zählt **2026 nicht** als unabhängiger Test (§27.13 d).
+
+**Für die Messung vorgesehen — Kandidat „Kanal (Nachbau)“** (Katalog §20, Grundsatz/P3; in P2 nicht gemessen, E-216):
+- **Bauart aus dem Nachbau der Linie, nicht aus Erträgen:** einfacher Schnitt **550 T**, Bänder **÷ 1,5 und ÷ 2 fest** (so, wie das Bild
+  sie zeigt — die Länge stammt aus der Linie, nicht aus einer Suche über Erträge; R-R11: erst nachbauen, dann prüfen).
+- **Vorbehalt:** im Nachhinein von Dritten gesetzt; auf den bekannten Zyklen ist jede Auswertung **Beschreibung** (E-63); **2026 zählt
+  nicht**; ein Test ist erst **vorwärts ab dem nächsten Zyklus** möglich.
+- **NB:** 550 T sind mehr als die 500 T der Betriebskopie — für den Betrieb fehlen dort 50 Tage Kurs.
+
+**Dollar-Grenzen der q-Stufen** (für KM6): q ist so gebaut, wie es heute gerechnet wird, **nicht streng monoton** im Tageskurs (σ und
+Allzeithoch enthalten den heutigen Tag, das MVRV leicht den Tagesumsatz). Darum: **Dollar-Grenze = der Kurs, bei dem q mit den
+Bezugsgrößen des Vortags** (Realized Price, σ, 200-W-Summe, Allzeithoch) **die Stufe erreicht**, numerisch gesucht. Probe der Methode am
+04.10.2026 (Gegenprüfung, **keine Marktaussage**): q ≤ 0,20 / 0,10 / 0,05 bei ≈ 70.000 / 62.000 / 53.750 $. Die Bänder springen mit den
+Perzentilen; es sind drei Bestandteile, keine glatten Vielfachen.
+
+**Möglichkeiten (verbessern KM5 aus §27.13 e):**
+- **KM6 (Empfehlung) — KM5 plus zwei Bilder auf der Statusseite:** Regel wie KM5 (Zone und Sturz entscheiden, Kapitulationsmarken zählen
+  sichtbar mit). Die Statusseite zeigt (1) die **q-Stufen als Dollar-Grenzen** (Bezugsgrößen des Vortags) und (2) den **nachgebauten Kanal**
+  (550 T, ÷ 1,5, ÷ 2) als Information, gekennzeichnet *„fremd, im Nachhinein gesetzt“*, vorwärts mitgeschrieben. Die Wechselmail (E-228)
+  nennt die Stufen in Dollar und den Stand im Kanal. *Wirkung:* der Nutzer sieht den Bodenbereich in Dollar und im gewohnten Kanal; keine
+  neue Regel ohne Messung; der Kanal wird ab jetzt ehrlich beobachtet. Braucht die Historie ab 2013 (q) bzw. 550 T (Kanal) im Betrieb.
+- **KM5 unverändert, der Kanal nur als Messkandidat:** *Wirkung:* weniger Bau; die Stufen bleiben Zahlen (q), der Kanal ist nicht sichtbar.
+- **KM7 — der Kanal ersetzt die Zone als Stufenmaß** (÷ 1,5 = Stufe, ÷ 2 = Maximum). *Wirkung:* am anschaulichsten, an den drei
+  Bärenmarkt-Tiefs beschreibend gleichmäßig (0,39–0,45); aber von einem Dritten im Nachhinein gelegt, 2026 kein unabhängiger Test, feste
+  Bänder (nach oben schrumpfen die Ausschläge schon), und die beschlossene Zone (E-69) wäre ersetzt.
+
+**Danach offen:** wie §27.13 e (Töpfe, Grenzen vor dem Nachladen, Geschichte am NB, ETH/SOL, Herkunft des Mehr, Prüfmaßstab) · die Quelle
+des Bildes (dann genau deren Bauart).
+
+**Entschieden 07.12.2026:** **KM6 und Kanal** → **E-229** (Nutzer: *„KM6 und Kanal“*; Quelle des Bildes unbekannt).
+
+### 27.14 Vorabfestlegung: Bodenbereich BTC — die eigene Variante beschreiben (Vorlage 07.12.2026, gegengeprüft, nichts entschieden, nichts gelaufen)
+
+Nutzer 07.12.: *„KM6 und Kanal - die Quelle kenne ich nicht ggf. wurde das nachgebaut wie du gesagt hast. Denke du solltest unsere eigene Variante prüfen und die wichtigsten Marken, Durchschnitte, etc. berücksichtigen“*
+
+**Rahmen, der gilt:**
+- **E-216:** keine Messung in P2 — zulässig ist **Beschreibung** (Tabellen, Zählungen), kein Urteil „trägt“, keine Nullwelt.
+- **E-200 A:** neue Regeln werden verblindet entwickelt. BTC-Zyklen mit bekannten Daten sind **nicht verblindbar** (die Grenze nennt
+  E-200 selbst). Darum wird auf diesen Daten **nichts eingestellt**: alle Größen stehen unten fest, die Tabelle wird **mit der Freigabe
+  committet — vor dem Lauf und vor jedem Nachladen**. **Das Ergebnis ändert keine Zahl**; eine Änderung wäre Fassung n+1 mit Begründung (E-63).
+- **E-63:** Blicke auf dieselben Zyklen bisher: Spot §8.7–§8.11, §27.13 b–f — dies ist mindestens der **achte**. Alles darauf ist Beschreibung.
+- **Prüfzeit (E-200):** Daten ab 01.12.2026 dienen nicht zum Einstellen. Ein Test mit Prüfgröße und Holm ist bei 0–1 Boden auf der Prüfzeit
+  nicht möglich — der Nachweis läuft als **Bewährung im Betrieb (E-200 B)**: die festgeschriebene Regel wird ab 01.12. vorwärts
+  mitgeschrieben. ⚠️ Kontamination: Nutzerangabe BTC ≈ 41.000 $ am 04.12., Nutzerbild bis ≈ Mitte Nov. 2026, §27.13 b rechnete daraus ≈ 0,76 ×.
+- **Der Abschnitt 04.10.–30.11.2026** ist alte Zeit, aber durch das Nutzerbild und mein Vorwissen nicht blind — er zählt **nur als
+  Beschreibung, nicht als Test**.
+- **Kein Kalender, kein Asset-Rang beim Hebel** (Regel 1, 3); nur kostenfreie Quellen.
+
+**Datenstand je Quelle (am Desktop, nur lesend) — der Lauf nutzt ihn, ohne nachzuladen:**
+
+| Quelle | Inhalt | bis |
+|---|---|---|
+| `data/_spot/coinmetrics.db` | Kurs (PriceUSD), MVRV | 04.10.2026 |
+| `data/messdaten.db` | BTC-Tageskerzen (Binance), Breite | 20.09.2026 |
+| `data/funding_historie.db` | Funding BTC | 31.08.2026 |
+| `data/tradinginfotool.db` `macro_snapshot` | Fear & Greed (ab 02.2018) | 12.08.2026 |
+| `data/onchain_historie.db` | aktive Adressen BTC (ab 2013) | 28.08.2026 |
+
+Ein Nachladen bis 30.11. braucht je Quelle ein eigenes Ja, vorab robots.txt und Bedingungen, ein hartes Enddatum 30.11.2026, die
+Marke `_siegelzeit` und eine **neue Datei oder Kopie** (die Basis von §8.7–§27.13 bleibt reproduzierbar, R-R11) — nicht Teil dieser Freigabe.
+
+**Die eigene Variante — alle Größen jetzt festgelegt.** *Setzung* = ohne Ableitung gewählt, offen ausgewiesen.
+
+| Gruppe | Baustein | „zeigt an“, wenn … | Herkunft der Zahl |
+|---|---|---|---|
+| **Bewertung** | Klima q (E-64, Rechnung wie dort) | q ≤ 0,20 / 0,10 / 0,05 | E-69 |
+| | 200-Wochen-Schnitt einzeln | Kurs < Schnitt | Fakt (klassische Marke) |
+| | Realized Price | Kurs < Realized Price (MVRV < 1) | Fakt |
+| **Durchschnitte** | Mayer (Kurs ÷ 200-T-Schnitt) | ≤ 10. Perzentil der eigenen Geschichte | *Setzung* (Zehntel) |
+| | 1-Jahres-Schnitt (Kurs ÷ 365-T-Schnitt) | ≤ 10. Perzentil | *Setzung* (Zehntel) |
+| | Kanal (Kurs ÷ 550-T-Schnitt) | unter ÷ 1,5 **und** getrennt unter ÷ 2 | Nachbau der Linie (§27.13 f) |
+| **Kapitulation** | Sturz | Tages- oder 7-Tage-Rendite ≤ −3 σ (σ: log-Tagesrenditen der 365 T bis zum Vortag, Woche × √7) | *nach dem Blick gesetzt* (§27.13 d) |
+| | Umsatz | USD-Umsatz (Binance `volume` × `close`) ÷ eigener 365-T-Median ≥ 90. Perzentil | *Setzung*; der Bezug auf den eigenen Median dämpft Stufen im Börsenumsatz; **07.2022–03.2023 nicht auswertbar** (Nullgebühr-Phase, Umsatz ×2–4) — Boden 2022-11 für den Umsatz offen |
+| | Funding | Tageswert ≤ 10. Perzentil | *Setzung* |
+| | Breite | Anteil über dem 50-T-Schnitt (wie B1 in `k1_klima_studie.py`, ≥ 50 Reihen, eingestellte Werte drin) ≤ 10. Perzentil | *Setzung*; Schema wie B1 |
+| | Fear & Greed | ≤ 10. Perzentil | *Setzung* |
+| | aktive Adressen | 30-T-Mittel ÷ 365-T-Mittel ≤ 10. Perzentil | *Setzung* |
+| | Zählung | k von n verfügbaren Kapitulationsmarken **am selben Tag** | — |
+| **eigener Bestand** | Boden-Zielzone AZ-4 (`agent/krypto/regime.py::_boden_zielzone`, Log-Regression, 12.07.2026) | Kurs in der Zone | ⚠️ an 2015-01, 2018-12, 2022-11 angepasst (`BTC_CYCLE_BOTTOM_DEVIATIONS_STD`) — Beschreibung dort **zirkulär**; nur, wenn ohne Änderung am Betriebscode nachrechenbar, sonst nur genannt |
+| **Regel (E-229)** | Bestätigung | Sturz an einem Tag, an dem das **q des Vortags** ≤ 0,20 ist | E-229 (Vortag, damit der Sturz sein q nicht selbst in die Zone zieht) |
+
+- **Perzentile:** wachsendes Fenster, **Mindestgeschichte 365 Tage**; davor gilt die Marke als *nicht verfügbar*.
+- **Kurs:** CoinMetrics `PriceUSD` (Tagesschluss) für alles außer dem Umsatz.
+- **Grundrate:** vier Marken am Zehntel zeigen, wenn unabhängig, an ≈ 34 % der Tage mindestens eine an — die Zählung ist nur mit dem
+  Sturz in der Zone aussagekräftig.
+- **Nicht aufgenommen:** Pi Cycle (an 2 Böden angepasst, eine Hochmarke, Spot §8.2) · Hash Ribbons und Puell (nicht geladen, K-2; Abruf mit
+  eigenem Ja) · SOPR und Realized Price je Halterdauer (nicht frei) · Realized Price als Vielfaches-Band (AN2, feste Vielfache) · OI/Taker
+  (BTC erst ab 09.2023).
+
+**Ereignisse:** Böden nach §8.4: **2018-12, 2020-03, 2021-07** (Zwischentief im Bullenmarkt), **2022-11**; dazu **2015-01** (vor der
+§8.4-Datenlage). **Gegenfälle / Zwischentiefs:** 2022-06, 2026-06 (vorläufig, 30.06.).
+
+**Fragen (Beschreibung, BTC, ab 2015 bis zum jeweiligen Datenende):**
+1. **Je Baustein und Ereignis:** zeigt er an? Wie viele Tage vor bzw. nach dem Tief zum ersten Mal?
+2. **Außerhalb der Ereignisse:** wie viele Episoden (Abstand > 30 T) je Baustein und für die Regel?
+3. **Abstand zum Tief:** wie weit lag der Kurs beim ersten Anzeigen noch über dem späteren Tief?
+4. **Verwandtschaft:** Korrelation der Tageswerte — **aus dem Ergebnis wird nichts gestrichen oder gewichtet**.
+5. **Dollar-Grenzen am Datenende** (04.10.): q-Stufen (Bezugsgrößen des Vortags) und Kanal-Bänder — Methode, keine Marktaussage.
+
+**Nicht gefragt:** Erträge gegen DCA (gemessen, F2/F3), Gewichte, Suche über Längen oder Grenzen.
+
+**Ablauf nach der Freigabe:** (1) Commit dieser Tabelle (Siegel) · (2) Skript `Basisinfos/Rechenkern_02_10/boden_eigene_variante.py`,
+liest nur (`mode=ro`), schreibt nur seine Ausgabe `…/boden_eigene_variante.txt` · (3) Ergebnis als Beschreibung hier, mit Gegenprüfung ·
+(4) ab 01.12.2026 Bewährung im Betrieb erst nach dem Bau (P3).

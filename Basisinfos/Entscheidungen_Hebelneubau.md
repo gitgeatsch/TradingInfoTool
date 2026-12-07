@@ -3037,7 +3037,8 @@ Neubau. wie siehst du das als Experte?“* — auf die Einschätzung (Reihenfolg
   - **In den Rückstand des künftigen Systems**, nicht in den Grundsatz: W-IV, W-XII bis W-XVII.
   - Prüfzeit ab 01.12. (E-200): entwickelt wird nur auf Daten davor.
 - **P3 Umbau oder Neubau.** Die Kriterien stehen am Ende von P2 fest, bevor entschieden wird: Zielbild erfüllt (Signale je
-  Strategie × Marktphase × Assetklasse, E-197) · Übernahmeanteil (27 % des Codes lebt, REGEL0-Rechnung bitgleich) · Verflechtung
+  Strategie × Marktphase × Assetklasse, E-197; *berichtigt 05.12.: die Landkarte stammt aus E-188/§10, „Phase“ meinte dort
+  Einstieg · Führung · Ausstieg — das Raster steht jetzt in E-220*) · Übernahmeanteil (27 % des Codes lebt, REGEL0-Rechnung bitgleich) · Verflechtung
   Mess-/Betriebscode (Altcode §25) · Aufwand · Risiko für den laufenden Betrieb. Dorthin auch G4, G5, G6, G8b, G10, G15 und B1/B3/B5
   aus G19.
 
@@ -3463,4 +3464,283 @@ Katalog-Auswahl und **H** Kriterien P3 + Haltepunkt zum Schluss, vor der Frist 0
 (*in P2 zuerst Nutzung und Oberfläche*).
 
 Nicht gewählt: b Marktlage zuerst. **Damit ist P2 vollständig festgelegt (E-216 Liste, E-217 Frist, E-218 Reihenfolge).** Nächster
-Schritt: **N Nutzung** — Vorlage Frage für Frage. **Betrieb unverändert.**
+Schritt: **N Nutzung** — Vorlage Frage für Frage. **Betrieb unverändert.** *(Stellung von F und M geändert durch E-219.)*
+
+# E-219 · P2-Reihenfolge geändert: M sofort parallel, F erst nach einem M-Zwischenstand (05.12.2026)
+
+Nutzer 05.12.: *„Ja, F nach M“* · Anlass: Prüfung 05.12. auf die Nutzerfrage *„prüfe und empfehle ob die Nutzung der beste erste
+punkt ist“* (Scheideweg-Voranalyse §27.5, eigene Durchsicht + unabhängige zweite Instanz).
+
+**Befund, der die Entscheidung trägt:** F braucht M. Die F-B-Frage war ursprünglich Teil der W-XIX-Voranalyse (§22: *„Lösungswege,
+F-B-Frage) kommt **vor** dem Grundsatz“*); E-218 nannte M *„keine Abhängigkeit“* — das gilt nur in eine Richtung. Ein F-Entscheid vor
+einem M-Zwischenstand könnte durch M wieder geöffnet werden (z. B. Ereignisroute FOMC/CPI).
+
+**Entschieden (ändert E-218):** **N** Nutzung → **O** Oberfläche → **E** Eckpunkte G20/G21 → **F** F-B-Frage, sobald ein
+**M-Zwischenstand** vorliegt; **M** W-XIX-Recherche beginnt **sofort parallel** zu N; **R** nach N, **K** und **H** zum Schluss — wie
+E-218, Frist 08.01.2027 (E-217) unverändert.
+
+**Arbeitsweise in N (aus derselben Prüfung, kein eigener Entscheid):** erste Frage in N ist, was „Phase“ meint (E-206 *„Marktphase“*
+gegen Einstieg · Führung · Ausstieg vom 24.11.); die Leistungsliste wird neutral zu F formuliert, Punkte mit Regelwahl aus der
+Marktlage tragen den Vermerk **„hängt an F“**; N legt Muss/Soll/Kann je Strang fest, E nur die Eckpunkte darüber hinaus; M baut auf
+§20.1 (Recherche 28.11.) auf.
+
+Nicht gewählt: E-218 unverändert (F direkt nach N). **Betrieb unverändert.**
+
+# E-220 · N Frage 1: „Phase“ = Handlungsphase UND Marktphase; Marktphase = Kryptophase + Makrolage (05.12.2026)
+
+Nutzer 05.12.: *„finde option B etwas stimmiger“* (A/B), dann *„V1 Krypto + Makro“* · Anlass: Scheideweg-Voranalyse §27.6 (erster
+Entwurf gegengeprüft, 3 harte + 4 mittlere Fehler eingearbeitet).
+
+**Entschieden:**
+- **B (statt A):** das Raster der Leistungsliste ist **Strategie × Handlungsphase (Einstieg · Führung · Ausstieg) × Assetklasse ×
+  Marktphase**. Je Strategie zählt nur die passende Marktphase; eingetragen wird je Marktphase nur, **wo die Leistung abweicht**.
+- **V1 (statt V2/V3):** „Marktphase“ besteht aus zwei gleichrangigen Kennzeichnungen:
+  - **Kryptophase** — Krypto-Gesamtmarkt, BTC als Leitwert, über den **Kursrückgang vom Rekord**, nie über den Halving-Kalender
+    (Regel 1, E-132); Zustände Aufwärts · Bärenmarkt · Übergang (Boden/Erholung, braucht eine eigene Definition; Schwellen aus M).
+  - **Makrolage** — alles außer Krypto (Nutzer 28.11.); **Geldpolitik** Straffung · neutral · Lockerung, **Risikoappetit** Risk-on ·
+    Risk-off; Treiber vollständig nach §27.6 (Fed/Zins, Liquidität/Dollar, Treasury-Finanzierung, Aktien/KI, Volatilität/Kredit,
+    Bankenstress, Immobilien, Yen-Carry, Energie/Geopolitik, Edelmetalle, Stablecoins). **Regionen** sind Herkunft der Treiber,
+    keine eigene Achse.
+- **Je Horizont:** Spot ↔ Kryptophase + Makrolage; Hebel (≤ 24 h) ↔ **Tageszustand und Ereignisse** (auch Makro-Termine FOMC, CPI,
+  BoJ, QRA), die langsamen Phasen dort nur als Information (E-151/E-153 BTC-Regimefilter, E-133 Makrofilter für REGEL0 nicht
+  entscheidbar, E-170 F-B). ⚠️ Tageszustand und Ereignisse gehören **nicht** zur Definition der Marktphase — sie sind „neue
+  Information“ (E-170 F-B); beim Hebel trägt die Marktphasen-Achse darum nur die Information, die Zelle füllen Tageszustand und Ereignisse.
+- **Stellung:** die Marktphase ist ein **Fakt** im Phasenbild (Dashboard, Mail) — keine Begründung (Regel 4), keine Vorhersage
+  (2.599). Ob sie **Regeln wählen** darf, entscheidet **F** (E-219); bis dahin Vermerk **„hängt an F“**. Die Makrolage wird **je
+  Ereignis** gemessen, nicht je Zyklus (§22).
+- Kann-Zusätze: Volatilitätsregime, Breite, BTC-Dominanz (Niveau über CMC-Wochen ab 2017 erst zu prüfen; 2.672), Kopplung
+  BTC–Nasdaq (E-135 T4). Stand heute laut §27.6: Bärenmarkt ≈ −53 %, Straffung, Risk-off.
+
+Nicht gewählt: A (Phase = nur Handlungsphase, Marktphase nur Information) · V2 nur Kryptophase (widerspricht 28.11.) · V3 nur
+Makrolage (Kryptozyklus fiele heraus). Berichtigt dabei: E-206 P3-Kriterium (Landkarte aus E-188, nicht E-197). Nächster Schritt:
+**N, Frage 2.** **Betrieb unverändert.**
+
+# E-221 · N Frage 2: Strategie-Achse — Hebel Long · Spot Kern · Spot Alt; Short und Multiasset sichtbar; Ereignis und Risiko quer (06.12.2026)
+
+Nutzer 06.12.: *„S1 Kern/Alt getrennt“* · Anlass: Scheideweg-Voranalyse §27.7 (eigene Durchsicht + unabhängige zweite Instanz).
+
+**Entschieden (S1 von 3):**
+- **Zeilen der Leistungsliste:** **Hebel Long** (REGEL0) · **Spot Kern** (BTC/ETH/SOL) · **Spot Alt**. Kern und Alt bleiben getrennt,
+  weil dort Verschiedenes trägt (Alt: B1 Mitnahme ×3 trägt E-91, gebaut E-100; B4 Abbau E-101/E-107; Kern: keine Regel, Sparplan beim Nutzer E-148).
+- **Sichtbar, ohne aktive Zelle:** **Hebel Short** mit Vermerk „zurückgestellt“ (E-189) · **Multiasset** als Platzhalter, Inhalt in
+  E (G21, E-169 F3).
+- **Quer zu allen Zeilen, keine eigene Zeile:** **Ereignis** (Auslösertyp: Spot Alt B3 E-103, Hebel Makro-Termine E-220) und
+  **Risiko** (Z-3, W-IV). W-XIII ist eine Prüfung von Spot (E-190), W-XVIII eine Quelle für Kandidaten (E-197, Auswahl in K).
+
+Nicht gewählt: S2 drei Stränge Hebel · Spot · Multiasset (Kern und Alt vermischt) · S3 Ereignis als eigene Zeile (doppelt zu E-220
+und F). E-169 F2 (Spot-Umsetzung erst, wenn Hebel trägt) bleibt unberührt — sie betrifft die Umsetzung, nicht die Leistungsliste.
+Nächster Schritt: **N, Frage 3 (Assetklasse).** **Betrieb unverändert.**
+
+# E-222 · N Frage 3: Assetklasse je Zeile (A1); Hebel Short wird aktive Zeile mit Richtungsschalter (06.12.2026)
+
+Nutzer 06.12.: *„ok nehmen wir A1 - füge für short einen Schalter hinzu bzw. berücksichtige short Trading bei Krypto es scheint als
+dass Bitpanda bis Ende 2026 short für Krypto erlauben wird.“* · Anlass: Scheideweg-Voranalyse §27.8 (gegengeprüft).
+
+**Entschieden — A1 (von 3):** „Assetklasse“ ist je Zeile der Geltungsbereich, in dem gemessen wird bzw. der Betrieb läuft:
+Hebel Long **Kern BTC/ETH/SOL · Altcoins gepoolt**, darunter H/M/S als W-XIV vorgemerkt (CMC-Rang, E-191) ·
+Spot Kern **eine Klasse** · Spot Alt **H · M · S** nach B4 (`agent/spot_abbau.py`, Ersatz Umsatz-Klasse) · Multiasset (Platzhalter)
+nach dem bestehenden Schema `config.py` **Aktien · ETF · Rohstoffe/Metalle**. Einzelasset ist keine Achse; Bewertung je Asset samt
+Gründen in der Mail (Regel 3). Nicht gewählt: A2 nur große Klassen · A3 zwei Achsen Klasse und Größe.
+
+**Entschieden — Short (Nutzervorgabe, ändert E-221 und hebt die Zurückstellung aus E-189 für die Leistungsliste auf):**
+- **Hebel Short** ist eine **aktive Zeile** der Leistungsliste (nicht mehr nur „zurückgestellt“). Klassen: *Vorschlag* wie Hebel Long
+  (Kern · gepoolt; W-XIV betraf nur Long) — in N beim Füllen zu bestätigen.
+- **Richtungsschalter als Anforderung** (Stufe Muss/Soll/Kann folgt in N): das künftige System führt Long und Short getrennt schaltbar. **Ein Schalter besteht schon** und wird
+  übernommen, nicht neu erfunden: `budget_allocator.hebel_richtung_modus` = `beide` | `nur_long` (`config.py` Z. 719, GUI
+  `ui/app.py` Z. 311–322, Stellung heute `nur_long`; fehlt der Schlüssel, gilt `beide`; Befund 2.447-schalter). ⚠️ **Heute ohne
+  Wirkung:** er sitzt am Versand der Rollen-Kette (`agent/rollen_lauf.py`) und im alten Weg (`scheduler/background.py`) — beide
+  stillgelegt (`ALTE_KETTE_STILLGELEGT = True`, E-164) — sowie als GUI-Filter (`ui/hebel_view.py`). REGEL0 liest ihn nicht und
+  erzeugt nur Long (`agent/regel0_mail.py`). *Folgerung (eigene, nicht vom Nutzer):* im neuen System gilt er für jede Hebel-Regel;
+  ob es eine Stellung `nur_short` braucht, wird beim Bau entschieden.
+- **Ausführbarkeit ist ein Fakt, kein Urteil:** RM-10 (Regelwerksmanual): *„Long und Short (Short nur beratend, Bitpanda kann es noch nicht ausführen)“*. Die Bitpanda-Hilfeseite
+  *Margin Trading* nennt Short als *„future update“* (06.12. nachgesehen, ohne Datum); einen Start für Krypto-Short **im Jahr 2026**
+  konnte ich nicht bestätigen. Stellung bis dahin `nur_long`.
+- **Messstand Short:** Einstieg trägt nicht, aber echte Richtung (2.696); Führung/Ausstieg nie gemessen. Gemessen wird nicht in P2
+  (E-216), sondern im Grundsatz-Durchgang bzw. P3. **Unberührt:** E-170 F-C (keine alten Kandidaten wie **Kern-Short** E-32 ohne
+  Änderung von E-156) und die Mess-Sperre für `richtung='short'` in `messnorm.Lage` — ob Short-Kandidaten in den Katalog kommen, ist K.
+
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N, Frage 4.**
+
+# E-223 · N Frage 4: Leistung je Zelle = Ziel-Stufe + Heute-Stufe + Muss/Soll/Kann + Prüfmaßstab + ausführbar (L1) (06.12.2026)
+
+Nutzer 06.12.: *„L1 Ziel + Heute“* · Anlass: Scheideweg-Voranalyse §27.9 (gegengeprüft).
+
+**Entschieden — L1 (von 3):** jede Zelle der Leistungsliste (Raster E-220–E-222) trägt fünf Angaben:
+
+| Angabe | Inhalt |
+|---|---|
+| **Ziel-Stufe** | was die Zelle im Zielbild liefern soll: **Signal** (Auslöser mit gemessener Begründung) · **Bewertung** (Potential, Rückblick-Statistik, ohne Auslöser) · **Information** (Fakten, Phasenbild) · leer. Das Ziel darf „Signal“ sein, auch wenn heute nichts trägt (Nutzer 24.11.: *„…kann ich nicht sagen das System wird ohne Signale auskommen“*) |
+| **Heute-Stufe** | was am ersten Tag geliefert wird — Signal **nur**, wo es nach Messnorm trägt; sonst nach der Ausweichregel Bewertung oder Information (E-169, Stufen E-187), nie Auslöser, nie Gewicht |
+| **Muss / Soll / Kann** | Muss = ohne das erfüllt kein Umbau/Neubau das Zielbild (P3-Kriterium E-206) · Soll = gehört zum Zielbild, darf später kommen · Kann = nur bei geringem Aufwand (Fassung aus §27.9, mit L1 übernommen) |
+| **Prüfmaßstab** | woran „trägt“ gemessen wird: **Messnorm** (`messnorm`); laufende Signale werden zusätzlich beschreibend verfolgt (Erfolgsmessung E-170 F-A — kein Urteil über das Niveau) |
+| **ausführbar** | ja/nein als **Fakt**, kein Urteil — z. B. Hebel Short: nein, solange Bitpanda kein Krypto-Short anbietet (E-222) |
+
+- **Ausgabeort:** Bewertung und Information erscheinen **nie als eigene Mail und nie nur in der GUI** — als Zusatz einer Handlungsmail
+  oder auf Statusseite/Dashboard (Nutzervorgaben *jede Mail eine Handlung*, *Information nie nur in die GUI*; E-197 mit und ohne LLM).
+- **Wirkung auf P3:** *„Zielbild erfüllt“* (E-206) wird zweistufig prüfbar — **Rahmen** (Ziel-Stufen; *Folgerung, nicht vorgelegt:* alle Muss-Zellen vorgesehen) und
+  **Inhalt heute** (Heute-Stufen, Prüfmaßstab je Zelle).
+- **Offen, beim Füllen zu setzen:** die Stufe des Richtungsschalters (E-222) und die Klassen von Hebel Short.
+
+Nicht gewählt: L2 nur Muss/Soll/Kann (offen, ob Signal oder Information gemeint ist — Zielbild nicht prüfbar) · L3 nur Heute-Stufe
+(fast jede Zelle Information, offene Zellen ohne Ziel; widerspricht 24.11.). **Kein Code geändert. Betrieb unverändert.** Nächster
+Schritt: **N, Frage 5.**
+
+# E-224 · N Frage 5: „Meiden“ ist eigene Handlungsphase vor dem Einstieg (M1) (06.12.2026)
+
+Nutzer 06.12.: *„M1 eigene Spalte“* · Anlass: Scheideweg-Voranalyse §27.10 (gegengeprüft).
+
+**Entschieden — M1 (von 5):** die Handlungsphase der Leistungsliste hat vier Spalten: **Meiden · Einstieg · Führung · Ausstieg**.
+- **Meiden** = eine Lage, in der ein Einstieg unterbleiben soll (Kaufsperre), **ohne** Bestand. Verkaufen oder Abbauen eines Bestands
+  (B1, B3, B4) steht in Führung/Ausstieg (*eigene Abgrenzung für das Raster*; bisheriger Sprachgebrauch „Führung“, E-102; G18 §8 für B1/B4).
+- **Wirkung eines Meide-Eintrags:** er **unterdrückt** einen Einstieg nur, wenn seine Heute-Stufe **Signal** ist; als Bewertung/
+  Information **kennzeichnet** er nur (E-169: nie Auslöser, nie Gewicht). Keine eigene Mail über Werte, die man nicht hält —
+  Zusatz der Einstiegsmail und Statusseite.
+- **Platz, nicht Inhalt:** registriert ist auf dieser Seite nur `oi_aenderung` als Einstiegssperre — trägt nach dem Messstandard,
+  registriert auf `bewegung_r` H20 = **20 Handelstage** (dort auf H5 = 5 Tage nicht tragend, Kandidatenregister 06.09.); auf `barriere` trägt sie im Richtungskanal H1–H5 Tage (D3); auf der **24-h-Stundengeometrie ohne Befund** (2.665); live war sie Sperre im alten Weg (stillgelegt, E-164), beim Hebel R3-nah
+  (Querschnitts-Fünftel). Dazu **als Befund, nicht registriert:** funding Vortag ≥ P95 als Sperre (2.665; 2022 nicht prüfbar, 2.666).
+  Ob dort etwas trägt, ist F/K und die Messung im Grundsatz. Die Katalogideen mit Zelle „Meide“ (§20.2/§20.3) kommen in die Spalte Meiden.
+- **Beim Füllen:** Spot Kern — ein Meide-Eintrag wäre *Sparrate aussetzen* (berührt E-148, E-132).
+
+Nicht gewählt: M2 Unterzeile „Sperre“ im Einstieg · M3 quer wie Risiko · M4 „Abwehrseite“ Meiden + Ausstieg · M5 später festlegen.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N, Frage 6 (Hebel-Horizont).**
+
+# E-225 · N Frage 6: Hebel-Messfenster je Regel vorab (Vorgabe 24 h, bis 5 T), Haltedauer aus dem Ausstieg der Regel (HZ1) (06.12.2026)
+
+Nutzer 06.12.: *„HZ1 je Regel vorab“* · Anlass: Scheideweg-Voranalyse §27.11 (gegengeprüft).
+
+**Entschieden — HZ1 (von 4):**
+- **Zwei Größen, getrennt:** das **Messfenster** ist der Prüfmaßstab einer Hebel-Zelle (E-223); die **Haltedauer** gehört zu Führung
+  und Ausstieg der Regel (E-170 F-B übernimmt G18 §4). So schon E-6: *„H24 ist das Messfenster, nicht die Haltedauer.“*
+- **Messfenster je Hebel-Regel, vor der Messung im Messplan festgelegt:** Vorgabe **24 h** (E-6), Obergrenze **5 Tage** (E-6:
+  Positionsführung 0–5 Tage; auf einem Zeitraum von ≈ 1 Jahr ist nur bis H = 5 messbar, G7-Messplan G7-1). Eine Ereignis- oder
+  Meide-Regel darf ein längeres Fenster haben, wenn es vorab festgelegt ist. Kein Suchen des besten Fensters nach dem Blick (Suchpreis).
+- **Haltedauer je Regel aus ihrem Ausstieg.** REGEL0 bleibt bei 24 h Messfenster und 24 h Haltedauer (Betriebsregel Schritt7 §23.68,
+  `regel0_messstand.REGEL_H = 24`). TP/SL gepaart (W-XII, E-189) und Ereignis-Ausstieg (W-XV, E-192) haben Platz.
+- **Haltedauer über 24 h heißt: eigene ATR-Hebelstufe** für die Liquidation binnen **der Haltedauer** (*Klarstellung nach Gegenprüfung:
+  die Liquidationsgefahr hängt an der Haltedauer, nicht am Messfenster*) — die Betriebsstufe (`regel0_rechnung.hebel_anker`, Modell
+  K6/2.681) zielt auf die erste Liquidation binnen 24 h. Die Liquidationsgefahr ist Schutz und Teil der Regel; die Kosten längeren
+  Haltens bleiben nachgelagert (Regel 2) und stehen als Fakt in der Mail (Schritt7 §23.68).
+- **Im Raster:** eine Hebel-Zeile je Richtung, keine Teilung kurz/mehrtägig; der Prüfmaßstab einer Hebel-Zelle nennt ihr Messfenster
+  (*„trägt auf H = …“*). G18 §8 *„24 h bis Tage“* bleibt als Rahmen, E-6 unverändert. Regel 1 ist nicht berührt (eine Haltedauer ist
+  ein Ausstieg, kein Einstiegsauslöser).
+
+Nicht gewählt: HZ2 Messfenster fest 24 h · HZ3 Messfenster und Haltedauer fest 24 h · HZ4 zwei Hebel-Zeilen kurz/mehrtägig.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N, Frage 7 (Spot Kern: wo steht der Sparplan).**
+
+# E-226 · N Frage 7: Spot Kern — Sparplan bleibt Grundlinie, am Boden zusätzlich investieren (K2, Lesart); Einstiegszelle „gewichteter Kauf am Boden“ (07.12.2026)
+
+Nutzer 07.12.: *„…hier sollte maximales DCA erfolgen also gewichteter kauf am Boden.“* · auf die Frage *„Woher soll das Mehr am Boden
+kommen?“* (Knöpfe: „K2 Zusatzgeld“, im Knopf empfohlen / „K1 Umverteilen“): *„ja stärker investieren“* — **als K2 gelesen** (nicht
+eindeutig: ein „ja“ auf eine Entweder-oder-Frage). Anlass: Scheideweg-Voranalyse §27.12.
+
+**Entschieden — K2 (Lesart):**
+- **Der Sparplan** bleibt beim Nutzer, Grundlinie und Nullpunkt der Zeile Spot Kern, keine Zelle; keine Raten-Mail (E-148). Dass die Rate
+  selbst gleich bleibt, folgt aus der Lesart K2 — der Nutzer sprach auch von DCA *„primär in einem tiefen Bärenmarkt“*; das wäre K1-nah
+  und ist bei Gelegenheit zu bestätigen.
+- **Einstiegszelle Spot Kern:** *gewichteter Kauf am Boden* mit **zusätzlichem Geld** (Reserve), über den Sparplan hinaus.
+- **Ziel-Stufe „Signal“** ist *Einordnung* aus §27.12 (passt zur Vorgabe 24.11.), vom Nutzer **nicht eigens bestätigt**. Heute-Stufe,
+  Muss/Soll/Kann und ausführbar beim Füllen (E-223). ⚠️ Unter der Messnorm ist ein Bodenkauf nicht nachweisbar (§27.13) — ob ein
+  eigener Prüfmaßstab für seltene Ereignisse gelten soll, ist eine eigene Frage.
+- **Vergleich je Herkunft der Reserve** (offen, wie die Herkunft): frisch verfügbares Geld → ein Euro am Boden gegen einen Euro an
+  beliebigen Tagen (ersetzt für diese Zelle K-5, E-61) — ⚠️ **das ist schon gemessen** (Spot §8.9 F2-H1, seit 2017 *nicht gestützt*);
+  Reserve aus dem Teilverkauf (E-68 D2 (b) *„Geld für den nächsten Boden“*, Rückkauf E-69) → Teilverkauf und Rückkauf gegen Halten
+  (Spot §12.9, hängt an einem Ereignis); wartendes Geld → Wartekosten (F2). Nicht DCA mit gleichem Kapital — das wäre Umverteilen
+  (= Fassung 3, E-64), gemessen, trägt nicht (Spot §8.11).
+- **Auslöser ist die Lage (Boden), nie der Kalender** (Regel 1); der 4-Jahres-Rhythmus bleibt Fakt (E-132, E-190).
+- **Beim Füllen offen:** Herkunft und Einsatz der Reserve (auf einmal oder gestaffelt; Messer-Risiko F2-H2).
+
+*Berichtigung nach Gegenprüfung (07.12.):* in §27.12 stand, K2 sei *„die andere Frage“* und ungemessen — falsch; die Frage „Euro am
+Boden gegen Euro an beliebigen Tagen“ ist F2-H1. Neu prüfbar ist sie nur **vorwärts** (Boden 2026 ff.) oder teilweise auf ETH.
+
+Nicht gewählt: K1 umverteilen · SP1b Ziel-Stufen aller Zellen sofort · SP2 Sparplan als Zelle · SP3 nur Information · SP4 keine Zeile
+Spot Kern. **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N, Frage 8 (woran das System den Boden erkennt).**
+
+**Nachtrag 07.12.2026 — Nutzerbild, noch NICHT entschieden:** *„ich stelle mir das so vor - für dich zur info BTC war am 04.12.26 bei ca 41K Dollar sparpläne laufen nicht im bullenmarkt weiter bzw. durch z.B. kaufen und DCA bis max 70 k und in seltenen Absturzphasen, das maximum herausholen.“*
+- **Was das Bild sagt:** der Sparplan selbst wird **bedingt** — er pausiert im Bullenmarkt, läuft unter einer Obergrenze (Beispielzahl
+  70.000 $, keine Prüfvorgabe) und holt in seltenen Absturzphasen das Maximum heraus. **Offen bleibt, woher das Mehr kommt** (ausgesetzte
+  Raten · zusätzliches Geld · ausgesetzte Raten bleiben außerhalb); die Lesart K2 ist damit weder bestätigt noch widerlegt.
+- **Das widerspricht E-226 oben:** dort ist der Sparplan *keine Zelle* und *keine Raten-Mail* (E-148), SP2 *„Sparplan als Zelle“* nicht
+  gewählt. Ein bedingter Sparplan steht in Meiden (aussetzen) und Einstieg (darunter, Maximum im Absturz) — so schon in E-224 als
+  *„Sparrate aussetzen“* vorgesehen — und braucht eine Mail beim Wechsel (berührt E-148). Darum eigene Entscheidung (**E-227**) nach
+  Nutzerbestätigung; Vorlage §27.13 b.
+- **Gemessen dazu** (Spot §8.9, §8.11): die **Pause** entspricht Fassung 2 (*warten*; Wartekosten — BTC Start 2017: Zufallszonen 0,59 ×,
+  echte Zone 0,82 × DCA), die **Stufen am Zuflusstag** Fassung 3 (*gewichten*; BTC 3 von 8 Starts, ETF-Markt 0,985). **Beide tragen
+  nicht** gegen DCA mit gleichem Kapital; Ursache: das Klima war in den stärksten Anstiegsjahren am teuersten (q 2017 0,90 · 2021 0,79 ·
+  2024 0,65). Bleiben die ausgesetzten Raten außerhalb, ist der Maßstab F2-H1 — ebenfalls nicht gestützt. Eine weitere Kaufregel auf
+  denselben Daten wäre Fassung 4, also Beschreibung (E-63); gemessen wird nicht in P2 (E-216).
+
+# E-227 · N Frage 8 a: der Sparplan Spot Kern wird bedingt — Pause im Bullenmarkt, Maximum im Absturz (P1) (07.12.2026)
+
+Nutzer 07.12.: *„P1 ja, bedingt“* · Anlass: Scheideweg-Voranalyse §27.13 b; Nutzerbild: *„sparpläne laufen nicht im bullenmarkt weiter
+bzw. durch z.B. kaufen und DCA bis max 70 k und in seltenen Absturzphasen, das maximum herausholen.“*
+
+**Entschieden — P1 (von 3):**
+- **Der Sparplan Spot Kern ist bedingt** und steht damit in den Zellen der Zeile: **Meiden** = Rate aussetzen im Bullenmarkt · **Einstieg**
+  = Rate unter der Grenze, **Maximum im Absturz** (der gewichtete Kauf am Boden aus E-226).
+- **Nullpunkt** der Zeile bleibt **DCA ohne Bedingung** (regelmäßiges Kaufen). Der **Prüfmaßstab ist offen** — die Messnorm gibt bei
+  H = 180 T nie einen Befund (§27.13); die Vergleiche je Herkunft der Reserve aus E-226 gelten weiter, bis sie geklärt ist.
+- **Mail nur beim Wechsel** — aussetzen · wieder aufnehmen · Maximum —, sonst Statusseite (E-223, *jede Mail eine Handlung*). Keine Mail
+  je Rate.
+- **Ändert E-226** (dort: Sparplan *keine Zelle*, SP2 nicht gewählt; die Lesart K2 *„mit zusätzlichem Geld“* ruht, bis die Herkunft
+  geklärt ist), **E-148** (keine Raten-Mail; Klima-Ampel im Betrieb nicht gebaut — jede Fassung von 8 b braucht ein Lagemaß im Betrieb)
+  und **E-69** (*„monatlich gleicher Betrag“*). Berührt E-132 (Kaufzeitpunkte Kern tragen nicht, so schon E-224). Die Ausführung bleibt
+  beim Nutzer (E-148: Sparplan, *„den der Nutzer schon selbst führt“*; E-69).
+- **Heute-Stufe ehrlich:** die verwandten Messungen tragen nicht — Fassung 2 (*warten*) und Fassung 3 (*gewichten*) gegen DCA mit
+  gleichem Kapital (Spot §8.9, §8.11). Die Pause *nur im Bullenmarkt* selbst ist **ungemessen**; dass sie weniger Wartekosten hat, ist
+  Vermutung. Neu prüfbar nur vorwärts (E-63), nicht in P2 (E-216). Das steht in der Zelle, nicht verdeckt.
+- **Regel 1:** auslösen darf nur die Lage, der Ratentermin ist der Zuflusstag (Spot §8.10).
+- **Offen:** woran Pause und Absturz hängen (Frage 8 b; wählt 8 b die Marktphase, gilt *„hängt an F“*, E-220/E-219) · woher das Mehr im
+  Absturz kommt (ausgesetzte Raten · zusätzliches Geld · ausgesetzte Raten bleiben außerhalb) · was mit dem Geld in der Pause geschieht
+  · ob die BTC-Grenze auch die ETH- und SOL-Pläne steuert · Prüfmaßstab für seltene Ereignisse.
+- ⚠️ **Offen, nach Gegenprüfung (07.12.) — die Wechselmail:** laut E-224 *unterdrückt* ein Meide-Eintrag nur, wenn seine Heute-Stufe
+  **Signal** ist; laut E-223 erscheinen Bewertung und Information *„nie als eigene Mail“*. Die Heute-Stufe hier ist nicht Signal (s. o.).
+  Eine eigene Mail beim Wechsel ist damit eine **Ausnahme** von E-223/E-224 — das stand in der Vorlage P1 nicht; Nutzerfrage §27.13 c.
+
+Nicht gewählt: P2 E-226 unverändert · P3 Pause nur als Information.
+*Berichtigt 07.12. nach Gegenprüfung: Prüfmaßstab, „Ändert“, Heute-Stufe, Offen-Liste; Wechselmail als offene Frage.*
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **§27.13 c Wechselmail, dann N Frage 8 b.**
+
+# E-228 · §27.13 c: Wechselmail des bedingten Sparplans als Hinweis mit Vorbehalt — ausdrückliche Ausnahme von E-223/E-224 (WM1) (07.12.2026)
+
+Nutzer 07.12.: *„ja WM1 mit vorbehalt - wichtig wäre die bestätigung über eine kapitulation welche bisher in fast allen bärenmärkten der fall war - dies ist zwar keine 100 prozentige sicherheit aber ziel sollte sein den Bodenbereich sauber einzugrenzen.“*
+
+**Entschieden — WM1 (von 2):**
+- Beim **Wechsel** des bedingten Sparplans (aussetzen · wieder aufnehmen · Maximum, E-227) kommt eine **eigene Mail als Hinweis mit
+  Vorbehalt** (*„gemessen nicht belegt“*) — in der Form wie der K1-Hinweis aus E-69 (dort in der Klima-Ampel, hier als eigene Mail).
+  Keine Mail je Rate; die Ausführung bleibt beim Nutzer.
+- **Lesart:** *„mit vorbehalt“* = der Vorbehalt in der Mail; der Wechsel **„Maximum“** wartet auf die **Kapitulationsbestätigung** aus
+  Frage 8 b (so folgt es aus dem Nachsatz des Nutzers).
+- **Ausdrückliche Ausnahme** für die Zeile Spot Kern von E-223 (Bewertung/Information *„nie als eigene Mail“*) und E-224 (Meiden
+  unterdrückt nur bei Heute-Stufe Signal). Sonst gelten beide unverändert.
+- **Nutzervorgabe zum Bodenmaß** (geht in Frage 8 b, §27.13 d): der Bodenbereich soll **sauber eingegrenzt** werden, mit **Bestätigung
+  über eine Kapitulation**, wie sie *„in fast allen Bärenmärkten“* vorlag — *„keine 100 prozentige Sicherheit“*.
+
+Nicht gewählt: WM2 nur Statusseite und Zusatz.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N, Frage 8 b (Bodenbereich mit Kapitulation, §27.13 d).**
+
+# E-229 · N Frage 8 b: Bodenbereich Spot Kern — Zone und Sturz entscheiden, Kapitulationsmarken zählen sichtbar mit, Stufen in Dollar und Kanal auf der Statusseite (KM6) (07.12.2026)
+
+Nutzer 07.12.: *„KM6 und Kanal - die Quelle kenne ich nicht ggf. wurde das nachgebaut wie du gesagt hast. Denke du solltest unsere eigene Variante prüfen und die wichtigsten Marken, Durchschnitte, etc. berücksichtigen“* · Anlass: Scheideweg-Voranalyse §27.13 d–f (gegengeprüft).
+
+**Entschieden — KM6 (von 3):**
+- **Regel:** der Bodenbereich wird durch die **Zone** (Klima q, E-64; Stufen q ≤ 0,20 / 0,10 / 0,05 — als Rückkauf-Hinweis aus E-69,
+  als Kaufstufen des bedingten Sparplans aus E-227) eingegrenzt; eine **Kapitulation** = Kurssturz in Einheiten der eigenen Schwankung **in der Zone** bestätigt ihn und gibt die übrigen
+  Stufen frei — **gestaffelt**, weil das Tief noch folgen kann (KB1). Der Wechsel „Maximum“ aus E-228 folgt daraus (Lesart E-228);
+  welcher Topf an q und welcher an der Bestätigung hängt, bleibt offen.
+- **Kapitulationsmarken zählen sichtbar mit:** gleich gewichtete Zählung „k von n verfügbaren“ (Umsatz, Funding, Breite, Fear & Greed),
+  einheitliche Grenze gegen die eigene Geschichte, **in jeder Mail**, vorwärts mitgeschrieben; **sperrt nichts**, bis sie vorwärts belegt
+  ist (§27.13 e).
+- **Statusseite:** (1) die **q-Stufen als Dollar-Grenzen** (Kurs, bei dem q mit den Bezugsgrößen des Vortags die Stufe erreicht);
+  (2) der **Kanal** aus dem Nutzerbild als Nachbau — einfacher Schnitt 550 T, Bänder ÷/× 1,5 und ÷/× 2 —, gekennzeichnet *„fremd, im
+  Nachhinein gesetzt“*, ab jetzt mitgeschrieben. Die Wechselmail (E-228) nennt die Stufen in Dollar und den Stand im Kanal.
+- **Kanal als Messkandidat** (Katalog §20.7, K44; Kapitulationszählung K45): Nachbau mit Vorbehalt; auf den bekannten Zyklen nur Beschreibung (E-63); 2026 zählt nicht als
+  unabhängiger Test (das Nutzerbild reicht bis ≈ Mitte Nov. 2026).
+- **Auftrag** (Nutzer): die **eigene Variante prüfen** — die wichtigsten Marken und Durchschnitte berücksichtigen → Vorabfestlegung
+  §27.14 (in P2 nur Beschreibung, E-216; Prüfzeit nach E-200).
+- **Offen:** Töpfe (E-69 Rückkauf aus der Teilverkaufs-Reserve gegen E-227 Maximum des Sparplans) · Geschichte am NB (kein
+  CoinMetrics-Lader, 550 T > 500 T Betriebskopie, Funding dort nur Symbolliste) · robots.txt und Bedingungen (CoinMetrics, Fear & Greed)
+  · ETH/SOL · Herkunft des Mehr · Prüfmaßstab für seltene Ereignisse · Quelle des Bildes.
+- *Berichtigt 07.12. nach Gegenprüfung:* „Maximum damit bestimmt“ als Lesart gekennzeichnet, Offen-Liste ergänzt, Kaufstufen auf E-227.
+
+Nicht gewählt: KM5 (Kanal nur Messkandidat) · KM7 (Kanal ersetzt die Zone). Quelle des Bildes: dem Nutzer nicht bekannt.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **§27.14 Vorabfestlegung der eigenen Variante (Freigabe).**
