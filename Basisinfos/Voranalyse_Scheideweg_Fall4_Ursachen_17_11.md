@@ -2749,3 +2749,47 @@ Marke `_siegelzeit` und eine **neue Datei oder Kopie** (die Basis von §8.7–§
 **Ablauf nach der Freigabe:** (1) Commit dieser Tabelle (Siegel) · (2) Skript `Basisinfos/Rechenkern_02_10/boden_eigene_variante.py`,
 liest nur (`mode=ro`), schreibt nur seine Ausgabe `…/boden_eigene_variante.txt` · (3) Ergebnis als Beschreibung hier, mit Gegenprüfung ·
 (4) ab 01.12.2026 Bewährung im Betrieb erst nach dem Bau (P3).
+
+#### 27.14 Ergebnis (07.12.2026, Beschreibung — keine Messung, kein Urteil „trägt“; gegengeprüft)
+
+Nutzer 07.12.: *„Ja, Commit + Lauf“* · Siegel **ae48e8a8** vor dem Lauf · Skript und Ausgabe `Basisinfos/Rechenkern_02_10/boden_eigene_variante.py`
+/ `.txt` · Daten bis 04.10. (Kurs), 20.09. (Binance), 31.08. (Funding), 12.08. (Fear & Greed), 28.08. (Adressen) · mindestens der 8. Blick
+auf dieselben Zyklen (E-63). Eine zweite Instanz hat Kernzahlen unabhängig nachgerechnet (eigene Ränge, ohne Projektmodule): gleich.
+
+**Auswertungs-Berichtigungen nach Gegenprüfung (keine Größe des Siegels geändert):** AZ-4 hatte ich zuerst als „Kurs ≤ obere Kante“
+ausgelegt — das weicht vom Siegel („in der Zone“) ab; jetzt **beide Zeilen**. Die Zählung steht in **beiden Fassungen** (4 Marken wie
+E-229/K45, 5 mit aktiven Adressen wie die Tabelle — das Siegel war hier mehrdeutig). Frage 1 zeigt zusätzlich den letzten Wiederbeginn bis
+zum Tief (die Fenster 2022-06/2022-11 überlappen), links zensierte Werte (`<=-180`) und „n.v. bis +X“. Korrelation paarweise.
+
+**Was die Beschreibung zeigt:**
+
+| Baustein | Episoden ab 2015 / davon außerhalb der Ereignisse | Anteil Tage | an den Ereignissen |
+|---|---|---|---|
+| q ≤ 0,20 | 8 / 2 (2023) | 21,5 % | früh: meist 145–175 T vor dem Tief, Kurs noch +36 bis +239 % darüber |
+| q ≤ 0,10 · ≤ 0,05 | 7 / 3 · 4 / 1 | 11,5 % · 4,2 % | näher am Tief (2018: −8 T, +6 %) |
+| Kurs < Realized Price | **4 / 0** | 14,0 % | 2015, 2018, 2020, 2022 — nie 2021, nicht bis 04.10.2026 |
+| Kanal unter ÷ 2 | **4 / 0** | 5,9 % | 2015 −1 T, 2018 −9 T, 2022-11 −1 T (Wiederbeginn) — nicht 2020 (Tagesschluss), nicht 2021 |
+| Kanal unter ÷ 1,5 · 1-Jahres-Schnitt | 4 / 0 · 4 / 0 | 14,7 % · 9,1 % | breiter, früher |
+| 200-W-Schnitt · Mayer | 7 / 3 · 10 / 2 | 8,8 % · 8,4 % | Mayer schlägt schon im Abwärtslauf an |
+| Sturz ≤ −3 σ | 28 / 16 | 1,4 % | allein ohne Eingrenzung |
+| Umsatz · Funding · Breite · F&G · Adressen | 14/10 · 15/9 · 15/8 · 14/6 · 10/8 | 6–20 % | jede einzeln oft außerhalb |
+| Zählung ≥ 1 (4 · 5 Marken) | 21/14 · 27/20 | 23,7 % · 33,0 % | Grundrate ab 2020: 26,8 % · 34,6 % — allein ohne Aussage |
+| Zählung ≥ 2 (4 · 5 Marken) | 12/5 · 13/6 | 4,5 % | seltener, aber auch 2024/2025 außerhalb |
+| AZ-4 in der Zone (Siegel) | 7 / 1 | 25,1 % | breite, monatelange Episoden; an 2015 und 2022 lag der Kurs **unter** der Zone |
+| **Regel E-229** (Sturz, q des Vortags ≤ 0,20) | **6 / 1** (2015-08) | **0,5 %** | 2015-01 (−1 T), 2020-03, 2022-06, 2022-11 (−1 T), 2026-06 (Gegenfall); **2018 nicht** |
+
+- **2018 verfehlt die Regel knapp an beiden Grenzen:** 19.11. Sturz −3,23 σ, aber q des Vortags 0,274; 20.11. Woche −3,04 σ, q des Vortags
+  0,218; 24.11. Woche −2,98 σ bei q 0,175. Die Staffel über q hätte 2018 trotzdem gegriffen (q ≤ 0,20 −25 T, ≤ 0,10 −8 T).
+- **Verwandtschaft:** die Bewertungs- und Durchschnittsmarken (q, MVRV, 200 W, 1 Jahr, Kanal) laufen eng zusammen (Spearman 0,69–0,98) —
+  eine gemeinsame Achse, keine unabhängigen Bestätigungen. Sturz, Umsatz, Breite und Adressen hängen kaum daran (≤ 0,53).
+- **Dollar-Grenzen am 04.10.** (Methode, keine Marktaussage; Bezugsgrößen des Vortags, q in 50-$-Schritten ohne Monotonie-Verletzung):
+  q ≤ 0,20 / 0,10 / 0,05 bei ≈ **70.000 / 62.100 / 53.950 $** (1,30 / 1,16 / 1,01 × Realized Price 53.680 $) · Kanal ÷ 1,5 / ÷ 2 bei
+  **59.172 / 44.379 $** · 200-W-Schnitt 66.043 $ · AZ-4-Zone 67.522–89.612 $.
+
+**Lesart (beschreibend):** „Kurs unter dem Realized Price“ und „Kanal unter ÷ 2“ grenzen auf diesen Zyklen am engsten auf Bärenmarkt-Böden
+ein (je 4 Episoden, keine außerhalb) — als feste Schwellen mit den bekannten Vorbehalten. q ≤ 0,20 zeigt früh an; die tieferen q-Stufen
+liegen näher am Tief — die Staffel ist berechtigt. Die Kapitulationsmarken einzeln und gezählt grenzen nicht ein; nur zusammen mit dem
+Sturz in der Zone wird es selten. „Trifft 4 von 5 Böden“ wäre überzogen: der Sturz ist nach dem Blick gesetzt, die Grenzen liegen knapp,
+und es sind 3–4 Bärenmärkte. AZ-4 eignet sich nicht als Zeitmarke. **Nichts wird daraus eingestellt** (Siegel).
+
+**Entschieden 07.12.2026:** **Fassung 1 bleibt** → **E-230** (Nutzer: *„Fassung 1 bleibt“*). Kein Nachjustieren nach dem Blick auf 2018.

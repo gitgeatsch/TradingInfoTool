@@ -1,0 +1,86 @@
+BODENBEREICH BTC - EIGENE VARIANTE (Scheideweg-Voranalyse §27.14, Siegel ae48e8a8) - BESCHREIBUNG, keine Messung (E-216)
+Datenenden: CoinMetrics 2026-10-04 · Binance BTC 2026-09-20 · Breite 2026-09-20 · Funding 2026-08-31 · Fear & Greed 2026-08-12 · aktive Adressen 2026-08-28
+Ereignisfenster: Tief -180 T bis +90 T. Kurs = CoinMetrics-Tagesschluss. Mindestens 8. Blick auf dieselben Zyklen (E-63).
+
+FRAGE 1 + 3 - je Baustein und Ereignis: erster An-Tag im Fenster (Tage zum Tief) / Kurs dann ueber dem Tief ; letzter Wiederbeginn bis zum Tief (nach >= 1 Tag aus)
+  '-' = nicht im Fenster · 'n.v.' = Marke nicht verfuegbar · '<=-180' = am Fensteranfang schon an · 'n.v. bis +X' = erst im Fenster verfuegbar
+Baustein                                  2015-01 B                 2018-12 B                 2020-03 B                 2021-07 B                 2022-11 B                 2022-06 G                 2026-06 G                 
+q <= 0,20                                 -172 T / +239 %; -165      -25 T / +36 %              +0 T /  +0 %            -                         -175 T / +83 %; -152       -38 T / +51 %; -8        -145 T /  +8 %; -28       
+q <= 0,10                                 -153 T / +188 %; -137       -8 T /  +6 %; -5        -                         -                         -149 T / +42 %; -2          -5 T / +17 %; -2         -25 T /  +4 %; -7        
+q <= 0,05                                 -149 T / +167 %; -42       +53 T /  +6 %            -                         -                           +0 T /  +0 %            -                         -                         
+Kurs < 200-W-Schnitt                        +0 T /  +0 %            -                           +0 T /  +0 %            -                         -148 T / +40 %; -82         -4 T / +16 %; -2         -25 T /  +4 %; -6        
+Kurs < Realized Price                     -102 T / +87 %; -13        -26 T / +50 %              +0 T /  +0 %            -                         -149 T / +42 %; -3          -5 T / +17 %            -                         
+Mayer <= 10. Pz                           -117 T / +124 %; -11      <=-180 T / +110 %; -26      +0 T /  +0 %              -5 T /  +7 %            <=-180 T / +86 %; +0      -147 T / +84 %; -8        -146 T / +25 %; -116      
+1-Jahres-Schnitt <= 10. Pz                -108 T / +114 %; -37       -30 T / +74 %; -26         +0 T /  +0 %            -                         -150 T / +70 %; -1          -6 T / +41 %            -                         
+Kanal unter /1,5                           -11 T / +63 %             -25 T / +36 %            -                         -                         -175 T / +83 %; -152       -31 T / +51 %; -8         -25 T /  +4 %; -6        
+Kanal unter /2                              -1 T / +28 %              -9 T / +10 %            -                         -                         -146 T / +29 %; -1          -2 T /  +7 %            -                         
+Sturz <= -3 sigma                           -1 T / +28 %             -26 T / +50 %            -170 T / +74 %; +0        -180 T /  +4 %; -29       -149 T / +42 %; -1         -40 T / +60 %; -5        -150 T / +34 %; -25       
+Umsatz >= 90. Pz                          n.v.                      - (n.v. bis +58)          -138 T / +87 %            <=-180 T /  +4 %; -58     offen (Nullgebuehr)       -                         -145 T /  +8 %            
+Funding <= 10. Pz                         n.v.                      n.v.                      n.v.                       -62 T / +26 %; +0        -175 T / +83 %; +0        -155 T / +127 %; -4       -148 T / +35 %; -13       
+Breite <= 10. Pz                          n.v.                      n.v.                      n.v.                       -62 T / +26 %; +0        <=-180 T / +86 %; +0      -148 T / +92 %; -6        -145 T /  +8 %; -24       
+Fear & Greed <= 10. Pz                    n.v.                       +53 T /  +6 % (n.v. bis +50)-169 T / +70 %; -3         -61 T / +37 %; -3        <=-180 T / +86 %; -117    -163 T / +127 %; -41      -151 T / +44 %; -6        
+aktive Adressen <= 10. Pz                  -80 T / +101 %; -46 (n.v. bis -80)<=-180 T / +110 %         -                          -38 T / +20 %            -                         -                         -                         
+Zaehlung4 >= 1 von n (ohne Adressen)      n.v.                       +53 T /  +6 % (n.v. bis +50)-169 T / +70 %; -3        <=-180 T /  +4 %; +0      <=-180 T / +86 %; +0      -163 T / +127 %; -44      -151 T / +44 %; -6        
+Zaehlung4 >= 2 von n (ohne Adressen)      n.v.                      - (n.v. bis +50)            +1 T / +13 %             -62 T / +26 %; +0        <=-180 T / +86 %; +0      -147 T / +84 %; -6        -148 T / +35 %; -16       
+Zaehlung5 >= 1 von n (mit Adressen)        -80 T / +101 %; -46 (n.v. bis -80)<=-180 T / +110 %         -169 T / +70 %; -3        <=-180 T /  +4 %; -46     <=-180 T / +86 %; +0      -163 T / +127 %; -44      -151 T / +44 %; -6        
+Zaehlung5 >= 2 von n (mit Adressen)       - (n.v. bis -80)          -                           +1 T / +13 %             -62 T / +26 %; +0        <=-180 T / +86 %; +0      -147 T / +84 %; -6        -148 T / +35 %; -16       
+AZ-4 Kurs in der Zone (Siegel)            -102 T / +87 %; -7         -10 T / +16 %              +1 T / +13 %            -                         -149 T / +42 %; -19         -5 T / +17 %            -149 T / +31 %; -11       
+AZ-4 Kurs <= obere Kante (Abweichung)     -102 T / +87 %; -45        -10 T / +16 %              +0 T /  +0 %            -                         -149 T / +42 %              -5 T / +17 %            -149 T / +31 %; -50       
+REGEL E-229: Sturz und q(Vortag) <= 0,20    -1 T / +28 %            -                           +1 T / +13 %            -                         -149 T / +42 %; -1          -5 T / +17 %             -25 T /  +4 %            
+  (B = Boden §8.4 bzw. 2015-01; G = Gegenfall/Zwischentief. 'Kurs dann ueber dem Tief' = Kurs am ersten An-Tag gegen den Kurs am Tief.)
+
+FRAGE 2 - Episoden ab 2015 (neue Episode nach > 30 T ohne An): gesamt / davon Beginn ausserhalb aller Ereignisfenster / Anteil An-Tage
+  q <= 0,20                                    8 /   2    21.5 % der verfuegbaren Tage   aussen: 2023-05, 2023-08
+  q <= 0,10                                    7 /   3    11.5 % der verfuegbaren Tage   aussen: 2015-08, 2023-03, 2023-09
+  q <= 0,05                                    4 /   1     4.2 % der verfuegbaren Tage   aussen: 2015-08
+  Kurs < 200-W-Schnitt                         7 /   3     8.8 % der verfuegbaren Tage   aussen: 2015-08, 2023-06, 2023-08
+  Kurs < Realized Price                        4 /   0    14.0 % der verfuegbaren Tage   aussen: 
+  Mayer <= 10. Pz                             10 /   2     8.4 % der verfuegbaren Tage   aussen: 2018-03, 2018-05
+  1-Jahres-Schnitt <= 10. Pz                   4 /   0     9.1 % der verfuegbaren Tage   aussen: 
+  Kanal unter /1,5                             4 /   0    14.7 % der verfuegbaren Tage   aussen: 
+  Kanal unter /2                               4 /   0     5.9 % der verfuegbaren Tage   aussen: 
+  Sturz <= -3 sigma                           28 /  16     1.4 % der verfuegbaren Tage   aussen: 2015-08, 2015-11, 2016-01, 2016-06, 2016-08, 2017-01, 2017-03, 2017-05, 2017-07, 2017-09, 2018-01, 2019-06 ...
+  Umsatz >= 90. Pz                            14 /  10     6.5 % der verfuegbaren Tage   aussen: 2019-05, 2019-06, 2020-07, 2020-11, 2023-10, 2024-02, 2024-08, 2024-11, 2025-01, 2025-10
+  Funding <= 10. Pz                           15 /   9     8.2 % der verfuegbaren Tage   aussen: 2020-09, 2023-03, 2023-06, 2023-08, 2024-08, 2025-02, 2025-06, 2025-10, 2025-11
+  Breite <= 10. Pz                            15 /   8    10.0 % der verfuegbaren Tage   aussen: 2020-10, 2021-12, 2023-03, 2023-05, 2024-04, 2024-06, 2025-01, 2025-10
+  Fear & Greed <= 10. Pz                      14 /   6     9.2 % der verfuegbaren Tage   aussen: 2019-07, 2021-12, 2024-08, 2025-02, 2025-04, 2025-11
+  aktive Adressen <= 10. Pz                   10 /   8    19.5 % der verfuegbaren Tage   aussen: 2015-04, 2015-08, 2016-05, 2016-07, 2017-07, 2018-02, 2023-12, 2024-04
+  Zaehlung4 >= 1 von n (ohne Adressen)        21 /  14    23.7 % der verfuegbaren Tage   aussen: 2019-05, 2019-06, 2020-07, 2020-09, 2021-12, 2023-03, 2023-05, 2023-08, 2024-02, 2024-06, 2024-11, 2025-01 ...
+  Zaehlung4 >= 2 von n (ohne Adressen)        12 /   5     4.5 % der verfuegbaren Tage   aussen: 2019-07, 2024-08, 2025-02, 2025-10, 2025-11
+  Zaehlung5 >= 1 von n (mit Adressen)         27 /  20    33.0 % der verfuegbaren Tage   aussen: 2015-04, 2015-08, 2016-05, 2016-07, 2017-07, 2018-02, 2019-05, 2019-06, 2020-07, 2020-09, 2021-12, 2023-03 ...
+  Zaehlung5 >= 2 von n (mit Adressen)         13 /   6     4.5 % der verfuegbaren Tage   aussen: 2019-07, 2024-04, 2024-06, 2025-02, 2025-10, 2025-11
+  AZ-4 Kurs in der Zone (Siegel)               7 /   1    25.1 % der verfuegbaren Tage   aussen: 2015-11
+  AZ-4 Kurs <= obere Kante (Abweichung)        5 /   0    35.7 % der verfuegbaren Tage   aussen: 
+  REGEL E-229: Sturz und q(Vortag) <= 0,20     6 /   1     0.5 % der verfuegbaren Tage   aussen: 2015-08
+
+Grundrate (4 Marken): an 26.8 % der Tage ab 2020-03 (mindestens 3 verfuegbare Marken) zeigt mindestens eine Kapitulationsmarke an.
+Grundrate (5 Marken): an 34.6 % der Tage ab 2020-03 (mindestens 3 verfuegbare Marken) zeigt mindestens eine Kapitulationsmarke an.
+
+FRAGE 4 - Verwandtschaft (Spearman, Tageswerte ab 2020-03-01, PAARWEISE gemeinsame Tage); aus dem Ergebnis wird nichts gestrichen oder gewichtet
+  (q enthaelt MVRV und K/200W per Bau - deren hohe Werte sind teils Identitaet; Umsatz fehlt 07.2022-09.2023)
+  Tage je Reihe: von 1942 bis 2409
+                      q   K/200W     MVRV    Mayer     K/1J    KanalSturz-Woche   Umsatz  Funding   Breite      F&G Adressen
+  q                1.00     0.95     0.98     0.66     0.81     0.92     0.18     0.37     0.48     0.30     0.65     0.06
+  K/200W           0.95     1.00     0.91     0.49     0.69     0.85     0.11     0.28     0.43     0.21     0.47     0.03
+  MVRV             0.98     0.91     1.00     0.72     0.88     0.95     0.20     0.40     0.52     0.33     0.71     0.06
+  Mayer            0.66     0.49     0.72     1.00     0.89     0.74     0.28     0.50     0.62     0.52     0.88     0.41
+  K/1J             0.81     0.69     0.88     0.89     1.00     0.93     0.23     0.53     0.58     0.39     0.84     0.20
+  Kanal            0.92     0.85     0.95     0.74     0.93     1.00     0.18     0.51     0.56     0.34     0.72     0.07
+  Sturz-Woche      0.18     0.11     0.20     0.28     0.23     0.18     1.00     0.10     0.23     0.42     0.38     0.07
+  Umsatz           0.37     0.28     0.40     0.50     0.53     0.51     0.10     1.00     0.41     0.22     0.39     0.37
+  Funding          0.48     0.43     0.52     0.62     0.58     0.56     0.23     0.41     1.00     0.53     0.60     0.28
+  Breite           0.30     0.21     0.33     0.52     0.39     0.34     0.42     0.22     0.53     1.00     0.60     0.28
+  F&G              0.65     0.47     0.71     0.88     0.84     0.72     0.38     0.39     0.60     0.60     1.00     0.29
+  Adressen         0.06     0.03     0.06     0.41     0.20     0.07     0.07     0.37     0.28     0.28     0.29     1.00
+
+FRAGE 5 - Dollar-Grenzen am Datenende (Methode, KEINE Marktaussage); Bezugsgroessen des Vortags
+  Datenende 2026-10-04; Bezug Vortag 2026-10-03: Realized Price 53680 $, Allzeithoch 124824 $, Kurs 86521 $, q am Datenende 0.380
+  Monotonie-Probe q(Kurs) 5.000-150.000 $ in 50-$-Schritten: 0 Verletzungen
+  q <= 0.20 bis Kurs 70000 $
+  q <= 0.10 bis Kurs 62100 $
+  q <= 0.05 bis Kurs 53950 $
+  Kanal (550-T-Schnitt des Vortags 88758 $): /1,5 = 59172 $ · /2 = 44379 $
+  200-W-Schnitt (Vortag) 66043 $ · Mayer-Basis 200-T-Schnitt (Vortag) 71422 $ · Boden-Zielzone AZ-4 obere Kante (Monatsende) 89612 $
+  Boden-Zielzone AZ-4 untere Kante (Monatsende) 67522 $
+
+Ende. Nichts wird aus diesem Ergebnis eingestellt (§27.14: das Ergebnis aendert keine Zahl).

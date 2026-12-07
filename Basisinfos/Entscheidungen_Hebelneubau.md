@@ -3744,3 +3744,19 @@ Nutzer 07.12.: *„KM6 und Kanal - die Quelle kenne ich nicht ggf. wurde das nac
 
 Nicht gewählt: KM5 (Kanal nur Messkandidat) · KM7 (Kanal ersetzt die Zone). Quelle des Bildes: dem Nutzer nicht bekannt.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **§27.14 Vorabfestlegung der eigenen Variante (Freigabe).**
+
+# E-230 · Bodenregel E-229 bleibt in Fassung 1 — kein Nachjustieren nach dem Blick auf 2018 (07.12.2026)
+
+Nutzer 07.12.: *„Fassung 1 bleibt“* · Anlass: Scheideweg-Voranalyse §27.14 Ergebnis (Siegel ae48e8a8, gegengeprüft).
+
+**Entschieden:**
+- Die Bestätigungsregel aus E-229 — **Sturz ≤ −3 σ an einem Tag, an dem das q des Vortags ≤ 0,20 ist** — bleibt **unverändert**, auch
+  wenn sie 2018 knapp nicht anzeigte (19.11. q des Vortags 0,274; 20.11. 0,218; 24.11. Sturz −2,98 σ). Eine Änderung nach diesem Blick
+  wäre Anpassung an die bekannte Stichprobe (E-63, Siegel §27.14: *„das Ergebnis ändert keine Zahl“*).
+- 2018 hätte die **Staffel über q** trotzdem gegriffen (q ≤ 0,20 25 T, ≤ 0,10 8 T vor dem Tief); die Bestätigung betrifft nur die
+  übrigen Stufen und das „Maximum“ (E-228).
+- Eine Fassung 2 ist damit nicht ausgeschlossen, aber nur mit **Ursachenbegründung** und **neuen Daten** prüfbar (E-63; vorwärts, E-200 B).
+
+Nicht gewählt: Fassung 2 jetzt vorlegen.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: offene Punkte aus E-229 (Töpfe, ETH/SOL, Herkunft des Mehr,
+Prüfmaßstab), dann das Füllen der Zellen.
