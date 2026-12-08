@@ -795,6 +795,8 @@ prüfen und gegenprüfen"*.
   - Epochen E1 2017–2020 · E2 2021–10.01.2024 · E3 ab ETF-Start 11.01.2024.
 - **Gemessen wird erst nach dem Ja zum Plan.** Dritter Blick auf dieselben Daten, also Beschreibung; der Test ist eine laufende Mitschrift.
 
+*(Lesart „Klima aus BTC“ ausgedehnt auf den bedingten Sparplan (E-227) und auf SOL durch E-236.)*
+
 # E-65 · Spot nach dem Muster des Hebels — SPOT-REGEL0 (Nutzer 05.10.2026)
 
 **05.10.2026** · Nutzer: *„Ja, die Punkte erscheinen sinnvoll, die Ausstiegsfrage für Spot (aktuelle Hebelplanung) steht ohnehin an. Unabhängig davon ist eine Mitschrift für langfristige Beobachtung sinnvoll, aber für unser Konzept und Vorhaben ungeeignet. Wir brauchen jetzt sinnvolle Lösungen, Tests und Simulationen, welche uns weiterbringen, analog des gerade umgebauten Hebels.“*
@@ -844,7 +846,7 @@ prüfen und gegenprüfen"*.
   - Verkauf, Rückkauf und Entnahme entscheidet der Nutzer.
 - **Gebaut wird mit dem Spot-Betrieb (S7, O27).** Bis dahin kein Betriebscode (T-2).
 
-*(Bau durch E-148 ersetzt; „monatlich gleicher Betrag“ geändert durch E-227; K1-Verkaufshinweis zurück durch E-232, Rückkauf-Hinweis offen — Frage 10.)*
+*(Bau durch E-148 ersetzt; „monatlich gleicher Betrag“ geändert durch E-227; K1-Verkaufshinweis zurück durch E-232 — seit E-237 nur für BTC, ETH/SOL mit K2; Rückkauf-Hinweis offen — Frage 10, Nutzerhinweis E-237/E-238: zu früher Verkauf mit Wiedereinstieg problematisch (zwei Lesarten offen); E-238: Rückkauf in der Zone oder Entnahme gleichwertig offen, nichts vorweggenommen.)*
 
 # E-70 · Altcoin-Spot: antizyklisch am Boden kaufen und Positionen führen, direkt messen (Nutzer 06.10.2026)
 
@@ -2024,7 +2026,7 @@ Die **Diagnose** bekommt `spot_b4_fuenftel` (K-B4-D1).
 
 **Betrieb unverändert.**
 
-*(Streichung des K1-Verkaufshinweises aufgehoben durch E-232: Mail mit Vorbehalt + Statusseite; Sparplan geändert durch E-227.)*
+*(Streichung des K1-Verkaufshinweises aufgehoben durch E-232: Mail mit Vorbehalt + Statusseite; Sparplan geändert durch E-227; Geltung je Asset E-237: K1 BTC, K2 ETH/SOL.)*
 
 # E-149 · Teilergebnisse 26.10.: L2-a Schritt 0 Halt geklärt (E-126 reproduziert, eigene Größe unscharf); L1-c Schritt 0 nicht reproduziert (A1-Top-30 nicht robust); K-4 ist Absicherung (26.10.2026)
 
@@ -3589,7 +3591,7 @@ Nicht gewählt: L2 nur Muss/Soll/Kann (offen, ob Signal oder Information gemeint
 (fast jede Zelle Information, offene Zellen ohne Ziel; widerspricht 24.11.). **Kein Code geändert. Betrieb unverändert.** Nächster
 Schritt: **N, Frage 5.**
 
-*(Ausnahmen vom Ausgabeort für die Zeile Spot Kern: E-228 Wechselmail, E-232 K1-Verkaufshinweis, E-235 Zusatzgeld-Hinweis „bereithalten“.)*
+*(Ausnahmen vom Ausgabeort für die Zeile Spot Kern: E-228 Wechselmail, E-232 K1-Verkaufshinweis, E-235 Zusatzgeld-Hinweis „bereithalten“, E-237 K2-Verkaufshinweis ETH/SOL.)*
 
 # E-224 · N Frage 5: „Meiden“ ist eigene Handlungsphase vor dem Einstieg (M1) (06.12.2026)
 
@@ -3712,6 +3714,8 @@ Nicht gewählt: P2 E-226 unverändert · P3 Pause nur als Information.
 
 *(Offen-Punkt „was mit dem Geld in der Pause geschieht“ beantwortet durch E-231: sammeln und am Boden einsetzen. „Woher das Mehr kommt“ beantwortet durch E-231 und E-233 (Zusatzgeld ja) — ob der Teilverkaufs-Erlös (E-232) dazukommt: Frage 10; „K2 ruht“ beendet durch E-233.)*
 
+*(Offen „ob die BTC-Grenze auch die ETH- und SOL-Pläne steuert“: ja, E-236 — eine Wechselmail für alle drei, je Asset der eigene Stand als Fakt.)*
+
 # E-228 · §27.13 c: Wechselmail des bedingten Sparplans als Hinweis mit Vorbehalt — ausdrückliche Ausnahme von E-223/E-224 (WM1) (07.12.2026)
 
 Nutzer 07.12.: *„ja WM1 mit vorbehalt - wichtig wäre die bestätigung über eine kapitulation welche bisher in fast allen bärenmärkten der fall war - dies ist zwar keine 100 prozentige sicherheit aber ziel sollte sein den Bodenbereich sauber einzugrenzen.“*
@@ -3731,6 +3735,8 @@ Nicht gewählt: WM2 nur Statusseite und Zusatz.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N, Frage 8 b (Bodenbereich mit Kapitulation, §27.13 d).**
 
 *(Inhalt der Wechselmail „Maximum“ erweitert um den Zusatzgeld-Hinweis „einsetzen“: E-233/E-234, Ort E-235 — keine neue Ausnahme.)*
+
+*(Eine Wechselmail für alle drei Sparpläne BTC/ETH/SOL, Inhalt erweitert um den Stand je Asset als Fakt: E-236 — keine neue Ausnahme.)*
 
 # E-229 · N Frage 8 b: Bodenbereich Spot Kern — Zone und Sturz entscheiden, Kapitulationsmarken zählen sichtbar mit, Stufen in Dollar und Kanal auf der Statusseite (KM6) (07.12.2026)
 
@@ -3760,6 +3766,8 @@ Nicht gewählt: KM5 (Kanal nur Messkandidat) · KM7 (Kanal ersetzt die Zone). Qu
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **§27.14 Vorabfestlegung der eigenen Variante (Freigabe).**
 
 *(Offen „Herkunft des Mehr“ beantwortet durch E-231 (Pause-Raten) und E-233 (Zusatzgeld); Töpfe samt Teilverkaufs-Erlös (E-232) bleiben Frage 10. „Welcher Topf an q, welcher an der Bestätigung“: für das Zusatzgeld zum Teil durch E-234 — „bereithalten“ an der Zone, „einsetzen“ an der Bestätigung; Menge je Stufe offen.)*
+
+*(Offen „ETH/SOL“: Steuerung der Sparpläne durch die BTC-Lage, E-236; K1 und Zusatzgeld je Asset: 11 b, 11 c.)*
 
 # E-230 · Bodenregel E-229 bleibt in Fassung 1 — kein Nachjustieren nach dem Blick auf 2018 (07.12.2026)
 
@@ -3850,6 +3858,9 @@ Verkaufsteil, Vorbehalt samt Rückkauf/Entnahme, Heute-Stufe in E-223-Begriffen,
 Nicht gewählt: I1 kein Hinweis (E-148 bleibt) · I2 nur Statusseite (meine erste Empfehlung).
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **9 c** (kommt am Boden zusätzliches Geld von außen dazu? —
 entschieden in E-233: ja), dann Fragen 10–12.
+
+*(Geltung je Asset entschieden in E-237: K1 nur noch für BTC; ETH und SOL bekommen den K2-Hinweis aus derselben BTC-Lage, je ein Zehntel des eigenen Bestands; Ausnahme um die K2-Anlässe erweitert. Der K1-Vorbehalt *„samt Rückkauf … nie spürbar schlechter“* stützt sich auf den Rückkauf —
+Nutzerhinweis E-237/E-238, Mailtext mit Frage 10.)*
 
 # E-233 · N Frage 9 c: am Boden legt das System auch zusätzliches Geld von außen nahe (C1) — Lesart K2 für Zusatzgeld bestätigt (07.12.2026)
 
@@ -4002,3 +4013,136 @@ eigene Mail · O6 zurückstellen bis Frage 10.
 Episodenbeginn; Datenstand; Zählung „k von n“ als Lesart; Fakt/Regel 4 ausdrücklich.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **Frage 11** (ETH/SOL), dann Frage 12 Prüfmaßstab, die Zellen; Töpfe
 (Rest von Frage 10) später.
+
+*(11 a entschieden in E-236: die BTC-Lage steuert alle drei Sparpläne, die Wechselmail zeigt je Asset den eigenen Stand als Fakt.)*
+
+# E-236 · N Frage 11 a: die BTC-Lage steuert alle drei Sparpläne Spot Kern; die Wechselmail zeigt je Asset den eigenen Stand als Fakt (G1+) (08.12.2026)
+
+Nutzer 08.12.: *„G1+ BTC + Fakt je Asset“* · Vorlage: Scheideweg-Voranalyse §27.16, 11 a (gegengeprüft; meine Empfehlung G1+, aus der
+Lesart von E-64, dem Nutzerwort „sparpläne“ und dem Aufbau, nicht aus Messung).
+
+**Entschieden — G1+ (von 7):**
+- Die **BTC-Lage** — Klima q aus BTC (E-64), Zone, Kapitulationsbestätigung (E-229 in Fassung 1, E-230), Pause · wieder aufnehmen ·
+  Maximum (E-227) — steuert die bedingten Sparpläne **BTC, ETH und SOL gemeinsam**. **Eine** Wechselmail (E-228) für alle drei.
+- Dazu nennt die Wechselmail **je Asset den eigenen Stand als Fakt** — Rückgang vom eigenen Hoch, Stand gegen das eigene Tief des Zyklus
+  bisher —, **ohne dass er etwas auslöst**. Information als Zusatz einer Handlungsmail (E-223), **keine neue Ausnahme**. Die genauen Größen
+  folgen beim Bau. Die Entscheidung je Asset bleibt beim Nutzer; das System nennt keinen Betrag und führt nichts aus.
+- **Begründung aus Lesart und Aufbau, nicht aus Messung:** Spot §8.10 *„Das Klima ist der Markt“* (E-64, dort für Fassung 3, BTC und ETH);
+  Nutzerbild E-227 *„sparpläne“* in der Mehrzahl (Lesart: alle drei). **Gemessen:** ETH mit BTC-Klima (F3) gegen DCA 4 von 8, nicht stimmig
+  — wie BTC; die Messung trennt BTC-Lage und eigene Lage für ETH nicht (eigenes q 0,94–1,04); SOL für den Einstieg ungemessen.
+- **Bewusst in Kauf genommen** (Beschreibung nach dem Blick, §27.16; Daten bis 04.10./20.09.2026): die Tiefs von ETH und SOL liegen nicht
+  immer bei BTC — 2018 und 2020 am selben Tag, **2022 ETH 144 T früher, SOL 50 T später**; an den BTC-Bestätigungen 2022 lag SOL +197 % /
+  +153 % über dem **späteren** eigenen Tief (29.12.2022) und fiel danach noch −66 % / −60 % (SOL: ein Bärenmarkt, n = 1). Dieses asset-eigene Risiko wird durch den
+  Fakt je Asset **sichtbar, nicht geregelt**; *Lesart (wie E-235):* es gehört in den Vorbehalt der Mail — beim Bau.
+- **Heute-Stufe:** Bewertung — kein Auslöser; Ziel-Stufe und Muss/Soll/Kann beim Füllen (E-223). Keine Messung in P2 (E-216), vorwärts
+  nach dem Bau (E-200 B). Dollar-Grenzen und Kanal (E-229) bleiben BTC-Kurse.
+- **Regel 3:** kein Asset wird abgeurteilt — es geht um die Herkunft des Auslösers.
+
+**Ändert / beantwortet:** **E-64** — die Lesart *„Klima aus BTC“* gilt jetzt auch für den **bedingten Sparplan** (E-227) und für **SOL**
+(bisher Fassung 3, BTC und ETH) · **E-227** offen *„ob die BTC-Grenze auch die ETH- und SOL-Pläne steuert“* — ja · **E-229** offen „ETH/SOL“
+— für die Steuerung der Sparpläne beantwortet (11 b, 11 c offen) · **E-228** — eine Wechselmail für alle drei Pläne, Inhalt um den Fakt je Asset erweitert (keine neue Ausnahme) · **E-234/E-235** *„Geltung je Asset (Frage 11)“* — der Zeitpunkt für ETH/SOL ist durch „Legt fest“ unten gebunden, das Ob bleibt 11 c.
+**Legt fest (für 11 c):** gibt 11 c den Zusatzgeld-Hinweis auch für ETH/SOL, kommen „bereithalten“/„einsetzen“ dort zum **BTC-Zeitpunkt**
+(E-234) — **ob** er für ETH/SOL gilt, bleibt 11 c. K1 je Asset bleibt 11 b.
+**Offen:** **11 b** (K1 je Asset) · **11 c** (Zusatzgeld je Asset) · Topf je Asset oder gemeinsam (Rest von Frage 10, später) · die Größen
+des Fakts je Asset und ob er auch auf die Statusseite kommt (beim Bau) · Datenlage am NB für „eigenes Hoch/Tief des Zyklus“ — Betriebskopie
+500 T, wie die q-Geschichte E-229; *nachgeschlagen 08.12., nur lesend:* Zyklushoch SOL 18.01.2025, ETH 22.08.2025, BTC 06.10.2025 — das
+SOL-Hoch liegt schon heute mehr als 500 T zurück ·
+Prüfmaßstab (Frage 12).
+
+*Gegenprüfung 08.12. eingearbeitet:* Rückverweis und Eintrag E-228; „späteres“ Tief 29.12.2022; Vorbehalt als Lesart; E-234/E-235
+unter „beantwortet“; Regel 3; Statusseite beim Bau; Zyklushochs und 500-T-Grenze nachgeschlagen.
+Nicht gewählt: G1 ohne Fakt je Asset · G2 eigene Lage je Asset · G3 Zone BTC, Bestätigung eigener Sturz · G4 nur BTC bedingt · G5 BTC und
+ETH bedingt, SOL unbedingt · G0 zurückstellen.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **11 b** (K1 je Asset), dann 11 c, Frage 12, die Zellen; Töpfe später.
+
+*(11 b entschieden in E-237: K1 für BTC, K2 für ETH und SOL, je ein Zehntel des eigenen Bestands, mit offenem Vorbehalt in jeder Mail.)*
+
+# E-237 · N Frage 11 b: K1 für BTC, K2 für ETH und SOL — mit offenem Vorbehalt in jeder Mail (V3+) (08.12.2026)
+
+Nutzer 08.12.: *„ok V3 mit Vorbehalt - bin der Meinung der Rückkauf ist mir zu riskant wenn es darum geht zu früh zu verkaufen.“* · vorher
+*„Wäre eher für V3 - welche Nachteile ergeben sich daraus, wo wäre der Vorteil von V1?“* · Vorlage: Scheideweg-Voranalyse §27.16, 11 b samt
+Nachtrag zur Nutzerfrage (gegengeprüft; meine erste Empfehlung V1 aus dem Aufbau, nach der Gegenprüfung des Nachtrags V3+). *Lesart:*
+„V3 mit Vorbehalt“ = Option V3+ des Nachtrags.
+
+**Entschieden — V3+ (von 7):**
+- **BTC:** der K1-Hinweis wie E-232 (scharf nach Überhitzung, Fall unter 0,85 / 0,75 / 0,65; Schwelle ≥ oder > 0,90 beim Bau).
+- **ETH und SOL:** der **K2-Hinweis** (Spot §12.8): scharf, sobald das **BTC-q** in diesem Zyklus 0,80 erreicht; *„Überhitzung lässt nach —
+  Teilverkauf erwägen“* beim Fall **0,10 / 0,20 / 0,30 unter das Zyklushoch von q**; jede Stufe einmal je Zyklus, wieder scharf erst nach einer
+  Zone (q ≤ 0,20). Auslöser bleibt die **BTC-Lage** (E-236) — zwei Schwellen aus derselben Lage.
+- **„Je ein Zehntel“** bezieht sich auf den **eigenen Bestand je Asset** (frei + gestakt), wie gemessen (§12.3). Kein Betrag in Euro, keine
+  Ausführung — Verkauf entscheidet der Nutzer.
+- **Ort:** Mail mit Vorbehalt + Statusseite, wie E-232 — **Erweiterung der Ausnahme E-232** um die K2-Anlässe für ETH/SOL. Je Regel höchstens
+  drei Hinweise je Zyklus (drei Stufen); fallen K1- und K2-Stufen auf einen Tag, eine Sammelmail. Mailtage je Zyklus damit bis zu sechs (2021
+  wären es vier gewesen — Signaltage 21.01., 15.05., 16.05., 19.05., ausgeführt jeweils am Folgetag).
+- **Vorbehalt in jeder K2-Mail** (der Nutzer hat V3 ausdrücklich *mit Vorbehalt* gewählt): (a) **zweiter Blick**, insgesamt **nicht stimmig**;
+  das Vorab-Kriterium (BTC **und** ETH) ist erst nach dem Ergebnis je Asset aufgeteilt — ETH allein 5 von 5, SOL Auskunft 4 von 4; die Starts
+  sind nicht unabhängig (alle enthalten 2024–26); die ETH-Höhe 1,86 (Start 2017) beruht auf **einem** Verkauf (30.01.2018); (b) der Vorteil 2024–26 kam aus der **Schwäche von ETH/SOL gegen BTC**, nicht aus dem
+  Zeitpunkt — an denselben Tagen kostete K2 bei BTC 2–7 % Stück; (c) **früh verkauft:** K2 verkaufte ETH 01/2017 bei rund 10 $ und SOL 01/2021
+  bei rund 3 $, beide stiegen danach um ein Vielfaches — **ob billiger zurückgekauft werden kann, ist offen**; das Risiko trägt der Nutzer
+  (Nutzerhinweis unten); dazu das **unfertige Ende** — am Stichtag warteten bei ETH 9 %, bei SOL 30 % des Eingezahlten (Median der Starts) auf
+  den Rückkauf (Rest nach 12 Monaten, Frist 06.02.2027); (d) **Regel 3 offen:** die **Nähe zum Asset-Vorurteil bleibt**, weil der Vorteil im ETF-Markt aus relativer Schwäche
+  von ETH/SOL kam; 2017/18 und 2021 lag K2 auch ohne sie vorn. Gemessen war die BTC-Lage mit der **früher auslösenden Schwelle 0,80** bei
+  ETH/SOL in jedem Start ≥ K1, mit Rückkauf und mit Entnahme. Datenstand: bis 04.10. bzw. SOL 20.09.2026. Genauer Text beim Bau.
+- **Heute-Stufe:** Bewertung — kein Auslöser; Ziel-Stufe und Muss/Soll/Kann beim Füllen (E-223). Keine Messung in P2 (E-216), vorwärts nach
+  dem Bau (E-200 B).
+
+**Nutzerhinweis zum Rückkauf** (wörtlich oben; *Lesart, nicht entschieden*): der **Rückkauf** nach einem frühen Verkauf ist dem Nutzer
+**zu riskant** — der Hinweis soll das Risiko des zu frühen Verkaufs nicht kleinreden. Daraus folgt hier nur der Vorbehalt (c). *Zweite Lesart,
+ebenso naheliegend:* der Vorbehalt richtet sich gegen das **frühe Verkaufen an sich** — K2 verkauft früher und öfter (neun statt fünf
+Verkaufstage seit 2017) und hängt stärker am Rückkauf. Dann spräche der Satz eher gegen K2; der Nutzer hat V3 trotzdem gewählt. Für beide
+Lesarten hält die Wahl: auch mit **Entnahme** statt Rückkauf liegt K2 bei ETH/SOL in jedem Start ≥ K1 (dK2 ETH 0,92–1,02 gegen dK1 0,91–1,00;
+SOL 0,97–1,09 gegen 0,87–1,00). **Nachgefragt 08.12.** (Nutzer: *„ich meine früh verkaufen und dann wieder einsteigen - das kann meines erachtens nur sinn machen, wenn der Markt eine offensichtliche schwächephase z.B. nur ein kurzer black swan, sonstiges Ereignis "voerher" kennt und dann wieder weiter unten einsteigt. Als problematisch sehe ich einen zu frühen verkauf und dann wiedereinstieg. Wie siehst du das ?“*): gemeint ist **Verkaufen und Wiedereinsteigen** — sinnvoll nur, wenn man
+eine Schwächephase vorher kennt; problematisch ist der **zu frühe Verkauf mit** späterem Wiedereinstieg. **Teilweise geklärt (Lesart):** offen
+bleibt, ob den Nutzer eher der frühe Verkauf oder der Rückkauf stört. Gemessen **repariert der Rückkauf in der Zone** den frühen Verkauf (BTC K1
+Start 2015: 0,99 mit Rückkauf, 0,66 mit Entnahme) — eine Entnahme schreibt ihn fest. **E-237 bleibt (E-238, R1)**; der Hinweis geht als Eingang in
+Frage 10 (§27.16, Nachtrag 2). **Für Frage 10
+vorgemerkt:** ob überhaupt ein Rückkauf-Hinweis kommt (E-69 Rückkauf in der Zone) oder der Erlös als **Entnahme** gilt (dK2 ETH 0,92–1,02,
+SOL 0,97–1,09; dK1 BTC bis 0,66), und welches Gewicht der Rückkauf in den Zahlen der Mail bekommt — beide Lesarten gleichwertig vorlegen. Der Hinweis trifft auch den **K1-Vorbehalt aus E-232** (*„samt Rückkauf … nie spürbar
+schlechter“* stützt sich auf den Rückkauf) — für den Mailtext und Frage 10 vorgemerkt.
+
+**Ändert / beantwortet:** **E-232** — K1 gilt nur noch für **BTC**; offen *„auf welchen Bestand sich ‚je ein Zehntel‘ bezieht, eigener Hinweis
+für ETH/SOL“* beantwortet (eigener Bestand; ETH/SOL mit K2); die Ausnahme von E-223 erweitert; die Grenze *„höchstens drei je Zyklus“* gilt jetzt **je Regel** (K1 drei, K2 drei, zusammen bis
+zu sechs Mailtage — in V3+ stand „eigene Grenze beim Bau“, hier festgelegt) · **E-236** offen *„K1 je Asset“* beantwortet.
+**Offen:** Rückkauf oder Entnahme samt Erlös/Topf (**Frage 10**, mit dem Nutzerhinweis oben) · Fakt je Asset auch in der K1/K2-Mail (wie
+E-236, beim Bau) · Schwelle K1 ≥ oder > 0,90 (beim Bau) · Datenlage am NB: q-Geschichte samt **Zyklushoch von q** (wie E-229/E-232) · **11 c**
+(Zusatzgeld je Asset) · Prüfmaßstab (**Frage 12**).
+
+*Gegenprüfung 08.12. eingearbeitet:* Regel 3 offen statt erledigt; Grenze je Regel unter „Ändert“; Rückverweise in E-223, E-69, E-148;
+zweite Lesart des Nutzersatzes; „V3 mit Vorbehalt“ = V3+ als Lesart; Signaltage; ETH 1,86 ein Verkauf; unfertiges Ende; Datenstand; K1-Vorbehalt
+aus E-232 für Frage 10 vorgemerkt.
+Nicht gewählt: V1 K1 für alle drei (meine erste Empfehlung) · V3 ohne ausdrücklichen Vorbehalt · V2 nur BTC · V5 BTC und ETH · V6 K2 nur
+Statusseite · V0 zurückstellen. *Erwogen, nicht vorgelegt:* K2 für alle drei; Zehntel des Kern-Gesamtwerts; eigenes q je Asset.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **11 c** (Zusatzgeld je Asset), dann Frage 12, die Zellen; Töpfe später.
+
+*(Nach dem Nutzerhinweis zu „früh verkaufen und wieder einsteigen“ bestätigt: E-238 — E-237 bleibt, Rückkauf oder Entnahme bleibt für Frage 10 gleichwertig offen.)*
+
+# E-238 · N Frage 11 b, Nachtrag 2: E-237 bleibt — Rückkauf oder Entnahme bleibt für Frage 10 gleichwertig offen (R1) (08.12.2026)
+
+Nutzer 08.12.: *„R1 E-237 bleibt“* · Anlass: Nutzerhinweis nach E-237 (*„ich meine früh verkaufen und dann wieder einsteigen … Als
+problematisch sehe ich einen zu frühen verkauf und dann wiedereinstieg. Wie siehst du das ?“*) · Vorlage: Scheideweg-Voranalyse §27.16,
+Nachtrag 2 (gegengeprüft; meine erste Fassung hatte Entnahme empfohlen und das Nutzerwort zu bequem gelesen — berichtigt, Empfehlung R1).
+
+**Entschieden — R1 (von 3):**
+- **E-237 bleibt unverändert:** K1 für BTC, K2 für ETH und SOL, je ein Zehntel des eigenen Bestands, Vorbehalt (a)–(d) in jeder K2-Mail.
+- **Rückkauf oder Entnahme bleibt für Frage 10 gleichwertig offen** — wie in E-232 und E-237 vorgemerkt (der Rückkauf in der Zone nach E-69
+  ist eine der beiden Möglichkeiten); nichts wird vorweggenommen.
+- **Der Nutzerhinweis geht als Eingang in Frage 10**, samt der Sicht aus Nachtrag 2 (*Fachmeinung auf gemessenen Fakten, keine neue
+  Messung, nicht entschieden*): (i) Verkauf mit Wiedereinstieg sind zwei Zeitpunkt-Wetten, Vorwissen über Schwächephasen gibt es nicht
+  (Black Swan nicht messbar; Befund 2.599 nur übertragen); (ii) gemessen hat aber gerade der Rückkauf in der Zone die frühen Verkäufe
+  repariert — regelbasiert, ohne Vorwissen (BTC K1 Start 2015: 0,99 mit Rückkauf,
+  0,66 mit Entnahme; ETH K2 Start 2017: 1,86 gegen 0,92); mit Entnahme schlägt K1 bei BTC das Halten in keinem Start; (iii) das Risiko des
+  Rückkaufs ist, dass nach einer Überhitzung **keine Zone** kommt — dann wird nach 12 Monaten womöglich teurer gekauft; (iv) ein Erlös im Topf
+  „bereithalten/einsetzen“ (E-231, E-233–E-235) wäre ein verdeckter Rückkauf; (v) *Folgerung, beide Seiten:* stört den Nutzer eher **der
+  frühe Verkauf**, passen weniger und spätere Verkaufshinweise (V1-artig); stört ihn eher **der Wiedereinstieg**, kostet die Entnahme genau
+  dort, wo zu früh verkauft wurde. Welche Lesart gilt, bleibt offen.
+- **Bewusst hingenommen:** K2 verkauft für ETH/SOL früher und öfter (neun statt fünf Verkaufstage seit 2017) — genau das, was der Nutzer
+  problematisch nennt. Vorbehalt (c) in E-237 nennt die frühen Verkäufe; „öfter“ (neun statt fünf) beim Bau in den Mailtext.
+
+**Ändert:** nichts an E-237 und E-69 in der Sache; in E-237 „Geklärt“ → „Nachgefragt“ + „Teilweise geklärt (Lesart)“, Ausgang „E-237 bleibt
+(E-238, R1)“; Einschübe in E-69 und E-232.
+**Offen:** Rückkauf oder Entnahme samt Erlös/Topf und Gewicht des Rückkaufs in den Zahlen der Mail (**Frage 10**, beide gleichwertig
+vorlegen; der K1-Vorbehalt aus E-232 stützt sich auf den Rückkauf) · **11 c** (Zusatzgeld je Asset) · Prüfmaßstab (**Frage 12**).
+Nicht gewählt: R2 11 b neu vorlegen (V1/V2/V5) · R3 Entnahme schon jetzt vormerken (ändert E-69, schreibt den frühen Verkauf fest).
+*Gegenprüfung 08.12. eingearbeitet:* E-69-Einschub ohne vorweggenommene Lesart; Sicht als Fachmeinung gekennzeichnet, beide Seiten der
+Folgerung (v); „vorgemerkt“ in E-232/E-237 statt E-69; Vorbehalt (c) nennt nur die frühen Verkäufe; Einschub E-232.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **11 c** (Zusatzgeld je Asset), dann Frage 12, die Zellen; Töpfe später.
