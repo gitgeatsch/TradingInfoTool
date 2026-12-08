@@ -1,0 +1,51 @@
+Regeltage: 2015-01-13, 2015-01-14, 2015-01-16, 2015-08-18, 2020-03-13, 2020-03-14, 2020-03-15, 2020-03-16, 2020-03-17, 2020-03-18, 2022-06-13, 2022-06-14, 2022-06-15, 2022-06-16, 2022-06-17, 2022-06-18, 2022-11-08, 2022-11-09, 2026-06-05, 2026-06-06
+SOL Zeilen 2232 2020-08-11 bis 2026-09-20
+Daten bis: BTC 2026-10-04 ETH 2026-10-04 SOL 2026-09-20
+
+Bestaetigung 2015-01-13 (Regeltage im Cluster: 3, bis 2015-01-16)
+  BTC ab t   224 | Min 365T -22 % (+1 T) | x180 1,39 | x365 1,93
+  BTC ab t+1 176 | Min 365T +0 % (+0 T) | x180 1,67 | x365 2,45
+  ETH ab t   —
+  ETH ab t+1 —
+  SOL ab t   —
+  SOL ab t+1 —
+
+Bestaetigung 2015-08-18 (Regeltage im Cluster: 1, bis 2015-08-18)
+  BTC ab t   218 | Min 365T -3 % (+6 T) | x180 1,86 | x365 2,63
+  BTC ab t+1 227 | Min 365T -7 % (+5 T) | x180 1,76 | x365 2,52
+  ETH ab t   1,08 | Min 365T -61 % (+64 T) | x180 4,76 | x365 9,96
+  ETH ab t+1 1,24 | Min 365T -66 % (+63 T) | x180 4,16 | x365 8,67
+  SOL ab t   —
+  SOL ab t+1 —
+
+Bestaetigung 2020-03-13 (Regeltage im Cluster: 6, bis 2020-03-18)
+  BTC ab t   5.628 | Min 365T -11 % (+3 T) | x180 1,82 | x365 10,89
+  BTC ab t+1 5.145 | Min 365T -3 % (+2 T) | x180 2,01 | x365 11,64
+  ETH ab t   135 | Min 365T -18 % (+3 T) | x180 2,61 | x365 14,30
+  ETH ab t+1 122 | Min 365T -10 % (+2 T) | x180 3,01 | x365 15,35
+  SOL ab t   —
+  SOL ab t+1 —
+
+Bestaetigung 2022-06-13 (Regeltage im Cluster: 6, bis 2022-06-18)
+  BTC ab t   22.316 | Min 365T -29 % (+149 T) | x180 0,77 | x365 1,16
+  BTC ab t+1 22.073 | Min 365T -29 % (+148 T) | x180 0,77 | x365 1,14
+  ETH ab t   1.192 | Min 365T -17 % (+5 T) | x180 1,06 | x365 1,46
+  ETH ab t+1 1.206 | Min 365T -18 % (+4 T) | x180 1,05 | x365 1,37
+  SOL ab t   28,60 | Min 365T -66 % (+199 T) | x180 0,47 | x365 0,53
+  SOL ab t+1 29,59 | Min 365T -67 % (+198 T) | x180 0,45 | x365 0,49
+
+Bestaetigung 2022-11-08 (Regeltage im Cluster: 2, bis 2022-11-09)
+  BTC ab t   18.521 | Min 365T -15 % (+1 T) | x180 1,55 | x365 1,93
+  BTC ab t+1 15.758 | Min 365T +0 % (+0 T) | x180 1,76 | x365 2,33
+  ETH ab t   1.332 | Min 365T -18 % (+1 T) | x180 1,43 | x365 1,42
+  ETH ab t+1 1.093 | Min 365T +0 % (+0 T) | x180 1,69 | x365 1,94
+  SOL ab t   24,38 | Min 365T -60 % (+51 T) | x180 0,89 | x365 1,77
+  SOL ab t+1 14,08 | Min 365T -32 % (+50 T) | x180 1,46 | x365 3,22
+
+Bestaetigung 2026-06-05 (Regeltage im Cluster: 2, bis 2026-06-06)
+  BTC ab t   60.908 | Min 365T -4 % (+25 T) | x180 n.v.(121T) | x365 n.v.(121T)
+  BTC ab t+1 60.772 | Min 365T -4 % (+24 T) | x180 n.v.(120T) | x365 n.v.(120T)
+  ETH ab t   1.577 | Min 365T -1 % (+1 T) | x180 n.v.(121T) | x365 n.v.(121T)
+  ETH ab t+1 1.565 | Min 365T +0 % (+0 T) | x180 n.v.(120T) | x365 n.v.(120T)
+  SOL ab t   63,64 | Min 365T -2 % (+1 T) | x180 n.v.(107T) | x365 n.v.(107T)
+  SOL ab t+1 62,20 | Min 365T +0 % (+0 T) | x180 n.v.(106T) | x365 n.v.(106T)

@@ -3346,3 +3346,313 @@ ergänzt; verdeckter Rückkauf über den Topf; Befund 2.599 als Übertragung; �
 
 **Entschieden 08.12.2026:** **R1** (Nutzer: *„R1 E-237 bleibt“*) → **E-238**. E-237 bleibt; Rückkauf oder Entnahme bleibt für Frage 10 gleichwertig
 offen, der Nutzerhinweis und die Sicht oben gehen dort als Eingang ein. Weiter mit **11 c** (Zusatzgeld je Asset).
+
+### 27.17 N, Frage 11 c — gilt der Zusatzgeld-Hinweis auch für ETH und SOL, und wie verteilt? (Vorlage 08.12.2026, gegengeprüft; 11 c → E-239, Verteilung L1 → E-240, Schwelle Paket A → E-241)
+
+*In Klartext:* Am Boden legt das System **zusätzliches Geld von außen** nahe (E-233) — „bereithalten“ beim Eintritt in die Zone,
+„einsetzen“ an der Kapitulationsbestätigung (E-234), beides zum **BTC-Zeitpunkt** (E-236). Offen ist: **worauf** zeigt „einsetzen“ —
+nur BTC, alle drei, und in welchem Verhältnis? Das System nennt weiter **keinen Betrag** und führt nichts aus.
+
+*Was zu 11 c feststeht:*
+- **„bereithalten“ ist asset-neutral** (*Lesart*): bereitgestellt wird Fiat auf der Börse (E-234: *„Fiat auf der Börse“*), noch kein Asset.
+  11 c betrifft im Kern **„einsetzen“** — aber *wie viel* Fiat du bereitstellst, hängt mit 11 c zusammen (nur BTC = eher weniger); die Mail
+  „bereithalten“ sollte deshalb sagen, für welche Assets „einsetzen“ später gilt. Ob K2-Erlöse aus ETH/SOL (E-237) als dasselbe Fiat bereitliegen,
+  grenzt Frage 10 vom „Geld von außen“ ab.
+- **Zeitpunkt gebunden:** gilt der Hinweis für ETH/SOL, dann zum BTC-Zeitpunkt (E-236 „Legt fest“) — in der **Wechselmail „Maximum“**, die
+  alle drei Sparpläne umstellt und je Asset den eigenen Stand als Fakt zeigt (E-235, E-236). E-236 legt **nur den Zeitpunkt** fest; **ob** der
+  Hinweis für ETH/SOL gilt, ist 11 c. **Wo die gesammelten Pause-Raten liegen** (je Asset oder gemeinsam) ist **offen** — Topf-Frage, Rest
+  von Frage 10 (E-236 offen; E-231: *wo das Geld wartet, entscheidet der Nutzer*). 11 c entscheidet sie nicht.
+- **Dein Aufbau heute** (E-148, 26.10.): *„bin noch nicht bei 70/20/10 verhältnis - aktuell einmal pro monat einen kleinen betrag pro
+  asset, …“*. Das Zielverhältnis 70/20/10 (E-69) ist beschlossen; der **Bau** wurde durch E-148 ersetzt, *„monatlich gleicher Betrag“*
+  durch E-227 geändert; der **Ausgleich über die Raten** ist **nicht gebaut** (E-148).
+- **Was das System über dein Verhältnis wissen kann:** der **Bestand je Asset** (frei + gestakt) ist bekannt (E-237). Die Bitpanda-API
+  liefert je Kauf das Merkmal **`is_savings`** (Sparplan-Kauf; `api/bitpanda.py`), heute nur im Handskript `extract_bitpanda_transaktionen.py`
+  gelesen, im Betrieb nicht gespeichert — das **Verhältnis deiner Sparplan-Käufe** wäre damit als **Fakt ableitbar**. *Datenvorbehalt:*
+  die alte Bitpanda-API endet am 31.01.2027 (E-207).
+- **Gemessen, verwandt** (E-233, Spot §8.9/§8.11) — ⚠️ **mit der ETH-eigenen A-Zone**, nicht mit der BTC-Lage, die E-236 entschieden hat:
+  ein Euro in der Zone gegen einen Euro an beliebigen Tagen (F2-H1, 180 T / 365 T) seit 2017 BTC +19 / +9 Pp (Rang 0,65 / 0,60, nicht
+  gestützt), ETH −69 / −244 Pp (0,33 / 0,23) — das ETH-Minus kommt vor allem aus der **zu frühen ETH-Zone 2018** auf kurzer Vorgeschichte;
+  **ab 2019 war ETH mit eigener Zone unauffällig** (+0 / −29 Pp, §8.9). Ab 2023 nur Auskunft (BTC +37 / +67, ETH +71 / +6 Pp). Fallendes
+  Messer (weitere −20 % nach dem Zoneneintritt): BTC 2 von 4, ETH 8 von 11 (eigene Zone); gestützt nur: nach 365 T meist über dem Einstieg
+  (BTC 3 von 4, ETH 6 von 9, F2-H2). **Mit BTC-Klima** (F3): ETH gegen DCA 4 von 8 Startjahren — **nicht stimmig, wie BTC** (§27.16).
+  **SOL:** keine Klima-Messung.
+- **Beschreibung nach dem Blick, keine Messung** (08.12., nur lesend; `Rechenkern_02_10/zusatzgeld_je_asset_11c.py` / `.txt`; Regel E-229
+  unverändert aus dem Skript zu §27.14; Kurse bis 04.10. bzw. SOL 20.09.2026; eine zweite Instanz hat alle Werte unabhängig nachgerechnet:
+  gleich). Je **Bestätigung** (neuer Hinweis nach mehr als 30 T ohne Regeltag), **ab dem Schlusskurs des Folgetags t+1** — der früheste
+  handelbare Kurs (Spot §8.8: *„Jeder Kauf erfolgt zum Schlusskurs von t+1“*): weiteres Minimum in 365 T · Kursfaktor nach 365 T —
+
+  | Bestätigung (t) | BTC | ETH | SOL |
+  |---|---|---|---|
+  | 13.01.2015 | +0 % · ×2,45 | — | — |
+  | 18.08.2015 *(an keinem Boden)* | −7 % · ×2,52 | −66 % · ×8,67 *(ETH drei Wochen alt)* | — |
+  | 13.03.2020 | −3 % · ×11,64 | −10 % · ×15,35 | — |
+  | 13.06.2022 *(Gegenfall)* | −29 % · ×1,14 | −18 % · ×1,37 | **−67 %** · **×0,49** |
+  | 08.11.2022 | +0 % · ×2,33 | +0 % · ×1,94 | −32 % · ×3,22 |
+  | 05.06.2026 *(Gegenfall, vorläufig)* | −4 % · n. v. | +0 % · n. v. | +0 % · n. v. *(nur 106–120 T Daten)* |
+
+  ⚠️ **Die Zahlen hängen an einem Tag:** ab dem Kurs **des Bestätigungstags t** (nicht handelbar, die Bestätigung kennt man erst nach dem
+  Schluss) stehen 2015-01 BTC −22 % · ×1,93, 2022-11 BTC −15 % · ×1,93, ETH −18 % · ×1,42, **SOL −60 % · ×1,77** (FTX: SOL −42 % vom 08. auf
+  den 09.11.2022). *Lesart (beschreibend):* **kein Asset liegt durchgehend vorn** — 2020 und 2022-06 ETH vor BTC; 2022-11 je nach Tag
+  BTC oder SOL vorn. **SOL fiel 2022 nach der ersten BTC-Bestätigung um weitere 67 %**, nach der zweiten um 32 % — beide Minima am selben Tag
+  (29.12.2022, 50 T nach dem BTC-Tief): **ein Bärenmarkt, ein Tief, n = 1**. ETH fiel danach um bis zu 18 %, ähnlich BTC. Kein Befund.
+
+*Möglichkeiten — eine Entscheidung; was du merkst · Wirkung · Nachteil:*
+- **Z1 (Empfehlung, aus Aufbau und Vorentscheidungen, nicht aus Messung) — alle drei, im Verhältnis deiner eigenen Sparpläne.** *Was du
+  merkst:* die Wechselmail „Maximum“ sagt *„Zusatzgeld einsetzen — verteilt wie deine Sparpläne BTC/ETH/SOL“* und nennt das Verhältnis als
+  **Fakt** (abgeleitet aus deinen Sparplan-Käufen, `is_savings`; solange nicht gebaut oder nach dem 31.01.2027 nicht lieferbar: nur der
+  Wortlaut), darunter je Asset der Stand (E-236). *Wirkung:* folgt deiner tatsächlichen Aufteilung — heute je Asset ein kleiner Betrag, mit
+  70/20/10 dann diese; **das System reiht kein Asset** (Regel 3), die Aufteilung kommt von dir; Regel 2 nicht berührt. *Nachteil:* der
+  SOL-Anteil trägt das tiefere Nachfallen (2022, n = 1); ohne abgeleitetes Verhältnis kann der Prüfmaßstab (Frage 12, E-233 *„je Euro
+  nachrechenbar“*) das Zusatzgeld nur über deinen **Eintrag je Asset** zuordnen; die Ableitung braucht Bau und hängt an der Bitpanda-API.
+- **Z2 — alle drei nach deinem Bestand je Asset** (symmetrisch zu E-237, *„je ein Zehntel des eigenen Bestands“*). *Wirkung:* das System kennt
+  die Zahl schon; erhält deine heutige Gewichtung. *Nachteil:* friert die Gewichtung ein, die du nach E-148 erst aufbaust; nach einem
+  Bärenmarkt hat das stärker gefallene Asset den kleineren Anteil — es bekommt **weniger**.
+- **Z3 — alle drei im Zielverhältnis 70/20/10 (E-69).** *Wirkung:* schiebt den Aufbau Richtung Ziel; klare Zahl. *Nachteil:* du bist laut
+  E-148 noch nicht dort — die Mail nennt ein Verhältnis, das du heute nicht führst; nimmt vorweg, wann du 70/20/10 erreichen willst.
+- **Z4 — Ausgleich auf 70/20/10:** zuerst in das Asset, das am weitesten unter seinem Zielanteil liegt. *Wirkung:* „nachfüllen“ ohne
+  Asset-Urteil, wie der Ausgleich in E-69; *Lesart:* aus dem Zielverhältnis heraus träfe das nach einem Bärenmarkt meist das stärker
+  gefallene (2022: ETH/SOL) — du startest aber nicht im Zielverhältnis. *Nachteil:* der Ausgleich ist **nicht gebaut** (E-148); nimmt die
+  Ausgleichs- und Topf-Frage aus Frage 10 vorweg; bündelt das Geld womöglich dort, wo am stärksten nachgefallen wurde (SOL 2022-06: ×0,49).
+- **Z5 — gleich verteilt, je ein Drittel.** *Wirkung:* einfach, ohne Verhältniszahl, kein Asset-Urteil. *Nachteil:* passt weder zu deinem
+  Aufbau noch zu 70/20/10; gibt SOL denselben Anteil wie BTC.
+- **Z6 — ein Hinweis ohne Aufteilung, mit Stand je Asset; die Aufteilung entscheidest du.** *Wirkung:* nichts vorgegeben. *Nachteil:* die
+  Handlung bleibt halb offen („wohin?“) — schwächer gegen *„jede Mail eine Handlung“*; Zuordnung für Frage 12 nur über Eintrag.
+- **Z7 — nur BTC.** *Wirkung:* einfach; meidet das SOL-Nachfallen 2022. *Nachteil:* 2020 und 2022-06 lag ETH vorn; nahe am
+  **Asset-Vorurteil** (Regel 3), wenn ETH/SOL dauerhaft ausgeschlossen bleiben; die ETH-Messung gegen die Zone betrifft die ETH-eigene Zone,
+  nicht die BTC-Lage.
+- **Z8 — BTC und ETH, SOL nicht.** *Wirkung:* lässt das stärkste Nachfallen weg. *Nachteil:* SOL aus **einem** Tief (n = 1, FTX)
+  ausgeschlossen — Regel 3; für SOL gibt es keine Klima-Messung, weder dafür noch dagegen.
+- **Z0 — zurückstellen bis zu den Töpfen (Rest von Frage 10).** *Wirkung:* entscheidet zusammen mit „ein oder zwei Töpfe“. *Nachteil:* bis
+  dahin sagt „einsetzen“ nicht, wohin; die Töpfe kommen laut dir *„viel später“*.
+
+*Erwogen, nicht vorgelegt:* ein eigener Zeitpunkt je Asset (durch E-236 „Legt fest“ ausgeschlossen) · Gewichtung nach dem Fakt je Asset,
+etwa dem Rückgang vom eigenen Hoch (ein Fakt als Auslöser — Regel 4; eine neue Regel nach dem Blick — E-63).
+
+*Für alle:* **Vorbehalt aus E-233** im Hinweis, bei ETH/SOL ergänzt um den **Stand je Asset** und das Nachfallen (SOL 2022, n = 1); **kein
+Betrag**, keine Ausführung; Heute-Stufe **Bewertung**. Gemessen wird in P2 nicht (E-216). Ob „einsetzen“ einmal je Episode oder je
+Bestätigung kommt, und wo Pause-Raten und Zusatzgeld liegen (Töpfe), bleibt Frage 10. **Kein Code, Betrieb unverändert.**
+
+*Gegenprüfung 08.12. (11 c) eingearbeitet:* ETH-Messung als ETH-eigene Zone gekennzeichnet, F3 ergänzt, ab 2019 unauffällig; Pause-Raten
+je Plan als offene Topf-Frage statt feststehend; Tabelle ab t+1 (handelbar), Werte ab t als Abhängigkeit vom Tag; SOL n = 1 statt 2;
+Z5-alt „weicht von E-236 ab“ gestrichen (E-236 legt nur den Zeitpunkt fest); „Verhältnis kennt nur der Nutzer“ berichtigt (`is_savings`,
+Bestand; E-207); Optionen Bestand und Drittel ergänzt, „erwogen“; E-233-Zahlen vervollständigt; Folgen von „bereithalten asset-neutral“;
+Status 70/20/10 und Z4 als Lesart; E-148-Zitat mit „…“.
+
+**Entschieden 08.12.2026:** **Z1 abgewandelt** → **E-239** (Nutzer: *„ja wie Z1 - aber die Sparpläne aktuell sind 3 gleiche Beträge das soll so nicht sein - btc größte position aktuell eth und dann SOL, das Verhältnis soll grundsätzlich so bleiben. Einzig BTC soll zur kapitulation und tiefen bärenmarkt primär akkumuliert werden und dann eth, soll  - andere Altcoins nur selektiv, dies kann sich im laufe der nächsten Jahre (Bullenmarkt) ändern - stärker auf bestimmte altcoins wenn es der Markt zulässt.“*). „Zusatzgeld einsetzen“ zeigt **primär auf BTC, dann auf ETH**;
+**nicht** nach den heutigen gleichen Sparplan-Beträgen; die Positionen BTC > ETH > SOL, *„das Verhältnis soll grundsätzlich so bleiben“*.
+Kein Betrag; die Mail kennzeichnet die Gewichtung als **deine Vorgabe**. **Verteilung nachgefragt** (Nachtrag 2).
+
+*Nachtrag 2 — wie wird das Zusatzgeld verteilt, und was gilt für SOL? (eine Frage; Vorlage 08.12., gegengeprüft; **entschieden L1 → E-240**)*
+Mehrere Wörter sind mehrdeutig: *„… und dann eth, soll  - andere Altcoins nur selektiv“* — *„soll“* ist vermutlich **„SOL“**; *„das
+Verhältnis“* — das der **Positionen heute**, deiner **künftigen Sparpläne**, **70/20/10** oder nur die **Rangfolge**; *„primär“* —
+**Gewichtung**, **Reihenfolge** oder **Zeitpunkt** (BTC vor allem am Boden; so schon E-226: DCA *„primär in einem tiefen Bärenmarkt“*);
+*„Einzig“* — Abgrenzung gegen die *„anderen Altcoins“* oder **Mehrgewicht** für BTC. Je Lesart: *was du merkst · Wirkung · Nachteil*.
+- **L1 (Empfehlung, wenn „soll“ = SOL und „primär“/„Einzig“ als Zeitpunkt und Abgrenzung gegen Altcoins gelesen werden) — im Verhältnis
+  deiner Positionen** (Wert je Asset in Euro zum Tageskurs, Bestand frei + gestakt; = Z2). *Was du merkst:* *„Zusatzgeld einsetzen — primär BTC, dann ETH, dann SOL, im Verhältnis deiner Positionen (deine Vorgabe)“*, die
+  Anteile als Fakt aus dem Bestand, kein Betrag. *Wirkung:* BTC als größte Position bekommt am meisten — *„primär“*; das Verhältnis *„bleibt“*;
+  das System kennt die Zahl schon (E-237). *Nachteil:* friert die heutige Gewichtung ein — liegt sie neben 70/20/10 (E-69), zieht das
+  Zusatzgeld nicht Richtung Ziel; das stärker gefallene Asset bekommt nach einem Bärenmarkt anteilig weniger; SOL trägt anteilig das
+  Nachfallen (2022 ab der ersten Bestätigung −67 %, n = 1).
+- **L2 — BTC über seinem Anteil (Übergewicht am Boden), dann ETH, SOL zuletzt.** *Was du merkst:* *„… vor allem BTC, dann ETH, wenig SOL“*.
+  *Wirkung:* *„primär“* stärker als in L1; der BTC-Anteil wächst nach jedem Boden — gestützt, wenn *„Einzig“* Mehrgewicht meint;
+  *„grundsätzlich“* lässt diese Abweichung zu. *Nachteil:* das Verhältnis verschiebt sich zu BTC; *„über dem Anteil“* ist ohne Zahl unbestimmt (eine Zahl wäre eine neue Vorgabe von dir); die Beschreibung stützt den Vorrang nicht (2020, 2022-06
+  ETH vor BTC).
+- **L3 — „soll“ ist nicht SOL: nur BTC, dann ETH; SOL bekommt am Boden kein Zusatzgeld** (= Z8). *Was du merkst:* *„… zuerst BTC, dann
+  ETH“*, SOL nur als Fakt. *Wirkung:* das Nachfallen 2022 wird nicht verstärkt. *Nachteil:* der SOL-Anteil sinkt nach jedem Boden — gegen
+  *„das Verhältnis soll … so bleiben“*; die Erholung danach fehlt — mit Einschränkung: ×3,22 gilt ab dem Tag nach der **zweiten**
+  Bestätigung 2022 (ab dem Bestätigungstag ×1,77; kommt „einsetzen“ nur einmal je Episode, Frage 10, läge der Zeitpunkt am 13.06.2022: ×0,49);
+  Regel-3-nah, tragbar nur als **deine** Entscheidung.
+- **L4 — SOL zählt zu den „anderen Altcoins, nur selektiv“:** BTC, dann ETH fest; SOL nach eigenem Ermessen. *Was du merkst:* *„… primär BTC,
+  dann ETH; SOL nach deinem Ermessen“*, SOL mit Stand als Fakt. *Wirkung:* nichts für SOL festgelegt; passt zur Altcoin-Haltung. *Nachteil:* die
+  Handlung für SOL bleibt offen; SOL ist aber Kern (E-68, immer zugelassen).
+- **L5 — wie deine Sparpläne, nachdem du sie nach BTC > ETH > SOL eingestellt hast** (Z1 mit künftigen Beträgen; die wörtlichste Lesart von
+  *„ja wie Z1 - aber … 3 gleiche Beträge … soll so nicht sein“*). *Was du merkst:* *„… verteilt wie deine Sparpläne“*, das Verhältnis aus deinen
+  Sparplan-Käufen als Fakt. *Wirkung:* Zusatzgeld und Raten folgen derselben Aufteilung, die du selbst setzt. *Nachteil:* bis du die Sparpläne
+  änderst, gilt das gleiche Drittel; die Ableitung braucht Bau (`is_savings`) und hängt an der alten Bitpanda-API (endet 31.01.2027, E-207).
+- **L6 — im Zielverhältnis 70/20/10** (E-69; = Z3). *Was du merkst:* *„… 70/20/10“*. *Wirkung:* klare Zahl, BTC primär. *Nachteil:* laut E-148
+  bist du noch nicht dort — die Mail nennt ein Verhältnis, das du heute nicht führst.
+- **L0 — zurückstellen bis zu den Töpfen** (Frage 10). *Was du merkst:* „einsetzen“ ohne Verteilung. *Wirkung:* entscheidet mit den Töpfen.
+  *Nachteil:* bis dahin sagt „einsetzen“ nicht, wie verteilt; die Töpfe kommen *„viel später“*.
+*Erwogen, nicht vorgelegt:* Reihenfolge „erst BTC auffüllen, dann ETH“ — braucht ein Ziel zum Auffüllen und ist dann der Ausgleich (Z4).
+
+*Gegenprüfung 08.12. (E-239) eingearbeitet:* erste Fassung las *„soll“* nicht als SOL und empfahl „SOL kein Zusatzgeld“ aus einem gekürzten
+Zitat — berichtigt; „Verhältnis“ nicht auf „Rangfolge“ verkürzt; L-Optionen im gleichen Format; Einschränkungen zu ×3,22; L4 und L0 ergänzt. *Nachprüfung:* L5 (künftige Sparpläne), L6 (70/20/10),
+„primär“ als Zeitpunkt (E-226), „Einzig“ als mehrdeutig, L2 gestärkt, L1 Wert in Euro.
+
+**Entschieden 08.12.2026 (Nachtrag 2):** **L1 als Grundlage** → **E-240** (Nutzer: *„ja - L1 wie positionen - ich hätte gerne eine eigene dynamische Schwelle da meiner meinung nach nicht alle drei gleichzeitig bzw. unterschiedlich gekauft werden z.B. verhältnis nur der Kern - btc ca 70 -50%, eth 20-30, SOL 10 -20% - die restlichen Altcoin Positionen können z.B. sein Kern (btc,eth,sol) 35% und weitere Altcoins für den Kryptobereich. Das ist ca. der aktuelle Stand - btc als 70% Anteil für ganz krypto werde ich nicht schaffen hier müsste massiv mehr kapital in btc gehen und das wird sich im aktuellen Bullenmarkt u.U nihct finanziell ausgehen bzw. ist die Zeit für die Akkumulation zu gering.“*). Verhältnis = **Positionen** (Wert in Euro),
+SOL dabei, nur im Kern; Bänder BTC 50–70 / ETH 20–30 / SOL 10–20 % und Kern ca. 35 % des Kryptobereichs als **Beispiel**; wie die
+„eigene dynamische Schwelle“ L1 abwandelt, ist offen (Nachtrag 3).
+
+*Nachtrag 3 — die „eigene dynamische Schwelle“: Vorfrage, was soll sie steuern? (eine Frage; Vorlage 08.12., gegengeprüft, nichts entschieden)*
+
+*In Klartext:* Du möchtest — so lese ich es — am Boden nicht immer alle drei im festen Verhältnis kaufen. Vor der Form steht eine Vorfrage: soll die Schwelle
+die **Menge** steuern (wer wie viel bekommt), den **Zeitpunkt** je Asset (wann) oder beides? Entschieden wird jetzt **nur die Vorfrage**;
+die Formen je Antwort stehen darunter zur Orientierung. Das System nennt weiter **keinen Betrag**.
+
+*Wie die Wörter gelesen werden können:* *„eigene“* — eine eigene Schwelle nur für das Zusatzgeld, eine **je Asset** oder eine **von dir
+gesetzte** · *„dynamisch“* — (a) folgt den heutigen Anteilen gegen dein Band, (b) wandert mit der Marktphase, (c) folgt dem eigenen Stand je
+Asset, etwa dem Rückgang vom Hoch · *„nicht alle drei gleichzeitig bzw. unterschiedlich gekauft“* — beschreibend (die Tiefs kamen zu
+verschiedenen Zeiten) oder als Vorgabe; *„gleichzeitig“* zielt auf den **Zeitpunkt**, *„unterschiedlich“* auf die **Menge** · die BTC-Spanne
+ist fallend geschrieben (*„70 -50“*) — vielleicht eine Richtung, vielleicht nur Tippen.
+
+*Was feststeht:*
+- **Deine Bänder** (Beispiel): BTC 50–70, ETH 20–30, SOL 10–20 % des Kerns. Liegen ETH und SOL im Band, liegt BTC von selbst in 50–70
+  (umgekehrt nicht). **70/20/10 ist die BTC-schwerste Ecke**, 50/30/20 die BTC-leichteste.
+- **Die Anteile kennt das System** aus dem Bestand (Wert in Euro, E-237, L1). Eine Mengenregel über die Bänder ist eine **Rechnung**, keine
+  Bewertung — sie braucht keine Messung, aber Bau. *Abgrenzung zu Regel 4 (Lesart):* ein Anteil gegen **deine eigene Aufteilung** ist
+  Aufbau des Portfolios; ein Rückgang vom Hoch wäre verdeckt eine Aussage über das Potential (darum in §27.17 nicht vorgelegt). Formen, die
+  das stärker Gefallene auffüllen, wirken im Ergebnis aber ähnlich — bei der Form als Nachteil genannt.
+- **Ohne Betrag** (E-233) sagt jede Mengenform nur die **Richtung**, nicht wie weit: ob eine Lücke geschlossen oder überschritten wird, hängt
+  am Betrag. *Möglich:* du trägst den Betrag ein, die Statusseite rechnet die Aufteilung.
+- **Zeitpunkt heute:** die BTC-Lage für alle drei (E-236 „Legt fest“). Die Tiefs lagen 2018 und 2020 am selben Tag, **2022 ETH 144 T früher,
+  SOL 50 T später** (E-236); ab den BTC-Bestätigungen 2022 fielen (ab t+1, Tabelle oben) BTC bis −29 %, ETH bis −18 %, **SOL −67 % / −32 %**
+  (n = 1). „Nicht gleichzeitig“ ist also in **einem** Bärenmarkt beschrieben, nicht gemessen.
+- **Gemessen:** ETH mit **eigener** Zone (F2-H1) seit 2017 −69 / −244 Pp, ab 2019 unauffällig; ETH mit **BTC-Klima** (F3) gegen DCA 4 von
+  8 Startjahren, nicht stimmig — diese Messung trennt BTC-Lage und eigene Lage für ETH nicht (eigenes q 0,94–1,04, E-236); **SOL
+  ungemessen**. Ein eigener Zeitpunkt je Asset wäre eine **Bewertung** — nach der Stehregel *„eine Schwelle ist Messung“* zu messen; in P2
+  wird nicht gemessen (E-216), vorwärts erst nach dem Bau (E-200 B). **Ohne Messung entscheidbar sind die Menge und beim Zeitpunkt nur T3 (dein Ermessen); T1 unterstellt, dass ETH/SOL später
+  tiefer liegen, T2 ist eine eigene Lage — beide wären zu messen.**
+- **Deine Kapital- und Zeitgrenze** (E-240): jede Form, die das Zusatzgeld stark zu BTC zieht, läuft gegen sie.
+
+*Vorfrage — Möglichkeiten; was du merkst · Wirkung · Nachteil:*
+- **V1 (Empfehlung: ohne Messung entscheidbar, E-236 bleibt) — die Menge; der Zeitpunkt bleibt der BTC-Zeitpunkt (E-236).** *Was du
+  merkst:* weiter **ein** „einsetzen“-Hinweis in der Wechselmail „Maximum“; er nennt, wie das Zusatzgeld verteilt wird (Richtung, kein Betrag).
+  *Wirkung:* ohne Messung entscheidbar — es ist deine Aufteilung; E-236 bleibt; danach eine Frage zur Form (M1–M3). Den Zeitpunkt je Asset
+  merke ich als Eingang für die Messung nach P2 vor. *Nachteil:* dein erstes Wort *„gleichzeitig“* zielt auf den Zeitpunkt — V1 stellt genau das
+  zurück; ob dann wirklich nicht immer alle drei kaufen, hängt an der Form (bei M1 meist doch).
+- **V2 — der Zeitpunkt; die Menge nach L1.** *Was du merkst:* je nach Form „einsetzen“ für ETH/SOL an einem anderen Tag als für BTC.
+  *Wirkung:* trifft *„nicht gleichzeitig“*. *Nachteil:* T2 ist eine Bewertung ohne Messung (vor dem Betrieb zu messen), T1 stützt sich auf
+  eine Beschreibung mit n = 1; danach eine Frage zur Form (T1–T3). Mit T3 wäre V2 heute ohne Messung entscheidbar.
+- **V3 — beides.** *Wirkung:* deckt beide Wörter. *Nachteil:* zwei Folgefragen; die Zeitseite wie V2 (mit T3 ohne Messung).
+- **V4 — keine Regel, Band und Stand nur als Fakt in der Mail.** *Was du merkst:* die Mail zeigt je Asset den Anteil gegen dein Band,
+  verteilt nach L1; du entscheidest. *Wirkung:* außer dem Fakt nichts zu bauen. *Nachteil:* keine dynamische Schwelle — dein Wunsch
+  bliebe offen.
+- **V0 — zurückstellen bis zu den Töpfen und Zellen** (Frage 10). *Was du merkst:* „einsetzen“ nach L1 im festen Verhältnis. *Wirkung:*
+  entscheidet mit den Töpfen. *Nachteil:* die kommen laut dir *„viel später“*.
+
+*Zur Orientierung — die Formen je Antwort (jetzt nicht zu entscheiden; je Form: was sich gegen L1 ändert):*
+- **M1 — L1 innerhalb der Bänder:** nach Positionen; ein Asset **an oder über** seiner Obergrenze bekommt nichts, eines **unter** seiner
+  Untergrenze zuerst. *Gegen L1:* nur am Rand anders — die treueste Form. *Nachteil:* liegen alle im Band, werden **alle drei im festen
+  Verhältnis** gekauft — falls du das vermeiden willst; nach einem Absturz rutscht das stärker gefallene Asset unter die Untergrenze und
+  bekommt zuerst (2022: SOL) — gegen *„primär BTC“*, im Ergebnis eine Gewichtung nach dem Rückgang. Fallen ETH/SOL stärker, kann BTC die
+  Obergrenze 70 % erreichen — dann bekommt **BTC nichts**. *Unterfall:* nur die BTC-Grenzen beachten.
+- **M2 — am Boden auf 70/20/10 ausgleichen:** Geld an die Assets unter 70/20/10, anteilig zur Lücke. *Gegen L1:* **ersetzt** die
+  Verteilung nach Positionen — entspricht **Z4 und L6** (nicht gewählt, E-239/E-240); wählst du es, änderst du E-240. *Rechenbeispiel
+  (erfundene Zahlen):* Kern 60/25/15 → nur BTC liegt unter seinem Bodenziel → **alles an BTC**. *Nachteil:* solange ETH/SOL über 20/10 %
+  liegen, bekommt nur BTC etwas — **SOL kann über mehrere Böden leer ausgehen**, gegen *„SOL gehört dazu“*; zieht BTC hoch — gegen deine
+  Kapital- und Zeitgrenze; fallen ETH/SOL stärker, gehen die Lücken an sie; nimmt dein *„z.B.“* als feste Zahl.
+- **M3 — BTC zuerst bis 70 % des Kerns, danach nach L1.** *Gegen L1:* BTC-Vorrang bis zur Obergrenze. *Nachteil:* wie M2 meist nur BTC und
+  gegen die Kapitalgrenze; ETH/SOL erst ab BTC 70 %.
+- **T1 — ETH/SOL an späteren BTC-Bestätigungen derselben Episode:** erste Bestätigung BTC, weitere ETH/SOL (Menge nach L1 oder M1–M3).
+  *Wirkung:* bleibt beim BTC-Zeitpunkt (E-236 bleibt), keine neue Lage. *Nachteil:* Episoden mit nur einer Bestätigung (2020) lassen
+  ETH/SOL leer ausgehen; hängt an Frage 10 (*„einmal je Episode oder je Bestätigung“*); stützt sich nur auf 2022 (SOL −67 % nach der ersten,
+  −32 % nach der zweiten; n = 1) — ohne Messung nur deine Vorgabe.
+- **T2 — eigene Bestätigung je Asset:** „einsetzen“ für ETH/SOL am **eigenen** Sturz ≤ −3σ, solange BTC in der Zone ist (wie G3, in E-236
+  nicht gewählt). *Nachteil:* hebt E-236 „Legt fest“ für das Zusatzgeld auf; Bewertung ohne Messung (ETH gemischt, SOL ungemessen); bis zu
+  drei „einsetzen“-Mails (Erweiterung der Ausnahme von E-223).
+- **T3 — BTC am BTC-Zeitpunkt, ETH/SOL nach deinem Ermessen** mit dem Stand je Asset als Fakt. *Nachteil:* die Handlung für ETH/SOL bleibt
+  halb offen.
+
+*Erwogen, nicht vorgelegt:* Gewichtung nach dem Rückgang vom Hoch (ein Fakt als Auslöser — Regel 4, wie §27.17) · Staffelung nach festem
+Abstand, etwa ETH vier Wochen nach BTC (der Takt als Signalgeber — Regel 1) · eine Aufteilung, die mit der Marktphase wandert (eine
+Bewertung; der Marktzustand ist nicht vorab erkennbar; Eingang Sparplan und Spot Alt, zu messen).
+
+*Für alle:* **kein Betrag**; Vorbehalt aus E-233; *„deine Vorgabe“*; deine Zahlen bleiben **Beispiel**, bis du sie bei der Form bestätigst.
+Ob 70/20/10 Ziel bleibt, Sparplan-Höhen und Ausgleich über die Raten gegen die Bänder, K1/K2 gegen die Bänder (Frage 10) sind **nicht** Teil
+dieser Frage. Gemessen wird in P2 nicht (E-216). **Kein Code, Betrieb unverändert.**
+
+*Gegenprüfung 08.12. (Nachtrag 3) eingearbeitet:* meine erste Fassung empfahl den Ausgleich auf 70/20/10 (heute M2) — das las L1 um, holte
+Z4/L6 zurück, führte im eigenen Beispiel zu „nur BTC“ und lief gegen die Kapitalgrenze; verworfen. Statt einer gemischten Frage (Menge und
+Zeitpunkt kombinierbar) jetzt **eine Vorfrage**; Lesarten von „eigene“ und „dynamisch“; T1 (spätere BTC-Bestätigungen) und T3 neu;
+die Reihenfolge-Form rechnerisch neu gefasst (M3); Grenze „ohne Betrag nur Richtung“; Abgrenzung Regel 4; Messquellen F2-H1 und F3 getrennt;
+Rechenbeispiel als erfunden gekennzeichnet; „erwogen“ ergänzt. *Nachprüfung:* nicht „nur die Menge ist entscheidbar“ — T3 ist
+es auch; Vorgabe-Lesart nicht als Tatsache; V1-Nachteil „gleichzeitig“ ehrlich; M1: BTC an der Obergrenze bekommt nichts, Unterfall.
+
+*Nachtrag 4 — V1 gegen V2, und gibt es eine bessere Variante? (Nutzerfrage 08.12.; Vorlage, gegengeprüft, nichts entschieden)*
+Nutzer 08.12.: *„ja hätte vorerst auch die menge gesagt , V2 ist aber ebenfalls eine gute lösung da diese etwas flexibler auf meine
+Ansprüche zu sein scheint. Kannst du beide gegenüberstellen bzw. können wir eine BESSERE Variante berechnen oder bestimmen?“*
+
+*Lässt sich „besser“ berechnen? — heute nicht (aus dem Messstandard, keine Meinung):*
+- Die Grundlage wären die **Kapitulationsbestätigungen** von BTC: seit 2015 sechs (2026 vorläufig), je zwei in **einer** Episode 2015
+  (01 und 08, die zweite an keinem Boden) und 2022; **2018 keine**; ETH ab 2015-08, SOL nur 2022 (n = 1).
+- **Unabhängig vom Horizont** sind das sechs Ereignisse in rund vier Episoden — weit unter jeder Befundgrenze. **Dazu der Messstandard**
+  (`messnorm`): unter 20 Blöcken **KEIN BEFUND** — *„bei 5 Blöcken 19,5 % Fehlalarme statt 5 %“*; der Block ist `max(15, 3 × Horizont)`
+  (und je Messung nachzuprüfen, `pruefe_block`), beim Horizont 365 T also rund drei Jahre — seit 2015 rund **vier** Blöcke.
+- Wer nach dem Blick auf diese wenigen Böden die Variante nimmt, die dort am besten aussah, **misst nichts, er passt an** (E-63; kleine
+  Läufe täuschen). In P2 wird ohnehin nicht gemessen (E-216).
+- **Bestimmen** lässt sich dagegen, welche Variante **zu deinen Worten und zum Aufbau** am besten passt — und welche **später messbar** wäre.
+  *Lesart, Eingang P3:* eine Zeitregel wie T2 (eigener Sturz eines Assets, solange BTC in der Zone) ließe sich im **Querschnitt vieler
+  Altcoins** messen statt nur an ETH/SOL (Zeile Spot Alt, verwandt E-70) — mehr Fälle, aber die Zeitblöcke bleiben wenige; ob das reicht,
+  wäre vorab zu prüfen — vor allem, wie viele **unabhängige** Episoden es je Altcoin gibt (die Böden bleiben dieselben vier, gemeinsame
+  Böden sind nicht unabhängig).
+
+*Gegenüberstellung (beschreibend, aus E-236, E-240, §27.17):*
+
+| | **V1 — Menge** (Zeitpunkt = BTC-Bestätigung) | **V2 — Zeitpunkt** (Menge nach L1) |
+|---|---|---|
+| Was du merkst | **eine** „einsetzen“-Mail an der BTC-Bestätigung; sie nennt die Verteilung (Richtung, kein Betrag) | BTC an der Bestätigung; ETH/SOL an einem anderen Tag — **T1** spätere BTC-Bestätigung, **T2** eigener Sturz, **T3** dein Ermessen |
+| deine Worte | *„unterschiedlich“* ✔ · *„gleichzeitig“* ✖ | *„gleichzeitig“* ✔ · *„unterschiedlich“* nur über L1 |
+| Messung nötig | nein — Rechnung aus dem Bestand | T3 nein · T1 und T2 ja |
+| E-236 (BTC-Zeitpunkt) | bleibt | T1, T3 bleiben · T2 hebt auf |
+| Spielraum für dich | gering — die Regel rechnet, du führst aus | T3 groß (du wählst den Tag) · T1/T2 fest |
+| *„Jede Mail eine Handlung“* | vollständig | T1/T2 vollständig · T3 für ETH/SOL halb offen |
+| Prüfmaßstab (Frage 12) | je Euro über die Regel zuordenbar | T1/T2 ebenso · T3 nur über deinen Eintrag |
+| Mails je Episode | eine | T1 bis zu zwei (2022) · T2 bis zu drei · T3 eine + Statusseite |
+| Kapitalgrenze (E-240) | M1 neutral · M2/M3 ziehen zu BTC | wie L1 |
+| 2022 (SOL −67 % nach der 1. Bestätigung, ab t+1) | M1 kauft SOL mit, unter der Untergrenze sogar zuerst | T1/T3 können warten (T1: 2. Bestätigung SOL noch −32 %) |
+| 2020 (eine Bestätigung; ETH danach −10 %, nach 365 T ×15,35) | kauft BTC und ETH sofort (SOL gab es noch nicht) | T1: ETH geht **leer** aus · T3: Warten hätte wenig gebracht und viel riskiert |
+| 2015 (zwei Bestätigungen) | kauft an der ersten (ETH gab es noch nicht) | T1: ETH-Tag 18.08.2015 — ETH drei Wochen alt, danach −66 % |
+| 2018 (keine Bestätigung) | kein „einsetzen“ | kein „einsetzen“ |
+
+*Zur Spalte V1:* gerechnet mit „einsetzen“ **einmal je Episode**; ob es **je Bestätigung** kommt, ist offen (Frage 10) — dann hätte V1
+auch am 18.08.2015 eingesetzt (BTC und ETH, ETH danach −66 %) und 2022 zweimal. Dass 01/2015 und 08/2015 (sieben Monate auseinander, die
+zweite an keinem Boden) **eine** Episode sind, ist eine Lesart.
+
+*Warum V2 flexibler wirkt:* nur in der Form **T3** — dort entscheidest du den Tag für ETH/SOL. T1 und T2 sind ebenso feste Regeln wie V1;
+sie wären außerdem zu messen. **Der Preis der Flexibilität:** für den ETH/SOL-Tag gibt das System dann **kein Signal** — es erinnert nur.
+
+*Die Pakete, die sich bestimmen lassen (je Paket: was du merkst · Wirkung · Nachteil; M1–M3 und T1–T3 sind die Formen aus Nachtrag 3 —
+nicht das M1-Kriterium aus CLAUDE.md, nicht L1-c aus E-148):*
+- **Paket A = V1 + M1 — Menge nach deinen Bändern, alles am BTC-Tag (Empfehlung „vorerst“, wie dein erstes Wort).** *Was du merkst:* eine Mail
+  an der BTC-Bestätigung: *„Zusatzgeld einsetzen — verteilt nach deinen Bändern“*, je Asset mit dem Stand als Fakt, kein Betrag. *Wirkung:*
+  heute **vollständig** entscheidbar; jede Mail eine vollständige Handlung; ein Signal für alle drei; Prüfmaßstab je Euro über die Regel;
+  E-236 bleibt; *„unterschiedlich“* gedeckt. *Nachteil:* *„gleichzeitig“* ungedeckt — 2022 hätte SOL an der ersten Bestätigung mitgekauft
+  (danach −67 %); M1-Nachteile (SOL unter der Untergrenze zuerst, BTC an der Obergrenze nichts). *Ausgang:* die Zeitfrage geht als
+  **Eingang in die Messung** (T2 im Querschnitt, P3); findet die Vorprüfung genug unabhängige Episoden und trägt sie, kommt sie als Regel dazu.
+- **Paket B = V3a — Menge nach Band, ETH/SOL-Teil zum Tag deiner Wahl (Übergang).** *Was du merkst:* an der BTC-Bestätigung *„BTC-Teil jetzt
+  einsetzen; ETH- und SOL-Teil bereit — du wählst den Tag“*, Stand je Asset als Fakt; die Statusseite zeigt den offenen Teil, weitere
+  BTC-Bestätigungen derselben Episode nennen ihn neutral erneut (*„dein ETH/SOL-Teil liegt noch bereit“* — kein Zeitpunkt-Urteil).
+  *Wirkung:* beide Wörter gedeckt; flexibel; keine neue Bewertung des Systems; E-236 bleibt. *Nachteil:* (a) für den ETH/SOL-Tag **kein
+  Signal** — gegen *„Signale bleiben Ziel“*, tragbar nur als **ausdrücklicher Übergang** bis zur Messung (wie der Ausgang von A); (b) ob Warten
+  besser ist, belegt niemand (2020 nein, 2022 SOL ja; n klein); (c) die Erinnerung an einer weiteren Bestätigung wirkt wie ein weicher T1 —
+  der ist ungemessen; (d) Handlung für ETH/SOL halb offen; (e) der Teil kann **liegen bleiben** (Wartekosten, Verwahrrisiko wie 10 b) — ein
+  **zweiter Bereit-Zustand** neben „bereithalten“, vergrößert die Topf-Frage; braucht das Ende von „bereit“ (Frage 10); (f) offen, ob der
+  ETH/SOL-Teil am Bestätigungstag **festgeschrieben** oder am Einsatztag **neu gerechnet** wird (dann wäre SOL 2022 tiefer unter der
+  Untergrenze); (g) Prüfmaßstab für ETH/SOL nur über deinen Eintrag; M1-Nachteile bleiben.
+- **Paket C = V3c — wie B, aber ein fester Teil von ETH/SOL schon am BTC-Tag** (den Bruchteil, etwa die Hälfte, setzt du). *Was du merkst:* *„BTC-Teil
+  und die Hälfte des ETH/SOL-Teils jetzt; die andere Hälfte bereit — du wählst den Tag“*. *Wirkung:* mildert beide beschriebenen
+  Fehlerfälle — 2020 (Warten hätte verpasst) und 2022 (zu früh gekauft); ein Signal für alle drei bleibt, nur der Rest ist Ermessen; keine
+  Bewertung, kein Takt. *Nachteil:* der Bruchteil ist eine **Setzung** ohne Begründung aus Daten; die Nachteile von B gelten für die
+  bereit gehaltene Hälfte; mehr Bau.
+- *Erwogen:* **V1 + M2/M3** (ziehen zu BTC, gegen die Kapitalgrenze; M2 = Z4/L6) · **V3b = M1 + T1** (fest an der nächsten Bestätigung —
+  2020 leer, nur aus 2022 abgeleitet, zu messen) · **T2** (eigener Sturz je Asset — zu messen, hebt E-236 auf).
+
+*Möglichkeiten — eine Entscheidung (ersetzt die Vorfrage aus Nachtrag 3):* **A (Empfehlung)** · **B** · **C** · **andere Form** (T1/T2, M2/M3 —
+zu messen bzw. zieht zu BTC; dann eine Folgefrage) · **V4** nur Fakt · **V0** zurückstellen.
+*Warum A:* heute ohne Messung **vollständig** entscheidbar, ein Signal für alle drei, *„vorerst die Menge“* ist dein eigenes Wort; die
+Zeitfrage geht nicht verloren, sondern in die Messung. *Wenn dir der Spielraum wichtiger ist als ein vollständiges Signal:* **C** vor B —
+es behält für alle drei ein Signal und lässt nur den Rest offen.
+
+*Für alle:* **kein Betrag**; Vorbehalt aus E-233; *„deine Vorgabe“*; deine Bänder bleiben Beispiel, bis du sie bestätigst. Gemessen wird in
+P2 nicht (E-216). **Kein Code, Betrieb unverändert.**
+
+*Gegenprüfung 08.12. (Nachtrag 4) eingearbeitet:* meine erste Fassung empfahl V3a und führte nur sie als Paket aus — für den ETH/SOL-Tag
+gibt sie **kein Signal**; jetzt als Übergang (Paket B), daneben gleich ausgeführt Paket A (V1 + M1) und neu Paket C (halb jetzt, halb bereit);
+Empfehlung A; Pakete A/B/C statt P1–P3 (Verwechslung mit den Phasen). Begründung „nicht berechenbar“ zuerst aus der Zahl der Ereignisse, dann aus der Blockzahl; 2015 zwei Bestätigungen, 2018
+keine, 2020 SOL ohne Daten; T1/T2 „ebenso fest wie V1“; Erinnerung neutral; Festschreiben oder Neurechnen offen; zweiter Bereit-Zustand.
+*Nachprüfung:* Spalte V1 „einmal je Episode“ gekennzeichnet, 2015 als eine Episode = Lesart; Kürzel M1/L1 abgegrenzt; Ausgang von A an
+die Vorprüfung gebunden; Sammeloption „andere Form“ mit Folgefrage.
+
+**Entschieden 08.12.2026 (Nachtrag 4):** **Paket A** → **E-241** (Nutzer: *„Paket A“*). „Zusatzgeld einsetzen“ für alle drei an der
+BTC-Bestätigung (E-236 bleibt), verteilt nach Positionen innerhalb der Bänder (M1); Bandzahlen aus E-240 als Arbeitswerte; die Zeitfrage
+geht als Eingang in die Messung (P3, Querschnitt der Altcoins).

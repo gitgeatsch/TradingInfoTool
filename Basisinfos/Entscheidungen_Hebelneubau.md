@@ -848,6 +848,10 @@ prüfen und gegenprüfen"*.
 
 *(Bau durch E-148 ersetzt; „monatlich gleicher Betrag“ geändert durch E-227; K1-Verkaufshinweis zurück durch E-232 — seit E-237 nur für BTC, ETH/SOL mit K2; Rückkauf-Hinweis offen — Frage 10, Nutzerhinweis E-237/E-238: zu früher Verkauf mit Wiedereinstieg problematisch (zwei Lesarten offen); E-238: Rückkauf in der Zone oder Entnahme gleichwertig offen, nichts vorweggenommen.)*
 
+*(Zusatzgeld am Boden nach Nutzervorgabe E-239: BTC primär, dann ETH; das Verhältnis der Positionen BTC > ETH > SOL soll grundsätzlich bleiben — welches Verhältnis gemeint ist (Positionen heute, künftige Sparpläne oder 70/20/10), ist mit E-239 nachgefragt.)*
+
+*(E-240: gemeint sind die Positionen (L1 als Grundlage; Abwandlung durch die Schwelle offen). 70/20/10 gilt — wie schon in E-69 als Aufbau der Kernwerte — nur **im Kern**, nicht für den ganzen Kryptobereich, und ist die BTC-schwerste Ecke der Nutzer-Bänder BTC 50–70 / ETH 20–30 / SOL 10–20 % (Beispiel); ob 70/20/10 Ziel bleibt, ist offen.)*
+
 # E-70 · Altcoin-Spot: antizyklisch am Boden kaufen und Positionen führen, direkt messen (Nutzer 06.10.2026)
 
 **06.10.2026** · Nutzer: *„hier kann und soll nicht die Kernwert-Berechnung angewendet werden, meines Erachtens. Antizyklisch – Bodenkauf ist erforderlich, dann sollte eine massive Outperformance möglich sein; eigentlich müssen die Spot-Positionen auch geführt werden. Versuche für die Altcoins auch alternative Ansätze, wie wir damit sinnvoll umgehen können.“*
@@ -2027,6 +2031,8 @@ Die **Diagnose** bekommt `spot_b4_fuenftel` (K-B4-D1).
 **Betrieb unverändert.**
 
 *(Streichung des K1-Verkaufshinweises aufgehoben durch E-232: Mail mit Vorbehalt + Statusseite; Sparplan geändert durch E-227; Geltung je Asset E-237: K1 BTC, K2 ETH/SOL.)*
+
+*(Nutzer 08.12. zu den Sparplänen: *„… die Sparpläne aktuell sind 3 gleiche Beträge das soll so nicht sein …“* — Lesart: auch die Sparplan-Höhen sollen künftig dem Verhältnis BTC > ETH > SOL folgen; die Höhe setzt der Nutzer selbst, E-239.)*
 
 # E-149 · Teilergebnisse 26.10.: L2-a Schritt 0 Halt geklärt (E-126 reproduziert, eigene Größe unscharf); L1-c Schritt 0 nicht reproduziert (A1-Top-30 nicht robust); K-4 ist Absicherung (26.10.2026)
 
@@ -3681,6 +3687,8 @@ Spot Kern. **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N
   2024 0,65). Bleiben die ausgesetzten Raten außerhalb, ist der Maßstab F2-H1 — ebenfalls nicht gestützt. Eine weitere Kaufregel auf
   denselben Daten wäre Fassung 4, also Beschreibung (E-63); gemessen wird nicht in P2 (E-216).
 
+*(Gewichtung des Zusatzgelds je Asset in der Einstiegszelle: Nutzervorgabe E-239 — primär BTC, dann ETH; Verteilung nachgefragt.)*
+
 # E-227 · N Frage 8 a: der Sparplan Spot Kern wird bedingt — Pause im Bullenmarkt, Maximum im Absturz (P1) (07.12.2026)
 
 Nutzer 07.12.: *„P1 ja, bedingt“* · Anlass: Scheideweg-Voranalyse §27.13 b; Nutzerbild: *„sparpläne laufen nicht im bullenmarkt weiter
@@ -3767,7 +3775,7 @@ Nicht gewählt: KM5 (Kanal nur Messkandidat) · KM7 (Kanal ersetzt die Zone). Qu
 
 *(Offen „Herkunft des Mehr“ beantwortet durch E-231 (Pause-Raten) und E-233 (Zusatzgeld); Töpfe samt Teilverkaufs-Erlös (E-232) bleiben Frage 10. „Welcher Topf an q, welcher an der Bestätigung“: für das Zusatzgeld zum Teil durch E-234 — „bereithalten“ an der Zone, „einsetzen“ an der Bestätigung; Menge je Stufe offen.)*
 
-*(Offen „ETH/SOL“: Steuerung der Sparpläne durch die BTC-Lage, E-236; K1 und Zusatzgeld je Asset: 11 b, 11 c.)*
+*(Offen „ETH/SOL“: Steuerung der Sparpläne durch die BTC-Lage, E-236; K1 und Zusatzgeld je Asset: 11 b, 11 c — K1/K2 E-237, Zusatzgeld E-239.)*
 
 # E-230 · Bodenregel E-229 bleibt in Fassung 1 — kein Nachjustieren nach dem Blick auf 2018 (07.12.2026)
 
@@ -3820,6 +3828,8 @@ Gegenprüfung neu geschnitten, der Topf ging in Frage 10; entschieden in E-232),
 
 *(9 c entschieden in E-233: am Boden auch Zusatzgeld von außen, Lesart K2 dafür bestätigt; die Einstiegszelle „mit zusätzlichem Geld“
 gilt für das Zusatzgeld wieder.)*
+
+*(Nutzer 08.12. (E-239): *„Einzig BTC soll zur kapitulation und tiefen bärenmarkt primär akkumuliert werden und dann eth“* — ob das auch für die gesammelten Pause-Raten gilt, ist offen; Topf je Asset oder gemeinsam bleibt Frage 10.)*
 
 # E-232 · N Frage 9 b: der Teilverkaufs-Hinweis K1 kommt zurück — als Mail mit Vorbehalt und auf der Statusseite (07.12.2026)
 
@@ -3917,6 +3927,8 @@ was an der Bestätigung hängt; wo und wann der Zusatzgeld-Hinweis kommt), dann 
 
 *(Das **Wann** des Zusatzgeld-Hinweises entschieden in E-234: „bereithalten“ beim Zoneneintritt, „einsetzen“ an der Bestätigung; das Wo in E-235 (eigene Mail „bereithalten“, „einsetzen“ in der Wechselmail). Töpfe und Rest von Frage 10 später, Nutzer: *„Erst 10 klein“*.)*
 
+*(Geltung je Asset in E-239: „einsetzen“ zeigt nach Nutzervorgabe primär auf BTC, dann ETH; Verteilung und SOL nachgefragt.)*
+
 # E-234 · N Frage 10 a: der Zusatzgeld-Hinweis kommt zweistufig — „bereithalten“ beim Eintritt in die Zone, „einsetzen“ an der Bestätigung (W2) (07.12.2026)
 
 Nutzer 07.12.: *„W2 zweistufig“* · vorher *„Erst 10 klein“* (von Frage 10 nur das Stück zum Zusatzgeld-Hinweis jetzt, die Töpfe später) ·
@@ -3970,6 +3982,8 @@ Frage 12 Prüfmaßstab, die Zellen; Töpfe (Rest von Frage 10) später.
 
 *(10 b entschieden in E-235: „bereithalten“ als eigene Mail mit Vorbehalt + Statusseite, „einsetzen“ als Zusatz der Wechselmail „Maximum“ + Statusseite.)*
 
+*(Geltung je Asset: Zusatzgeld E-239 — primär BTC, dann ETH; dass die Mail „bereithalten“ nennt, für welche Assets „einsetzen“ gilt, ist offen — vorgeschlagen in §27.17.)*
+
 # E-235 · N Frage 10 b: „bereithalten“ als eigene Mail mit Vorbehalt + Statusseite, „einsetzen“ als Zusatz der Wechselmail „Maximum“ + Statusseite (O1) (08.12.2026)
 
 Nutzer 08.12.: *„O1 Mail + Statusseite“* · Vorlage: Scheideweg-Voranalyse §27.15, 10 b (gegengeprüft; meine Empfehlung O1, aus Zweck
@@ -4016,6 +4030,8 @@ Episodenbeginn; Datenstand; Zählung „k von n“ als Lesart; Fakt/Regel 4 ausd
 
 *(11 a entschieden in E-236: die BTC-Lage steuert alle drei Sparpläne, die Wechselmail zeigt je Asset den eigenen Stand als Fakt.)*
 
+*(Geltung je Asset: E-239.)*
+
 # E-236 · N Frage 11 a: die BTC-Lage steuert alle drei Sparpläne Spot Kern; die Wechselmail zeigt je Asset den eigenen Stand als Fakt (G1+) (08.12.2026)
 
 Nutzer 08.12.: *„G1+ BTC + Fakt je Asset“* · Vorlage: Scheideweg-Voranalyse §27.16, 11 a (gegengeprüft; meine Empfehlung G1+, aus der
@@ -4056,6 +4072,10 @@ ETH bedingt, SOL unbedingt · G0 zurückstellen.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **11 b** (K1 je Asset), dann 11 c, Frage 12, die Zellen; Töpfe später.
 
 *(11 b entschieden in E-237: K1 für BTC, K2 für ETH und SOL, je ein Zehntel des eigenen Bestands, mit offenem Vorbehalt in jeder Mail.)*
+
+*(E-241: „Legt fest“ bestätigt — auch das Zusatzgeld kommt für alle drei an der BTC-Bestätigung; ein eigener Zeitpunkt je Asset geht als Eingang in die Messung, P3.)*
+
+*(11 c in E-239: Zusatzgeld „einsetzen“ nach Nutzervorgabe primär BTC, dann ETH — zum BTC-Zeitpunkt wie hier festgelegt; Verteilung und SOL nachgefragt; ob „primär BTC“ auch den Wechsel „Maximum“ aller drei Pläne betrifft, ist offen.)*
 
 # E-237 · N Frage 11 b: K1 für BTC, K2 für ETH und SOL — mit offenem Vorbehalt in jeder Mail (V3+) (08.12.2026)
 
@@ -4116,6 +4136,8 @@ Statusseite · V0 zurückstellen. *Erwogen, nicht vorgelegt:* K2 für alle drei;
 
 *(Nach dem Nutzerhinweis zu „früh verkaufen und wieder einsteigen“ bestätigt: E-238 — E-237 bleibt, Rückkauf oder Entnahme bleibt für Frage 10 gleichwertig offen.)*
 
+*(Offen „11 c“ beantwortet durch E-239 — Verteilung und SOL nachgefragt.)*
+
 # E-238 · N Frage 11 b, Nachtrag 2: E-237 bleibt — Rückkauf oder Entnahme bleibt für Frage 10 gleichwertig offen (R1) (08.12.2026)
 
 Nutzer 08.12.: *„R1 E-237 bleibt“* · Anlass: Nutzerhinweis nach E-237 (*„ich meine früh verkaufen und dann wieder einsteigen … Als
@@ -4146,3 +4168,166 @@ Nicht gewählt: R2 11 b neu vorlegen (V1/V2/V5) · R3 Entnahme schon jetzt vorme
 *Gegenprüfung 08.12. eingearbeitet:* E-69-Einschub ohne vorweggenommene Lesart; Sicht als Fachmeinung gekennzeichnet, beide Seiten der
 Folgerung (v); „vorgemerkt“ in E-232/E-237 statt E-69; Vorbehalt (c) nennt nur die frühen Verkäufe; Einschub E-232.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **11 c** (Zusatzgeld je Asset), dann Frage 12, die Zellen; Töpfe später.
+
+*(Offen „11 c“ beantwortet durch E-239 — Verteilung und SOL nachgefragt.)*
+
+# E-239 · N Frage 11 c: Zusatzgeld am Boden — primär BTC, dann ETH; nicht nach den gleichen Sparplan-Beträgen (Z1 abgewandelt, Nutzervorgabe; Verteilung nachgefragt) (08.12.2026)
+
+Nutzer 08.12.: *„ja wie Z1 - aber die Sparpläne aktuell sind 3 gleiche Beträge das soll so nicht sein - btc größte position aktuell eth und dann SOL, das Verhältnis soll grundsätzlich so bleiben. Einzig BTC soll zur kapitulation und tiefen bärenmarkt primär akkumuliert werden und dann eth, soll  - andere Altcoins nur selektiv, dies kann sich im laufe der nächsten Jahre (Bullenmarkt) ändern - stärker auf bestimmte altcoins wenn es der Markt zulässt.“* · Vorlage: Scheideweg-Voranalyse §27.17 samt Nachträgen (gegengeprüft; meine Empfehlung Z1 *„im Verhältnis deiner
+Sparpläne“* — der Nutzer übernimmt die Richtung, aber **nicht** die heutigen gleichen Sparplan-Beträge als Maßstab).
+
+**Entschieden (wörtlich gedeckt):**
+- Der Hinweis **„Zusatzgeld einsetzen“** (E-233; an der Kapitulationsbestätigung, E-234; in der Wechselmail „Maximum“, E-235; zum
+  BTC-Zeitpunkt, E-236) zeigt **primär auf BTC, dann auf ETH** — *„Einzig BTC soll zur kapitulation und tiefen bärenmarkt primär akkumuliert
+  werden und dann eth“*.
+- **Nicht** nach den heutigen Sparplan-Beträgen: *„die Sparpläne aktuell sind 3 gleiche Beträge das soll so nicht sein“*.
+- Die Positionen stehen **BTC > ETH > SOL**, und *„das Verhältnis soll grundsätzlich so bleiben“*.
+- **Kein Betrag** (E-233); die Mail zeigt je Asset den Stand als Fakt (E-236). Ausführung beim Nutzer. Begründung: Nutzervorgabe, **nicht
+  aus Messung**. Heute-Stufe **Bewertung**, kein Auslöser; keine Messung in P2 (E-216).
+
+**Folgerung und Lesart (nicht vom Nutzer gesagt, aus der Gegenprüfung):**
+- Die Mail kennzeichnet die Gewichtung als **„deine Vorgabe“**, nicht als Urteil des Systems — die Beschreibung §27.17 stützt einen
+  BTC-Vorrang nicht (2020 und 2022-06 lag ETH vorn; n klein).
+- *Regel 3:* Spot, nicht Hebel (der Asset-Rang ist nur beim Hebel ausgeschlossen); die Gewichtung ist der **Aufbau des Nutzers** (wie das
+  Zielverhältnis 70/20/10, E-69), **keine Bewertung des Systems**; „grundsätzlich“ lässt Änderung zu.
+
+**Nachgefragt (eine Frage, §27.17 Nachtrag 2):** wie das Zusatzgeld verteilt wird — und damit SOL. Mehrere Wörter sind mehrdeutig:
+(i) *„… und dann eth, soll  - andere Altcoins nur selektiv“* — *„soll“* ist vermutlich **„SOL“** (Autokorrektur; dann: BTC, dann ETH, dann
+SOL; andere Altcoins selektiv); (ii) *„das Verhältnis“* — das der **Positionen heute** (Bestand) oder eine **Rangfolge**; liest man es als
+heutige Anteile, kann es von **70/20/10** (E-69) abweichen, das laut E-148 noch nicht erreicht ist. (iii) *„primär“*: **Gewichtung** (der
+größte Teil), **Reihenfolge** (erst BTC, dann ETH) oder **Zeitpunkt** (BTC vor allem am Boden akkumulieren — so schon in E-226: DCA *„primär in
+einem tiefen Bärenmarkt“*); (iv) *„Einzig“*: Abgrenzung gegen die *„anderen Altcoins“* oder Mehrgewicht für BTC gegenüber dem gewohnten Verhältnis.
+**Lesarten, nicht entschieden:** *„3 gleiche Beträge … soll so nicht sein“* kann auch heißen, dass die **Sparplan-Höhen** künftig der
+Rangfolge folgen — die setzt der Nutzer selbst bei Bitpanda (Eingang Zelle Spot Kern · Einstieg, E-226/E-227) · *„zur kapitulation und tiefen
+bärenmarkt“* kann **alles Geld am Boden** meinen — auch die gesammelten **Pause-Raten** (E-231) und den Wechsel **„Maximum“** aller drei Pläne
+(E-227/E-236) — offen, mit den Töpfen (Frage 10).
+**Eingang Spot Alt (nicht entschieden):** *„andere Altcoins nur selektiv, dies kann sich im laufe der nächsten Jahre (Bullenmarkt) ändern -
+stärker auf bestimmte altcoins wenn es der Markt zulässt“* — Zeile **Spot Alt** (E-221) × Marktphase (E-220), beim Füllen der Zellen;
+verwandt E-70 (Altcoin-Spot antizyklisch am Boden).
+
+**Ändert / beantwortet:** E-233 *„Geltung je Asset → Frage 11“* · E-236 *„11 c offen“* · E-237/E-238 *„Offen: 11 c“* · E-229 *„Zusatzgeld je
+Asset: 11 c“* — beantwortet in der Richtung (Verteilung nachgefragt). E-69 und E-148 bleiben; Einschübe dort und in E-226, E-231, E-234, E-235.
+**Offen:** Verteilung und SOL (nachgefragt) · ob die Mail das Verhältnis als Zahl aus dem Bestand nennt (kein Betrag; beim Bau, Bestand
+bekannt, E-237; `is_savings`, Datenvorbehalt E-207) · die Mail **„bereithalten“** nennt, für welche Assets „einsetzen“ gilt (§27.17) · ob „primär
+BTC“ auch Pause-Raten und „Maximum“ betrifft, Töpfe, „einmal je Episode oder je Bestätigung“ (**Frage 10**) · Prüfmaßstab (**Frage 12**: Zuordnung
+des Zusatzgelds je Asset über Eintrag des Nutzers).
+Nicht gewählt: Z1 wörtlich (gleiche Sparplan-Beträge) · Z4 Ausgleich · Z5 Drittel · Z6 ohne Aufteilung · Z7 nur BTC · Z0 zurückstellen.
+*Offen über die Nachfrage:* Z1 mit künftigen Sparplan-Beträgen, Z2 (nach Bestand), Z3 (70/20/10) und Z8 (ohne SOL).
+*Gegenprüfung 08.12. eingearbeitet:* „soll“ vermutlich SOL — Empfehlung nicht mehr „aus dem Wortlaut“ gegen SOL; „Verhältnis“ nicht zu
+„Rangfolge“ verkürzt, Z2 offen, Spannung zu E-69 benannt; Zitat „änderbar“ gehörte zu den Altcoins; „keine Verhältniszahl“ aus Entschieden
+genommen; „primär“ statt „zuerst“; Geltungsbereich Pause-Raten/Maximum als Lesart; Mail kennzeichnet „deine Vorgabe“; Rückverweise E-226,
+E-229, E-231, E-234, E-235; „bereithalten“ nennt die Assets. *Nachprüfung:* Folgerungen aus „Entschieden“ gelöst; „primär“ als Zeitpunkt
+und „Einzig“ ergänzt; Lesarten künftige Sparpläne und 70/20/10 in die Nachfrage.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: die Nachfrage zur Verteilung, dann **Frage 12** (Prüfmaßstab), die Zellen; Töpfe später.
+
+*(Verteilung beantwortet durch E-240: L1 als Grundlage — im Verhältnis der Positionen, SOL dabei, Abwandlung durch die Schwelle offen; Bänder im Kern als Nutzerbeispiel; „eigene dynamische Schwelle“ nachgefragt.)* *(Endgültig E-241: L1 innerhalb der Bänder (M1), am BTC-Tag.)*
+
+# E-240 · N Frage 11 c, Nachfrage: Verhältnis der Positionen (L1) als Grundlage; Bänder im Kern als Nutzerbeispiel; 70/20/10 gilt nur im Kern; „eigene dynamische Schwelle“ nachgefragt (08.12.2026)
+
+Nutzer 08.12.: *„ja - L1 wie positionen - ich hätte gerne eine eigene dynamische Schwelle da meiner meinung nach nicht alle drei gleichzeitig bzw. unterschiedlich gekauft werden z.B. verhältnis nur der Kern - btc ca 70 -50%, eth 20-30, SOL 10 -20% - die restlichen Altcoin Positionen können z.B. sein Kern (btc,eth,sol) 35% und weitere Altcoins für den Kryptobereich. Das ist ca. der aktuelle Stand - btc als 70% Anteil für ganz krypto werde ich nicht schaffen hier müsste massiv mehr kapital in btc gehen und das wird sich im aktuellen Bullenmarkt u.U nihct finanziell ausgehen bzw. ist die Zeit für die Akkumulation zu gering.“* · Vorlage: Scheideweg-Voranalyse §27.17, Nachtrag 2 (gegengeprüft; meine Empfehlung L1).
+
+**Entschieden (wörtlich gedeckt):**
+- **L1 als Grundlage:** das Verhältnis aus E-239 ist das **der Positionen** — Wert je Asset in Euro zum Tageskurs, Bestand frei + gestakt
+  (so in Nachtrag 2 vorgelegt); das System kennt die Zahl (E-237). Der Nutzer will L1 **sogleich um eine „eigene dynamische Schwelle“
+  ergänzen — ob und wie sie L1 abwandelt, ist offen** (§27.17 Nachtrag 3).
+- **Das Verhältnis gilt nur im Kern:** *„verhältnis nur der Kern“* · *„btc als 70% Anteil für ganz krypto werde ich nicht schaffen“*.
+- *Rahmen (E-216, E-223, E-233, E-239), nicht Nutzerwort:* kein Betrag, Ausführung beim Nutzer, die Mail kennzeichnet die Gewichtung als **„deine Vorgabe“** (E-239); Heute-Stufe
+  **Bewertung**, kein Auslöser; keine Messung in P2 (E-216).
+
+**Festgehalten (Nutzerangabe bzw. Beispiel, nicht entschieden):**
+- **Bänder im Kern** (*„z.B.“*): *„btc ca 70 -50%, eth 20-30, SOL 10 -20%“* — BTC 50–70, ETH 20–30, SOL 10–20 %. Die BTC-Spanne ist
+  **fallend** geschrieben (70 → 50), ETH und SOL steigend; ob das eine Richtung andeutet (von 70/20/10 nach 50/30/20), ist offen.
+- **Kryptobereich** (*„z.B.“*): Kern (BTC, ETH, SOL) ca. **35 %**, der Rest **weitere Altcoins**.
+- *„Das ist ca. der aktuelle Stand“* — mehrdeutig: der Kern-Anteil, die Bänder oder beides. Nicht nachgerechnet; ob die Anteile heute im
+  Band liegen, ist beim Bau ein **Fakt** aus dem Bestand.
+- **Begründung des Nutzers:** BTC auf 70 % des ganzen Kryptobereichs bräuchte *„massiv mehr kapital“*, und das *„wird sich im aktuellen
+  Bullenmarkt u.U nihct finanziell ausgehen bzw. ist die Zeit für die Akkumulation zu gering“* — eine **Kapital- und Zeitgrenze**,
+  eingeschränkt durch *„u.U.“*.
+
+**Folgerung und Lesart (nicht vom Nutzer gesagt):**
+- **SOL gehört zur Verteilung** — der Nutzer gibt SOL ein Band im Kern; die Lesart *„soll“ = SOL* aus E-239 trägt. L3 (ohne SOL) und L4
+  (SOL nach Ermessen) sind gegenstandslos.
+- **Die Bänder sind in einer Richtung stimmig:** liegen ETH (20–30) und SOL (10–20) im Band, liegt BTC als Rest auf 100 % von selbst in
+  50–70 — umgekehrt nicht (z. B. 60/35/5). **70/20/10 (E-69) ist der einzige Punkt mit BTC 70 — die BTC-schwerste Ecke**, 50/30/20 die
+  BTC-leichteste; bei *„ca.“* gilt das nur ungefähr. *Ob 70/20/10 Ziel bleibt oder die Bänder es ablösen, hat der Nutzer nicht gesagt.*
+- **Aufteilung, keine Bewertung:** die Bänder sind der Aufbau des Nutzers (wie 70/20/10; Regel 3 betrifft beim Spot das Asset-Vorurteil,
+  nicht die eigene Aufteilung) — keine Signalschwelle; die Stehregel *„eine Schwelle ist Messung, keine Nutzerwahl“* gilt für Schwellen
+  einer **Bewertung**. Eine Aufteilung aber, die **mit der Marktphase wandert** (Bullenmarkt → 50/30/20), wäre eine Aussage über künftiges
+  Potential — eine Bewertung, zu messen.
+- **„Aktueller Bullenmarkt“** ist die Einschätzung des Nutzers, kein Zustand des Systems (der Marktzustand ist nicht vorab erkennbar); das
+  System führte am 05.06.2026 eine BTC-Bestätigung (§27.14/§27.17, Gegenfall, vorläufig) — den heutigen q-Stand habe ich nicht nachgesehen.
+  Die **Kapitalgrenze** wirkt gegen jede Form, die das Zusatzgeld stark zu BTC zieht.
+- **Kern 35 % / weitere Altcoins:** das Zusatzgeld (11 c) bleibt im Kern; die weiteren Altcoins sind Zeile **Spot Alt** (E-221; E-239:
+  *„andere Altcoins nur selektiv“*) — Eingang dort.
+
+**Nachgefragt (eine Vorfrage, §27.17 Nachtrag 3):** was die **„eigene dynamische Schwelle“** steuern soll — *„da meiner meinung nach nicht
+alle drei gleichzeitig bzw. unterschiedlich gekauft werden“*: die **Menge** (wer wie viel bekommt), den **Zeitpunkt** je Asset oder beides.
+Ohne Messung entscheidbar sind die Menge und beim Zeitpunkt nur das eigene Ermessen (T3); ein Zeitpunkt aus einer Regel (T1,
+T2) wäre eine Bewertung (Messung erst nach P2). Vorgelegt V1–V4 und V0.
+
+**Beantwortet / bestätigt:** **E-239** *„Verteilung und SOL nachgefragt“* — L1 als Grundlage, SOL dabei; die Form über die Schwelle
+nachgefragt · **E-69** bestätigt — 70/20/10 ist der Aufbau der **Kernwerte**, nicht des ganzen Kryptobereichs; Einschub dort.
+**Offen:** die dynamische Schwelle (nachgefragt) · ob 70/20/10 Ziel bleibt oder die Bänder es ablösen · Ausgleich über die Raten (E-69, nicht
+gebaut, E-148) und Sparplan-Höhen gegen die Bänder (Eingang Zelle Spot Kern · Einstieg) · ob K1/K2-Verkäufe (E-232, E-237) die Bänder
+beachten (Frage 10) · Kern-Anteil am Kryptobereich und weitere Altcoins (Spot Alt, E-221) · Pause-Raten, „Maximum“, Töpfe (Frage 10) ·
+Prüfmaßstab (Frage 12).
+Nicht gewählt: L2 BTC-Übergewicht · L3 ohne SOL · L4 SOL nach Ermessen · L5 wie die künftigen Sparpläne · L6 70/20/10 · L0 zurückstellen.
+*Hinweis:* eine Mengenform, die am Boden auf 70/20/10 ausgleicht, entspräche Z4 und L6 und würde L1 in diesem Eintrag ändern.
+*Gegenprüfung 08.12. eingearbeitet:* L1 als Grundlage statt ohne Vorbehalt; Bänder, Kern 35 % und *„ca. der aktuelle Stand“* aus
+„Entschieden“ in „Festgehalten“, letzteres als mehrdeutig; Schlusssatz vollständig samt *„u.U.“*, *„im aktuellen Bullenmarkt“* und
+Zeitgrenze; Nutzereinschätzung Bullenmarkt gegen Systemzustand; fallende Schreibweise der BTC-Spanne; Arithmetik nur in eine Richtung;
+E-69 „bestätigt“ statt „ändert“; wandernde Aufteilung als Bewertung; meine erste Empfehlung (Ausgleich auf 70/20/10) verworfen.
+*Nachprüfung:* T3 ohne Messung entscheidbar; Rahmen gekennzeichnet; Rückverweise in E-69 und E-239 mit „als Grundlage“.
+*(Nutzerfrage 08.12. zur Vorfrage: *„… V2 ist aber ebenfalls eine gute lösung … Kannst du beide gegenüberstellen bzw. können wir eine BESSERE Variante berechnen oder bestimmen?“* — gegenübergestellt in §27.17 Nachtrag 4; „besser“ heute nicht berechenbar (sechs Bestätigungen in rund vier Episoden, Messstandard < 20 Blöcke = KEIN BEFUND); vorgelegt Paket A = V1 + M1 (Empfehlung), B = V3a (ETH/SOL-Tag nach Ermessen, Übergang), C = V3c (halb jetzt, halb bereit).)*
+
+*(Nachgefragt „dynamische Schwelle“ beantwortet durch E-241: Paket A — am BTC-Tag, verteilt nach Positionen innerhalb der Bänder; Bandzahlen als Arbeitswerte.)*
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: ~~die Vorfrage zur Schwelle, dann die Form~~ → entschieden in E-241; weiter
+**Frage 12** (Prüfmaßstab), die Zellen; Töpfe später.
+
+# E-241 · N Frage 11 c, dynamische Schwelle: Paket A — Zusatzgeld am BTC-Tag, verteilt nach deinen Bändern (V1 + M1); die Zeitfrage geht in die Messung (08.12.2026)
+
+Nutzer 08.12.: *„Paket A“* · vorher *„ja hätte vorerst auch die menge gesagt , V2 ist aber ebenfalls eine gute lösung da diese etwas
+flexibler auf meine Ansprüche zu sein scheint. Kannst du beide gegenüberstellen bzw. können wir eine BESSERE Variante berechnen oder
+bestimmen?“* · Vorlage: Scheideweg-Voranalyse §27.17, Nachtrag 3 und 4 (gegengeprüft; meine Empfehlung A).
+
+**Entschieden — Paket A (von A, B, C, andere Form, V4, V0):**
+- **Zeitpunkt:** „Zusatzgeld einsetzen“ kommt für BTC, ETH und SOL **gemeinsam an der BTC-Bestätigung** — E-236 („Legt fest“) bleibt;
+  in der Wechselmail „Maximum“ (E-235), mit dem Stand je Asset als Fakt (E-236).
+- **Menge (M1, „L1 innerhalb der Bänder“):** verteilt **im Verhältnis der Positionen** (Wert in Euro, Bestand frei + gestakt, E-240); ein
+  Asset **an oder über** seiner Obergrenze bekommt nichts, eines **unter** seiner Untergrenze zuerst, bis es die Grenze erreicht.
+- *Rahmen (E-216, E-233, E-239):* **kein Betrag** — die Mail nennt nur die **Richtung**; ob eine Lücke geschlossen wird, hängt an deinem Betrag. Ausführung beim
+  Nutzer; die Mail kennzeichnet die Gewichtung als **„deine Vorgabe“** (E-239). Heute-Stufe **Bewertung**, kein Auslöser; keine Messung in
+  P2 (E-216).
+- **Die Zeitfrage** (*„nicht gleichzeitig“*) geht als **Eingang in die Messung**: eine Zeitregel wie T2 (eigener Sturz eines Assets, solange
+  BTC in der Zone) im **Querschnitt der Altcoins** (Phase P3, Zeile Spot Alt, verwandt E-70) — findet die Vorprüfung genug unabhängige
+  Episoden und trägt sie, kommt sie als Regel dazu.
+
+**Folgerung und Lesart (nicht vom Nutzer gesagt):**
+- **Bandzahlen:** M1 braucht Zahlen; deine Beispielwerte aus E-240 (BTC 50–70, ETH 20–30, SOL 10–20 %) gelten als **Arbeitswerte**, bis
+  du sie änderst — ausdrücklich bestätigt hast du sie nicht (*„z.B.“*). Ob 70/20/10 daneben Ziel bleibt, ist weiter offen.
+- **Restverteilung:** fällt ein Asset an der Obergrenze heraus, verteilen sich die übrigen nach ihren Positionen untereinander; bei mehreren
+  unter der Untergrenze zuerst anteilig zu ihren Lücken — Genaueres beim Bau.
+- **Bewusst hingenommen** (aus Nachtrag 3/4, Vorbehalt in der Mail beim Bau): (a) *„gleichzeitig“* bleibt vorerst offen — 2022 hätte SOL an
+  der ersten Bestätigung mitgekauft (danach −67 %, n = 1); (b) nach einem Absturz rutscht das stärker gefallene Asset unter die Untergrenze
+  und bekommt zuerst — im Ergebnis eine Gewichtung nach dem Rückgang; (c) fallen ETH/SOL stärker, kann BTC die Obergrenze erreichen und
+  bekommt dann nichts — gegen *„primär BTC“* (E-239); beides folgt aus **deinen** Bändern, nicht aus einem Urteil des Systems;
+  (d) **liegen alle drei im Band** (laut dir ca. heute), **ist A gleich L1** — die Schwelle greift nur am Rand der Bänder.
+- **„Besser“ war nicht berechenbar** (Nachtrag 4): sechs Bestätigungen in rund vier Episoden, 2018 keine; Messstandard unter 20 Blöcken
+  KEIN BEFUND. A ist **bestimmt** aus deinen Worten (*„vorerst … die menge“*) und dem Aufbau, nicht gemessen.
+- *Regel 3:* Spot, eigene Aufteilung des Nutzers — kein Asset-Vorurteil. *Regel 4:* der Anteil je Asset ist ein Fakt, er **verteilt** nur,
+  was die BTC-Bestätigung (Bewertung) auslöst.
+
+**Beantwortet:** **E-240** *„Nachgefragt: dynamische Schwelle“* — Menge über die Bänder (M1), Zeitpunkt bleibt BTC · **E-239** *„Verteilung“*
+— endgültig: L1 innerhalb der Bänder · **E-236** „Legt fest“ — bestätigt, auch für das Zusatzgeld.
+**Offen:** **einmal je Episode oder je Bestätigung** (Frage 10; je Bestätigung hätte A auch 08/2015 und 2022 zweimal eingesetzt) · ob
+70/20/10 Ziel bleibt · Ausgleich über die Raten und Sparplan-Höhen gegen die Bänder (Zelle Spot Kern · Einstieg) · K1/K2 gegen die Bänder
+(Frage 10) · **Bandzahlen bestätigen** (vor dem Betrieb) und bei *„ca.“* harte Grenze oder Toleranz · **Restverteilung** genau (beim Bau;
+etwa BTC und ETH an der Obergrenze → alles an SOL) · ob die Anteile heute im Band liegen (Fakt beim Bau, E-240) · ob die Mail die Anteile je
+Asset als Zahl nennt (beim Bau; Bestand bekannt, E-237) · *Datenvorbehalt:* M1 braucht den Bestand laufend — beim Bau prüfen, ob er an der
+alten Bitpanda-API hängt (endet 31.01.2027, E-207) · Pause-Raten, „Maximum“, Töpfe (**Frage 10**) · Kern-Anteil und weitere Altcoins (Spot
+Alt, E-221) · die Zeitfrage als Messung (P3) · Prüfmaßstab (**Frage 12**: Zuordnung je Euro über die Regel möglich).
+Nicht gewählt: Paket B (ETH/SOL-Tag nach Ermessen — kein Signal) · Paket C (halb jetzt, halb bereit) · andere Form (T1/T2, M2/M3) · V4 nur
+Fakt · V0 zurückstellen.
+*Gegenprüfung 08.12. eingearbeitet:* Nachteil (d) „im Normalfall gleich L1“; Rahmen gekennzeichnet; Offen ergänzt um Bandzahlen,
+Restverteilung, Fakt „im Band“, Datenvorbehalt Bestand, Frage 10, Spot Alt; Rückverweise E-239/E-240 nachgezogen.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **Frage 12** (Prüfmaßstab), dann die Zellen; Töpfe (Frage 10) später.
