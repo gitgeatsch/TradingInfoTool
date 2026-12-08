@@ -2794,7 +2794,7 @@ und es sind 3–4 Bärenmärkte. AZ-4 eignet sich nicht als Zeitmarke. **Nichts 
 
 **Entschieden 07.12.2026:** **Fassung 1 bleibt** → **E-230** (Nutzer: *„Fassung 1 bleibt“*). Kein Nachjustieren nach dem Blick auf 2018.
 
-### 27.15 N, Frage 9 — woher kommt das Mehr im Absturz? (Vorlage 07.12.2026, gegengeprüft; 9 a entschieden → E-231)
+### 27.15 N, Frage 9 und 10 a/b — woher kommt das Mehr im Absturz, und wann und wo kommt der Zusatzgeld-Hinweis? (Vorlage 07.12.2026, gegengeprüft; 9 a → E-231, 9 b → E-232, 9 c → E-233, 10 a → E-234, 10 b → E-235)
 
 **Warum jetzt:** von den vier offenen Punkten aus E-229 (Töpfe · ETH/SOL · Herkunft · Prüfmaßstab) **vorgezogen**, weil die Herkunft den
 Vergleich der Einstiegszelle (E-226) bestimmt und die Töpfe-Frage danach kleiner wird. Nach Gegenprüfung **in drei Schalter zerlegt** —
@@ -2831,16 +2831,249 @@ je eine Entscheidung (9 a, 9 b, 9 c).
 
 **Entschieden 07.12.2026:** **9 a = A1** → **E-231** (Nutzer: *„ja A1“*). Pause-Raten sammeln sich und werden am Boden eingesetzt; ändert E-226 (Umverteilen statt K2 für diese Raten).
 
-**9 b — wohin geht der Erlös eines Teilverkaufs (K1)?** (nach 9 a)
-- **B1 — in denselben Boden-Topf** wie die Pause-Raten · **B2 — eigener Topf** nach E-69 (Rückkauf in Dritteln, Rest nach 12 Monaten) ·
-  **B3 — kein Teilverkauf** (ändert E-68 D2 (b) und E-69). *Wirkung je nachdem:* seit 2023 gab es keinen K1-Verkauf — ein Topf allein aus dem
-  Teilverkauf wäre für den Boden 2026 leer gewesen.
+**9 b — gibt das System wieder einen Hinweis auf den Teilverkauf bei kippender Überhitzung (K1), und wo?** (Vorlage 07.12., nach
+E-231; nach Gegenprüfung neu geschnitten — *wohin der Erlös geht* ist der Kern von **Frage 10** und wird dort entschieden)
 
-**9 c — kommt am Boden zusätzliches Geld von außen dazu (Lesart K2)?** (nach 9 a/9 b)
-- **C1 — ja** · **C2 — nein.** *Wirkung:* bei Ja meldet das System „Maximum jetzt“, die Höhe entscheidet der Nutzer; dessen Wartekosten
-  liegen außerhalb des Systems. Bei Nein ist die Lesart K2 aus E-226 damit beantwortet.
+*Was zu 9 b feststeht:*
+- **K1-Regel** (Spot §12.10): q war in diesem Zyklus über 0,90 → fällt es unter 0,85 / 0,75 / 0,65, je **ein Zehntel** verkaufen; Rückkauf
+  in der nächsten Zone je ein Drittel des wartenden Geldes bei q ≤ 0,20 / 0,10 / 0,05, Rest spätestens nach 12 Monaten. Jede Stufe löst
+  nur einmal je Zyklus aus; wieder scharf erst nach einer Zone (q ≤ 0,20) und erneutem q über 0,90 (§12.8).
+- **Gemessen samt diesem Rückkauf** (§12.9, Beschreibung, Stück ÷ Halten): BTC 0,99 · 1,16 · 1,14 · 1,01 · 1,00 · 1,00 · ETH 1,10 · 1,15 ·
+  1,02 · 1,00 · 1,00 · SOL 1,03 · 1,03 · 1,00 · 1,00 — nie spürbar schlechter als Halten, nach der vorab festen Regel **nicht stimmig**
+  (BTC 3 von 6), im Kern **ein** Ereignis (2021: verkauft 33.000–46.000 $, zurück 2022 bei 30.000–16.000 $). **Schwäche:** K1 löste
+  schon am 06./11.01.2017 auf einen kurzen Ausschlag aus und hatte für das Hoch im Dezember 2017 keine Stufen mehr (§12.8). Seit 2023 bis
+  04.10.2026 **kein** K1-Verkauf.
+- **Status:** E-68 D2 (b) *„Geld für den nächsten Boden“* (Nutzer: *„b und d jedenfalls … Messplan für alle relevanten Fälle“*) und E-69
+  (K1 als Hinweis in der Klima-Ampel) wurden beschlossen; **E-148** (Nutzer 26.10.: *„(b) nur K-4“*) hat Klima-Ampel und K1 im Betrieb
+  **gestrichen**, E-167: *„der Bau E-69 ist durch E-148 ersetzt“*. E-226/E-227 nennen die Teilverkaufs-Reserve wieder als mögliche Herkunft.
+- Das Lagemaß q kommt durch E-227/E-229 ohnehin in den Betrieb; K1 bräuchte zusätzlich nur die Schwellen und den Zustand „scharf in
+  diesem Zyklus“ (braucht die q-Geschichte am NB — wie bei E-229 offen).
+- Den Verkauf entscheidet immer der Nutzer (E-69); er kann auch **ohne** Hinweis selbst verkaufen. Steuer/Kosten nachgelagert (Regel 2).
 
-**Danach:** Frage 10 Töpfe (was hängt an den q-Stufen, was an der Bestätigung — auch bei einem Topf offen) · Frage 11 ETH/SOL · Frage 12
+- **I1 — kein Hinweis, E-148 bleibt.** *Wirkung:* einfachste Form, heutiger Stand, keine weitere Ausnahme von E-223. Verkauft der Nutzer
+  selbst, kann der Erlös trotzdem in den Boden-Topf (Frage 10). Formal bleibt E-68 D2 (b) ohne Systemhilfe. Die einzige Teilverkaufs-Form,
+  die gegen Halten nie spürbar verlor, erscheint nirgends.
+- **I2 (Empfehlung) — Hinweis als Information auf der Statusseite, keine eigene Mail.** Neben den q-Stufen (E-229): *„K1 scharf seit … ·
+  Stufe 0,85 unterschritten — Teilverkauf erwägen (je ein Zehntel)“* samt Beschreibung und Vorbehalt (ein Ereignis, Frühauslösung 2017,
+  nicht stimmig). *Wirkung:* **ändert E-148 in diesem Punkt** (K1 kommt als Information zurück), hält E-223 (*„nie als eigene Mail“*) und
+  E-224 ein — die Heute-Stufe ist nicht Signal. Wenig Zusatzbau, weil q ohnehin läuft. Nachteil: wer die Statusseite nicht ansieht,
+  verpasst es. *Begründung aus Aufbau, nicht aus Messung:* ein seltener, nicht stimmiger Hinweis rechtfertigt keine zweite Mail-Ausnahme.
+- **I3 — Hinweis als eigene Mail mit Vorbehalt** (wie die Wechselmail E-228). *Wirkung:* ändert E-148; **zweite ausdrückliche Ausnahme**
+  von E-223 (E-224 liefert nur die Spalte); ein Verkauf gehört nach E-224 in Führung/Ausstieg — eine neue Zelle der Zeile Spot Kern. Am sichersten bemerkt.
+
+*Für alle drei:* für den Boden 2026 ohne Unterschied (kein K1-Verkauf seit 2023); die Wahl wirkt erst in einem Zyklus mit q über 0,90.
+
+**Entschieden 07.12.2026:** **9 b = Mail und Statusseite** (I3 samt Statusseite) → **E-232** (Nutzer: *„Mail und Statusseite wäre mein Ansatz - warum keine Mailempfehlung von deiner Seite?“* → *„ja, Mail und Statusseite als E-232“*). Meine Empfehlung I2 war zu vorsichtig: der Hinweis ist eine Handlung, das Gegenstück zur Wechselmail E-228 und selten. Nur der Verkaufsteil (Rückkauf → Frage 10); wieder scharf nach einer Zone; zweite ausdrückliche Ausnahme von **E-223** (E-224 liefert nur die Spalte Führung/Ausstieg); ändert E-148; Vorbehalt samt Rückkauf/Entnahme, Mailtext nach Frage 10; Geltung je Asset → Frage 11.
+
+*Gegenprüfung 07.12. (9 b) eingearbeitet:* erste Fassung fragte nach dem Topf (B1/B2/B3) und hätte dabei Frage 10 (E-229: „E-69 Rückkauf
+aus der Teilverkaufs-Reserve gegen E-227 Maximum“) vorweggenommen und die Rückkehr des K1-Hinweises samt Mail-Ausnahme nur als Wirkung
+mitentschieden — jetzt eigene Frage 9 b, Topf in Frage 10; Status E-148 (gestrichen, nicht nur „nicht gebaut“), Frühauslösung 2017,
+ETH/SOL ergänzt; B3 war schlechtgeredet („gegen den Nutzerwunsch“) — gestrichen. **Für Frage 10 vorgemerkt:** ein oder zwei Töpfe; bei
+einem Topf hängt der Rückkauf an der Bodenregel statt an E-69 (2018 hätte die Bestätigung nicht angezeigt, die q-Staffel schon,
+E-230) → Fassung n+1 ohne Ursachenbegründung (E-63); Topf je Asset oder gemeinsam (Frage 11).
+
+**9 c — soll das System am Boden auch zusätzliches Geld von außen nahelegen (Lesart K2)?** (Vorlage 07.12., nach E-231/E-232;
+nach Gegenprüfung auf **ja/nein** beschränkt — **wo und wann** der Hinweis erscheint, hängt an Frage 10)
+
+*Was zu 9 c feststeht:*
+- **E-226** las *„ja stärker investieren“* als **K2** (zusätzliches Geld) — *nicht eindeutig*; der Knopf „K2 Zusatzgeld“ war meine
+  Empfehlung. E-227 ließ K2 ruhen; **E-231** hat für die Pause-Raten **Umverteilen** gewählt und K2 an 9 c gegeben. Nutzerworte in beide
+  Richtungen: *„maximales DCA … gewichteter Kauf am Boden“*, *„in seltenen Absturzphasen, das maximum herausholen“* (trägt schon A1,
+  E-231) — und DCA *„primär in einem tiefen Bärenmarkt“* (K1-nah).
+- **Gemessen, nur verwandt** (Spot §8.9; Zone dort = A-Zone, 2 von 3 Bestandteilen im extremen Fünftel — verwandt mit q ≤ 0,20, nicht
+  gleich; ohne die q-Staffel nach E-229 und ohne Sturz):
+  - **F2-H1** ein Euro in der Zone gegen einen Euro an beliebigen Tagen: seit 2017 **nicht gestützt** (BTC 180 T +19 Pp, Rang 0,65 · 365 T
+    +9 Pp, 0,60; ETH −69 Pp, 0,33 · −244 Pp, 0,23); ab 2023 als Auskunft BTC +37 Pp (0,94) · +67 Pp (0,94), ETH +71 Pp (1,00) · +6 Pp (0,49).
+  - **F2-H2** fallendes Messer: **gestützt** heißt dort: Kurs nach 365 T über dem Einstieg (BTC 3 von 4, ETH 6 von 9); als **Risiko**
+    ausgewiesen (kein Kriterium): BTC nach dem Zoneneintritt weitere −20 % in 2 von 4 Episoden (2018 −30 %, 2022 −46 %), ETH in 8 von 11.
+  - **F2-H3** wer Geld für die Zone anspart, trägt **Wartekosten**: BTC Start 2017 0,82 × DCA (Zufallszonen 0,59 ×), vorn in 3 von 7
+    (0,82 bis 1,21; V2 kaufte gestaffelt 1/30 des Bargelds je Zonentag).
+  - Gesamtbild Spot §8.11: *regelmäßig kaufen ist nicht zu schlagen.*
+- Ob Geld von außen **da ist** und wie viel, weiß nur der Nutzer; er kann jederzeit selbst mehr investieren.
+
+- **C1 (Empfehlung, aus Nutzerwunsch und Aufbau, nicht aus Messung — die Messung spricht weder klar dafür noch dagegen) — ja.** Am Boden
+  legt das System neben den gesammelten Pause-Raten auch **zusätzliches Geld** nahe, ohne Betrag, mit Vorbehalt (F2-H1 seit 2017 nicht
+  gestützt, fallendes Messer, Wartekosten falls der Nutzer dafür Geld zurücklegt). *Wirkung:* bestätigt die Lesart K2 aus E-226 **für
+  Zusatzgeld** (neben dem Umverteilen, E-231); die Einstiegszelle hat dann bis zu **drei** Geldquellen mit je eigenem Vergleich —
+  Pause-Raten gegen DCA bei gleichem Kapital (E-231), Zusatzgeld je Euro gegen einen Euro an beliebigen Tagen (F2-H1), Teilverkaufs-Erlös
+  gegen Halten (falls Frage 10 ihn eigens führt) — der Prüfmaßstab (Frage 12) muss das abdecken. Je Euro nachrechenbar; Betrag und ob
+  der Hinweis befolgt wurde, kennt das System nur durch Eintrag. **Wo und wann** der Hinweis erscheint (Zusatz der Wechselmail E-228 —
+  das erweitert deren Inhalt um eine zweite Handlung — oder Statusseite; an der Bestätigung oder an einer q-Stufe; 2018 hätte die
+  Bestätigung nicht angezeigt, E-230): **Frage 10**. Heute-Stufe Bewertung (nicht gestützt); Ziel-Stufe und Muss/Soll/Kann beim Füllen
+  (E-223). Geltung je Asset (ETH F2-H1 deutlich negativ): **Frage 11**.
+- **C2 — nein.** *Wirkung:* das Mehr am Boden kommt nur aus den gesammelten Pause-Raten (E-231) und ggf. dem Teilverkaufs-Erlös
+  (Frage 10); **die Lesart K2 aus E-226 ist aufgehoben** — die Einstiegszelle *„mit zusätzlichem Geld (Reserve)“* gilt nicht mehr.
+  Entspricht dem gemessenen Stand (F2-H1 nicht gestützt, *regelmäßig kaufen nicht zu schlagen*); weniger Geldquellen und Vergleiche;
+  die Wechselmail bleibt, wie sie ist. Der Nutzer kann trotzdem selbst mehr investieren — das System legt es nur nicht nahe.
+
+**Entschieden 07.12.2026:** **9 c = C1** → **E-233** (Nutzer: *„Sehr gute Entscheidung JA C1- da es u.U. bei starken unvorhersehbaren Kursverlusten zusätzliche Mittel erforderlich sein können.“*). Am Boden auch Zusatzgeld von außen, ohne Betrag, mit Vorbehalt; Lesart K2 aus E-226 für Zusatzgeld bestätigt; drei Geldquellen mit je eigenem Vergleich; wo/wann → Frage 10, je Asset → Frage 11. **Für Frage 10 vorgemerkt** (Lesart der Nutzerbegründung, nicht entschieden): Zusatzgeld als Reserve für ein tieferes Tief — eher an späteren Stufen bzw. nach der Bestätigung als auf einmal beim Zoneneintritt (Risiko F2-H2) — **oder** schlicht mehr Menge am Boden; Frage 10 legt beide Lesarten gleichwertig vor. Nachteil „nach der Bestätigung“: 2018 hätte sie nicht angezeigt (E-230), dann wäre nie Zusatzgeld nahegelegt worden.
+*Gegenprüfung 07.12. (E-233) eingearbeitet:* fallendes Messer in den Vorbehalt; „gestützt“ bei F2-H2 heißt „nach 365 T im Plus“, die −20 % sind ausgewiesenes Risiko — die Nutzerbegründung passt dazu, wird davon nicht gestützt; K-5 nur für das Zusatzgeld ersetzt; „weder klar dafür noch dagegen“ aufgenommen; A-Zone „extremes Fünftel“, F2-H3 war gestaffelt; Wartekosten mit Spanne; Vormerkung mit zweiter Lesart und Nachteil 2018.
+
+**Eingang für Frage 10 — „dynamisches DCA nach Risk Score“** (Nutzerbild 07.12., Nutzer: *„ja, als Eingang für Frage 10 vermerken“*):
+fremdes Bild aus einem Video, Risikowert 0–1 mit BTC-Kurs bis ≈ 2020; **Kaufbänder** unter 0,4 in Zehnteln (je tiefer, desto mehr),
+**Verkaufsbänder** über 0,6 in Zehnteln (je höher, desto mehr). ⚠️ **Fremd, im Nachhinein geeicht** (die Hochs 2011/2013/2017 treffen
+≈ 1,0; Formel unbekannt) — wie der Kanal in E-229. *Messstand dazu:* die **dauernde** Gewichtung ist Fassung 3 (V3, Kauf = Bargeld ×
+(1 − q), Spot §8.10/§8.11) — BTC 3 von 8 Starts, Start 2017 0,76 ×, ETF-Markt 0,985 ×, Nullwelt Start 2017 Rang 0,000; trägt nicht
+(Klima am teuersten in den stärksten Jahren). Verkaufen **beim Steigen** in die Bänder = Teilverkauf „überhitzt“ (Spot §12.6, b2 BTC
+Start 2015 0,87 · 2017 1,00 × Halten; zu früh, der Rückkauf lag meist über dem Verkaufspreis); beim **Kippen** (K1, E-232) nie spürbar schlechter. *Wofür es in Frage 10 dient:* als Form, **wie viel an welcher
+q-Stufe** eingesetzt wird (z. B. festes Vielfaches je Stufe, nach unten wachsend) — für Pause-Raten und Zusatzgeld (E-231, E-233), nur
+**innerhalb** der Bodenzone. Keine neue Kaufregel (wäre Fassung 4 = Beschreibung, E-63); in P2 keine Messung (E-216).
+*Nachtrag Nutzer 07.12.:* Quelle des Bildes ist eine Darstellung von **Cryptoverse**, die die Historie vergleicht; *„bisher hat jeder
+Zyklus eine Art Kapitulation im Zyklus gesehen - meist News getrieben oder BlackSwan FTX“*. Dazu: *„Töpfe - können wir gerne später machen
+sogar viel später … die Töpfe können über 4 Jahre massiv variieren. Wichtig ist, dass Fiat auf der Börse ist falls der Fall eintritt. Es
+kann auch Bärenmärkte ohne Kapitulation geben, dann bleibt u.U. Geld Sidelined für später.“* — Bereitschaft des Geldes liegt beim Nutzer;
+ein Bärenmarkt ohne Bestätigung lässt nach E-229/E-230 die q-Staffel greifen, der Rest wartet (12-Monats-Regel offen). Reihenfolge: Nutzer *„Erst 10 klein“* —
+von Frage 10 nur das Stück zum Zusatzgeld-Hinweis jetzt (10 a, 10 b), die Töpfe später.
+
+**10 a — wann erscheint der Zusatzgeld-Hinweis (E-233)?** (Vorlage 07.12., gegengeprüft; *wo* — Mail oder Statusseite — folgt als
+10 b; **10 a regelt nur den Zeitpunkt des Hinweises**, nicht Menge, Staffel oder Topf — „einmal“ heißt *ein Hinweis*, nicht *auf einmal
+einsetzen*; E-233: Einsatz auf einmal oder gestaffelt bleibt Frage 10)
+
+*Was zu 10 a feststeht:*
+- **E-228:** Wechselmail bei *aussetzen · wieder aufnehmen · Maximum*; das **„Maximum“ wartet auf die Kapitulationsbestätigung** (Lesart
+  E-228). **E-229** (Fassung 1, E-230: Sturz ≤ −3 σ an einem Tag mit q des Vortags ≤ 0,20): die Zone grenzt ein, die Bestätigung gibt die
+  übrigen Stufen frei, gestaffelt; **welcher Topf an q und welcher an der Bestätigung hängt, ist offen** (E-229; für die Pause-Raten
+  E-231 — Frage 10).
+- **E-233:** Zusatzgeld ohne Betrag, Hinweis mit Vorbehalt; Heute-Stufe Bewertung. Vormerkung: *Reserve für ein tieferes Tief* **oder**
+  *mehr Menge am Boden*.
+- **Nutzer 07.12.:** *„Wichtig ist, dass Fiat auf der Börse ist falls der Fall eintritt“* · *„Es kann auch Bärenmärkte ohne Kapitulation
+  geben, dann bleibt u.U. Geld Sidelined für später“* · bisher hatte *jeder Zyklus eine Art Kapitulation*.
+- **Beschreibung §27.14** (BTC ab 2015, Rohausgabe `boden_eigene_variante.txt`, nach dem Blick, keine Messung; Tage zum Tief / Kurs
+  über dem Tief; erster An-Tag im Fenster −180 bis +90 T):
+
+  | Boden | q ≤ 0,20 | q ≤ 0,10 | Regel E-229, erster An-Tag (letzter Wiederbeginn) |
+  |---|---|---|---|
+  | 2015-01 | −172 T / +239 % | −153 T / +188 % | −1 T / +28 % |
+  | 2018-12 | −25 T / +36 % | −8 T / +6 % | **zeigt nicht an** |
+  | 2020-03 | +0 T | — | +1 T / +13 % |
+  | 2022-11 | −175 T / +83 % | −149 T / +42 % | **−149 T / +42 %** (−1 T) |
+
+  *Nachtrag nach Gegenprüfung von E-234:* die erste Bestätigung 2022 (13.06.2022) ist **derselbe Tag** wie der Gegenfall 2022-06 (dort −5 T
+  vor dem Zwischentief) — kein zusätzliches Ereignis; die zweite kam −1 T vor dem Tief 09.11.
+
+  - **Die Bestätigung ist kein Tief-Beweis:** von 6 Episoden der Regel lagen 3 an keinem Boden — 2015-08 außerhalb aller Fenster,
+    2022-06 und 2026-06 als *Gegenfälle/Zwischentiefs* geführt (§27.14; 2026-06 vorläufig, Daten bis 04.10.).
+  - q ≤ 0,20: 8 Episoden (neue Episode nach > 30 T aus), davon 2 außerhalb aller Ereignisfenster (2023-05, 2023-08).
+- Geld von der Bank auf die Börse braucht Zeit (Überweisung) — wie viel, nicht geprüft. **Wartekosten** (F2-H3) sind eine Ertragsgröße,
+  keine Gebühr: sie entstehen, sobald der Nutzer Geld eigens zurückhält — bei jeder Möglichkeit. Liegt das Geld auf der Börse, kommt das
+  **Verwahrrisiko** dazu (der Nutzer nennt selbst FTX); wo es liegt, entscheidet der Nutzer.
+
+- **W1 — ein Hinweis an der Bestätigung** (zusammen mit dem „Maximum“ der Wechselmail, E-228). *Wirkung:* passt in einen **bestehenden**
+  Mail-Anlass (keine neue Ausnahme, 10 b klein); **ohne Kapitulation kein Zusatzgeld** — es bleibt sidelined (Nutzerwort); 2018 nie. Vorlauf
+  wechselhaft: 2015 −1 T, 2020 +1 T, 2022 −149 T (danach fiel der Kurs noch rund 30 %). *Legt fest (Frage 10):* das Zusatzgeld hängt an
+  der Bestätigung.
+- **W2 (Empfehlung, aus den Nutzerworten und dem Aufbau, nicht aus Messung) — zwei Hinweise: „bereithalten“ beim Eintritt in die Zone
+  (q ≤ 0,20, je Episode), „einsetzen“ an der Bestätigung.** *Wirkung:* **Vorlauf** an 3 von 4 Böden — 2015 −172 T, 2022 −175 T, 2018 knapp
+  (−25 T), 2020 keiner (+0 T) — Zeit, das Fiat bereitzustellen. *Lesart:* dass aus *„Fiat auf der Börse … falls der Fall eintritt“* ein
+  Systemhinweis folgen soll, ist meine Lesart; das Wort selbst legt die Bereitschaft zum Nutzer. Ohne Kapitulation bleibt das Geld bereit,
+  aber ungenutzt (*sidelined*; 2018). **Fehlhinweise:** 2 von 8 Zonenepisoden außerhalb aller Ereignisfenster (2023). *Je Episode*, weil
+  eine Wiederscharf-Regel wie bei K1 (erst nach q über 0,90) 2026 keinen Hinweis gegeben hätte — seit 2023 kein K1-Verkauf (§12.9),
+  also kein q über 0,90. **Neuer Anlass** „bereithalten“ — wird er eine Mail (10 b), ist das eine **dritte Ausnahme von E-223** oder eine
+  Erweiterung von E-228; nur Statusseite → der Vorlauf geht leicht verloren. *Legt fest (Frage 10):* Einsatz an der Bestätigung; braucht
+  ein **Ende** von „bereit“, wenn keine Kapitulation kommt (Rest-Regel).
+- **W3 — „einsetzen“ schon an den tieferen q-Stufen (≤ 0,10 / ≤ 0,05), die Bestätigung gibt den Rest frei** (die Staffel wie in E-229
+  beschrieben; für die Pause-Raten ist das noch offen, E-231). *Wirkung:* greift **auch ohne Kapitulation** (2018: q ≤ 0,10 −8 T / +6 %);
+  passt zur Lesart *mehr Menge am Boden*. **Fallendes Messer an den Stufen:** 2015 q ≤ 0,10 bei +188 % über dem Tief, 2022 bei +42 %.
+  Neue Anlässe je Stufe (10 b wie bei W2). *Legt fest (Frage 10):* für das Zusatzgeld, was an den q-Stufen hängt.
+- **W4 — „bereithalten“ als Zusatz der Wechselmail „wieder aufnehmen“, „einsetzen“ an der Bestätigung.** *Wirkung:* Vorlauf **ohne
+  neuen Mail-Anlass**; wann „wieder aufnehmen“ kommt, hängt an der **offenen Pause-Regel** (Vorschlag Rang q, §27.13) — der Vorlauf ist
+  heute nicht beschreibbar. *Legt fest:* wie W2.
+- **W5 — „einsetzen“ an der Bestätigung; kommt keine, ersatzweise an q ≤ 0,10.** *Wirkung:* fängt 2018 ab (−8 T); **widerspricht dem
+  Nutzerwort** *„dann bleibt u.U. Geld Sidelined“*; in den übrigen Zyklen kommt q ≤ 0,10 vor der Bestätigung (2015 −153 T, 2022 gleichauf)
+  — die Ersatzregel braucht eine Frist, ab wann „keine Bestätigung“ gilt (neue Schwelle). *Legt fest:* beides aus Frage 10 zum Teil.
+
+*Für alle:* das System nennt **keinen Betrag** und **führt nichts aus**; der Vorbehalt aus E-233 steht bei jedem Hinweis; fallendes
+Messer bei jeder Möglichkeit (nach der ersten Bestätigung 2022 noch rund −30 %). Die Lesart *Reserve für ein tieferes Tief* (gestaffelt
+**nach** der Bestätigung) ist eine Frage der Menge je Zeitpunkt — Frage 10, nicht 10 a. Geltung je Asset → Frage 11; Prüfmaßstab → 12.
+
+**Entschieden 07.12.2026:** **10 a = W2** → **E-234** (Nutzer: *„W2 zweistufig“*). „Bereithalten“ beim Zoneneintritt (je Episode), „einsetzen“ an der Bestätigung; nur der Zeitpunkt; wo → **10 b** (neuer Anlass „bereithalten“: dritte Ausnahme von E-223 oder Statusseite); Ende von „bereit“ → Frage 10.
+
+*Gegenprüfung 07.12. (10 a) eingearbeitet:* Vorlauf je Boden statt „meist Monate“ (2018 −25 T, 2020 +0 T); erster An-Tag der Regel 2022
+−149 T statt nur −1 T; 2022-06 als Gegenfall, „kein Tief-Beweis“ für alle; „außerhalb aller Ereignisfenster“; Messer aus §27.14 statt
+A-Zone; „wie bei den Pause-Raten“ war nicht gedeckt; Vorgriff und Kopplung an 10 b je Möglichkeit; Nutzerwort als Lesart; Verwahrrisiko;
+Wartekosten nicht „nachgelagert“; W4/W5 ergänzt; Satz mit dem Kurs vom 04.12. (Prüfzeit) gestrichen.
+
+**10 b — wo erscheinen „bereithalten“ und „einsetzen“ (E-234)?** (Vorlage 08.12., gegengeprüft, entschieden: O1 → E-235; regelt nur den
+**Ort** — Mail, Statusseite oder beides —, nicht Text, Menge oder Topf)
+
+*In Klartext:* Soll dich das System **per Mail** erinnern, Geld auf die Börse zu legen, wenn BTC in die Bodenzone fällt — oder genügt
+die **Statusseite**? Und kommt „jetzt einsetzen“ in die Mail, die an diesem Tag ohnehin kommt (Wechsel des Sparplans auf „Maximum“)?
+
+*Was zu 10 b feststeht:*
+- **E-223 Ausgabeort:** Bewertung und Information *„nie als eigene Mail und nie nur in der GUI“* — als Zusatz einer Handlungsmail oder
+  auf Statusseite/Dashboard. Heute-Stufe beider Hinweise: **Bewertung** (E-233, E-234). Eine eigene Mail ist also eine **Ausnahme**.
+  Jede Mail hier ist ein **Hinweis mit Vorbehalt, kein Signal** (wie E-228): der Zoneneintritt ist ein Fakt, kein Auslöser einer Handlung
+  des Systems; Gebühren und Regel 2 sind nicht berührt.
+- **Bisherige Ausnahmen der Zeile Spot Kern:** **E-228** Wechselmail (*aussetzen · wieder aufnehmen · Maximum*; „Maximum“ wartet auf die
+  Bestätigung) · **E-232** K1-Teilverkauf (Mail + Statusseite; Begründung dort: eine **Handlung** an einem gehaltenen Bestand, Gegenstück
+  zur Wechselmail, selten, ginge auf der Statusseite allein unter). Beide als *Hinweis mit Vorbehalt*, Ausführung beim Nutzer.
+- **Statusseite soll laut E-229 zeigen** (beschlossen, nicht gebaut): q-Stufen als Dollar-Grenzen und den Kanal. Ob die Zone erreicht ist,
+  wäre dort also ablesbar — nur nicht als Hinweis „Geld bereitstellen“. Die Kapitulationsmarken „k von n“ stehen laut E-229 **in jeder
+  Mail**, nicht auf der Statusseite.
+- **„einsetzen“** fällt auf **denselben Auslöser** wie der Wechsel „Maximum“ (Bestätigung, Lesart E-228) — dafür gibt es **schon** einen
+  Mail-Anlass; E-233 nannte das *„erweitert deren Inhalt um eine zweite Handlung“*.
+- **„bereithalten“** (Zoneneintritt q ≤ 0,20, je Episode) hat **keinen** bestehenden Mail-Anlass: ob der Zoneneintritt selbst einen
+  Sparplan-Wechsel auslöst (Pause-Raten an den q-Stufen, E-231), ist offen (Frage 10).
+- **Häufigkeit** (Beschreibung §27.14, BTC, Episoden seit Mitte 2014 bis 04.10.2026): q ≤ 0,20 in **8 Episoden** (≈ 0,7 je Jahr), davon 2
+  außerhalb aller Ereignisfenster (2023-05, 2023-08) und 2026 im Fenster eines Gegenfalls (vorläufig) — **an keinem Boden also 3 von 8**
+  (2026 vorläufig); Bestätigungen in 6 Episoden, 3 an keinem Boden.
+- **Zweck des Vorlaufs** (E-234): Zeit, das Fiat bereitzustellen — eine **Handlung** des Nutzers (Überweisung), kein bloßer Zustand.
+  Vorlauf je Boden 2015 −172 T, 2018 −25 T, 2020 +0 T, 2022 −175 T (Episodenbeginn ≈ −182 T).
+
+- **O1 (Empfehlung, aus Zweck und Aufbau, nicht aus Messung) — „bereithalten“ als eigene Mail + Statusseite; „einsetzen“ als Zusatz der
+  Wechselmail „Maximum“ + Statusseite.** *Was du merkst:* eine Mail, wenn BTC in die Zone fällt, und an der Bestätigung steht in der
+  Wechselmail zusätzlich der Zusatzgeld-Hinweis. *Wirkung:* der Vorlauf erreicht den Nutzer, auch wenn er die Statusseite nicht ansieht;
+  höchstens **eine Mail je Zonenepisode** (bisher ≈ 0,7 je Jahr). **Dritte ausdrückliche Ausnahme von E-223** für die Zeile Spot Kern —
+  mit **ähnlicher** Begründung wie E-232 (Handlung, selten, ginge sonst unter; anders als dort kein Kauf/Verkauf, sondern eine
+  vorbereitende Überweisung). „einsetzen“ braucht **keine** neue Ausnahme (E-228 erweitert). Statusseite: *Hinweis „bereithalten“ seit …*
+  bzw. *Hinweis „einsetzen“ am …* (ob ausgeführt wurde, weiß das System nur durch Eintrag des Nutzers, E-233). Zoneneintritt und
+  Bestätigung kamen bisher nie am selben Tag (2020: +0 T / +1 T — **zwei Mails an zwei Tagen**); fallen sie doch zusammen, eine Sammelmail
+  (wie E-232). *Nachteile:* (a) **E-223 wird weiter ausgehöhlt** — die Zeile Spot Kern trägt dann aussetzen · wieder aufnehmen · Maximum ·
+  bis zu drei K1-Mails · „bereithalten“; (b) **Fehlhinweise per Mail:** in 3 von 8 Episoden kein Boden — 2023 hätte der Nutzer zweimal
+  umsonst Geld bereitgestellt; (c) mit einer Mail stellt der Nutzer das Geld eher **früh** bereit (Vorlauf bis rund 6 Monate — 2015 −172 T,
+  2022 ab Episodenbeginn ≈ −182 T) — liegt es dann auf der Börse, trägt es länger **Wartekosten** und **Verwahrrisiko** (FTX). Bei O2/O4 ist das schwächer.
+- **O2 — „bereithalten“ nur Statusseite; „einsetzen“ als Zusatz der Wechselmail „Maximum“ + Statusseite.** *Was du merkst:* keine Mail beim
+  Zoneneintritt; die Statusseite zeigt den Hinweis, die Wechselmail an der Bestätigung nennt das Zusatzgeld. *Wirkung:* **keine** neue
+  Ausnahme, E-223 bleibt wie es ist; der Vorlauf hängt daran, dass der Nutzer die Statusseite ansieht — der Zweck von W2 geht **leicht
+  verloren**; ohne Ansicht wird der Nutzer erst an der Bestätigung erreicht (wie W1 in 10 a, nicht gewählt). Mit deutlicher Markierung
+  auf der Statusseite oder später als Mitteilung der Mobile App (Neudesign 29.11., nicht entschieden) wäre der Nachteil kleiner.
+- **O3 — „bereithalten“ als Zusatz der nächsten Mail der Zeile Spot Kern, sonst Statusseite; „einsetzen“ wie O1.** *Was du merkst:* den
+  Hinweis erst, wenn ohnehin eine Spot-Kern-Mail kommt. *Wirkung:* keine neue Ausnahme; **wann** der Hinweis ankommt, hängt an einem fremden
+  Anlass — heute kommt am Zoneneintritt keine Spot-Kern-Mail sicher (Wechsel „wieder aufnehmen“ hängt an der **offenen Pause-Regel**,
+  K1-Mails kommen oben, nicht unten). Der Vorlauf ist damit heute nicht beschreibbar (wie W4 in 10 a). Legt nebenbei nahe, dass Frage 10
+  den Zoneneintritt zum Wechsel-Anlass macht.
+- **O4 — beide nur Statusseite.** *Was du merkst:* keine Mail zum Zusatzgeld, auch nicht an der Bestätigung. *Wirkung:* keine Ausnahme;
+  die Wechselmail „Maximum“ nennt dann nur die Pause-Raten, das Zusatzgeld nicht — obwohl beides am selben Tag ansteht; Vorlauf wie O2.
+  Am weitesten weg vom Nutzerwort *„Fiat auf der Börse … falls der Fall eintritt“*.
+- **O5 — beide als eigene Mail** (auch „einsetzen“ getrennt von der Wechselmail). *Was du merkst:* an der Bestätigung zwei Mails am selben
+  Tag. *Wirkung:* „einsetzen“ würde eine **vierte** Ausnahme statt einer Erweiterung von E-228. Kein Vorteil gegenüber O1 erkennbar — der
+  Vollständigkeit halber genannt.
+- **O6 — 10 b zurückstellen, bis Frage 10 klärt, ob der Zoneneintritt ein Sparplan-Wechsel wird.** *Was du merkst:* jetzt nichts. *Wirkung:*
+  wird der Zoneneintritt ein Wechsel (Pause-Raten an q ≤ 0,20), fällt „bereithalten“ ohne neue Ausnahme in **diese** Wechselmail; wird er
+  es nicht, kommt 10 b mit den Optionen O1–O4 wieder. Nachteil: der Ort bleibt bis zu den Töpfen offen, die der Nutzer *„viel später“*
+  behandeln will — gegen *„Erst 10 klein“*.
+
+*Für alle:* **Vorbehalt aus E-233** in jedem Hinweis (Mail und Statusseite); **kein Betrag**, keine Ausführung; Heute-Stufe Bewertung.
+Kopplungen an **Frage 10** (später): (i) kommt **„einsetzen“ je Bestätigung** (2022: Juni und November), gibt es beim zweiten Mal —
+*Annahme:* „Maximum“ gilt bis dahin fort (wie lange es gilt, ist nicht entschieden) — **keinen Wechsel** „Maximum“ mehr; dann braucht
+„einsetzen“ einen eigenen Anlass (bei O1 eine Erweiterung der Ausnahme, bei O2/O4 nur Statusseite); (ii) ob das **Ende von „bereit“**
+eine Mail bekommt, wird mit der Ende-Regel entschieden; (iii) macht Frage 10 den Zoneneintritt zum Sparplan-Wechsel, fällt „bereithalten“
+in **diese** Wechselmail und die dritte Ausnahme aus O1 wird gegenstandslos. Geltung je Asset (Hinweise heute nur aus BTC-q) → Frage 11;
+Prüfmaßstab → Frage 12. Gemessen wird in P2 nicht (E-216). **Kein Code, Betrieb unverändert.**
+
+**Entschieden 08.12.2026:** **10 b = O1** → **E-235** (Nutzer: *„O1 Mail + Statusseite“*). „Bereithalten“ als eigene Mail mit Vorbehalt (dritte Ausnahme von E-223) + Statusseite; „einsetzen“ als Zusatz der Wechselmail „Maximum“ + Statusseite; Nachteile (Aushöhlung E-223, Fehlhinweise, Wartekosten/Verwahrrisiko) in Kauf genommen, (b)/(c) in den Vorbehalt.
+
+*Gegenprüfung 08.12. (10 b) eingearbeitet:* „ohne Boden“ 3 von 8 statt 2; Statusseite „soll zeigen“, Zählung „k von n“ steht in jeder
+Mail, nicht dort; Nachteile von O1 (Aushöhlung E-223, Fehlhinweise per Mail, Wartekosten/Verwahrrisiko durch frühes Bereitstellen);
+Statusseite nennt Hinweise, nicht Ausführung; Begründung nur „ähnlich“ E-232; O6 ergänzt; Kopplung (i) als Annahme; Episoden seit Mitte
+2014; 2020 zwei Mails an zwei Tagen; „Hinweis mit Vorbehalt, kein Signal“; Klartext-Frage und „Was du merkst“ je Option.
+
+*Gegenprüfung 07.12. (9 c) eingearbeitet:* erste Fassung band Ort und Auslöser des Hinweises (Mailtext „Boden bestätigt — Pause-Raten
+einsetzen“) mit ein und nahm damit Frage 10 vorweg → auf ja/nein beschränkt; alle vier Werte ab 2023, A-Zone ≠ q-Zone, fallendes Messer
+und Wartekosten ergänzt, Nutzerworte beider Richtungen, drei Geldquellen an Frage 10 gekoppelt, „nicht nachrechenbar“ berichtigt,
+Vorteile von C2 ergänzt, Geltung je Asset → Frage 11.
+
+**Danach:** Frage 10 Töpfe (ein oder zwei Töpfe — Erlös eines Teilverkaufs zu den Pause-Raten oder Rückkauf nach E-69; was hängt an den q-Stufen, was an der Bestätigung) · Frage 11 ETH/SOL · Frage 12
 Prüfmaßstab für seltene Ereignisse.
 
 *Gegenprüfung 07.12. eingearbeitet:* die Pause war als gemessen dargestellt (E-227: ungemessen) — berichtigt; die erste Empfehlung „ein Topf“
