@@ -3656,3 +3656,124 @@ die Vorprüfung gebunden; Sammeloption „andere Form“ mit Folgefrage.
 **Entschieden 08.12.2026 (Nachtrag 4):** **Paket A** → **E-241** (Nutzer: *„Paket A“*). „Zusatzgeld einsetzen“ für alle drei an der
 BTC-Bestätigung (E-236 bleibt), verteilt nach Positionen innerhalb der Bänder (M1); Bandzahlen aus E-240 als Arbeitswerte; die Zeitfrage
 geht als Eingang in die Messung (P3, Querschnitt der Altcoins).
+
+### 27.18 N, Frage 12 — womit beginnt der Messplan für die seltenen Hinweise der Zeile Spot Kern, und welcher Beleg darf dort „Signal“ heißen? (Vorlage 09.12.2026, zweimal gegengeprüft; entschieden: C → E-242)
+
+*In Klartext:* Die Zeile Spot Kern hat jetzt Hinweise, die **selten** kommen. Für sie liefert unser Messstandard auf absehbare Zeit **kein**
+Urteil — es gibt zu wenige Fälle. Frage 12: **Womit beginnt der Messplan für diese Hinweise, und welcher Beleg darf dort „Signal“ heißen — die
+Messnorm auf der ganzen Regel, die Messnorm auf Teilen der Regel, oder ein eigener Ereignis-Maßstab?** *Nicht* gefragt ist die **Ziel-Stufe** der Zellen: sie wird beim Füllen der Zellen gesetzt; „Signal“ darf Ziel sein,
+auch wenn heute nichts trägt (E-223, Nutzer 24.11.).
+
+*Begriffe:* **Block** = ein zusammenhängender Zeitabschnitt; die Messnorm teilt die Daten in Blöcke, damit voneinander abhängige Tage nicht
+als viele unabhängige Fälle zählen · **Befund** = ein Urteil der Messnorm („trägt“ / „trägt nicht“) · **Erwartungsband** = vorab
+festgelegter Bereich, in dem die Ergebnisse im Betrieb liegen sollten · **Endvermögen** = was am Ende in Euro da ist · **Zustand
+bewerten** = alle Tage zählen, an denen ein Hinweis „an“ war, nicht nur den einen Tag.
+
+*Welche seltenen Hinweise es betrifft* (Heute-Stufe überall **Bewertung**, kein Auslöser):
+- **Einstieg:** „Maximum“ an der Kapitulationsbestätigung samt gesammelter Pause-Raten (E-227, E-231) · Zusatzgeld „bereithalten“ beim
+  Zoneneintritt, „einsetzen“ an der Bestätigung (E-233–E-235, E-241).
+- **Meiden:** Sparplan aussetzen im Bullenmarkt und wieder aufnehmen (E-227/E-228).
+- **Führung/Ausstieg:** Teilverkauf K1 (BTC) und K2 (ETH/SOL) (E-232, E-237) · ein **Rückkauf**, falls Frage 10 ihn führt.
+- *Auslöser* sind **Regeln des Systems** (q-Stufen E-64/E-69, Sturz ≤ −3σ in der Zone E-229/E-230, K1/K2-Schwellen Spot §12) — gerade sie
+  bräuchten einen Beleg. Nur die **Verteilung je Asset** ist deine Vorgabe (E-239, E-241).
+
+*Was feststeht:*
+- **Was verglichen wird — festgelegt bis auf Teile** (E-231, E-233): Pause-Raten gegen **DCA ohne Bedingung mit gleichem Kapital** ·
+  Zusatzgeld **ein Euro am Boden gegen einen Euro an beliebigen Tagen** · Teilverkaufs-Erlös gegen **Halten**, je Euro nachrechenbar über
+  deinen **Eintrag**. *Noch offen:* bei den Pause-Raten Zielgröße, Bewertung des am Stichtag wartenden Geldes und Regel für Reste (E-231,
+  Messplan); beim Erlös, ob er eigens geführt wird und ob **Rückkauf oder Entnahme** gilt (Frage 10, E-238) — der Vergleich hängt daran
+  (BTC K1 Start 2015: 0,99 mit Rückkauf, 0,66 mit Entnahme); für „aussetzen“ die **Wartekosten**; für „bereithalten“ die Fehlhinweise. Diese
+  Teile kommen mit Frage 10 und dem Messplan. **Frage 12 betrifft den Maßstab, der darüber urteilt.**
+- **Prüfmaßstab heute** (E-223): die **Messnorm** (`messnorm`); laufende Signale werden zusätzlich **beschreibend** verfolgt (E-170 F-A) —
+  *Lesart:* das gilt ebenso für die Hinweise.
+- **Warum die Messnorm hier nicht urteilt (Fakt):** unter 20 Blöcken **KEIN BEFUND** — *„bei 5 Blöcken 19,5 % Fehlalarme statt 5 %“*:
+  weniger Blöcke heißt **mehr Fehlalarme**. Der Block ist `max(15, 3 × Horizont)` — bei 180 T 540 T, bei 365 T rund drei Jahre. Von 2015
+  bis zum Datenende (04.10.2026) sind das **sieben bis acht bzw. drei bis vier** Blöcke; vorwärts kommt einer alle **eineinhalb bis drei
+  Jahre** dazu — 20 Blöcke erst in rund **19 bzw. 48 Jahren**.
+- **Wenige Ereignisse:** sechs Episoden der Bodenregel seit 2015 (2015-01, 2015-08, 2020-03, 2022-06, 2022-11, 2026-06), davon **drei an
+  einem Boden** (2015-01, 2020-03, 2022-11), drei an keinem; **2018 keine** (§27.14, E-234). K1 (BTC): 01/2017 (früh ausgelöst) und 2021; K2
+  (ETH/SOL): neun Verkaufstage seit 2017, auch 2018 und 2024–26 (E-237, E-238).
+- **Die alten Zyklen sind verbraucht:** mindestens **acht** Blicke auf dieselben Böden (§27.14; E-63) — ein neuer Lauf dort ist
+  Beschreibung, kein Beleg. **Verblinden** (E-200 A) hilft bei Böden kaum: ein Absturz um −50 bis −80 % ist auch ohne Namen und Datum
+  erkennbar (*Lesart*; eine Kontaminationsprobe nach E-200 A würde es prüfen).
+- **Prüfzeit** (E-200): ab **01.12.2026**; Daten danach nur für **einen** bestätigenden Test einer vorab festgelegten Regel. Der Absturz 2026
+  **begann in der alten Zeit und reicht in die Prüfzeit** (deine Angabe: BTC ≈ 41.000 $ am 04.12., unter dem recherchierten Tief vom 21.11.);
+  die Episode 2026-06 ist Beschreibung (Gegenfall, vorläufig). Ob in der Prüfzeit schon eine Bestätigung lag, ist **ungeprüft** (Daten bis
+  04.10.) und durch deine Angabe **nicht blind**. **Ein unbelastetes Ereignis ganz in der Prüfzeit steht noch aus.**
+- **Was die Literatur bei 4–8 Ereignissen rät** (Spot §8.2, Recherche): Ereignis **vorab** und mechanisch festlegen · den **Zustand**
+  bewerten · **einen Zyklus auslassen** · gegen **DCA mit gleichem Kapital am Endvermögen** · Fehlalarmquote und Verzögerung ausweisen ·
+  ETH und Altcoins sind **keine** unabhängigen Zyklen. Ehrliche Erwartung (Spot §8.3): *„Ein Nachweis im Sinne unseres Messstandards ist
+  bei 4–8 Ereignissen nicht erreichbar, nur die Wirkungsrichtung.“*
+- **Bewährung im Betrieb** (E-200 B, von dir entschieden): *„Die Umsetzung wartet nicht auf die Prüfzeit; sie hängt am Befund … Im Betrieb
+  gilt eine Bewährung: vorab ein Erwartungsband aus der Messung …, ein Stoppkriterium …, monatliche Zwischenstände … und eine
+  Zwischenbilanz Mitte 2027 … früh widerlegen ja, früh beweisen nein … bis dahin heißt eine Regel ‚im Betrieb bewährt bis …‘. Für Spot mit
+  langen Horizonten kürzere Zwischengrößen (z. B. 20 T gegen gleich große Zufallsauswahl). Damit ist die Zwei-Jahres-Regel (Nutzer 18.10.)
+  eingehalten.“* — Sie setzt einen **Befund** voraus; für die Hinweise der Zeile Spot Kern gibt es keinen.
+- **Deine Vorgaben:** *„… somit kann ich nicht sagen das System wird ohne Signale auskommen“* (24.11.) · *„eine ‚Lösung‘ eines Problems in 2
+  Jahren ist keine – das hatten wir schon, das ist keine Option für mich“* (18.10.). Gemessen an beiden: **nur die Messnorm** hieße für diese
+  Hinweise ein Nachweis erst in Jahrzehnten.
+- *Fachlich beantwortbar ist nur ein Teil:* **dass** die Messnorm hier nicht urteilt, ist Fakt. **Welchen** anderen Beleg man gelten lässt
+  und wie er heißt, ist eine Grundsatzwahl.
+
+*Möglichkeiten — eine Entscheidung: womit beginnt der Messplan, und was darf dort „Signal“ heißen?* (was du merkst · Wirkung · Nachteil;
+B, C und D lassen sich später ergänzen)
+- **A — Messnorm auf der ganzen Regel.** *Was du merkst:* nichts Neues; die Hinweise bleiben Bewertung mit Vorbehalt. *Wirkung:* kein neuer
+  Begriff; die Ziel-Stufe bleibt, was das Füllen der Zellen setzt. *Nachteil:* ein Nachweis käme erst in Jahrzehnten — gemessen an deiner
+  Vorgabe 18.10. **kein Weg**; die Hinweise bleiben auf absehbare Zeit ohne Signal (24.11.).
+- **B — Messnorm auf Teilen der Regel (Bausteinen).** Die Regel wird in Teile zerlegt, die oft vorkommen — z. B. *„Sturz ≤ −3σ“* auf kurzen
+  Horizonten. *Was du merkst:* trägt ein Teil, steht er als **belegter Teil** in der Mail (*„dieser Teil ist belegt“*); der Hinweis selbst
+  bleibt Bewertung. *Wirkung:* die volle Strenge der Messnorm. *Nachteil:* (a) **20 Blöcke gibt es nur auf kurzen Horizonten ohne die
+  Bedingung „in der Zone“** — bei H ≤ 20 T ist ein Block höchstens 60 T, seit 2015 rund 70 Blöcke; ein Teil **mit** Zonenbedingung fällt
+  immer in dieselben sechs bis acht BTC-Zonenepisoden, und **mehr Altcoins am selben Tag ergeben keinen Block mehr** (Zeitblöcke; vgl.
+  *„Nullwelt bei geballten Signalen“*) — ob ein Teil in der Zone je 20 Blöcke erreicht, ist vor der Messung zu zählen; (b) belegt wird damit
+  vor allem ein **allgemeiner** Baustein, nicht der Bodenhinweis — andere Messgeometrie als im Betrieb (*„Messgeometrie ist nicht
+  Betrieb“*); (c) Sturz ≤ −3σ und die q-Grenzen wurden **nach dem Blick** gesetzt (§27.14) — auf der BTC-Historie nur Beschreibung (E-63);
+  zählen würde ein Test auf nicht angesehenen Daten (Altcoins, Prüfzeit); (d) **„belegter Teil“** ist eine neue Kennzeichnung, kein
+  Auslöser (E-223: Signal = *„Auslöser mit gemessener Begründung“*). *Angelehnt* an E-200 B (dort *„kürzere Zwischengrößen“* für die
+  Bewährung im Betrieb) und E-241 (Querschnitt — dort an die Bedingung *„findet die Vorprüfung genug unabhängige Episoden“* gebunden).
+- **C (Empfehlung) — ein eigener Ereignis-Maßstab nach Spot §8.2, mit eigener Stufe „Signal (Ereignis)“.** Regel vorab festgelegt, Zustand
+  bewertet, gegen DCA mit gleichem Kapital am Endvermögen, Fehlalarm und Verzögerung ausgewiesen — auf **unabhängigen** Daten: Ereignisse
+  **in der Prüfzeit**, **ETH teilweise** (E-226/§27.13: *„unabhängig nur vorwärts … und teilweise ETH“*) und Bärenmärkte **anderer Märkte**
+  (Aktienindizes, Edelmetalle; E-200 A nennt *„andere Assetklassen, Ereignisse, Prüfzeit“* als Weg für nicht verblindbare Ideen). *Was du
+  merkst:* trägt es, heißt der Hinweis *„Signal (Ereignis-Maßstab)“*, getrennt vom Messnorm-Signal. *Wirkung:* der einzige Weg, der die
+  **ganze** Regel prüft — also den Hinweis selbst; auf langen Reihen anderer Märkte (Jahrzehnte) könnte für übertragbare Teile (Drawdown in
+  Streuungseinheiten, Sturz, 200-W-Schnitt) sogar die Messnorm erreichbar sein — *ungeprüft, Datenlage vorab*. *Nachteil:* ein **zweiter,
+  weicherer** Signal-Begriff — bei 4–8 Ereignissen belegt er nur die Richtung (Spot §8.3); andere Märkte nur **normiert** übertragbar, ihre
+  Epochen sind andere, die q-Zone braucht On-Chain-Daten, die es dort nicht gibt; Datenquellen-Inventar vorab (nur kostenfrei, robots.txt;
+  Yahoo ist aus, E-204); unbelastete Prüfzeit-Ereignisse kommen selten.
+- **D — Bewährung im Betrieb auch ohne vorherigen Befund** (E-200 B sinngemäß erweitert). Je Hinweis vorab ein Erwartungsband, monatliche
+  Zwischenstände, Zwischenbilanz, Stopp; der Hinweis heißt *„im Betrieb bewährt bis …“*. *Was du merkst:* eine Bewährungszeile auf der
+  Statusseite. *Wirkung:* nutzt laufende Ereignisse sofort; nach E-200 B vereinbar mit der Regel vom 18.10. *Nachteil:* E-200 B verlangt das
+  Band **aus der Messung** — hier gäbe es nur die verbrauchten Zyklen, Band und Stopp wären **Setzungen**; bei seltenen Ereignissen kann sie
+  höchstens **widerlegen**; was ein Stopp bei einem Hinweis bewirkt, der schon Bewertung ist, ist offen; „bewährt“ ist kein Befund.
+- **0 — zurückstellen bis P3.** *Was du merkst:* jetzt nichts; die Zellen der Zeile Spot Kern bleiben ohne Prüfmaßstab. *Wirkung:* entscheidet
+  mit dem Grundsatz. *Nachteil:* Frage 12 war Voraussetzung für das Füllen der Zellen.
+
+*Meine Empfehlung:* **C** — aus dem Messstandard und deinen Vorgaben, nicht aus Messung: C ist der einzige Weg, der den **Hinweis selbst**
+prüft und in absehbarer Zeit zu einem Signal führen kann (24.11.), ohne Wartefrist (18.10.); der Preis ist ein **weicherer, eigens
+gekennzeichneter** Signal-Begriff, der bei wenigen Ereignissen nur die Richtung belegt. B behält die volle Strenge, belegt aber nach
+Zählung der Blöcke vor allem **allgemeine Teile** ohne die Zonenbedingung — ein Signal für den Hinweis gibt B nicht. *Wenn dir ein
+einziger, strenger Signal-Begriff wichtiger ist:* **B** (oder A). **D** passt als spätere Ergänzung, sobald es ein Band aus einer Messung gibt.
+*Erwogen, nicht vorgelegt:* alte Krypto-Zyklen neu messen (verbraucht, E-63) · Verblinden (Böden erkennbar) · die Messnorm für seltene
+Ereignisse lockern, etwa weniger als 20 Blöcke zulassen (mehr Fehlalarme, *„bei 5 Blöcken 19,5 %“*) · die Ziel-Stufe hier schon setzen
+(gehört zum Füllen der Zellen, E-223, E-232, E-237).
+
+*Für alle:* **laufend beschreibend verfolgt** (E-223, E-170 F-A) — je Hinweis und je Geldquelle mit dem festgelegten Vergleich, je Euro über
+deinen Eintrag, auf der Statusseite; das ist Information, kein Beleg. **Kein Betrag**, keine Ausführung durch das System. Gemessen wird in
+P2 nicht (E-216). **Kein Code, Betrieb unverändert.**
+
+*Gegenprüfung 09.12. eingearbeitet:* meine erste Fassung empfahl „nur Messnorm, Ziel-Stufe Bewertung“ — das verband zwei Entscheidungen,
+nahm das Füllen der Zellen vorweg und hätte deine Vorgabe vom 24.11. für Spot Kern geändert, ohne es zu sagen; die Frage betrifft jetzt nur
+den Maßstab. Die Begründung „wie am 08.09.“ war falsch (damals Stabilisierung der Messanlage, kein gesenkter Maßstab) — ersetzt durch die
+Fehlalarmquote. E-200 B vollständig zitiert, die Regel vom 18.10. auf alle Wege angewendet. Berichtigt: 2026 liegt nicht in der Prüfzeit;
+sechs Episoden, drei an keinem Boden; K1/K2-Tage; mindestens acht Blicke; Blockzahlen. Ergänzt: Meiden, „bereithalten“, Rückkauf; offene
+Teile der Vergleiche; Auslöser sind Systemregeln; C mit Prüfzeit, ETH teilweise, E-200 A, normierter Übertragung; Begriffe erklärt.
+*Nachprüfung 09.12.:* B — der Querschnitt vermehrt Fälle, nicht Zeitblöcke; 20 Blöcke nur auf kurzen Horizonten ohne Zonenbedingung;
+Bausteine nach dem Blick gesetzt; „belegter Teil“ ist neu; E-200 B/E-241 nur „angelehnt“. Damit belegt B den Hinweis selbst nicht —
+**Empfehlung von B auf C geändert**. Absturz 2026 reicht in die Prüfzeit (Nutzerangabe 04.12.), nicht blind. Titel und Frage auf eine Form.
+
+**Entschieden 09.12.2026:** **C — eigener Ereignis-Maßstab** mit Stufe „Signal (Ereignis)“ → **E-242**. Heute ändert sich nichts (Hinweise
+bleiben Bewertung mit Vorbehalt); gemessen wird in P3 auf unabhängigen Daten (Prüfzeit, ETH teilweise, andere Märkte normiert). Nächster
+Schritt: das Füllen der Zellen. *Ehrliche Grenze (Gegenprüfung):* die **ganze** Regel ist nur auf Ereignissen der Prüfzeit
+prüfbar (selten, Jahre); andere Märkte prüfen Bausteine, ETH hat für diese Hinweise keine eigenen Ereignisse; 2026 zählt nicht (nicht blind).
+**Bestätigt 09.12.:** C bleibt samt Grenze; **Wartekosten** werden ausgewiesen, aber **nicht als Maßstab** in der Rechnung angesetzt (E-242, Nachtrag). Offen: **Frage 12 a** — ob der Vergleich der Pause-Raten gegen DCA am Endvermögen so bleibt (dort stecken die Wartekosten voll drin).

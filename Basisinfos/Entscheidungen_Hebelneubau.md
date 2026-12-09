@@ -3598,6 +3598,7 @@ Nicht gewählt: L2 nur Muss/Soll/Kann (offen, ob Signal oder Information gemeint
 Schritt: **N, Frage 5.**
 
 *(Ausnahmen vom Ausgabeort für die Zeile Spot Kern: E-228 Wechselmail, E-232 K1-Verkaufshinweis, E-235 Zusatzgeld-Hinweis „bereithalten“, E-237 K2-Verkaufshinweis ETH/SOL.)*
+*Nachtrag 09.12.:* für die seltenen Hinweise der Zeile Spot Kern **ergänzt durch E-242** — eigener Ereignis-Maßstab, Stufe „Signal (Ereignis)“; die Messnorm bleibt für alle übrigen Zellen.
 
 # E-224 · N Frage 5: „Meiden“ ist eigene Handlungsphase vor dem Einstieg (M1) (06.12.2026)
 
@@ -3688,6 +3689,8 @@ Spot Kern. **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N
   denselben Daten wäre Fassung 4, also Beschreibung (E-63); gemessen wird nicht in P2 (E-216).
 
 *(Gewichtung des Zusatzgelds je Asset in der Einstiegszelle: Nutzervorgabe E-239 — primär BTC, dann ETH; Verteilung nachgefragt.)*
+*Nachtrag 09.12.:* „eigener Prüfmaßstab für seltene Ereignisse“ — **beantwortet durch E-242** (Ereignis-Maßstab, eigene Stufe).
+*Nachtrag 09.12.:* „wartendes Geld → Wartekosten (F2)“ ist **kein Maßstab** mehr, nur ausgewiesen — E-242, Nachtrag.
 
 # E-227 · N Frage 8 a: der Sparplan Spot Kern wird bedingt — Pause im Bullenmarkt, Maximum im Absturz (P1) (07.12.2026)
 
@@ -3723,6 +3726,7 @@ Nicht gewählt: P2 E-226 unverändert · P3 Pause nur als Information.
 *(Offen-Punkt „was mit dem Geld in der Pause geschieht“ beantwortet durch E-231: sammeln und am Boden einsetzen. „Woher das Mehr kommt“ beantwortet durch E-231 und E-233 (Zusatzgeld ja) — ob der Teilverkaufs-Erlös (E-232) dazukommt: Frage 10; „K2 ruht“ beendet durch E-233.)*
 
 *(Offen „ob die BTC-Grenze auch die ETH- und SOL-Pläne steuert“: ja, E-236 — eine Wechselmail für alle drei, je Asset der eigene Stand als Fakt.)*
+*Nachtrag 09.12.:* Prüfmaßstab — **beantwortet durch E-242**.
 
 # E-228 · §27.13 c: Wechselmail des bedingten Sparplans als Hinweis mit Vorbehalt — ausdrückliche Ausnahme von E-223/E-224 (WM1) (07.12.2026)
 
@@ -3776,6 +3780,7 @@ Nicht gewählt: KM5 (Kanal nur Messkandidat) · KM7 (Kanal ersetzt die Zone). Qu
 *(Offen „Herkunft des Mehr“ beantwortet durch E-231 (Pause-Raten) und E-233 (Zusatzgeld); Töpfe samt Teilverkaufs-Erlös (E-232) bleiben Frage 10. „Welcher Topf an q, welcher an der Bestätigung“: für das Zusatzgeld zum Teil durch E-234 — „bereithalten“ an der Zone, „einsetzen“ an der Bestätigung; Menge je Stufe offen.)*
 
 *(Offen „ETH/SOL“: Steuerung der Sparpläne durch die BTC-Lage, E-236; K1 und Zusatzgeld je Asset: 11 b, 11 c — K1/K2 E-237, Zusatzgeld E-239.)*
+*Nachtrag 09.12.:* Prüfmaßstab der Bodenregel — **beantwortet durch E-242**.
 
 # E-230 · Bodenregel E-229 bleibt in Fassung 1 — kein Nachjustieren nach dem Blick auf 2018 (07.12.2026)
 
@@ -3830,6 +3835,7 @@ Gegenprüfung neu geschnitten, der Topf ging in Frage 10; entschieden in E-232),
 gilt für das Zusatzgeld wieder.)*
 
 *(Nutzer 08.12. (E-239): *„Einzig BTC soll zur kapitulation und tiefen bärenmarkt primär akkumuliert werden und dann eth“* — ob das auch für die gesammelten Pause-Raten gilt, ist offen; Topf je Asset oder gemeinsam bleibt Frage 10.)*
+*Nachtrag 09.12.:* Wartekosten nur ausgewiesen, kein Maßstab (E-242, Nachtrag); ob der Vergleich der Pause-Raten gegen DCA am Endvermögen so bleibt, ist **Frage 12 a**.
 
 # E-232 · N Frage 9 b: der Teilverkaufs-Hinweis K1 kommt zurück — als Mail mit Vorbehalt und auf der Statusseite (07.12.2026)
 
@@ -3928,6 +3934,7 @@ was an der Bestätigung hängt; wo und wann der Zusatzgeld-Hinweis kommt), dann 
 *(Das **Wann** des Zusatzgeld-Hinweises entschieden in E-234: „bereithalten“ beim Zoneneintritt, „einsetzen“ an der Bestätigung; das Wo in E-235 (eigene Mail „bereithalten“, „einsetzen“ in der Wechselmail). Töpfe und Rest von Frage 10 später, Nutzer: *„Erst 10 klein“*.)*
 
 *(Geltung je Asset in E-239: „einsetzen“ zeigt nach Nutzervorgabe primär auf BTC, dann ETH; Verteilung und SOL nachgefragt.)*
+*Nachtrag 09.12.:* Prüfmaßstab (Frage 12) — **beantwortet durch E-242**, je Geldquelle mit ihrem Vergleich.
 
 # E-234 · N Frage 10 a: der Zusatzgeld-Hinweis kommt zweistufig — „bereithalten“ beim Eintritt in die Zone, „einsetzen“ an der Bestätigung (W2) (07.12.2026)
 
@@ -4331,3 +4338,86 @@ Fakt · V0 zurückstellen.
 *Gegenprüfung 08.12. eingearbeitet:* Nachteil (d) „im Normalfall gleich L1“; Rahmen gekennzeichnet; Offen ergänzt um Bandzahlen,
 Restverteilung, Fakt „im Band“, Datenvorbehalt Bestand, Frage 10, Spot Alt; Rückverweise E-239/E-240 nachgezogen.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **Frage 12** (Prüfmaßstab), dann die Zellen; Töpfe (Frage 10) später.
+*Nachtrag 09.12.:* Frage 12 entschieden → **E-242** (Ereignis-Maßstab, eigene Stufe „Signal (Ereignis)“).
+
+# E-242 · N Frage 12: für die seltenen Hinweise der Zeile Spot Kern beginnt der Messplan mit einem eigenen Ereignis-Maßstab — Stufe „Signal (Ereignis)“ (09.12.2026)
+
+Nutzer 09.12.: *„C Ereignis-Maßstab“* · Vorlage: Scheideweg-Voranalyse §27.18 (zweimal gegengeprüft; meine Empfehlung C).
+**Ergänzt E-223** (Prüfmaßstab und Stufen) für die Zeile Spot Kern — dort war Signal nur, *„wo es nach Messnorm trägt“*.
+
+**Entschieden — C (von A, B, C, D, 0), im Wortlaut der Vorlage:**
+- Für die **seltenen Hinweise der Zeile Spot Kern** — Einstieg („Maximum“ samt Pause-Raten, Zusatzgeld bereithalten/einsetzen), Meiden
+  (Sparplan aussetzen/wieder aufnehmen), Führung/Ausstieg (Teilverkauf K1/K2, ein Rückkauf, falls Frage 10 ihn führt) — beginnt der
+  Messplan mit einem **eigenen Ereignis-Maßstab** nach Spot §8.2: Regel **vorab** und mechanisch festgelegt · den **Zustand** bewerten ·
+  gegen **DCA mit gleichem Kapital am Endvermögen** · **Fehlalarmquote und Verzögerung** ausgewiesen.
+- Auf **unabhängigen** Daten: Ereignisse **in der Prüfzeit**, **ETH teilweise** und Bärenmärkte **anderer Märkte**, normiert (E-200 A:
+  *„andere Assetklassen, Ereignisse, Prüfzeit“*).
+- Trägt er, heißt der Hinweis **„Signal (Ereignis-Maßstab)“** — eine eigene, gekennzeichnete Stufe, getrennt vom Messnorm-Signal.
+  *Name:* in der Zelle kurz **„Signal (Ereignis)“**, in der Mail lang „Signal (Ereignis-Maßstab)“.
+
+**Folgerung und Lesart (nicht vom Nutzer gesagt):**
+- **Vergleich je Hinweis:** „gegen DCA mit gleichem Kapital“ passt wörtlich nur für die **Pause-Raten** (E-231). Für die übrigen gilt der
+  Vergleich ihrer Geldquelle (E-233): Zusatzgeld — ein Euro am Boden gegen einen Euro an beliebigen Tagen (F2-H1; E-226: *„Nicht DCA mit
+  gleichem Kapital“*) · Teilverkauf K1/K2 — gegen **Halten**, abhängig von Rückkauf oder Entnahme (Frage 10) · „aussetzen“ — **Wartekosten** *(kein Maßstab, nur ausgewiesen — Nachtrag 09.12.; beurteilt über die Pause-Raten)*
+  · „bereithalten“ — **Fehlhinweise**. Endvermögen **brutto**, Gebühren nachgelagert (Regel 2).
+- **Messnorm unverändert:** für alle übrigen Zellen bleibt der Prüfmaßstab die Messnorm (E-223); sie wird nicht gelockert (kein Befund
+  unter 20 Blöcken). „Signal (Ereignis)“ ist **weicher**: bei 4–8 Ereignissen belegt es nur die **Richtung** (Spot §8.3) — die Mail sagt das
+  jedes Mal.
+- ⚠️ **Was die unabhängigen Daten wirklich prüfen** (die ehrliche Grenze von C):
+  - die **ganze** Regel (mit q-Zone) nur auf **Ereignissen der Prüfzeit** — und die kommen selten; bis zum ersten „Signal (Ereignis)“ für
+    die ganze Regel können **Jahre** vergehen. Mein *„ohne Wartefrist“* in der Empfehlung galt für die ganze Regel nur eingeschränkt;
+  - **andere Märkte** prüfen nur **Bausteine** (Drawdown in Streuungseinheiten, Sturz, 200-W-Schnitt) — die q-Zone braucht On-Chain-Daten,
+    die es dort nicht gibt; auf langen Reihen ist für solche Bausteine vielleicht sogar die Messnorm erreichbar (*ungeprüft, Datenlage
+    vorab*);
+  - **ETH** löst die Hinweise über die BTC-Lage aus (E-236/E-237) und liefert dafür **keine eigenen Ereignisse** — nur für eigene
+    ETH-Bausteine; *„ETH und Altcoins sind keine unabhängigen Zyklen“* (Spot §8.2).
+- **2026 zählt nicht als unabhängiges Prüfzeit-Ereignis:** der Absturz begann in der alten Zeit und ist durch deine Angabe (BTC ≈ 41.000 $
+  am 04.12.) **nicht blind** (§27.13 d, §27.18).
+- **Die alten Krypto-Zyklen zählen nicht als Beleg** (mindestens acht Blicke, §27.14; E-63) — auf ihnen ist der Maßstab Beschreibung.
+- **R-R11:** der Ereignis-Maßstab **widerruft keinen registrierten Befund** (z. B. F2-H1 *„seit 2017 nicht gestützt“*, Spot §8.9/§8.11);
+  Ergebnisse auf anderen Daten **begrenzen oder erweitern den Geltungsbereich** (wie E-200); die Mail nennt beides.
+- **Heute ändert sich nichts:** die Hinweise bleiben **Bewertung mit Vorbehalt**, bis der Maßstab gemessen ist; gemessen wird in **P3**
+  (E-216). Die Ziel-Stufe der Zellen setzt das Füllen der Zellen (E-223); C macht „Signal (Ereignis)“ dort **erreichbar**.
+- *Regel 3:* je Hinweis, kein Asset-Vorurteil. *Regel 4:* nur ein vorab festgelegter Auslöser kann „Signal (Ereignis)“ werden, kein Fakt.
+
+**Beantwortet:** E-233 *„Der Prüfmaßstab (Frage 12) muss alle drei abdecken“* — je Geldquelle mit ihrem Vergleich · E-226 *„ob ein eigener
+Prüfmaßstab für seltene Ereignisse gelten soll, ist eine eigene Frage“* — ja, als eigene Stufe · E-227 *„Der Prüfmaßstab ist offen“* — C ·
+E-229/E-230 Prüfmaßstab der Bodenregel — C · E-241 Prüfmaßstab — C.
+**Offen — vor dem Messplan festzulegen:**
+- **Regeln:** Pause- und Wiederaufnahme-Regel (E-231: Vorschlag Rang q, AN3) · was an den q-Stufen und was an der Bestätigung hängt ·
+  einmal je Episode oder je Bestätigung (E-241) · Rückkauf und ob der Erlös eigens geführt wird (Frage 10, E-238).
+- **Messanlage:** Zeitpunkt des **einen** bestätigenden Prüfzeit-Tests und Holm über alle Prüfzeit-Tests (E-200) · Datenmarke und
+  Leser-Riegel (E-200, eigenes Ja) · **Nullwelt und Selbsttest** des Ereignis-Maßstabs vor dem ersten Blick (Messstandard) · Mindestzahl
+  unabhängiger Ereignisse und die Schwelle für „trägt“ (Messung, nicht Setzung).
+- **Daten:** welche anderen Märkte und Quellen (Datenquellen-Inventar mit Abdeckung, nur kostenfrei, robots.txt; Yahoo aus, E-204) ·
+  Übertragung **vorab** festlegen (Index, Streuungsfenster, Ersatz für q) · **Kontaminationsprobe** für ETH **und** die anderen Märkte
+  (E-200 A; 2000/2008/2020 sind bekannt) · ob in der Prüfzeit schon eine Bestätigung lag (ungeprüft, nicht blind).
+- **Je Geldquelle:** Zielgröße, Bewertung des wartenden Geldes, Reste (E-231) · Wartekosten beim Aussetzen *(kein Maßstab — Nachtrag 09.12.)* · Fehlhinweise bei
+  „bereithalten“.
+- **Stufen:** zählt „Signal (Ereignis)“ als Signal im Sinn von **E-224** (Meide-Eintrag unterdrückt nur bei Heute-Stufe Signal) — wichtig für
+  „Sparplan aussetzen“ · was bei „trägt nicht“ folgt (Fassung n+1 mit Ursachenbegründung) · D (Bewährung) später, sobald es ein Band aus der
+  Messung gibt · B (Teile nach der Messnorm) als Ergänzung möglich.
+Nicht gewählt: A (Messnorm auf der ganzen Regel — Nachweis erst in Jahrzehnten) · B (Teile — belegt den Hinweis selbst nicht) · D
+(Bewährung ohne Befund — Band und Stopp wären Setzungen) · 0 (zurückstellen).
+*Gegenprüfung 09.12. eingearbeitet:* Vergleich je Hinweis als Lesart statt im Entschieden-Block; „Messnorm für die übrigen Zellen“ als
+Folgerung; Ergänzung von E-223 benannt, Rückverweise in E-223, E-226, E-227, E-229, E-233; ehrliche Grenze (ganze Regel nur auf der
+Prüfzeit, andere Märkte nur Bausteine, ETH ohne eigene Ereignisse); 2026 nicht blind; R-R11; Offen um Regeln, Messanlage (E-200, Selbsttest),
+Kontamination, E-224 ergänzt; Name der Stufe vereinheitlicht; Zitate wörtlich.
+**Nachtrag 09.12. — Nutzer bestätigt C samt Grenze, Wartekosten:** *„ja - ok die Wartekosten sehe ich etwas unkitischer du kannst diese
+berücksichtigen aber nicht in der rechnung als maßstab anwenden.“*
+- **C bleibt**, mit der ehrlichen Grenze (ganze Regel nur auf Prüfzeit-Ereignissen, Jahre).
+- **Wartekosten:** *berücksichtigen, aber nicht in der Rechnung als Maßstab* — kein eigener Vergleich, keine Hürde, kein Abzug im Urteil
+  „trägt / trägt nicht“. Damit entfallen oben *„aussetzen — Wartekosten“* und im Offen *„Wartekosten beim Aussetzen“* als Maßstab.
+- *Lesart (nicht vom Nutzer gesagt):* „berücksichtigen“ = **ausweisen** — in der Mail im Vorbehalt (wie schon E-233–E-235) und im
+  Messbericht; auf der Statusseite nur als *Vorschlag* (dort nicht entschieden). Gilt für alle Wartekosten, die als **eigener** Maßstab
+  infrage kämen (Aussetzen, bereitgehaltenes Zusatzgeld); beim Zusatzgeld ändert sich faktisch nichts — sein Vergleich F2-H1 enthält keine
+  Wartekosten. „Aussetzen“ bekommt keinen eigenen Maßstab; es wird über den Vergleich der Pause-Raten beurteilt.
+- **R-R11:** F2-H3 (Wartekosten gemessen) bleibt gültig und im Vorbehalt — nur sein Gebrauch als Maßstab entfällt; „unkritischer“ ist eine
+  Bewertung des Nutzers, kein Widerruf. Wartekosten sind keine Gebühr (E-234) — Regel 2 ist nicht berührt.
+- ⚠️ **Offen als eigene Frage (Frage 12 a, Vorlage folgt):** der Vergleich der **Pause-Raten** ist nach E-231/E-227 *gegen DCA mit gleichem
+  Kapital am Endvermögen* — und genau das misst F2-H3 als Wartekosten (Aufbau V2 gegen DCA). Bleibt er so, stehen die Wartekosten dort
+  **voll in der Rechnung**. Möglichkeiten: b1 wie bisher · b2 Urteil über die Einstiegsgüte je eingesetztem Euro, Endvermögen nur
+  ausgewiesen (berührt E-227/E-231) · b3 Endvermögen zerlegt in Einstiegsvorteil und Wartekosten, Urteil nur über den Einstiegsvorteil.
+  *Gegenprüfung 09.12.:* meine erste Fassung hatte b1 still als Lesart gesetzt.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: das **Füllen der Zellen** (Zeile Spot Kern zuerst); Töpfe, Rückkauf,
+Entnahme (Frage 10) später.
