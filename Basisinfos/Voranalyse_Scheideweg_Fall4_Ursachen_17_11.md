@@ -3777,3 +3777,200 @@ bleiben Bewertung mit Vorbehalt); gemessen wird in P3 auf unabhängigen Daten (P
 Schritt: das Füllen der Zellen. *Ehrliche Grenze (Gegenprüfung):* die **ganze** Regel ist nur auf Ereignissen der Prüfzeit
 prüfbar (selten, Jahre); andere Märkte prüfen Bausteine, ETH hat für diese Hinweise keine eigenen Ereignisse; 2026 zählt nicht (nicht blind).
 **Bestätigt 09.12.:** C bleibt samt Grenze; **Wartekosten** werden ausgewiesen, aber **nicht als Maßstab** in der Rechnung angesetzt (E-242, Nachtrag). Offen: **Frage 12 a** — ob der Vergleich der Pause-Raten gegen DCA am Endvermögen so bleibt (dort stecken die Wartekosten voll drin).
+
+### 27.19 N, Frage 12 a — woran werden die gesammelten Pause-Raten gemessen? (Vorlage 09.12.2026, gegengeprüft; Runde 2: Zusammenführung, gegengeprüft; entschieden: W7 F → E-243)
+
+*In Klartext:* Du hast am 09.12. gesagt, die Wartekosten sollen **berücksichtigt, aber nicht als Maßstab** in der Rechnung stehen
+(E-242, Nachtrag). Für die **gesammelten Pause-Raten** gilt bisher der Vergleich *„bedingter Plan gegen DCA ohne Bedingung bei gleichem
+eingezahltem Kapital“* (E-231, Nullpunkt E-227) — und **der enthält die Wartekosten voll**. Ob deine Vorgabe auch diesen Vergleich meint,
+ist **meine Lesart, nicht deine Aussage**: du hast im selben Satz C bestätigt, und C nennt *„gegen DCA mit gleichem Kapital am
+Endvermögen“*. Frage 12 a: **Wogegen werden die Pause-Raten gemessen — und wird der Einsatz am Boden getrennt von der Pause selbst
+beurteilt?**
+
+*Begriffe:* **Pause-Raten** = Raten, die im Bullenmarkt ausgesetzt, gesammelt und am Boden eingesetzt werden (E-231) — sie haben **zwei
+Hälften**: die **Pause** (nicht kaufen, solange q hoch ist) und den **Einsatz** (kaufen am Boden) · **Wartekosten** = der **mittlere**
+Kursanstieg, den nicht investiertes Geld verpasst (F2-H3; Ertragsgröße, keine Gebühr, E-234) — im Einzelfall kann der Kurs auch fallen ·
+**Nullwelt** = dieselbe Regel mit **zufälligen** Zeitpunkten; zeigt, was ohne Können herauskäme · **Niveau** = schlägt der Plan die echte
+Alternative (DCA)? · **Timing** = schlägt er den Zufall?
+
+*Was feststeht:*
+- **Rechnung:** Endvermögen = Einheiten × Endkurs. Ist alles Geld bis zum Stichtag eingesetzt und dazwischen nichts verkauft, vergleicht
+  der DCA-Vergleich nur, wie viele Einheiten ein Euro am Boden gegenüber demselben Euro am **Ratentag** kauft (Einstiegskurs als Σ € ÷ Σ
+  Einheiten). Darin stecken **Wartekosten und Timing ungetrennt**. *„Einstiegskurs je Euro gegen den Ratentag“* ist darum dasselbe wie
+  der DCA-Vergleich, keine eigene Möglichkeit.
+- **Bei der Pause sind Warten und Timing nicht trennbar:** gerade bei hohem q zu warten war in den stärksten Jahren der Fehler — *„Das
+  Klima war in den stärksten Anstiegsjahren am teuersten (2017, 2021, 2024)“*, *„Der Trend über ein Jahr ist bei Krypto stärker als die
+  Rückkehr zum Mittel“* (Spot §8.11). Trennbar ist nur der **Einsatz**.
+- **Projektgrundsatz:** *„Der Nullpunkt von E[R] ist die Drift“* — Drift heißt dort **Halten**; für die Pause-Raten ist das **DCA**. Und:
+  *„wer den Maßstab wechselt, wechselt die Frage“* — Niveau (gegen DCA) und Timing (gegen Zufall) sind **zwei Fragen**.
+- **Was die verbrauchten Zyklen zeigen (Beschreibung, kein Befund, alle schon angesehen):**
+  - F2 (das **ganze** Kapital wartet auf die Zone), Start 2017: BTC **0,82 × DCA** (Spanne der sieben Startjahre 0,82 bis 1,21, vorn in 3
+    von 7); Zufallszonen gleicher **Länge** im Median 0,59 ×, 95. Perzentil 0,85, **Rang 0,885** (Auskunft) · ETH 0,39 × gegen 0,47 ×,
+    **Rang 0,290** — die ETH-Zone lag **hinter** dem Zufall (Spot §8.9; `k2_zone_aufbau.txt`).
+  - **F2-H1** (ein Euro in der Zone gegen einen Euro an beliebigen Tagen — **verwandt** mit der Timing-Frage des Einsatzes; gemessen auf
+    der A-Zone, nicht auf q ≤ 0,20 mit Bestätigung, vgl. E-233): BTC Rang 0,65 / 0,60, ETH 0,33 /
+    0,23 — **nicht gestützt**.
+  - **F3-H3** (Nullwelt des q-Klimas, das Maß der Pause): Start 2017 **Rang 0,000** — das echte Klima war die schlechteste aller
+    Verschiebungen; Start 2021 0,75.
+  - → **Keine der verwandten Messungen trug**; W5 und die Pause der Pause-Raten selbst wurden nie gerechnet. Der Maßstab wird darum **nicht** nach dem erwarteten Ergebnis gewählt
+    (E-63), sondern nach der Frage, die er beantworten soll.
+- **Jede Nullwelt hier** muss die **Ballung** behalten (Zahl und Staffel der Einsatztage, eine Bestätigung je Episode), über **Blöcke**
+  ranken und **vor dem ersten Blick** selbstgetestet werden (sonst Fehlalarme bis 30 % statt 5 %). Gemessen wird in P3, nicht in P2
+  (E-216).
+
+*Möglichkeiten — eine Entscheidung: wogegen werden die Pause-Raten gemessen?* (was du merkst · Wirkung · Nachteil)
+- **W1 — wie bisher: gegen DCA mit gleichem Kapital am Endvermögen** (E-231), gelesen so: die Wartekosten stecken darin als Teil der
+  Wirklichkeit, **ohne eigene Hürde**. *Was du merkst:* nichts Neues; eine Zahl „gegen regelmäßiges Kaufen“. *Wirkung:* beantwortet die
+  **Niveau-Frage** *„lohnt sich Pausieren und Sammeln insgesamt?“*, Pause und Einsatz zusammen; Nullpunkt E-227 trägt weiter; ein Baustein
+  aus Spot §8.2 (*„gegen DCA mit gleichem Kapital am Endvermögen“*). *Nachteil:* die Wartekosten **bestimmen das Urteil mit** — wenn
+  deine Vorgabe das ausschließen wollte, verfehlt W1 sie; Timing und Warten bleiben ungetrennt.
+- **W2 — nur den Einsatz messen, wie das Zusatzgeld:** ein Euro am Einsatztag gegen einen Euro an **beliebigen Tagen**, fester Horizont,
+  den Zustand bewerten (Art F2-H1, Spot §8.2). DCA wird ausgewiesen, urteilt nicht. *Was du merkst:* „Einsatz gegen Zufallstag: …“
+  (Urteil) und „gegen regelmäßiges Kaufen: …“ (Information) — ein „Signal (Ereignis)“ kann dann auch bei einem Plan stehen, der **weniger**
+  Endvermögen bringt als Weiterkaufen. *Wirkung:* enthält von der Bauart her **kein Warten**; dieselbe Nullwelt wie beim Zusatzgeld, ein
+  registrierter Ausgangswert (F2-H1). *Nachteil:* die **Pause** bekommt **keinen Maßstab** — „aussetzen“ kann nie „Signal (Ereignis)“
+  werden und bleibt Bewertung (E-242 Nachtrag: *„aussetzen“ über die Pause-Raten*); **dreht E-231 (iii) zurück**, das am 07.12. *„bewusst“*
+  DCA gewählt hatte; der Nullpunkt E-227 wird für die Pause-Raten reine Anzeige.
+- **W3 — getrennt: Einsatz wie W2, die Pause gegen zufällige Pausen.** Die Pause wird gemessen wie F2-H1, nur umgekehrt: der **Folgeertrag
+  der ausgesetzten Ratentage** (was eine Rate an diesem Tag über einen festen Horizont gebracht hätte) gegen **alle Tage**, **zweiseitig**,
+  mit einer Nullwelt aus **verschobenen Pausenreihen** (gleiche Ballung, Rang über Blöcke). *Was du merkst:* zwei Urteile — „Einsatz gegen
+  Zufallstag“ und „Pause gegen zufällige Pausen“ — und DCA als Information. ⚠️ Wird „aussetzen“ zum „Signal (Ereignis)“, **unterdrückt es
+  nach E-224 das Kaufen** — und das, weil die Pause zufällige Pausen schlägt, **nicht** weil sie DCA schlägt. *Wirkung:* **beide Hälften**
+  werden beurteilt, **sauber getrennt** (die Pause-Messung enthält den Einsatz nicht, die Einsatz-Messung nicht die Pause); **kein Warten
+  in der Rechnung** — der Folgeertrag je Tag braucht kein wartendes Geld; „aussetzen“ **kann** ein „Signal (Ereignis)“ werden. *Nachteil:*
+  zwei Messungen, zwei Nullwelten, zwei Selbsttests; die Pause kann auch **umgekehrt** ausfallen (F3-H3 Start 2017: Rang 0,000 — die
+  echten Pausentage waren die besten Kauftage); Horizont und Verschiebung vorab festzulegen; dreht E-231 (iii) zurück wie W2.
+- **W4 — zwei Stufen: Timing urteilt, DCA als Niveau-Bedingung.** „Signal (Ereignis)“ nur, wenn Einsatz und Pause den Zufall schlagen (wie W3)
+  **und** der Plan gegen DCA nicht um mehr als ein vorab gemessenes Band schlechter ist. *Was du merkst:* wie W3, dazu ein „nicht schlechter
+  als regelmäßiges Kaufen um mehr als …“. *Wirkung:* beantwortet beide Fragen (Grundsatz: Niveau zählt für eine Handlung). *Nachteil:* die
+  Wartekosten werden über das Band **wieder eine Bedingung** — gegen deine Vorgabe in meiner Lesart; das Band muss gemessen werden, nicht
+  gesetzt (*Schwelle ist Messung*); am strengsten, am seltensten ein Signal.
+- **W5 — Einsatz an der Bestätigung gegen dieselben Raten, verteilt über die Zone** (vom Zoneneintritt bis zur Bestätigung). *Was du
+  merkst:* „Bestätigung gegen Kaufen über die Zone: …“. *Wirkung:* prüft **direkt die Kapitulationsbestätigung**, die du verlangt hast
+  (E-228); das Warten bis zur Zone ist auf beiden Seiten gleich. *Nachteil:* setzt den Einsatz an der Bestätigung voraus — ob die
+  Pause-Raten an den q-Stufen oder an der Bestätigung hängen, ist **noch offen** (E-231, Frage 10); zwischen Zoneneintritt und Bestätigung
+  ist das Warten nicht gleich; die Pause bleibt ohne Maßstab.
+- **W0 — zurückstellen bis zum Messplan in P3.** *Was du merkst:* jetzt nichts. *Wirkung:* entscheidet, wenn Pause-Regel und Frage 10
+  stehen. *Nachteil:* E-231 und E-242 bleiben in der offenen Lesart stehen.
+
+*Meine Empfehlung:* **W3** — aus deiner Vorgabe (in meiner Lesart) und dem Aufbau, nicht aus Messung: W3 beurteilt **beide** Hälften
+getrennt, nimmt die Wartekosten aus dem Urteil, ohne sie zu verstecken (DCA bleibt sichtbar), und lässt „aussetzen“ die Möglichkeit eines
+Signals (*„Signale bleiben Ziel“*, 24.11.). *Warum vor W4, obwohl für eine Handlung das Niveau zählt (Grundsatz oben):* W4 macht die
+Wartekosten über das Band wieder zur Bedingung — das widerspricht deiner Vorgabe **in meiner Lesart**; ist diese Lesart falsch, ist **W4**
+die bessere Wahl. Ehrlich: ein Pause-Signal unter W3 kann das Kaufen unterdrücken, ohne dass belegt ist, dass es DCA schlägt; W3 kostet
+zwei Messanlagen. *Einfacher:* **W2**, wenn dir genügt, dass nur der Einsatz ein Signal werden kann. *Wenn die Wartekosten doch mitzählen
+sollen:* **W1** (oder W4 mit Band).
+*Erwogen, nicht vorgelegt:* „Endvermögen zerlegen in Einstiegsvorteil und Wartekosten“ — braucht eine Annahme über den mittleren Anstieg;
+W2/W3 brauchen einen gleichwertigen Bezug (Fenster der Zufallstage, Art der Verschiebung) — kein Vorzug, darum in W2/W3 aufgegangen ·
+**W1 urteilt, die Nullwelt erklärt nur** (Aufbau von F2) — das ist W1 mit Zusatzauskunft, keine eigene Wahl · den Nullpunkt der Zeile
+(E-227) ändern — nicht gefragt.
+
+*Für alle:* gilt nur für die **Pause-Raten**; Zusatzgeld (F2-H1, enthält keine Wartekosten) und Teilverkauf (gegen Halten) unverändert.
+F2-H3 bleibt als Befund gültig (R-R11). Unter W2, W3 und W5 hat der Baustein *„gegen DCA mit gleichem Kapital am Endvermögen“* aus C (E-242) für
+die Pause-Raten **keine urteilende Anwendung** mehr — er bleibt Information. Kein Betrag, keine Messung in P2 (E-216). **Kein Code,
+Betrieb unverändert.**
+
+*Gegenprüfung 09.12. eingearbeitet:* meine erste Fassung empfahl „zufällige Tage nach gleicher Wartezeit“ — das war nicht baubar (gleiche
+Wartezeit = derselbe Tag) und ließ die Pause ohne Maßstab; der Projektgrundsatz war gegen seinen Sinn angeführt (Drift = Halten = DCA);
+„wörtlich deine Vorgabe“ war Lesart; die Belege waren einseitig (ETH hinter dem Zufall, F2-H1 und F3-H3 fehlten) und das Ergebnis-Argument
+gegen W1 träfe jede Möglichkeit; „Zufallszonen gleicher Länge“ falsch als „gleiche Wartezeit“ gelesen; W3 (Zone) unfair dargestellt.
+*Nachprüfung 09.12.:* Pause-Nullwelt in W3 neu (Folgeertrag der Pausentage, zweiseitig — trennt die Hälften wirklich); Folge eines
+Pause-Signals über E-224; W3 vor W4 begründet; W4 auf W3 festgelegt; „keine der verwandten Messungen“; F2-H1 „verwandt“; W2, W3, W5.
+Neu: Trennung Pause/Einsatz (W3), zwei Stufen (W4), Einsatz wie Zusatzgeld (W2), Ballung und Selbsttest, Folgen für E-231/E-242.
+
+*Runde 2 (09.12.) — Nutzer: „hätte beides gesehen, können wir das zusammenführen, optimales Timing auf optimalem Niveau — was wäre
+deine Empfehlung und warum, mache eine Bewertung dazu“.* *Lesart:* „Niveau“ wie in Runde 1 = **gegen DCA** (nicht ein Preisniveau wie
+die 70.000 $ aus dem Nutzerbild in E-226).
+
+*Der Zusammenhang, der das Zusammenführen erlaubt:* je ausgesetzter Rate ist der Unterschied zu DCA die Kursänderung zwischen
+**Ratentag** und **Einsatztag** (fällt der Kurs dazwischen, kauft derselbe Euro mehr Einheiten). Eine **Paar-Nullwelt** — derselbe Plan
+mit **zufälligen** Pausen und Einsätzen gleicher Länge und Ballung — zeigt, was Pausieren **ohne Können** im Mittel kostet: das sind die
+**Wartekosten**. Was der echte Plan darüber hinaus bringt, ist das **Timing**. Auf der Summe gerechnet (Niveau = ln(Einheiten Plan ÷
+Einheiten DCA), Wartekosten = −Mittelwert desselben Logarithmus über die Zufallspaare) gilt **per Definition**:
+> **Niveau = Timing − Wartekosten.**
+
+„Optimales Timing auf optimalem Niveau“ heißt damit: **das Timing muss echt sein und seine Wartekosten verdienen.** ⚠️ Das gilt genau für
+das Timing **dieser einen Nullwelt** — nicht für die Timing-Messungen aus W3 (fester Horizont, Hälften getrennt).
+*Dazu:* ist alles gesammelte Geld eingesetzt, kaufen danach beide gleich — der Unterschied in **Einheiten** bleibt fest bis zur nächsten
+Pause; ob der Plan vor DCA liegt, steht am **letzten Einsatztag** fest. Das **Verhältnis** der Endvermögen dagegen (etwa „0,82 × DCA“)
+wandert mit dem Enddatum — darum gehört in die Mail der Unterschied in Einheiten. Gilt nur, wenn dazwischen nichts verkauft wird, die
+Raten in **dasselbe** Asset zurückgehen (Topf je Asset oder gemeinsam: Frage 10, E-239) und die Reste-Regel steht (E-231).
+
+*Neue Möglichkeiten:*
+- **W7 — eine Paar-Nullwelt am Endvermögen.** Der echte Plan (Pause **und** Einsatz zusammen) wird gegen zufällige Pausen und Einsätze
+  gleicher Länge und Ballung gerangt; **der Rang urteilt**. Das DCA-Ergebnis (Unterschied in Einheiten) steht daneben als **Auskunft**, mit
+  der Zerlegung. Das ist **b3** aus dem Nachtrag zu E-242 (*Endvermögen zerlegt, Urteil nur über den Einstiegsvorteil*). *Was du merkst:*
+  ein Urteil „Plan gegen zufälliges Pausieren“ und daneben „gegen Weiterkaufen: … Einheiten mehr/weniger, davon Timing …, Wartekosten …“.
+  *Wirkung:* die Wartekosten **heben sich im Urteil auf** (beide Seiten warten gleich) — dein Nachtrag vom 09.12. bleibt ganz; **eine**
+  Zielgröße, **eine** Nullwelt, **ein** Selbsttest; „aussetzen“ wird **über die Pause-Raten** beurteilt, wie der Nachtrag es liest.
+  *Nachteil:* Pause und Einsatz werden **nicht getrennt** beurteilt — man sieht nicht, welche Hälfte trägt; die Lücke aus W3 bleibt: ein
+  Signal kann stehen, obwohl der Plan gegen DCA verliert; E-231 (iii) wird für die Pause-Raten Auskunft (wie unter W3); die Nullwelt
+  muss die Ballung wahren (F2 sagt nur „gleicher Länge“); E-231 (iii) und der Baustein *„gegen DCA …“* aus E-242 urteilen für die
+  Pause-Raten nicht mehr, sie werden Auskunft (wie unter W3) — fair dazu: b3 stand im Nachtrag zu E-242 ausdrücklich als Möglichkeit.
+- **W7 F — wie W7, das Niveau gibt frei.** Die Regel bekommt die Stufe „Signal (Ereignis)“ erst, wenn sie auf den **Prüfzeit-Ereignissen**
+  zufälliges Pausieren schlägt (Rang, wie W7) **und** in Summe **nicht weniger Einheiten** hat als DCA. In der Mail steht die Bilanz der
+  vergangenen Episoden — die Freigabe hängt an der **Regel**, nicht am einzelnen Hinweis (der steht erst Jahre später fest). *Was du
+  merkst:* wie W7; ein Signal heißt dann: *besser als Zufall* **und** *nicht schlechter als Weiterkaufen*. *Wirkung:* schließt die Lücke
+  aus W3 — **falls** „Signal (Ereignis)“ als Signal im Sinn von E-224 zählt und damit das Kaufen unterdrückt (**offen**, E-242), dann nur,
+  wenn das Pausieren gegen DCA nicht verloren hat; die zusätzliche Bedingung kann die Fehlalarme **nicht erhöhen** (ein Signal muss beide
+  bestehen); E-231 (iii) und der Baustein *„gegen DCA mit gleichem Kapital am Endvermögen“* aus C (E-242) **bleiben — als Bedingung**.
+  *Nachteil:* die Freigabe **ist** eine Hürde für die Wartekosten (Niveau ≥ 0 heißt Timing ≥ Wartekosten) — das **nimmt deinen Nachtrag
+  vom 09.12. in der Wirkung zurück**; die Schwelle ist DCA selbst (Band null): sie ist **keine Setzung**, sondern die Alternative, die du
+  sonst tätest (Nullpunkt der Zeile, E-227), fängt aber das **Rauschen** weniger Episoden nicht ab — ein Pechfall kann ein echtes Timing
+  sperren; seltener ein Signal als W7 — am Niveau strenger als W4 (Band null), insgesamt mit W4 nicht vergleichbar (anderer Timing-Test).
+  *Kurz:* W7 F ist **W1 und W7 zusammen** — der bisherige Vergleich (E-231) plus ein Zufallstest; darum hält es E-231 (iii) und trifft dafür
+  den Nachtrag.
+- **W6 — wie W3, das Niveau gibt frei** (= **W4 mit Band null**): Hälften getrennt (zwei Nullwelten) plus Freigabe wie W7 F. Gegen W7 F:
+  man sieht, welche Hälfte trägt, aber zwei Nullwelten, und die Gleichung oben gilt für sein Timing nicht.
+  *Erwogen:* die Freigabe **nur** für „aussetzen“ (W6 b) — nur die Pause unterdrückt Kaufen, der Einsatz ist Zeitwahl über schon
+  gesammeltes Geld. Die Freigabe entscheidet über die **Stufe**, nicht darüber, ob pausiert wird (die Pause läuft nach E-227 weiter,
+  als Bewertung mit Vorbehalt) — unter W6 b behielte der Einsatz die Signalchance von W3. Passt nur zu W3/W6 (getrennte Hälften), nicht
+  zu W7/W7 F; als Feinheit von W6 nicht eigens vorgelegt. Zusatzgeld bleibt in allen
+  Fällen unverändert (F2-H1, ohne Wartekosten).
+
+*Bewertung* (✔ erfüllt · ~ zum Teil · ✘ nicht; aus dem Aufbau, nicht gemessen; W1 = Punktwert gegen DCA wie E-231):
+
+| Kriterium | W1 | W3 | W4 | W6 | **W7** | **W7 F** |
+|---|---|---|---|---|---|---|
+| Schutz vor Zufall | ✘ Punktwert — in einer fallenden Prüfzeit schlägt auch zufälliges Pausieren DCA | ✔ zwei Nullwelten | ✔ höchstens wie W3 | ✔ höchstens wie W3 | ✔ eine Nullwelt | ✔ höchstens wie W7 |
+| Lohnt sich gegen Weiterkaufen | ~ Punktwert | ✘ nur sichtbar | ~ bis zum Band | ~ Punktwert | ✘ nur sichtbar | ~ Punktwert |
+| Chance auf ein Signal (geordnet nur W6 ≤ W4 ≤ W3 und W7 F ≤ W7) | ✔ höher als W6/W7 F, ungeschützt | ✔ | ~ | ✘ höchstens wie W4 | ✔ | ✘ höchstens wie W7 |
+| Pause unterdrückt Kauf nur mit DCA-Beleg (falls E-224 greift) | ✔ | ✘ | ~ | ✔ | ✘ | ✔ |
+| Hälften getrennt beurteilt | ✘ | ✔ | ✔ | ✔ | ✘ | ✘ |
+| Frei zu wählende Größen | Stichtag, Reste-Regel (E-231) | Horizont, Verschiebung | dazu ein Band (zu messen) | wie W3 | Art der Zufallspaare | wie W7 |
+| Deine Vorgabe 09.12. | ✘ | ✔ | ✘ | ✘ Band null ist die Hürde | ✔ Wartekosten heben sich auf | ✘ Freigabe ist die Hürde |
+| Ändert Entschiedenes | Nachtrag 09.12. zurück | E-231 (iii) und E-242-Baustein zurück (DCA wird Auskunft); „aussetzen“ bekommt einen eigenen Maßstab — gegen die Lesart im Nachtrag | Nachtrag zurück; eigener Maßstab für „aussetzen“ | wie W4 | E-231 (iii) und E-242-Baustein zurück (DCA wird Auskunft); b3 stand im Nachtrag als Möglichkeit | Nachtrag zurück |
+| Aufwand | ✔ eine Rechnung | ~ zwei Nullwelten | ✘ zwei + Bandmessung | ~ zwei + DCA | ✔ eine Nullwelt | ✔ eine + DCA (vorhanden) |
+
+*Was die verbrauchten Zyklen dazu zeigen (Beschreibung, verwandt, kein Befund, schon angesehen):* F2 BTC Start 2017 — Zufallszonen gleicher
+Länge im Median 0,59 × DCA, die echte Zone 0,82 ×, Rang 0,885 (`k2_zone_aufbau.txt`): die Zone lag **über dem Median des Zufalls, nicht
+gesichert**, und 18 % unter DCA. Grob ein **Beispiel** für „über dem Zufall, unter dem Weiterkaufen“ — kein Beleg (ganzes Kapital,
+Verhältnisse und Mediane, Ballung offen; unter W3 hätte es ohnehin kein Signal gegeben). ETH: 0,39 × gegen 0,47 × — weder noch.
+
+*„Optimal“ ohne Optimieren:* q-Grenze, Einsatzstaffel oder Horizont an die alten Zyklen anzupassen wäre Suche auf **verbrauchten** Daten
+(mindestens acht Blicke, §27.14; neu prüfbar nur vorwärts, E-63). „Optimal“ heißt hier: **der richtige Maßstab, vorab festgelegt** — nicht
+die beste Einstellung nach dem Blick. Ob überhaupt ein Signal kommt, zeigen erst Prüfzeit-Ereignisse (E-242, ehrliche Grenze).
+
+*Meine Empfehlung Runde 2:* **W7 F**, wenn du wirklich **beides** willst — es führt auf **einer** Größe zusammen: das Timing muss den
+Zufall schlagen, und dieselbe Rechnung zeigt, ob es seine Wartekosten verdient (nicht unter DCA). Eine Nullwelt, ein Selbsttest, die
+Gleichung gilt genau; die Lücke aus W3 ist zu; die Fehlalarme steigen nicht. **Der Preis:** seltener ein Signal als W7, ein Pechfall kann
+sperren — und es nimmt deinen Nachtrag vom 09.12. in der Wirkung zurück, weil die Wartekosten wieder eine Hürde sind. *Wenn der Nachtrag
+gelten soll:* **W7** — ebenfalls zusammengeführt, das Niveau steht nur in der Mail. **W7 vor W3/W6**, weil nur dort Timing und Niveau auf
+**derselben** Zielgröße liegen und die Gleichung genau gilt (unter W3/W6 misst das Timing eine andere Größe als das Niveau); dazu eine
+Nullwelt, kein Horizont. W3/W6 nur, wenn du wissen willst, **welche Hälfte** trägt. Auch W7 ändert Entschiedenes: E-231 (iii) und der
+E-242-Baustein werden Auskunft.
+*Erwogen, nicht vorgelegt:* **W8 „jede Entscheidung mit ihrer Alternative“** (Pause gegen sofort Kaufen = Niveau, Einsatz gegen anderen
+Tag = Timing) — die Pause hinge an einem Punktwert ohne Zufallsschutz · „Niveau als Kennzeichen“ — das ist W3/W7.
+*Berichtigt gegenüber Runde 1:* die Zerlegung braucht **keine gesetzte** Annahme über den mittleren Anstieg — er wird aus der Nullwelt
+geschätzt (aus derselben, kurzen Prüfzeit, also stichprobenabhängig); darum jetzt als W7 vorgelegt.
+*Gegenprüfung 09.12. eingearbeitet:* erste Fassung empfahl W6 und nannte es neu — es ist W4 mit Band null; „dreht nichts zurück“ war
+falsch (Nachtrag); W6 bei der Vorgabe zu milde, Chancen W4/W6 vertauscht, W1 widersprüchlich; die Paar-Nullwelt (b3) fehlte als eigene
+Möglichkeit; E-224 als offen statt fest; Freigabe je Regel, nicht je Hinweis; Gleichung „per Definition“ und nur für ihre eigene
+Nullwelt; Einheiten statt Verhältnis; F2 nur als Beispiel; Suchpreis-Beleg. *Nachprüfung 09.12.:* „strenger als W4/am seltensten“ nur am Niveau;
+Chancen nur teilweise geordnet; „Ändert Entschiedenes“ für W3 und W7 gleich formuliert, E-242-Baustein ergänzt; eigener Maßstab für
+„aussetzen“ unter W3/W4/W6; W6 b richtig begründet; W7 vor W3/W6 aus derselben Zielgröße begründet; „W7 F = W1 + W7“.
+
+**Entschieden 09.12.2026:** *„ja nehmen wir W7F“* — Paar-Nullwelt am Endvermögen urteilt über das Timing, DCA (Einheiten, gleiches Kapital) gibt
+frei, je Regel auf den Prüfzeit-Ereignissen → **E-243**. Vorher gefragt: *„du hast keine Empfehlung abgegeben oder?“* — meine Empfehlung war
+an eine Bedingung gehängt; danach klar W7 F (Pause hat die Folge Nicht-Kaufen, die echte Alternative ist DCA; gegenüber W7 geht keine
+Information verloren; Wartekosten nur an einer Stelle).

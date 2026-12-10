@@ -3691,6 +3691,7 @@ Spot Kern. **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N
 *(Gewichtung des Zusatzgelds je Asset in der Einstiegszelle: Nutzervorgabe E-239 — primär BTC, dann ETH; Verteilung nachgefragt.)*
 *Nachtrag 09.12.:* „eigener Prüfmaßstab für seltene Ereignisse“ — **beantwortet durch E-242** (Ereignis-Maßstab, eigene Stufe).
 *Nachtrag 09.12.:* „wartendes Geld → Wartekosten (F2)“ ist **kein Maßstab** mehr, nur ausgewiesen — E-242, Nachtrag.
+*(Für die Pause-Raten wirken die Wartekosten nach E-243 über die Freigabe wieder als Hürde.)*
 
 # E-227 · N Frage 8 a: der Sparplan Spot Kern wird bedingt — Pause im Bullenmarkt, Maximum im Absturz (P1) (07.12.2026)
 
@@ -3727,6 +3728,7 @@ Nicht gewählt: P2 E-226 unverändert · P3 Pause nur als Information.
 
 *(Offen „ob die BTC-Grenze auch die ETH- und SOL-Pläne steuert“: ja, E-236 — eine Wechselmail für alle drei, je Asset der eigene Stand als Fakt.)*
 *Nachtrag 09.12.:* Prüfmaßstab — **beantwortet durch E-242**.
+*Nachtrag 09.12.:* Prüfmaßstab der Pause-Raten — **E-243** (W7 F); der Nullpunkt DCA ohne Bedingung ist dort die Freigabe-Schwelle.
 
 # E-228 · §27.13 c: Wechselmail des bedingten Sparplans als Hinweis mit Vorbehalt — ausdrückliche Ausnahme von E-223/E-224 (WM1) (07.12.2026)
 
@@ -3749,6 +3751,8 @@ Nicht gewählt: WM2 nur Statusseite und Zusatz.
 *(Inhalt der Wechselmail „Maximum“ erweitert um den Zusatzgeld-Hinweis „einsetzen“: E-233/E-234, Ort E-235 — keine neue Ausnahme.)*
 
 *(Eine Wechselmail für alle drei Sparpläne BTC/ETH/SOL, Inhalt erweitert um den Stand je Asset als Fakt: E-236 — keine neue Ausnahme.)*
+
+*(Inhalt der Wechselmail erweitert um die Bilanz der vergangenen Episoden in Einheiten gegen DCA, zerlegt in Timing und Wartekosten: E-243 — keine neue Ausnahme.)*
 
 # E-229 · N Frage 8 b: Bodenbereich Spot Kern — Zone und Sturz entscheiden, Kapitulationsmarken zählen sichtbar mit, Stufen in Dollar und Kanal auf der Statusseite (KM6) (07.12.2026)
 
@@ -3780,7 +3784,7 @@ Nicht gewählt: KM5 (Kanal nur Messkandidat) · KM7 (Kanal ersetzt die Zone). Qu
 *(Offen „Herkunft des Mehr“ beantwortet durch E-231 (Pause-Raten) und E-233 (Zusatzgeld); Töpfe samt Teilverkaufs-Erlös (E-232) bleiben Frage 10. „Welcher Topf an q, welcher an der Bestätigung“: für das Zusatzgeld zum Teil durch E-234 — „bereithalten“ an der Zone, „einsetzen“ an der Bestätigung; Menge je Stufe offen.)*
 
 *(Offen „ETH/SOL“: Steuerung der Sparpläne durch die BTC-Lage, E-236; K1 und Zusatzgeld je Asset: 11 b, 11 c — K1/K2 E-237, Zusatzgeld E-239.)*
-*Nachtrag 09.12.:* Prüfmaßstab der Bodenregel — **beantwortet durch E-242**.
+*Nachtrag 09.12.:* Prüfmaßstab der Bodenregel — **beantwortet durch E-242**; der Einsatz der Pause-Raten an der Bodenregel wird nach **E-243** gemessen.
 
 # E-230 · Bodenregel E-229 bleibt in Fassung 1 — kein Nachjustieren nach dem Blick auf 2018 (07.12.2026)
 
@@ -3836,6 +3840,7 @@ gilt für das Zusatzgeld wieder.)*
 
 *(Nutzer 08.12. (E-239): *„Einzig BTC soll zur kapitulation und tiefen bärenmarkt primär akkumuliert werden und dann eth“* — ob das auch für die gesammelten Pause-Raten gilt, ist offen; Topf je Asset oder gemeinsam bleibt Frage 10.)*
 *Nachtrag 09.12.:* Wartekosten nur ausgewiesen, kein Maßstab (E-242, Nachtrag); ob der Vergleich der Pause-Raten gegen DCA am Endvermögen so bleibt, ist **Frage 12 a**.
+*(Frage 12 a entschieden in E-243: der DCA-Vergleich (iii) bleibt — als Freigabe; dazu urteilt der Rang gegen eine Paar-Nullwelt. Damit wirken die Wartekosten für die Pause-Raten über die Freigabe als Hürde — die Zeile oben gilt für sie nur noch für das Timing-Urteil.)*
 
 # E-232 · N Frage 9 b: der Teilverkaufs-Hinweis K1 kommt zurück — als Mail mit Vorbehalt und auf der Statusseite (07.12.2026)
 
@@ -4421,3 +4426,68 @@ berücksichtigen aber nicht in der rechnung als maßstab anwenden.“*
   *Gegenprüfung 09.12.:* meine erste Fassung hatte b1 still als Lesart gesetzt.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: das **Füllen der Zellen** (Zeile Spot Kern zuerst); Töpfe, Rückkauf,
 Entnahme (Frage 10) später.
+
+*(Frage 12 a entschieden in **E-243**: W7 F — Paar-Nullwelt urteilt über das Timing, DCA gibt frei. **Nimmt diesen Nachtrag für die Pause-Raten in der Wirkung zurück:** „keine Hürde, kein Abzug im Urteil“ gilt dort nicht mehr — über die Freigabe sind die Wartekosten eine Hürde; im Timing-Urteil stehen sie nicht. Für alles andere gilt der Nachtrag weiter. b1/b2/b3 beantwortet: W7 F = b1 + b3.)*
+
+# E-243 · N Frage 12 a: die Pause-Raten werden auf einer Paar-Nullwelt am Endvermögen gemessen, DCA gibt frei (W7 F) (09.12.2026)
+
+Nutzer 09.12.: *„ja nehmen wir W7F“* · Anlass: Scheideweg-Voranalyse §27.19 Runde 2 (zweimal gegengeprüft); Nutzerwunsch *„können wir
+das zusammenführen optimales timing auf optimalem niveau“*. Meine Empfehlung in Runde 2 war an eine Bedingung gehängt; nach der Rückfrage
+*„du hast keine Empfehlung abgegeben oder?“* klar **W7 F** — die Pause hat die Folge Nicht-Kaufen, die echte Alternative ist DCA; gegenüber
+W7 geht keine Information verloren; die Wartekosten wirken nur an einer Stelle.
+
+*In Klartext:* die Regel muss zweierlei zeigen — dass ihr Pausieren und Nachkaufen **besser getroffen** hat als zufälliges Pausieren
+gleicher Art, und dass am Ende **mindestens so viele Coins** da sind wie beim normalen Weiterkaufen.
+
+**Entschieden — W7 F:**
+- **Zielgröße:** die Pause-Raten — Pause **und** Einsatz zusammen — am Endvermögen, gerechnet als **Einheiten** (Coins).
+- **Urteil über das Timing:** Rang des echten Plans gegen eine **Paar-Nullwelt** (derselbe Plan mit zufälligen Pausen und Einsätzen gleicher
+  Länge und Ballung, d. h. gleicher Zahl und Staffel der Einsatztage). Die Wartekosten heben sich darin auf — beide Seiten warten gleich.
+- **Stufe:** „Signal (Ereignis)“ (E-242) erst, wenn **beides** gilt — der Rang schlägt auf den **Prüfzeit-Ereignissen** den Zufall **und**
+  die Regel hat in Summe **nicht weniger Einheiten** als DCA mit gleichem eingezahltem Kapital (**Freigabe**). Schwelle der Freigabe ist
+  **DCA selbst** (Nullpunkt der Zeile, E-227) — kein Band zu setzen. Die Stufe hängt an der **Regel**, nicht am einzelnen Hinweis — sie gilt
+  damit für alle Hinweise der Pause-Raten (aussetzen, wieder aufnehmen, Maximum).
+- **Ausweis:** in der Mail die Bilanz der vergangenen Episoden — Unterschied in **Einheiten** gegen DCA (nicht das Verhältnis, das mit dem
+  Enddatum wandert), zerlegt in Timing und Wartekosten.
+
+**Folgerung und Lesart:**
+- **Niveau = Timing − Wartekosten** — per Definition, auf der Summe, gegen den **Mittelwert** der Paar-Nullwelt in Logarithmen; die
+  Wartekosten sind aus derselben kurzen Prüfzeit geschätzt, also stichprobenabhängig; das Timing-**Urteil** fällt über den **Rang**, nicht
+  über diese Differenz. Die Freigabe heißt also: *das Timing muss seine Wartekosten verdienen*.
+- **Schließt die Lücke aus W3:** falls „Signal (Ereignis)“ nach E-224 das Kaufen unterdrückt (offen), dann nur, wenn das Pausieren gegen
+  DCA nicht verloren hat.
+- **Nimmt den Nachtrag zu E-242 für die Pause-Raten in der Wirkung zurück:** *„keine Hürde, kein Abzug im Urteil“* gilt dort nicht mehr —
+  über die Freigabe sind die Wartekosten eine Hürde (Niveau ≥ DCA heißt Timing ≥ Wartekosten); im Timing-Urteil (Rang) stehen sie nicht.
+  Für alles andere gilt der Nachtrag weiter. Die Vorlage hat das genannt (Bewertung: Vorgabe ✘); gewählt hat der Nutzer danach.
+- **Beantwortet** E-242, Nachtrag, Frage 12 a (b1/b2/b3): W7 F = **b1 + b3** (W7 = b3).
+- **Hält E-231 (iii)** — die Rolle wechselt vom alleinigen Vergleich zur **Freigabe-Bedingung**, ergänzt um den Zufallstest (W7 F = W1 +
+  W7); ebenso der Baustein *„gegen DCA mit gleichem Kapital am Endvermögen“* aus C (E-242). Die Zielgröße aus E-231 (*„beim Messplan
+  festzulegen“*) ist damit festgelegt (Endvermögen in Einheiten); Stichtag und Reste bleiben offen.
+- **„Aussetzen“** bekommt keinen eigenen Maßstab; es wird über die Pause-Raten beurteilt (Lesart im Nachtrag zu E-242 bleibt).
+- Die Freigabe kann die Fehlalarme **gegenüber W7 (Rang allein)** nicht erhöhen — ein Signal muss beide Bedingungen bestehen. Zusatzgeld
+  (F2-H1) und Teilverkauf (gegen Halten) **unverändert**. R-R11: F2-H3 bleibt gültig.
+- *Lesart:* scheitert nur die Freigabe, steht in der Mail als Bewertung mit Vorbehalt *„Timing besser als Zufall, verdient seine
+  Wartekosten nicht“*. Gemeint ist die **Wechselmail** (E-228). Die Bilanz zählt nur Prüfzeit-Episoden als Beleg; ältere Zyklen stehen
+  dort nur als Beschreibung, gekennzeichnet (E-242).
+- **Ehrliche Grenze:** seltener ein Signal als ohne Freigabe; ein Pechfall weniger Episoden kann ein echtes Timing sperren; gemessen nur
+  auf Prüfzeit-Ereignissen (E-242). Verwandtes Beispiel, kein Beleg: F2 BTC Start 2017 (Auskunft, ganzes Kapital) — Zone 0,82 × DCA gegen
+  Zufall im Median 0,59 ×, Rang 0,885 (über dem Zufall, nicht gesichert, unter DCA).
+
+**Offen — vor dem Messplan festzulegen:**
+- **Paar-Nullwelt:** Art der Zufallspaare (Ballung, eine Bestätigung je Episode, Rang über Blöcke) und **Selbsttest vor dem ersten
+  Blick**; sie braucht die Pause-/Wiederaufnahme-Regel (für „gleiche Länge“) und die Aufteilung auf q-Stufen und Bestätigung (für die
+  Staffel; E-231, Frage 10) · Schwelle des Rangs für „schlägt den Zufall“ und Mindestzahl der Episoden (Messung, nicht Setzung) · Holm
+  über die Prüfzeit-Tests (E-200).
+- **Einheiten-Vergleich:** Stichtag und Reste-Regel (E-231) · gilt nur, wenn die Raten in **dasselbe** Asset zurückgehen (Topf je Asset
+  oder gemeinsam: Frage 10, E-239) und dazwischen nichts verkauft wird — **der Teilverkauf K1/K2 (E-232, E-237) ist ein solcher Verkauf;
+  wie er im Vergleich behandelt wird, ist offen (Frage 10, E-238)**.
+- **Stufen:** ob „Signal (Ereignis)“ nach **E-224** das Kaufen unterdrückt (offen, E-242). Die übrigen Offen-Punkte aus E-242 (Messanlage,
+  Daten) gelten weiter.
+Nicht gewählt: W7 (Niveau nur Auskunft) · W6 (= W4 mit Band null) · W1 · W2 · W3 · W4 · W5 · W0.
+*Gegenprüfung 09.12. (nach Neustart) eingearbeitet:* Lesart „scheitert nur die Freigabe“ aus dem Entschieden-Block genommen; Lücke aus
+W3 als Wirkung ergänzt; Weg zur Empfehlung im Kopf; Nachtrag zu E-242 „nimmt zurück“ statt „ändert“, betroffener Satz genannt; b1/b2/b3
+beantwortet; Rollenwechsel E-231 (iii), Zielgröße festgelegt; Fehlalarme gegenüber W7; Gleichung gegen Mittelwert, Urteil über Rang,
+stichprobenabhängig; Teilverkauf als Verkauf; Offen um Nullwelt-Voraussetzungen, Rangschwelle, Holm; Wechselmail; Klartext; Rückverweise
+in E-226, E-227, E-228, E-229, E-231, E-242 nachgezogen.
+**Kein Code geändert. Betrieb unverändert.** Heute ändert sich nichts — gemessen wird in P3 (E-216). Nächster Schritt: das **Füllen der
+Zellen** (Zeile Spot Kern zuerst); Frage 10 später.
