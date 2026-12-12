@@ -3599,6 +3599,8 @@ Schritt: **N, Frage 5.**
 
 *(Ausnahmen vom Ausgabeort für die Zeile Spot Kern: E-228 Wechselmail, E-232 K1-Verkaufshinweis, E-235 Zusatzgeld-Hinweis „bereithalten“, E-237 K2-Verkaufshinweis ETH/SOL.)*
 *Nachtrag 09.12.:* für die seltenen Hinweise der Zeile Spot Kern **ergänzt durch E-242** — eigener Ereignis-Maßstab, Stufe „Signal (Ereignis)“; die Messnorm bleibt für alle übrigen Zellen.
+*(Erste gesetzte Ziel-Stufe: **E-244** — Zeile Spot Kern, „Signal (Ereignis)“ für alle fünf Hinweis-Gruppen.)*
+*(Erste Muss/Soll/Kann-Einstufung: **E-245** — Zeile Spot Kern, alles Muss (MS6).)*
 
 # E-224 · N Frage 5: „Meiden“ ist eigene Handlungsphase vor dem Einstieg (M1) (06.12.2026)
 
@@ -3620,6 +3622,7 @@ Nicht gewählt: M2 Unterzeile „Sperre“ im Einstieg · M3 quer wie Risiko · 
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N, Frage 6 (Hebel-Horizont).**
 
 *(Ausnahme von der Meide-Regel für die Zeile Spot Kern: E-228 Wechselmail.)*
+*(Gewicht steigt mit **E-244**: „aussetzen“ hat Ziel „Signal (Ereignis)“; wirksam erst über die Heute-Stufe, offen nach E-242.)*
 
 # E-225 · N Frage 6: Hebel-Messfenster je Regel vorab (Vorgabe 24 h, bis 5 T), Haltedauer aus dem Ausstieg der Regel (HZ1) (06.12.2026)
 
@@ -3692,6 +3695,8 @@ Spot Kern. **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N
 *Nachtrag 09.12.:* „eigener Prüfmaßstab für seltene Ereignisse“ — **beantwortet durch E-242** (Ereignis-Maßstab, eigene Stufe).
 *Nachtrag 09.12.:* „wartendes Geld → Wartekosten (F2)“ ist **kein Maßstab** mehr, nur ausgewiesen — E-242, Nachtrag.
 *(Für die Pause-Raten wirken die Wartekosten nach E-243 über die Freigabe wieder als Hürde.)*
+*(Ziel-Stufe „Signal“ — vom Nutzer bestätigt durch **E-244** (ZS1) **in der Form „Signal (Ereignis)“** (E-242), nicht als Messnorm-Signal; für alle fünf Hinweis-Gruppen der Zeile.)*
+*(Muss/Soll/Kann der Zeile Spot Kern: **E-245** — alles Muss.)*
 
 # E-227 · N Frage 8 a: der Sparplan Spot Kern wird bedingt — Pause im Bullenmarkt, Maximum im Absturz (P1) (07.12.2026)
 
@@ -3753,6 +3758,7 @@ Nicht gewählt: WM2 nur Statusseite und Zusatz.
 *(Eine Wechselmail für alle drei Sparpläne BTC/ETH/SOL, Inhalt erweitert um den Stand je Asset als Fakt: E-236 — keine neue Ausnahme.)*
 
 *(Inhalt der Wechselmail erweitert um die Bilanz der vergangenen Episoden in Einheiten gegen DCA, zerlegt in Timing und Wartekosten: E-243 — keine neue Ausnahme.)*
+*(Zusatz „einsetzen“ der Wechselmail „Maximum“: dazu die Erinnerung ans Nachfüllen des bereitgehaltenen Geldes, **E-246**.)*
 
 # E-229 · N Frage 8 b: Bodenbereich Spot Kern — Zone und Sturz entscheiden, Kapitulationsmarken zählen sichtbar mit, Stufen in Dollar und Kanal auf der Statusseite (KM6) (07.12.2026)
 
@@ -3785,6 +3791,7 @@ Nicht gewählt: KM5 (Kanal nur Messkandidat) · KM7 (Kanal ersetzt die Zone). Qu
 
 *(Offen „ETH/SOL“: Steuerung der Sparpläne durch die BTC-Lage, E-236; K1 und Zusatzgeld je Asset: 11 b, 11 c — K1/K2 E-237, Zusatzgeld E-239.)*
 *Nachtrag 09.12.:* Prüfmaßstab der Bodenregel — **beantwortet durch E-242**; der Einsatz der Pause-Raten an der Bodenregel wird nach **E-243** gemessen.
+*(Muss/Soll/Kann: **E-245** (MS6) — Kapitulationsmarken samt Mitschreiben, Dollar-Stufen und Kanal sind Muss; Muss heißt vorsehen, nicht sperren und nicht vertrauen. Die Offen-Punkte „Geschichte am NB“ und „robots.txt und Bedingungen (CoinMetrics …)“ sind dort als Vorbedingungen **V2** und **V1** (Coin Metrics) für P3 gefasst; Fear & Greed dort als Quellenangabe (Bauanforderung).)*
 
 # E-230 · Bodenregel E-229 bleibt in Fassung 1 — kein Nachjustieren nach dem Blick auf 2018 (07.12.2026)
 
@@ -3882,6 +3889,8 @@ entschieden in E-233: ja), dann Fragen 10–12.
 
 *(Geltung je Asset entschieden in E-237: K1 nur noch für BTC; ETH und SOL bekommen den K2-Hinweis aus derselben BTC-Lage, je ein Zehntel des eigenen Bestands; Ausnahme um die K2-Anlässe erweitert. Der K1-Vorbehalt *„samt Rückkauf … nie spürbar schlechter“* stützt sich auf den Rückkauf —
 Nutzerhinweis E-237/E-238, Mailtext mit Frage 10.)*
+*(Ziel-Stufe: **E-244** — „Signal (Ereignis)“; Muss/Soll/Kann: **E-245** — Muss.)*
+*(Was „eine Zone“ für „wieder scharf“ heißt (ein kurzer Pendeltag?), ist beim Bau offen; Kandidat ist die Episodenregel aus **E-246**.)*
 
 # E-233 · N Frage 9 c: am Boden legt das System auch zusätzliches Geld von außen nahe (C1) — Lesart K2 für Zusatzgeld bestätigt (07.12.2026)
 
@@ -3940,6 +3949,7 @@ was an der Bestätigung hängt; wo und wann der Zusatzgeld-Hinweis kommt), dann 
 
 *(Geltung je Asset in E-239: „einsetzen“ zeigt nach Nutzervorgabe primär auf BTC, dann ETH; Verteilung und SOL nachgefragt.)*
 *Nachtrag 09.12.:* Prüfmaßstab (Frage 12) — **beantwortet durch E-242**, je Geldquelle mit ihrem Vergleich.
+*(Ziel-Stufe: **E-244** — „Signal (Ereignis)“; Muss/Soll/Kann: **E-245** — Muss.)*
 
 # E-234 · N Frage 10 a: der Zusatzgeld-Hinweis kommt zweistufig — „bereithalten“ beim Eintritt in die Zone, „einsetzen“ an der Bestätigung (W2) (07.12.2026)
 
@@ -3995,6 +4005,8 @@ Frage 12 Prüfmaßstab, die Zellen; Töpfe (Rest von Frage 10) später.
 *(10 b entschieden in E-235: „bereithalten“ als eigene Mail mit Vorbehalt + Statusseite, „einsetzen“ als Zusatz der Wechselmail „Maximum“ + Statusseite.)*
 
 *(Geltung je Asset: Zusatzgeld E-239 — primär BTC, dann ETH; dass die Mail „bereithalten“ nennt, für welche Assets „einsetzen“ gilt, ist offen — vorgeschlagen in §27.17.)*
+*(Ziel-Stufe: **E-244** — „Signal (Ereignis)“; Muss/Soll/Kann: **E-245** — Muss.)*
+*(Setzung „neue Episode nach mehr als 30 T außerhalb der Zone“ beim Füllen **ersetzt** durch **E-246** (EP6): neue Episode erst, wenn q dazwischen über 0,50 war; dazu Nachfüll-Erinnerung im Zusatz „einsetzen“.)*
 
 # E-235 · N Frage 10 b: „bereithalten“ als eigene Mail mit Vorbehalt + Statusseite, „einsetzen“ als Zusatz der Wechselmail „Maximum“ + Statusseite (O1) (08.12.2026)
 
@@ -4043,6 +4055,8 @@ Episodenbeginn; Datenstand; Zählung „k von n“ als Lesart; Fakt/Regel 4 ausd
 *(11 a entschieden in E-236: die BTC-Lage steuert alle drei Sparpläne, die Wechselmail zeigt je Asset den eigenen Stand als Fakt.)*
 
 *(Geltung je Asset: E-239.)*
+*(Ziel-Stufe: **E-244** — „Signal (Ereignis)“; Muss/Soll/Kann: **E-245** — Muss.)*
+*(Episodenregel: **E-246** — auf den bekannten Daten 5 Zonen-Episoden statt 8, 0 statt 2 ohne Boden; die Zahlen hier (8 Episoden, ≈ 0,7 je Jahr) galten für die 30-T-Setzung.)*
 
 # E-236 · N Frage 11 a: die BTC-Lage steuert alle drei Sparpläne Spot Kern; die Wechselmail zeigt je Asset den eigenen Stand als Fakt (G1+) (08.12.2026)
 
@@ -4088,6 +4102,7 @@ ETH bedingt, SOL unbedingt · G0 zurückstellen.
 *(E-241: „Legt fest“ bestätigt — auch das Zusatzgeld kommt für alle drei an der BTC-Bestätigung; ein eigener Zeitpunkt je Asset geht als Eingang in die Messung, P3.)*
 
 *(11 c in E-239: Zusatzgeld „einsetzen“ nach Nutzervorgabe primär BTC, dann ETH — zum BTC-Zeitpunkt wie hier festgelegt; Verteilung und SOL nachgefragt; ob „primär BTC“ auch den Wechsel „Maximum“ aller drei Pläne betrifft, ist offen.)*
+*(Ziel-Stufe: **E-244** — „Signal (Ereignis)“; Muss/Soll/Kann: **E-245** — Muss.)*
 
 # E-237 · N Frage 11 b: K1 für BTC, K2 für ETH und SOL — mit offenem Vorbehalt in jeder Mail (V3+) (08.12.2026)
 
@@ -4149,6 +4164,8 @@ Statusseite · V0 zurückstellen. *Erwogen, nicht vorgelegt:* K2 für alle drei;
 *(Nach dem Nutzerhinweis zu „früh verkaufen und wieder einsteigen“ bestätigt: E-238 — E-237 bleibt, Rückkauf oder Entnahme bleibt für Frage 10 gleichwertig offen.)*
 
 *(Offen „11 c“ beantwortet durch E-239 — Verteilung und SOL nachgefragt.)*
+*(Ziel-Stufe: **E-244** — „Signal (Ereignis)“; Muss/Soll/Kann: **E-245** — Muss.)*
+*(Was „eine Zone“ für „wieder scharf“ heißt (ein kurzer Pendeltag?), ist beim Bau offen; Kandidat ist die Episodenregel aus **E-246**.)*
 
 # E-238 · N Frage 11 b, Nachtrag 2: E-237 bleibt — Rückkauf oder Entnahme bleibt für Frage 10 gleichwertig offen (R1) (08.12.2026)
 
@@ -4295,6 +4312,7 @@ E-69 „bestätigt“ statt „ändert“; wandernde Aufteilung als Bewertung; m
 *(Nachgefragt „dynamische Schwelle“ beantwortet durch E-241: Paket A — am BTC-Tag, verteilt nach Positionen innerhalb der Bänder; Bandzahlen als Arbeitswerte.)*
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: ~~die Vorfrage zur Schwelle, dann die Form~~ → entschieden in E-241; weiter
 **Frage 12** (Prüfmaßstab), die Zellen; Töpfe später.
+*(Bestand je Asset als Rechengröße: Muss, **E-245**.)*
 
 # E-241 · N Frage 11 c, dynamische Schwelle: Paket A — Zusatzgeld am BTC-Tag, verteilt nach deinen Bändern (V1 + M1); die Zeitfrage geht in die Messung (08.12.2026)
 
@@ -4344,6 +4362,7 @@ Fakt · V0 zurückstellen.
 Restverteilung, Fakt „im Band“, Datenvorbehalt Bestand, Frage 10, Spot Alt; Rückverweise E-239/E-240 nachgezogen.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **Frage 12** (Prüfmaßstab), dann die Zellen; Töpfe (Frage 10) später.
 *Nachtrag 09.12.:* Frage 12 entschieden → **E-242** (Ereignis-Maßstab, eigene Stufe „Signal (Ereignis)“).
+*(Bestand je Asset und Zusatzgeld einsetzen: Muss, **E-245**.)*
 
 # E-242 · N Frage 12: für die seltenen Hinweise der Zeile Spot Kern beginnt der Messplan mit einem eigenen Ereignis-Maßstab — Stufe „Signal (Ereignis)“ (09.12.2026)
 
@@ -4428,6 +4447,8 @@ berücksichtigen aber nicht in der rechnung als maßstab anwenden.“*
 Entnahme (Frage 10) später.
 
 *(Frage 12 a entschieden in **E-243**: W7 F — Paar-Nullwelt urteilt über das Timing, DCA gibt frei. **Nimmt diesen Nachtrag für die Pause-Raten in der Wirkung zurück:** „keine Hürde, kein Abzug im Urteil“ gilt dort nicht mehr — über die Freigabe sind die Wartekosten eine Hürde; im Timing-Urteil stehen sie nicht. Für alles andere gilt der Nachtrag weiter. b1/b2/b3 beantwortet: W7 F = b1 + b3.)*
+*(Ziel-Stufe der Zellen gesetzt durch **E-244** (ZS1): „Signal (Ereignis)“ für alle fünf Hinweis-Gruppen; Rückkauf mit Frage 10.)*
+*(Zählbasis für die Fehlhinweise von „bereithalten“: Zonen-Episoden nach **E-246** — auf den bekannten Daten 5 statt 8.)*
 
 # E-243 · N Frage 12 a: die Pause-Raten werden auf einer Paar-Nullwelt am Endvermögen gemessen, DCA gibt frei (W7 F) (09.12.2026)
 
@@ -4491,3 +4512,123 @@ stichprobenabhängig; Teilverkauf als Verkauf; Offen um Nullwelt-Voraussetzungen
 in E-226, E-227, E-228, E-229, E-231, E-242 nachgezogen.
 **Kein Code geändert. Betrieb unverändert.** Heute ändert sich nichts — gemessen wird in P3 (E-216). Nächster Schritt: das **Füllen der
 Zellen** (Zeile Spot Kern zuerst); Frage 10 später.
+*(Ziel-Stufe der Pause-Raten — eine Gruppe, Stufe je Regel: „Signal (Ereignis)“, **E-244**.)*
+*(Bilanz der Episoden: Muss, **E-245**.)*
+*(Die Zonen-Episode für „bereithalten“ legt **E-246** fest; die Episodendefinition der Paar-Nullwelt („eine Bestätigung je Episode“) bleibt hier offen und ist davon getrennt.)*
+
+# E-244 · N Zellen füllen, Frage 20 a: Ziel-Stufe „Signal (Ereignis)“ für alle fünf Hinweis-Gruppen der Zeile Spot Kern (ZS1) (11.12.2026)
+
+Nutzer 11.12.: *„ZS1 alle Signal“* · Anlass: Scheideweg-Voranalyse §27.20, 20 a (zweimal gegengeprüft).
+
+**Entschieden — ZS1 (von ZS1, ZS4, ZS2, ZS0):**
+- **Ziel-Stufe „Signal (Ereignis)“** (E-242) für die **fünf Hinweis-Gruppen** der Zeile Spot Kern: **Pause-Raten** (aussetzen · wieder
+  aufnehmen · Maximum — gemeinsam, die Stufe hängt an der Regel, E-243) · **Zusatzgeld bereithalten** · **Zusatzgeld einsetzen** ·
+  **Teilverkauf K1** (BTC) · **Teilverkauf K2** (ETH, SOL).
+- **Ziel** heißt: die Gruppe **darf** „Signal (Ereignis)“ werden, sobald sie auf Prüfzeit-Ereignissen trägt. **Heute** bleibt jede Gruppe
+  **Bewertung mit Vorbehalt**.
+
+**Folgerung und Lesart:**
+- **Grundlage:** Nutzer 24.11. — Signale bleiben Ziel, *„…kann ich nicht sagen das System wird ohne Signale auskommen“*.
+- **Prüfmaßstab je Gruppe** (Folgerung aus E-242/E-243, dort Lesart): Pause-Raten W7 F · bereithalten Fehlhinweise (**Schwelle offen**,
+  E-242) · einsetzen ein Euro am Boden gegen einen Euro an beliebigen Tagen (F2-H1) · K1/K2 gegen Halten, abhängig von Rückkauf oder
+  Entnahme (Frage 10).
+- **Bestätigt** das Ziel „Signal“ aus E-226 (dort nur Einordnung) **in der Form „Signal (Ereignis)“** (E-242) — nicht als Messnorm-Signal;
+  setzt, was E-242 dem Füllen überließ (*„Die Ziel-Stufe der Zellen setzt das Füllen der Zellen“*). Erste gesetzte Ziel-Stufe der Leistungsliste.
+- **P3** sieht je Gruppe eine Messung vor — fünf auf seltenen Ereignissen; die meisten bleiben lange Bewertung (ehrliche Grenze E-242).
+- **K2:** die Nähe zu Regel 3 bleibt als Vorbehalt (d) in jeder K2-Mail (E-237); das Ziel ändert ihn nicht.
+- **Nicht Teil dieser Entscheidung:** begleitende Information bleibt Information; die **Kapitulationsmarken** bleiben nach E-229
+  (*„sperrt nichts, bis sie vorwärts belegt ist“*) — eine Rolle als Bedingung wäre eine eigene Frage; der **Rückkauf** bekommt seine
+  Ziel-Stufe mit Frage 10.
+- ⚠️ **Gewicht von E-224 steigt:** E-224 unterdrückt nur bei **Heute-Stufe** Signal — die Ziel-Stufe allein bewirkt nichts. Die offene
+  Frage aus E-242 (*zählt „Signal (Ereignis)“ als Signal im Sinn von E-224*) wird wirksam, sobald die Heute-Stufe von „aussetzen“ in P3
+  „Signal (Ereignis)“ erreicht; abgesichert durch die Freigabe aus E-243 (nur, wenn das Pausieren gegen DCA nicht verloren hat). Sie bleibt offen.
+
+Nicht gewählt: ZS4 (K2 Ziel Bewertung) · ZS2 (Signal nur für Pause-Raten und einsetzen) · ZS0 (zurückstellen).
+*Gegenprüfung 11.12. eingearbeitet:* Prüfmaßstäbe aus dem Entschieden-Block in die Lesart (wie bei E-242), „bereithalten“ Schwelle offen; „Signal (Ereignis)“ statt Messnorm-Signal bei der Bestätigung von E-226; E-224 wirkt erst über die Heute-Stufe; Grundlage 24.11.; Rückverweise in E-223, E-224, E-243 ergänzt.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **20 b — Muss/Soll/Kann je Eintrag.**
+*(Muss/Soll/Kann der Zeile: **E-245** (MS6, alles Muss).)*
+
+# E-245 · N Zellen füllen, Frage 20 b: Zeile Spot Kern — alles Muss (MS6) (12.12.2026)
+
+Nutzer 12.12.: *„MS6 alles Muss“* · vorher die Nachfrage *„Prüfe ob und wie ‚alles muss‘ aus aktueller sicht machbar sind und bereits
+jetzt entschieden werden können …“* · Anlass: Scheideweg-Voranalyse §27.20, 20 b samt Nachfrage Machbarkeit (beide gegengeprüft).
+
+**Entschieden — MS6 (von MS1–MS6, MS0):**
+- **Muss** — P3 sieht es von Anfang an vor (Maßstab 20 b: *Zielbild ohne den Eintrag erfüllt?*):
+  Pause-Raten (aussetzen · wieder aufnehmen · Maximum) samt Stand des Sparplans · Bilanz der Episoden · Zusatzgeld bereithalten ·
+  Zusatzgeld einsetzen · Bestand je Asset · Fakt je Asset · Teilverkauf K1 und K2 samt Status · Kapitulationsmarken samt Mitschreiben ab
+  Start · **q-Stufen als Dollar-Grenzen** · **Kanal**; der **Vorbehalt** je Hinweis wie der Hinweis.
+- **Soll, Kann:** leer.
+- **Nicht eingestuft:** Rückkauf · Entnahme · Ausgleich über die Raten und 70/20/10 (offen, Frage 10; E-240/E-241) · Kryptophase und
+  Makrolage (Phasenbild aller Zeilen, E-220).
+
+**Folgerung und Lesart:**
+- **Muss heißt vorsehen — nicht sperren, nicht vertrauen:** der Kanal bleibt *„fremd, im Nachhinein gesetzt“* und Messkandidat (K44);
+  die Kapitulationsmarken *sperren nichts, bis sie vorwärts belegt sind* (E-229); die Heute-Stufe bleibt Bewertung (E-244).
+- **Vorbedingungen für P3** (Folgerung aus der Nachfrage 12.12., §27.20 — gilt für MS1 und MS6 gleich; vom Nutzer nicht eigens entschieden): **V1** Nutzungsbedingungen der
+  Coin-Metrics-Daten (MVRV) klären — sonst eigene Entscheidung zu q (E-64); **V2** am NB lange Tagesreihen in **eigener Datei**, auf
+  derselben Vergleichsbasis wie die Messung (q, Kapitulationsmarken samt Breite über dieselbe Symbolmenge, Kanal, Fakt je Asset; Betriebskopie
+  `messdaten.db` nicht verlängern); das **Mitschreiben** der Marken ab Start ist nur dann ein Beleg, wenn es von Tag 1 an gleich gerechnet
+  wird wie in der Messung. An **q** hängen acht Einträge samt Bestätigung — V1/V2 gehören an den **Anfang** von P3.
+- **Bauanforderungen** aus derselben Bewertung: Startzustand K1/K2 aus der q-Geschichte rekonstruieren (im ETF-Markt lag q nie über
+  0,90 — K1 kann im laufenden Zyklus womöglich nie scharf werden) · dieselbe Kursquelle wie die
+  Messung oder Abweichung ausweisen · Quellenangabe Fear & Greed (und ggf. Coin Metrics) in Mail **und** Statusseite · verpasste Tage
+  nachrechnen.
+- **NB-Leistung** ist kein Engpass (drei Assets, einmal täglich); Ausgabe über **Mail und Statusseite**, nicht die GUI.
+- Ändert die Empfehlung aus 20 b (MS1) — Grund: der Auftrag „Marken, Durchschnitte“ gehört zum Zielbild (3), und der Soll-Grund „erst mit
+  mehr als 500 T am NB“ entfällt mit V2.
+
+- **Ehrliche Grenze:** P3 wird für diese Zeile umfangreich; die Soll-Stufe bleibt hier ungenutzt (Nachteil von MS6 aus 20 b).
+
+*Gegenprüfung 12.12. eingearbeitet:* V1/V2 als Folgerung „für MS1 und MS6 gleich“ statt „jede Einstufung“; Mitschreiben gleich gerechnet und K1 ggf. nie scharf ergänzt; ehrliche Grenze; Rückverweise in E-226, E-229, E-232–E-237, E-240, E-241, E-243 nachgezogen.
+
+Nicht gewählt: MS1 (Dollar-Stufen, Kanal Soll) · MS2 (K1/K2 mit Frage 10) · MS3 (K1/K2 Soll) · MS4 (Anzeige der Marken Soll) · MS5
+(schlank) · MS0 (zurückstellen).
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **20 c — Episodenregel für „bereithalten“ (E-234).**
+*(Nächster Schritt erledigt: 20 c → **E-246**.)*
+
+# E-246 · N Zellen füllen, Frage 20 c: neue Zonen-Episode an der Lage (q dazwischen über 0,50), Nachfüll-Erinnerung im Zusatz „einsetzen“ (EP6) (12.12.2026)
+
+Nutzer 12.12.: *„EP6 Lage + Nachfüllen“* · Anlass: Scheideweg-Voranalyse §27.20, 20 c (zweimal gegengeprüft, Zahlen unabhängig nachgerechnet).
+
+**Entschieden — EP6 (von EP0–EP6):**
+- **Neue Zonen-Episode** für „Zusatzgeld bereithalten“ erst, wenn **q seit dem letzten Hinweis über 0,50 war** (die Zone also nach einem
+  deutlichen Anstieg verlassen hatte). Pendelt q nur um 0,20, kommt kein neuer Hinweis. Ersetzt die Setzung „mehr als 30 T außerhalb der
+  Zone“ aus E-234.
+- **Nachfüll-Erinnerung:** der Zusatz „einsetzen“ der Wechselmail „Maximum“ (E-235) enthält den Satz, das bereitgehaltene Geld ggf.
+  nachzufüllen — die Zone gilt weiter. Keine zusätzliche Mail. (Häufigkeit offen, Frage 10.)
+
+**Folgerung und Lesart:**
+- **Warum zwei Teile:** der Fall, um den es beim Bereithalten geht (*„Wichtig ist, dass Fiat auf der Börse ist falls der Fall
+  eintritt“*, E-234) — Geld an einer frühen Bestätigung eingesetzt, Boden später —, liegt **innerhalb** einer Zone (2022: 13.06. → 09.11.);
+  keine Episodenregel deckt ihn, darum die Erinnerung im Zusatz „einsetzen“.
+- **Beschreibung** (bekannte Daten ab 2015, Daten bis 04.10.2026, nach mindestens acht Blicken — keine Messung, E-63/E-216): 5 Zonen-Episoden
+  (2015-01 · 2018-11 · 2020-03 · 2022-05 · 2026-02), 0 ohne Boden; unempfindlich für Grenzen von 0,35 bis 0,70. Den Abstand zur Grenze
+  stützt **ein** Fall (2019 → 2020, q bis 0,72). Die Regeltypen wurden nach dem Blick vorgelegt; nur 0,50 (Mitte der Skala) nicht aus der
+  Tabelle gewählt.
+- **Aufbau wie K1/K2** („wieder scharf“). E-234 hatte „je Episode“ statt einer Regel wie K1 (q über 0,90) gewählt und eine mildere
+  Bedingung *„damit nicht widerlegt“* genannt — 0,50 ist eine solche.
+- **„Episode“** heißt hier nur die Zonen-Episode für „bereithalten“ — nicht die Episoden der Bodenregel (§27.18) und nicht die
+  Pause-Episoden des Sparplans (Regel offen).
+- **Ehrliche Grenze:** ein neuer Absturz nach **schwacher** Erholung (q bleibt unter 0,50) bekommt kein neues „bereithalten“ — nur die
+  Wechselmail an der Bestätigung samt Nachfüll-Satz. Das System weiß nicht, ob das Geld wirklich eingesetzt wurde (nur über deinen
+  Eintrag, E-233).
+
+**Offen (mit Ort):**
+- ob die Nachfüll-Erinnerung bei **jeder** Bestätigung kommt — hängt an „einsetzen einmal je Episode oder bei jeder Bestätigung“ und am
+  Ende von „bereit“ (**Frage 10**); kommt „einsetzen“ nur einmal, braucht der Satz einen eigenen Anlass;
+- beim Bau: **Startzustand** — ist die Regel beim Start „scharf“? aus der q-Geschichte rekonstruieren (wie K1/K2, E-245); welches q beim
+  Zoneneintritt gilt (Tag oder Vortag, E-235 offen); Wortlaut des Nachfüll-Satzes und ob er auch auf der Statusseite steht (dort steht
+  „einsetzen“ ebenfalls, E-235);
+- beim Bau: ob dieselbe Regel klärt, was für K1/K2 *„nach einer Zone“* heißt (ein kurzer Pendeltag?), und für eine Wechselmail, falls Frage 10
+  den Zoneneintritt zum Sparplan-Wechsel macht (E-235); Episodendefinition der Paar-Nullwelt (E-243); Zahlen in E-235 gelten für 30 T.
+
+Nicht gewählt: EP1 (30 T bestätigen) · EP2 (90 T) · EP3 (Lage ohne Nachfüll-Satz) · EP4 (EP3 mit 180-T-Ersatzregel) · EP5 (neues
+„bereithalten“ nach Bestätigung — 3 ohne Boden, deckt 2022 nicht) · EP0 (bis Frage 10).
+*Gegenprüfung 12.12. eingearbeitet:* Häufigkeit des Nachfüll-Satzes offen; Startzustand, q Tag/Vortag, Statusseite ergänzt;
+Rückverweise E-232, E-237, E-242, E-243; „Zeile gefüllt“ auf die Fragen des Füllens begrenzt.
+**Kein Code geändert. Betrieb unverändert.** Damit sind die **Fragen des Füllens der Zeile Spot Kern** (20 a–20 c: E-244 bis E-246)
+entschieden. **Offen bleiben** Frage 10 (Rückkauf, Entnahme/Ausstieg, Ende von „bereit“, Töpfe, „einsetzen“ einmal oder je Bestätigung,
+Prüfmaßstab K1/K2) und die Punkte aus §27.20 Teil B (Pause- und Wiederaufnahme-Regel samt Marktphase, Ausgleich über die Raten und
+70/20/10, Bandzahlen, ob „Signal (Ereignis)“ nach E-224 das Kaufen unterdrückt, Zeitfrage je Asset, Messanlage, Ort der Leistungsliste).
+„ausführbar“ steht als Fakt in §27.20 Teil A (*ja, durch dich*, E-223).
