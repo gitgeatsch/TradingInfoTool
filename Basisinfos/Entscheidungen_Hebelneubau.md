@@ -587,6 +587,8 @@ baue es so, dass dies einfach und flexibel angepasst werden kann bei Bedarf."*
 - Der alte **Gesamtdeckel** (3 % Risiko bis zum Stop) gilt für die REGEL0 nicht (sie hat keinen Stop).
 - **Anpassbar** in `Basisinfos/regel0_betrieb.yaml` (bewusst nicht in `config.yaml`, die am Notebook lokal abweicht), Rechnung `agent/regel0_groesse.py`, bewacht von `pruefe_pakete.py --paket Regel0Betrieb` (prüft das Verhalten, nicht die Werte).
 
+*(Muss/Soll/Kann der Zeile Hebel Long, **E-249**: die **Rechnung** der Positionsgröße mit anpassbaren Werten ist Muss; die REGEL0-Ausgestaltung (gleicher Positionswert, Richtwert ohne Sperre) geht mit REGEL0 zu **R**.)*
+
 # E-45 · S7-2 Betriebsrechnung: Teil 0, Grundgesamtheit, ein Rechenkern, Signalkreis (Nutzer 02.10.2026)
 
 **02.10.2026** · Nutzer: *„Ja F-a bis F-d wie vorgeschlagen, prüfen und gegenprüfen – das Thema Einstiege und Anzahl der Signale müssen wir als eigenen und
@@ -1036,6 +1038,9 @@ Schritt7 §23.24.
 - Ein Fakt zum Schutz der Position (RM-11), kein Handelssignal; Entscheidung und Handlung beim Nutzer.
 - Wirksam erst nach der Freigabe der Testwoche, eine NB-Änderung zur Zeit.
 
+*(Ausgabeort nach E-223: die H15-Mail bleibt eigene Mail als ausdrückliche **Ausnahme**, **E-248**; Stufe Information, kein Signal.)*
+*(Die Ausnahme gilt auch für gehaltene Short-Positionen: **E-255** (HS1).)*
+
 
 # E-89 · Spot §39 Block A abgestimmt (09.10.2026)
 
@@ -1082,6 +1087,8 @@ Schritt7 §23.24.
 - HALTEN und STOP NACHZIEHEN verdrängen die Warnung nicht.
 - Rangfolge: LIQUIDATION ERREICHT > SCHLIESSEN > HEBEL SENKEN > LIQUIDATION NAHE > KURS FEHLT > STOP NACHZIEHEN > HALTEN.
 - Nachweis: Schritt7 §23.33 (Gegenprobe G7, 3.636 Fälle). Am NB seit 09.10. abends (`e186281`).
+
+*(Diese Freigabe als Mail liegt vor E-223 (06.12.); die Ausnahme vom Ausgabeort ist eigens entschieden: **E-248**.)*
 
 
 # E-93 · Bitpanda-Abgleich: Spot und Hebel klar getrennt; Bestand = frei + gestakt (09.10.2026)
@@ -1486,6 +1493,8 @@ Nachweis: Spot §58; P14 10/10, P16 12/12, P18 13/13; K-SP-5.
 - Zuordnung wie `trades()`, sekundengenau.
 
 Nachweis: Schritt7 §23.69; `e123_pruefstand.txt` 39/39, `e123_gegenprobe.txt` 15/15 (echte NB-Kopien); Paket Haltedauer; K-HD-1.
+
+*(Ausgabeort nach E-223, **E-248**: E1 (24-h-Erinnerung) und E2 (72-h-Erinnerung) gehen mit der REGEL0-Signalmail zu **R**; E3 steht in der H15-Mail, die als Ausnahme eigene Mail bleibt.)*
 
 # E-124 · Season-Ampel: Mail beim Stufenwechsel eingeschaltet, Vorbehalt „zwei Zyklen“ (18.10.2026)
 
@@ -2405,6 +2414,8 @@ Die **Diagnose** bekommt `spot_b4_fuenftel` (K-B4-D1).
 
 **Kernaussage des Nutzers zu G18 (06.11.):** REGEL0 trägt — dafür ist eine **Erfolgsmessung** nötig —, aber *„nur für genau einen spezifischen Fall deterministisch, ohne Markt, ohne Politik etc. – das System ist zu starr, eine Regel, und uns fehlen mehrere Sichten bzw. Schichten, z. B. Marktlage ok für Kauf, Regime, etc. … und dann können in einem Fall Regel0, in einem anderen Regel1 usw. spezifische Aktionen, also Signale, auslösen; das sollte für Einstieg, Positionsführung und Ausstieg sinnvoll sein.“* → Zielbild für G18: **mehrere Regeln, je nach Lage gewählt**, statt einer starren; je Phase Einstieg · Führung · Ausstieg.
 
+*(Maßstab der Einstufung der Zeile Hebel Long: diese Kernaussage — Plätze Einstieg, Führung, Ausstieg Muss, **E-249**.)*
+
 # E-170 · Gesamtkonzept G18: Erfolgsmessung beschreibend, Regelwahl nach neuer Information, Katalog nach E-156, Dashboard vorgezogen (07.11.2026)
 
 **07.11.2026** · Nutzer: *„ok - dann 1 1 1 1“* · Vorlage: [`Voranalyse_G18_Gesamtkonzept_06_11.md`](Voranalyse_G18_Gesamtkonzept_06_11.md) §9 (gegengeprüft, §10)
@@ -2416,6 +2427,8 @@ Die **Diagnose** bekommt `spot_b4_fuenftel` (K-B4-D1).
 - **F-D → 1 · Dashboard (G19):** B1 Befund-Karte, B2 Fakt-Sammler (ohne Wal-Fünftel), B4 Job, B5 Statusseite, B6 Prüfungen am Desktop bauen und nachweisen, dann **ein** NB-Bündel; B3 (LLM-Rolle) getrennt danach, mit zwei Modellen für A3/A4 (Ü7). Ausgenommen von *Signale erst nach der ganzen Kette* (E-169), nicht von *Desktop zuerst*.
 
 **Reihenfolge danach:** G19 Voranalyse/Bau B1–B6 (läuft ohne G7) · F-A sobald die NB-Kopie vorliegt · F-C nach den ersten vollständigen Sichten aus G7 Stufe 1.
+
+*(Zeile Hebel Long, **E-249**: der Platz **Regelwahl aus neuer Information** (F-B) und die **ATR-Stufe** als Teil jeder Einstiegsregel sind Muss.)*
 
 # E-171 · G19 nur als Unterbau: Fakt-Sammler (B2) und Job mit Protokoll (B4) jetzt; Befund-Karte und Anzeige mit B3 (07.11.2026)
 
@@ -2745,6 +2758,8 @@ Vorlage mit Empfehlung 3 → Nutzer 26.11.: *„3 XVI + XVII“* · Anlass: Sche
 
 **Betrieb unverändert.** Nächster Punkt **P6 W-III/W-IV**.
 
+*(W-XVI in der Zeile Hebel Long: **nicht** eingestuft, **E-249** — MH5 (Mitschreiben der Liquidationen Muss) nicht gewählt; es bleibt bei Bau nach dem Grundsatz mit NB-Probe und eigenem Ja.)*
+
 # E-196 · Scheideweg P6: W-III entfällt; W-IV als Risikoweg vorgemerkt, zusammengelegt mit W-XV Punkt 4 (26.11.2026)
 
 Nutzer 26.11.: *„W-III/W-IV vorlegen“* → Vorlage mit Empfehlung 2 → *„2 Risikoweg vormerken“* · Anlass: Scheideweg-Voranalyse §17
@@ -2768,6 +2783,8 @@ Nutzer 26.11.: *„W-III/W-IV vorlegen“* → Vorlage mit Empfehlung 2 → *„
 - Nicht gewählt: 1) beide entfallen; 3) F-B jetzt öffnen und W-IV messen.
 
 **Betrieb unverändert.** Nächster Punkt **P7 W-V**.
+
+*(Platz für W-IV: die Zeile Hebel Long hat Ziel „Signal“ auch in der Spalte Führung, **E-247** (Zuordnung zur Führung: Lesart §27.21) — die **Anwendung** braucht weiter eine Änderung von F-B; gemessen wird nicht in P2 (E-216), W-IV liegt im Rückstand des künftigen Systems (E-206/E-216).)*
 
 # E-197 · Scheideweg P7: W-V entfällt, Haltepunkt im Grundsatzentscheid; neuer Punkt P8 „eigene Strategien“; Dashboard mit Mail als Mindestziel (28.11.2026)
 
@@ -2844,6 +2861,9 @@ trägt dieser nihct mehr?“*):** Der Schluss oben *„in der langen Fassung hä
 **Betrieb unverändert.** Nächster Schritt: die Rahmenentscheidungen vor dem Grundsatz (versiegelte Prüfzeit, Sammler; §20.6), dann
 die Grundsatz-Vorlage (Gesamtübersicht der Wege, Haltepunkt, Wiedervorlage REGEL0).
 
+*(Leistungsliste: die Zeile Hebel Long hat Ziel „Signal“ in allen vier Spalten, **E-247**; wie REGEL0 dort heute steht (Heute-Stufe), bleibt Frage von **R**.)*
+*(Liste für **R** ergänzt durch **E-248**: Stufe und Ausgabeort der 24-h- und der 72-h-Erinnerung sowie der Korrekturmail, mit der Signalmail.)*
+
 # E-200 · Versiegelte Prüfzeit ab 01.12.2026 für alle Stränge; Inventur sofort; Entwicklung verblindet (A); Bewährung im Betrieb statt Wartefrist (B) (28.11.2026)
 
 Nutzer 28.11.: *„ja 1. - können wir machen, vorher muss ich mit dir klären wie wir vorgehen sollen da DU offenbar die Daten kennst
@@ -2901,6 +2921,9 @@ nach dem 01.12. rot:** Messkopie → `markiere(pfad, grund)` (nie Produktions-DB
 
 **Betrieb unverändert.** Nächster Schritt: Commit vor dem Stichtag, dann die Voranalyse W-XIX (Marktlage außerhalb Krypto, §22), dann der
 Grundsatz.
+
+*(Bewährung als Baustein: **E-249** — Erfolgsmessung und Bewährung **je neuer Regel** sind Muss der Zeile Hebel Long; ob REGEL0 eine Bewährung bekommt, entscheidet **R**.)*
+*(Hebel Short, solange nicht ausführbar: **E-252** — bewähren kann sich nur der Messstand, monatlich als Zusammenfassung auf der Statusseite; Beginn erst mit einem Erwartungsband aus der Messung.)*
 
 # E-201 · YouTube-Transkripte: Weg 1 (Data API + Gemini) gewählt, Bau und Messung gesperrt bis Rechtslage und Treue geklärt sind (28.11.2026)
 
@@ -3121,6 +3144,7 @@ Wertpapiere aus · Katalog in fester Reihenfolge (kaufbare Gruppe zuerst) und mi
 E-164); GUI zeigt bei 24 h „-“. Im Katalog keine mehrdeutigen Krypto-Symbole (889, live). 
 Volle Suite 3.709 Prüfungen, 2 rot (vorbestehend: Anleitung-Rückverweis, O54 FRED-Revisionen).
 
+*(Bitpanda-MCP-Server für Claude: **E-254** — kein Nutzen für das System, dieselbe REST-Schnittstelle; Nebenfund `/v1/margin/leverage-multipliers` nach 22 e.)*
 
 # E-208 · K4: Yahoo-Momentkurse der Wertpapiere aus, eigener Schalter `yahoo_momentkurse` (30.11.2026)
 
@@ -3573,6 +3597,14 @@ Gründen in der Mail (Regel 3). Nicht gewählt: A2 nur große Klassen · A3 zwei
 
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N, Frage 4.**
 
+*(Ziel-Stufe der Zeile Hebel Long: **E-247** — „Signal“ in allen vier Spalten, für beide Klassen; Klassen und Richtungsschalter von Hebel Short bleiben offen (Zeile Hebel Short).)*
+*(Klassen der Zeile Hebel Short: **E-250** — wie Hebel Long, Kern · gepoolt (KS1); der Richtungsschalter bleibt offen (22 f).)*
+*(Ziel-Stufe der Zeile Hebel Short: **E-251** — „Signal“ in allen vier Spalten (ZK1).)*
+*(Solange Short nicht ausführbar ist: **E-252** — mitschreiben, keine Mail, Anzeige nur auf Abruf; `nur_long` mit der Bedeutung vom 05.08. (CS3).)*
+*(Prüfmaßstab der Zeile Hebel Short: **E-253** — derselbe wie Hebel Long, gespiegelt (PS1).)*
+*(H15 für gehaltene Short-Positionen: **E-255** — HS1; der Weg der Positionen wird in P3 richtungsfähig.)*
+*(Stufe des Richtungsschalters: **E-256** — Muss (SH1); `nur_short` bleibt beim Bau.)*
+
 # E-223 · N Frage 4: Leistung je Zelle = Ziel-Stufe + Heute-Stufe + Muss/Soll/Kann + Prüfmaßstab + ausführbar (L1) (06.12.2026)
 
 Nutzer 06.12.: *„L1 Ziel + Heute“* · Anlass: Scheideweg-Voranalyse §27.9 (gegengeprüft).
@@ -3601,6 +3633,15 @@ Schritt: **N, Frage 5.**
 *Nachtrag 09.12.:* für die seltenen Hinweise der Zeile Spot Kern **ergänzt durch E-242** — eigener Ereignis-Maßstab, Stufe „Signal (Ereignis)“; die Messnorm bleibt für alle übrigen Zellen.
 *(Erste gesetzte Ziel-Stufe: **E-244** — Zeile Spot Kern, „Signal (Ereignis)“ für alle fünf Hinweis-Gruppen.)*
 *(Erste Muss/Soll/Kann-Einstufung: **E-245** — Zeile Spot Kern, alles Muss (MS6).)*
+*(Ziel-Stufe der Zeile Hebel Long: **E-247** — „Signal“ (Messnorm, Messfenster je Regel) in allen vier Spalten (ZH1).)*
+*(Ausnahme vom Ausgabeort für die Zeile Hebel Long: **E-248** — die H15-Hebelführung; die 72-h-Erinnerung geht mit der 24-h-Erinnerung zu R.)*
+*(Muss/Soll/Kann der Zeile Hebel Long: **E-249** (MH1, alles Muss — Plätze und verallgemeinerte Bausteine; REGEL0-Form zu R).)*
+*(Klassen der Zeile Hebel Short: **E-250** — Kern · gepoolt (KS1); Richtungsschalter offen (22 f).)*
+*(Ziel-Stufe der Zeile Hebel Short: **E-251** — „Signal“ in allen vier Spalten (ZK1); ausführbar nein bleibt eigene Angabe.)*
+*(Ausgabe, solange Short nicht ausführbar ist: **E-252** — keine neue Ausnahme vom Ausgabeort; mitschreiben, Anzeige nur auf Abruf (CS3).)*
+*(Prüfmaßstab der Zeile Hebel Short: **E-253** — wie Hebel Long, gespiegelt; Niveau-Freigabe und Messnorm oder B1–B7 als gemeinsame Frage für beide Richtungen vorgemerkt.)*
+*(H15 für gehaltene Short-Positionen: **E-255** — dieselbe Ausnahme vom Ausgabeort wie E-248, auf Short erstreckt; keine weitere (HS1).)*
+*(Muss/Soll/Kann der Zeile Hebel Short: **E-256** — alles Muss samt Richtungsschalter (SH1); Ausführbarkeit bleibt eigene Angabe.)*
 
 # E-224 · N Frage 5: „Meiden“ ist eigene Handlungsphase vor dem Einstieg (M1) (06.12.2026)
 
@@ -3623,6 +3664,10 @@ Nicht gewählt: M2 Unterzeile „Sperre“ im Einstieg · M3 quer wie Risiko · 
 
 *(Ausnahme von der Meide-Regel für die Zeile Spot Kern: E-228 Wechselmail.)*
 *(Gewicht steigt mit **E-244**: „aussetzen“ hat Ziel „Signal (Ereignis)“; wirksam erst über die Heute-Stufe, offen nach E-242.)*
+*(Zeile Hebel Long: Meiden hat Ziel „Signal“, **E-247** — eine Sperre wird damit erst möglich; wirksam erst über die Heute-Stufe.)*
+*(Zeile Hebel Long: der Platz Meiden ist **Muss**, **E-249** — Platz, nicht Inhalt.)*
+*(Zeile Hebel Short: Meiden hat Ziel „Signal“, **E-251** (ZK1) — eine Short-Sperre unterdrückt erst mit Heute-Stufe Signal.)*
+*(Zeile Hebel Short: der Platz Meiden ist **Muss**, **E-256** (SH1) — Platz, nicht Inhalt.)*
 
 # E-225 · N Frage 6: Hebel-Messfenster je Regel vorab (Vorgabe 24 h, bis 5 T), Haltedauer aus dem Ausstieg der Regel (HZ1) (06.12.2026)
 
@@ -3646,6 +3691,11 @@ Nutzer 06.12.: *„HZ1 je Regel vorab“* · Anlass: Scheideweg-Voranalyse §27.
 
 Nicht gewählt: HZ2 Messfenster fest 24 h · HZ3 Messfenster und Haltedauer fest 24 h · HZ4 zwei Hebel-Zeilen kurz/mehrtägig.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **N, Frage 7 (Spot Kern: wo steht der Sparplan).**
+
+*(Ziel-Stufe „Signal“ der Zeile Hebel Long nach Messnorm mit Messfenster je Regel: **E-247**; ein Ausstieg, der Teil der Einstiegsregel ist, wird mit ihr gemessen und trägt ihre Stufe (Lesart §27.21).)*
+*(Zeile Hebel Long, **E-249**: ATR-Stufe als Teil jeder Einstiegsregel und Haltedauer als Teil der Regel sind Muss; eine eigene Stufe für längere Haltedauer ist Bau.)*
+*(Zeile Hebel Short, **E-253**: Messfenster je Regel gilt gespiegelt auch für Short.)*
+*(Zeile Hebel Short, **E-256**: ATR-Stufe für Short (Liquidation über dem Kurs) als Teil jeder Short-Einstiegsregel ist Muss; ihre Werte sind Messung.)*
 
 # E-226 · N Frage 7: Spot Kern — Sparplan bleibt Grundlinie, am Boden zusätzlich investieren (K2, Lesart); Einstiegszelle „gewichteter Kauf am Boden“ (07.12.2026)
 
@@ -4632,3 +4682,459 @@ entschieden. **Offen bleiben** Frage 10 (Rückkauf, Entnahme/Ausstieg, Ende von 
 Prüfmaßstab K1/K2) und die Punkte aus §27.20 Teil B (Pause- und Wiederaufnahme-Regel samt Marktphase, Ausgleich über die Raten und
 70/20/10, Bandzahlen, ob „Signal (Ereignis)“ nach E-224 das Kaufen unterdrückt, Zeitfrage je Asset, Messanlage, Ort der Leistungsliste).
 „ausführbar“ steht als Fakt in §27.20 Teil A (*ja, durch dich*, E-223).
+
+# E-247 · N Zellen füllen, Frage 21 a: Ziel-Stufe „Signal“ in allen vier Spalten der Zeile Hebel Long (ZH1) (12.12.2026)
+
+Nutzer 12.12.: *„ZH1 alle Signal“* · Anlass: Scheideweg-Voranalyse §27.21, 21 a (zweimal gegengeprüft).
+
+**Entschieden — ZH1 (von ZH1, ZH2, ZH3, ZH0):**
+- **Ziel-Stufe „Signal“** in allen vier Spalten **Meiden · Einstieg · Führung · Ausstieg** der Zeile Hebel Long, für **beide Klassen**
+  (Kern BTC/ETH/SOL · Altcoins gepoolt, E-222). Prüfmaßstab ist die **Messnorm** mit dem **Messfenster je Regel** (E-223, E-225).
+- **Ziel** heißt: die Zelle **darf** Signal werden, sobald eine Regel dort nach Messnorm trägt. **Heute** ändert sich nichts — die
+  Heute-Stufe bleibt bei dem, was nach Messnorm trägt (E-223); REGEL0 läuft unverändert (E-199).
+
+**Folgerung und Lesart:**
+- **Grundlage:** Nutzer 24.11. — Signale bleiben Ziel, *„…kann ich nicht sagen das System wird ohne Signale auskommen“*.
+- **Die Bedingungen bleiben** (das Ziel ändert keine): ein Weg wird nur Signal, wenn er trägt **und** seine Bedingungen erfüllt — W-IV
+  braucht für die **Anwendung** eine Änderung von F-B (F; E-196); neue Einstiegsmessungen nur bei neuer Information, alte Kandidaten wie
+  O13 und Kern-Short nur mit ausdrücklicher Änderung von E-156 (E-170 F-C); Regel 3 — beim Hebel kein Asset-Rang (etwa `oi_aenderung`
+  als Querschnitts-Fünftel).
+- **Zuordnung** (Lesart aus §27.21, mit vorgelegt, nicht eigens entschieden): die Stufe hängt an der **Regel** (sinngemäß E-243, dort für Spot Kern entschieden); ein
+  Ausstieg, der **Teil der Einstiegsregel** ist, wird mit ihr gemessen und trägt ihre Stufe — so Haltedauer und Liquidationsgrenze der
+  ATR-Stufe (E-225). Eine **eigene** Ziel-Stufe braucht eine Spalte nur für Regeln, die für sich wirken: Sperre vor dem Einstieg,
+  Führungsregel an einer offenen Position (W-IV), Ausstieg aus einem Zustand oder Ereignis (K2–K5). **Offen:** ob W-XII (Ziel/Stop gepaart) Teil
+  einer Einstiegsregel oder eigener Ausstieg ist, und das Messdesign je Regel — beides legt der Messplan der Regel fest.
+- **Geltungsbereich:** trägt eine Regel nur in einer Klasse, ist das ihr Geltungsbereich im Prüfmaßstab. Der Kern zusammen erreicht auf
+  24 h die Blockzahl der Messnorm (MDE 0,62 Pp, E-145); für BTC allein blieb der Nachweis aus (2.701, rund 30 Signale im Jahr). „Messbar“
+  heißt nur: die Blockzahl reicht — nicht, dass ein Effekt in der Größe von REGEL0 (rund 0,55 %, E-170 F-A) auflösbar wäre.
+- **Meiden:** eine Sperre unterdrückt nur mit Heute-Stufe Signal (E-224) — erst das Ziel „Signal“ macht sie überhaupt möglich (Folgerung:
+  die Heute-Stufe liegt nicht über der Ziel-Stufe).
+- **P3** plant bis zu vier Arten von Messungen; welche zuerst kommt, entscheidet **K** für die Katalog-Ideen, für die W-Wege der Rückstand
+  (E-206/E-216). Die Aussicht für Einstieg und Meiden ist nüchtern (G7, W-II,
+  W-VIII, M1); seltene Risiko- und Termin-Regeln erreichen die Messnorm vielleicht nicht.
+- **Ehrliche Grenze:** ein **Ertrags**vorteil hat in keiner Spalte getragen (E-165 Zwischenfazit, *nicht* als Richtung festgeschrieben); auf
+  der 24-h-Geometrie trug bisher nur der Schutz, die ATR-Stufe (2.681). Daneben trägt `oi_aenderung` als Sperre auf längeren Fenstern
+  (H20, `barriere` H1–H5), nicht auf 24 h — für Meiden zählt das, E-225 erlaubt dort längere Fenster. Das Ziel ist Rahmen, kein Versprechen.
+- **Nicht Teil dieser Entscheidung:** H15-Liquidationswarnung und 72-h-Erinnerung (21 b) · Muss/Soll/Kann (21 c) · wie REGEL0 heute in
+  der Liste steht (**R**) · welche Regeln die Spalten füllen (**K** und Grundsatz) · Regelwahl aus der langsamen Lage (**F**) · ob W-XII/W-IV
+  O13 im Sinne von F-C berühren · Richtungsschalter (Zeile **Hebel Short**) · Werte der Positionsgröße (deine Sache, E-44).
+
+Nicht gewählt: ZH2 (Signal nur Einstieg und Meiden — W-IV und K42 könnten nur warnen) · ZH3 (nur Einstieg — keine Sperre möglich) ·
+ZH0 (zurückstellen). Erwogen, nicht vorgelegt: acht Einzelfragen je Spalte und Klasse · Kern-Einstieg Ziel „Bewertung“ (Grund entfiel: der
+Kern erreicht die Blockzahl, E-145).
+*Gegenprüfung 12.12. eingearbeitet:* Rückverweis E-196 (W-IV im Rückstand, nicht im Grundsatz; Führung als Lesart); Messbarkeit des Kerns
+als Blockzahl statt Auflösung; ehrliche Grenze samt `oi_aenderung` und E-165-Vorbehalt; E-243 „dort für Spot Kern“; Reihenfolge K vs.
+Rückstand; Meiden als Folgerung gekennzeichnet. Rückverweise in E-196, E-199, E-222, E-223, E-224, E-225.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **21 b — Ausnahmen vom Ausgabeort** (H15-Liquidationswarnung, 72-h-Erinnerung).
+
+*(21 b entschieden: **E-248** — H15 Ausnahme vom Ausgabeort, 72-h-Erinnerung mit der 24-h-Erinnerung zu R.)*
+*(21 c entschieden: **E-249** — MH1, alles Muss.)*
+*(Gegenstück für Hebel Short: **E-251** — ZK1, „Signal“ in allen vier Spalten.)*
+*(Prüfmaßstab Hebel Short: **E-253** — derselbe wie hier, gespiegelt; ändert er sich hier, folgt Short mit. Gemeinsame Frage (a) Messnorm oder B1–B7, (b) Niveau brutto — vorgemerkt nach 22 f, berührt diese Entscheidung.)*
+
+# E-248 · N Zellen füllen, Frage 21 b: H15-Hebelführung bleibt eigene Mail (Ausnahme vom Ausgabeort), die 72-h-Erinnerung geht mit der 24-h-Erinnerung zu R (AG5) (13.12.2026)
+
+Nutzer 13.12.: *„AG5 H15 jetzt, 72 h zu R“* · Anlass: Scheideweg-Voranalyse §27.21, 21 b (zweimal gegengeprüft).
+
+**Entschieden — AG5 (von AG0–AG5):**
+- **H15-Hebelführung bleibt eigene Mail** — ausdrückliche **Ausnahme vom Ausgabeort** (E-223), wie E-228/E-232/E-235/E-237 für Spot Kern.
+  **Umfang:** die H15-Sammelmail mit **allen heutigen planunabhängigen Meldezuständen** (LIQUIDATION NAHE 15/10/5 %, LIQUIDATION ERREICHT,
+  KURS FEHLT; die Plan-Führung siehe *Offen*) samt der
+  Information darin (Finanzierung in EUR, *„seit n h offen (Regel 24 h)“*, Ergebnis, Charts); Statusseite wie heute.
+- **72-h-Erinnerung** (E-123 E2): **jetzt keine Ausnahme.** Sie geht zu **R** — wie die **24-h-Erinnerung** (E-123 E1) und die
+  **Korrekturmail** (E-46 D1), die schon die Vorlage dorthin ordnete (§27.21, *Nicht hier*) — und steht ausdrücklich auf dessen Liste
+  (Rückverweis in E-199; Voranalyse §27.2 unter der Tabelle, zur Zeile R). Bis dahin läuft sie
+  unverändert weiter (E-199) — ohne ausdrückliche Ausnahme, wie heute.
+
+**Folgerung und Lesart:**
+- **Stufe H15:** Ziel- und Heute-Stufe **Information** — ein Gegenwartsfakt (Abstand zur geschätzten Liquidation). E-88: *„Ein Fakt zum
+  Schutz der Position (RM-11), kein Handelssignal; Entscheidung und Handlung beim Nutzer.“* Die Ausnahme macht H15 **nicht** zum Signal; sie löst keinen Kauf aus (Regel 4 nicht
+  berührt, wie E-235).
+- **Grund der Ausnahme:** eine Handlung an einem gehaltenen, gehebelten Bestand (*„Eigenkapital nachschießen, Hebel senken oder schließen: die
+  Entscheidung liegt bei dir“*) gegen einen **nicht umkehrbaren** Verlust; auf der Statusseite allein ginge sie unter (Begründung wie E-232 — aber **nicht** „selten“, siehe *Ehrliche Grenze*).
+  Sie gilt für **jede** echte Hebelposition, auch ohne REGEL0-Signal (*„eigene Entscheidung“*) — darum hängt sie nicht an R.
+- **Abgrenzung zu E-225:** die Liquidationsgrenze der ATR-Stufe ist Schutz **am Einstieg** und Teil der Regel; H15 ist Schutz **während des
+  Haltens** jeder echten Position, unabhängig von einer Regel.
+- **Warum die 72-h-Erinnerung zu R:** sie liest die REGEL0-Signaltabelle, kommt nur nach verschickter 24-h-Erinnerung und gehört nach E-225 zur
+  Haltedauer der Regel. Ihr Inhalt ist zum Teil Rückblick-Statistik aus §23.68 (nach der Begriffsbestimmung von E-223 Bewertung); ein Signal
+  ist sie nicht. Die 72-h-Marke ist kein Signalgeber (Regel 1 nicht berührt). Eine Ausnahme jetzt hätte R vorgegriffen.
+- **Die Spannung, offen benannt:** E-91 verlangt *„Mail nur mit Handlung (Coin, Handlung, Frist, gemessene Begründung mit Belegstufe)“*. H15
+  hat weder Frist noch gemessene Begründung; die 15 % sind *„fachlich gesetzt“* (E-88). Die Ausnahme ist darum eine **ausdrückliche Abweichung**
+  von E-223, keine Erfüllung von E-91. Die Freigabe als Mail (E-92, *„ja H15 pushen, wenn alles geprüft und gegengeprüft wurde“*) liegt vor
+  E-223 und ist kein Präzedenzfall; die Rangfolge *„nach E-91 zuerst die Handlung“* in E-92 war meine Festlegung.
+- **Ehrliche Grenze:** bleibt eine Position im Warnband oder fehlt der Kurs, kommt die Mail **täglich** (jede Stufe höchstens einmal je
+  UTC-Tag); wie oft sie im Betrieb gemailt hat, ist nicht belegt. Sie läuft nur am NB, mit Schalter `hebelfuehrung_aktiv`; die Positionen
+  kommen über den Bitpanda-Schlüssel aus der **neuen** Schnittstelle (`/v1/operations`, seit 16.10., P11b) — die Abschaltung der alten am
+  31.01.2027 (E-207) trifft nur deren Rückweg.
+
+**Offen (mit Ort):**
+- **R:** Stufe und Ausgabeort von 24-h-Erinnerung, 72-h-Erinnerung und Korrekturmail, zusammen mit der Signalmail.
+- **Plan-Führung** (SCHLIESSEN, HEBEL SENKEN, STOP NACHZIEHEN) in derselben Mail: bleibt an der alten Kette (stillgelegt, E-164; E-163) und
+  wird bei einem Bau neu eingeordnet. Eine künftige Führungsregel mit Heute-Stufe Signal ist keine Ausnahme; wie sie sich mit der H15-Mail
+  verbindet, ist **Bau**.
+- **Zeile Hebel Short:** ob die Ausnahme auch dort gilt, wird dort bestätigt (technisch führt H15 Short schon).
+- **Künftige Regeln:** ob eine Regel eine Erinnerung beim Überschreiten **ihrer** Haltedauer bekommt — Messplan bzw. Bau der Regel.
+- **Muss/Soll/Kann:** 21 c.
+
+Nicht gewählt: AG1 (beide als Ausnahme — Ausnahme für eine Mail, deren Grundlage R vielleicht wegnimmt) · AG2 (72 h als Zusatz der H15-Mail
+und auf der Statusseite — Überschreiten nur zufällig sichtbar, greift R vor) · AG3 (keine Ausnahme — Liquidationsnähe ginge unter) · AG4
+(Klasse „Gegenwartsfakt gegen nicht umkehrbaren Verlust“ — ein Anwendungsfall, weiche Grenze) · AG0 (alles zurückstellen bis R — R klärt H15 nicht).
+Rückverweise in E-88, E-92, E-123, E-199, E-223, E-247.
+*Gegenprüfung 13.12. eingearbeitet:* Ergänzung für R an die Zeile R (§27.2) statt in §27.5 · „planunabhängige“ Meldezustände (der Code
+meldet sechs, die Plan-Führung steht unter *Offen*) · 24-h-Erinnerung und Korrekturmail als Einordnung der Vorlage gekennzeichnet · „wie
+E-232, aber nicht selten“ · E-88 vollständig zitiert · Bitpanda-Weg nachgeprüft (neue Schnittstelle; alte nur Rückweg).
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **21 c — Muss/Soll/Kann je Eintrag** der Zeile Hebel Long.
+
+*(21 c entschieden: **E-249** — H15 ist Muss der Zeile Hebel Long.)*
+*(Zeile Hebel Short, 22 e: **E-255** — die Ausnahme gilt auch für gehaltene Short-Positionen (HS1); „technisch führt H15 Short schon“ gilt nur für den Rechenteil, die Positionen kommen heute nur als Long an.)*
+
+# E-249 · N Zellen füllen, Frage 21 c: Zeile Hebel Long — alles Muss, Plätze und verallgemeinerte Bausteine (MH1) (13.12.2026)
+
+Nutzer 13.12.: *„MH1 alles Muss“* · Anlass: Scheideweg-Voranalyse §27.21, 21 c (zweimal gegengeprüft).
+
+**Entschieden — MH1 (von MH1–MH5, MH0):**
+- **Muss** — P3 sieht es von Anfang an vor (E-223: ohne den Eintrag erfüllt kein Umbau/Neubau das Zielbild):
+  - **Plätze** (Fähigkeit, Regeln zu führen, samt Ausgabe und Verfolgung; Inhalt kommt später): **Regelwahl aus neuer Information**
+    (Tageszustand, Ereignisse je Asset, E-170 F-B) · **Einstieg** (Signalmail mit Handlung, gemessener Begründung samt Belegstufe und
+    Chart; Haltedauer als Teil der Regel, E-225) · **Führung** · **Ausstieg** (ob W-XII dazugehört, ist offen, E-247) · **Meiden** (Sperre, unterdrückt nur mit Heute-Stufe Signal).
+  - **Bausteine**, in **verallgemeinerter** Form: **ATR-Stufe** als Teil jeder Einstiegsregel (heute nur 24 h; eine eigene Stufe für längere
+    Haltedauer ist Bau, E-225) · **H15-Hebelführung** samt eigener Mail
+    (E-248) und Statusseite · **Positionen aus Bitpanda** · **Rechnung der Positionsgröße**, Werte anpassbar — die Werte bleiben deine Sache (E-44) · **Ausführbarkeit am
+    Handelsplatz** (Kurs bei Bitpanda gegen den Messkurs; Hebelangebot als Daten oder Hinweis) · **Erfolgsmessung und Bewährung je neuer
+    Regel** (Messstand, deine Hebel-Trades in EUR zum Schlusskurs, Erwartungsband, Stoppkriterium, Monatsstand, E-200 B; ob REGEL0 eine Bewährung
+    bekommt, entscheidet **R**) ·
+    **Hebel-Schalter je Asset** und **Kern-Absicherung**.
+- **Soll, Kann:** leer.
+- **Nicht eingestuft (mit Ort):** REGEL0 selbst samt ihrer Signalmail-Zeilen, Korrekturmail, 24-h- und 72-h-Erinnerung, Vorbehalt *„nicht
+  robust“*, Reihenbeginn, Spur „marktweite Tage“, W-XV über Ast (b) → **R** · welche Regeln die Plätze füllen: W-IV, W-XII, W-XIV, **W-XVI**, K-Ideen,
+  G7-Hinweise → Rückstand (E-195, E-206, E-216) bzw. **K** (W-XII, W-XIV auch in R Ast b) · Erinnerung bei Haltedauer einer künftigen
+  Regel, Plan-Führung der alten Kette → Bau (E-248) · Regelwahl aus der langsamen Lage → **F** · Richtungsschalter → **Hebel Short** ·
+  Lagebild, Makro, DVOL, Termine als Information → Phasenbild aller Zeilen (E-220).
+
+**Folgerung und Lesart:**
+- **Maßstab:** deine Kernaussage 06.11. (E-169: *„… das sollte für Einstieg, Positionsführung und Ausstieg sinnvoll sein“*) und Meiden als
+  eigene Spalte (E-224, *„M1 eigene Spalte“*). **Nicht** E-247 — es setzt nur, dass jede Spalte Signal werden darf. Meiden steht nicht in
+  der Kernaussage; MH2 (Meiden Soll) war die Stelle, an der anders zu entscheiden gewesen wäre.
+- **Muss heißt vorsehen — nicht sperren, nicht vertrauen** (wie E-245). Die Plätze sind **Rahmen**; P3 prüft Rahmen und **Inhalt heute**
+  getrennt (E-223). Heute trägt in keinem Platz eine Regel — die Heute-Stufen bleiben, wie sie sind.
+- **Verallgemeinert vs. REGEL0-Form:** eingestuft ist die Fähigkeit; ihre heutige REGEL0-Form (Zeilen der REGEL0-Mail, gleicher Positionswert,
+  Richtwert ohne Sperre) geht mit REGEL0 zu **R** — deine Werte bleiben deine Sache (E-44). Ausnahme: H15 und die Positionen hängen schon heute an keiner Regel.
+- **Lesart (C)/(E):** dein Wort zu Kursabgleich, Schalter und Kern (E-47, E-45 F-d, E-167) galt REGEL0-Bausteinen; die Verallgemeinerung
+  ist Lesart. Ebenso E-120 *„sofort“* (dort die REGEL0-Zeile).
+- **Machbarkeit:** die Bausteine laufen heute am NB **nur in der REGEL0-Form** (Ausnahme H15 und Positionen); verallgemeinern ist **Bau** in
+  P3. Die **Bewährung** nach E-200 B gibt es im Code **noch nicht** — ganz neu zu bauen. Die Positionen kommen seit 16.10. über die neue
+  Bitpanda-Schnittstelle (`/v1/operations`, P11b); die Abschaltung der alten am 31.01.2027 (E-207) trifft nur den Rückweg `_sync_alt`.
+  Hauptschlüssel laut E-207 ohne Ablaufdatum, laut Bedingungen höchstens ein Jahr (§ 3.3; Erinnerung gebaut, E-207 K8).
+- **Mögliche Vorbedingung für P3** (Gegenstück zu V2, E-245): rechnet eine **gepoolte** Regel über einen Querschnitt, gilt der offene Punkt
+  der Grundgesamtheit am NB (398 statt 517 Symbole); beim Hebel kein Asset-Rang (Regel 3) — ob es eine solche Regel gibt, entscheidet K.
+- **W-XVI:** der Vorwärts-Beleg der Liquidationen (K4, `!forceOrder@arr`) geht verloren, solange nicht mitgeschrieben wird; ohne Zielbild-Wort
+  ist das nach dem Maßstab ein Bau-Argument. Es bleibt bei E-195 (Bau nach dem Grundsatz, NB-Probe, eigenes Ja).
+- **Ehrliche Grenze:** P3 baut für diese Zeile fünf leere Plätze (vier Spalten und die Regelwahl) und verallgemeinert alle Bausteine — Gerüst ohne Inhalt; die Soll-Stufe
+  bleibt auch hier ungenutzt (Nachteil von MH1).
+
+Nicht gewählt: MH2 (Meiden Soll) · MH3 (nur Einstieg Muss) · MH4 (Erfolgsmessung Soll) · MH5 (dazu Mitschreiben der Liquidationen Muss —
+Abweichung vom Maßstab) · MH0 (zurückstellen bis R und K).
+Rückverweise in E-44, E-169, E-170, E-195, E-200, E-223, E-224, E-225, E-247, E-248.
+*Gegenprüfung 13.12. eingearbeitet:* W-XV zu R · fünf statt vier Plätze · Zusätze der Vorlage (ATR 24 h, W-XII offen, Werte deine Sache,
+REGEL0-Bewährung zu R) · Rückverweis E-225. Geprüft, nicht geändert: G18-Zeile 1.486 Zeichen (Grenze 1.500 hält).
+**Kein Code geändert. Betrieb unverändert.** Damit sind die **Fragen des Füllens der Zeile Hebel Long** (21 a–21 c: E-247 bis E-249)
+entschieden. **Offen bleiben** R (REGEL0 samt Erinnerungen und Korrekturmail), K, F, die Zeile Hebel Short (Richtungsschalter, ob die
+H15-Ausnahme dort gilt) und der Ort der fertigen Liste.
+
+*(Zeile Hebel Short: Klassen **E-250** — Kern · gepoolt (KS1).)*
+*(Richtungsschalter und Muss/Soll/Kann der Zeile Hebel Short: **E-256** — alles Muss, dieselben Plätze mit Richtung (SH1).)*
+
+# E-250 · N Zellen füllen, Frage 22 a: Zeile Hebel Short gilt für Kern BTC/ETH/SOL · Altcoins gepoolt, wie Hebel Long (KS1) (13.12.2026)
+
+Nutzer 13.12.: *„KS1 Kern · gepoolt“* · Anlass: Scheideweg-Voranalyse §27.22, 22 a (zweimal gegengeprüft).
+
+**Entschieden — KS1 (von KS1, KS2, KS3, KS0):**
+- Die Zeile **Hebel Short** hat dieselben Klassen wie Hebel Long: **Kern BTC/ETH/SOL · Altcoins gepoolt**. Damit ist der *Vorschlag*
+  aus E-222 bestätigt; „Klasse“ heißt wie dort der Geltungsbereich, in dem gemessen wird bzw. der Betrieb läuft.
+- Eine Short-Regel wird **je Klasse** gemessen und kann in einer allein tragen; wo sie trägt, legt ihre Messung fest (Geltungsbereich im
+  Prüfmaßstab, wie E-247 für Long). **W-XIV (H/M/S) bleibt nur Long** (KS3 nicht gewählt; E-222: *„W-XIV betraf nur Long“*).
+
+**Folgerung und Lesart:**
+- **Messstand je Klasse:** gemessen ist bisher nur **gepoolt** (Kern-Short, 2.696: TN, echte Richtung). Für den **Kern** gibt es bei Short
+  **keine** Messung; ob er die Blockzahl der Messnorm erreicht (für Long: der Kern zusammen auf 24 h ja, E-145; BTC allein Nachweis
+  ausgeblieben, 2.701), ist offen. ⚠️ „Kern-Short“ (E-32) ist der gespiegelte REGEL0-Rechenkern, gepoolt gemessen — nicht diese Klasse.
+- **Die Bedingungen bleiben:** messnorm-Sperre für `richtung='short'` (Zielgröße offen → 22 d), E-156/E-170 F-C (alte Kandidaten wie
+  Kern-Short nur mit Änderung von E-156), ob Short-Kandidaten in den Katalog kommen (**K**), Regel 3 (beim Hebel kein Asset-Rang).
+  E-189 (Short: kein W-Weg, zurückgestellt) bleibt für den Rückstand unberührt; E-222 hob die Zurückstellung nur für die Leistungsliste auf.
+- **Ausführbar: nein** (Fakt, Bitpanda-Hilfe 13.12.: Short *„future update“*, ohne Datum) — eigene Angabe, berührt die Klassen nicht.
+
+Nicht gewählt: KS2 (nur gepoolt) · KS3 (wie KS1, dazu W-XIV auch für Short) · KS0 (offen lassen, bis Bitpanda Short anbietet).
+**Offen (mit Ort):** 22 b Ziel-Stufe · 22 c Ausgabe, solange nicht ausführbar · 22 d Zielgröße und messnorm-Sperre · 22 e H15 für
+Short · 22 f Muss/Soll/Kann samt Richtungsschalter (§27.22).
+Rückverweise in E-222, E-223, E-249.
+*Gegenprüfung 13.12. eingearbeitet:* „kein neuer W-Weg“ aus dem Entschiedenen zu den Bedingungen (E-189 als stehende Zurückstellung) ·
+Rückverweis in E-223 · Zeile „Offen“.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **22 b** (Ziel-Stufe je Spalte der Zeile Hebel Short).
+
+*(22 b entschieden: **E-251** — ZK1, „Signal“ in allen vier Spalten.)*
+*(22 d: **E-253** — Symmetrie mit Long entschieden; Zielgröße und Nullpunkt folgen Long, die Nullpunkt-/Niveaufrage geht in die gemeinsame Frage.)*
+*(22 e/f entschieden: **E-255** (HS1), **E-256** (SH1, alles Muss samt Richtungsschalter) — die Zeile Hebel Short ist gefüllt.)*
+
+# E-251 · N Zellen füllen, Frage 22 b: Ziel-Stufe „Signal“ in allen vier Spalten der Zeile Hebel Short (ZK1) (13.12.2026)
+
+Nutzer 13.12.: *„ZK1 alle Signal“* · Anlass: Scheideweg-Voranalyse §27.22, 22 b (zweimal gegengeprüft).
+
+**Entschieden — ZK1 (von ZK1, ZK2, ZK3, ZK4, ZK0):**
+- **Ziel-Stufe „Signal“** in allen vier Spalten **Meiden · Einstieg · Führung · Ausstieg** der Zeile Hebel Short, für die Klassen aus
+  E-250 (Kern BTC/ETH/SOL · Altcoins gepoolt).
+- **Ziel** heißt: die Zelle **darf** Signal werden (wie E-247), sobald eine Short-Regel trägt und ihre Bedingungen erfüllt. **Heute** ändert
+  sich nichts — die Heute-Stufe bleibt bei dem, was nach Messnorm trägt (E-223); für Short ist das nichts.
+
+**Folgerung und Lesart:**
+- **Grundlage:** Nutzer 24.11. — *„…kann ich nicht sagen das System wird ohne Signale auskommen“*; E-223 lässt das Ziel „Signal“ zu, auch
+  wenn heute nichts trägt; E-247 für Long. *Nebenbeleg:* die Vorlage zu E-223 (§27.9, Option L1) dachte Ziel „Signal“ und `nur_long`
+  zusammen; in den Text von E-223 ging nur *„nein, solange Bitpanda kein Krypto-Short anbietet“* ein.
+- **Ziel und Ausführbarkeit bleiben getrennt** (E-223): ausführbar ist Short heute **nicht** (Bitpanda-Hilfe 13.12.: *„future update“*,
+  ohne Datum). Was ein Short-Signal tut, solange es nicht ausführbar ist, entscheidet **22 c**.
+- **Die Bedingungen bleiben** (das Ziel ändert keine): Prüfmaßstab ist die Messnorm (E-223, E-225), für Short **gesperrt** —
+  `messnorm.Lage` lehnt `richtung='short'` ab; Zielgröße und Nullpunkt (negative Short-Drift, 2.435-richtung) → **22 d**; neue Einstiegsmessungen nur bei neuer
+  Information, Kern-Short nur mit Änderung von E-156 (E-170 F-C); Short-Kandidaten in den Katalog → **K**; Regel 3 (beim Hebel kein
+  Asset-Rang); E-189 (Short: kein W-Weg) bleibt für den Rückstand unberührt (E-250).
+- **Zuordnung** (Lesart aus E-247 übertragen, nicht vorgelegt): die Stufe hängt an der **Regel**; ein Ausstieg, der Teil der Einstiegsregel ist, wird mit ihr
+  gemessen. Eine eigene Ziel-Stufe braucht eine Spalte nur für Regeln, die für sich wirken (Sperre, Führungsregel, Ausstieg aus einem
+  Zustand oder Ereignis).
+- **Meiden:** eine Sperre unterdrückt nur mit Heute-Stufe Signal (E-224) — erst das Ziel „Signal“ macht sie möglich (etwa bei
+  Squeeze-Gefahr; Folgerung, keine solche Regel gemessen).
+- **Ehrliche Grenze:** gemessen ist nur der Einstieg gepoolt (Kern-Short, 2.696: TN, echte Richtung); Meiden, Führung und der Kern nie, der
+  Ausstieg nie als Regel (alte Tagesgeometrie: die Stopweite trennt nicht, 2.435-richtung). Den einzigen auf der Hebel-Geometrie getragenen
+  Schutz, die ATR-Stufe (2.681), gibt es nur für Long; die Datenquelle für H15 verwirft Short-Vorgänge
+  (`importer/hebel_buch.py`). Das Ziel ist Rahmen, kein Versprechen.
+- **Nicht Teil dieser Entscheidung:** 22 c (solange nicht ausführbar) · 22 d (Zielgröße, messnorm-Sperre) · 22 e (H15 für Short) ·
+  22 f (Muss/Soll/Kann samt Richtungsschalter) · welche Regeln die Spalten füllen (**K** und Grundsatz) · Regelwahl aus der langsamen
+  Lage (**F**) · Werte der Positionsgröße (deine Sache, E-44).
+
+Nicht gewählt: ZK2 (Signal nur Einstieg und Ausstieg — keine Sperre möglich) · ZK3 (nur Einstieg) · ZK4 (überall „Bewertung“, bis Bitpanda
+Short anbietet — vermischt Ziel und Ausführbarkeit) · ZK0 (zurückstellen — gegen E-222).
+Rückverweise in E-222, E-223, E-224, E-247, E-250.
+*Gegenprüfung 13.12. eingearbeitet:* Prüfmaßstab Messnorm, für Short gesperrt (nicht „nicht festgelegt“) · Ausstieg „nie als Regel“ ·
+ATR-Stufe „auf der Hebel-Geometrie“ · Zuordnung als übertragene Lesart · Rückverweis E-224.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **22 c** (was ein Short-Eintrag tut, solange Short nicht ausführbar ist).
+
+*(22 c entschieden: **E-252** — CS3, wie am 05.08.: mitschreiben, keine Mail, Anzeige nur auf Abruf.)*
+*(22 d: **E-253** — Symmetrie entschieden; der Nullpunkt geht in die gemeinsame Frage; „negative Short-Drift“ gilt nur für die alte Tagesgeometrie (2.435-richtung) — auf der Hebel-Geometrie ist sie rechnerisch positiv (Spiegel von 2.597).)*
+*(22 e/f entschieden: **E-255** (HS1), **E-256** (SH1, alles Muss) — Ziel „Signal“ und Einstufung sind getrennt geblieben.)*
+
+# E-252 · N Zellen füllen, Frage 22 c: solange Short nicht ausführbar ist, wird ein Short-Eintrag mitgeschrieben, nicht gemailt, nur auf Abruf angezeigt — wie am 05.08. (CS3) (14.12.2026)
+
+Nutzer 14.12.: *„CS3 wie am 05.08.“* · Anlass: Scheideweg-Voranalyse §27.22, 22 c (zweimal gegengeprüft).
+
+**Entschieden — CS3 (von CS3, CS1, CS2, CS4, CS5, CS0):**
+- Solange Short bei Bitpanda **nicht ausführbar** ist, wird ein Short-Eintrag, der trägt, **berechnet und mitgeschrieben** (im Hintergrund
+  läuft alles), **nicht gemailt** und auf Statusseite/Dashboard **nur auf Abruf** angezeigt (Umschalter „alle“).
+- Der Richtungsschalter behält die Bedeutung aus deinem Wort vom **05.08.** (Regelwerk-Entscheidungslog, Nur-Long-Umbau): *„NULL Einfluss
+  auf die Funktionsweise im Hintergrund“* — SHORTs sollen lediglich nicht per E-Mail kommen und nicht in der GUI erscheinen (so im Log, dort ohne Anführungszeichen). Unter
+  `nur_long` sind also nur **Versand und Standardanzeige** Long.
+- Der monatliche **Bewährungsstand** (E-200 B) steht, sobald eine Bewährung läuft (siehe unten), als **Zusammenfassung** auf der Statusseite,
+  nicht je Eintrag *(Lesart: das genügt E-200 B)*.
+- **Keine neue Ausnahme** vom Ausgabeort (E-223) und von *jede Mail eine Handlung* (E-91).
+
+**Folgerung und Lesart:**
+- **Wann es greift:** erst, wenn eine Short-Regel nach dem Maßstab aus **22 d** trägt — frühestens in P3. **Heute** gibt es nichts
+  auszugeben; der Betrieb ändert sich nicht.
+- **Stellung `beide`:** dann kommen Short-Einträge als Signalmail (Teil von CS3, aus der Bedeutung vom 05.08.). *Folgerung, nicht entschieden:*
+  dafür braucht es vorher H15 für Short (die Datenquelle verwirft Short heute, `importer/hebel_buch.py` → **22 e**) und einen Schutz für
+  Short (die ATR-Stufe, 2.681, gibt es nur für Long).
+- **Bewährung:** kann erst beginnen, wenn es ein **Erwartungsband aus der Messung** gibt (nach einem Befund mit dem Maßstab aus 22 d und dem
+  Nachweis der ganzen Kette). Bewähren kann sich nur der **Messstand**; die zweite Größe aus E-249 (deine Hebel-Trades in EUR zum Schlusskurs)
+  fehlt, solange Short nicht ausführbar ist. *Folgerung:* wird Short ausführbar, hat die Regel schon eine Strecke im Betrieb.
+- **Wird Short ausführbar:** ein automatischer Hinweis ist nicht vorgesehen (CS5 nicht gewählt); ob und wann du den Schalter umstellst,
+  bleibt deine Entscheidung.
+- **Vorbehalt, offen benannt:** dein Wort vom 05.08. galt der **alten** Kette (stillgelegt, E-164), die vom 15. bis 22.08. 252 Short-Signale
+  erzeugte (2.446-richtung) — in der Stellung `nur_long` ging keines hinaus (2.446-richtung, präzisiert 2.447-schalter). Damals umgesetzt
+  als `_ist_email_relevante_richtung()` (`scheduler/background.py`) und Umschalter „handelbar / alle“ (`ui/hebel_view.py`). Der Schalter
+  wird übernommen (E-222); seine zwei Wirkstellen (Versand, Anzeige) baut das neue System in **P3** neu.
+- **Setzt den Schalter voraus:** CS3 wirkt nur mit `hebel_richtung_modus` (E-222); dessen **Stufe** Muss/Soll/Kann und ob es `nur_short`
+  braucht, bleibt **22 f** bzw. Bau.
+- **Nicht Teil dieser Entscheidung:** 22 d (Zielgröße, messnorm-Sperre) · 22 e (H15 für Short) · 22 f (Muss/Soll/Kann samt Schalter) ·
+  ob ein Short-Eintrag als Sperre für Long taugt (eigene Messung in der Zeile Hebel Long, **K**) · Bitpanda Leverage (anderes Produkt, nicht
+  vorgelegt).
+
+Nicht gewählt: CS1 (standardmäßig angezeigt — änderte die Bedeutung von `nur_long`) · CS2 (Mail mit Vorbehalt — gegen *„nicht per E-Mail“*)
+· CS4 (Fakt-Zusatz in Hebel-Long-Mails — für Long ungemessen, Regel 4) · CS5 (einmalige Mail beim Freischalten — Auslöser offen) · CS0
+(erst entscheiden, wenn eine Short-Regel trägt — P3 baut ohne Vorgabe).
+Rückverweise in E-200, E-222, E-223, E-251.
+*Gegenprüfung 14.12. eingearbeitet:* Wort 05.08. nur im ersten Teil wörtlich · Mail unter `beide` als Teil von CS3, nur die
+Voraussetzungen als Folgerung · Bewährungsstand „sobald eine Bewährung läuft“ · „in der Stellung `nur_long` ging keines hinaus“ ·
+15.–22.08. · Schalter übernommen (E-222), Wirkstellen neu · CS0-Nachteil · Rückverweis in E-200.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **22 d** (Zielgröße und Prüfmaßstab Short).
+
+*(Short bei Bitpanda: **E-254** — Bitpandas Werkzeug-Doku bestätigt *„short positions are not available yet“*.)*
+*(22 d entschieden: **E-253** — PS1, Short wird mit demselben Maßstab gemessen wie Long, gespiegelt.)*
+*(22 e entschieden: **E-255** — HS1, H15 auch für gehaltene Short-Positionen als Ziel festgelegt; die Reihenfolge vor `beide` bleibt Folgerung.)*
+*(22 f entschieden: **E-256** — Richtungsschalter Muss (SH1); `nur_short` bleibt beim Bau.)*
+
+# E-253 · N Zellen füllen, Frage 22 d: Short wird mit demselben Prüfmaßstab gemessen wie Hebel Long, gespiegelt (PS1) (14.12.2026)
+
+Nutzer 14.12.: *„PS1 wie Long“* · Anlass: Scheideweg-Voranalyse §27.22, 22 d (zweimal gegengeprüft).
+
+**Entschieden — PS1 (von PS1, PS2, PS3, PS0):**
+- Eine Short-Regel wird mit **demselben Prüfmaßstab wie Hebel Long** gemessen — nach heutiger Entscheidungslage die **Messnorm** mit
+  Messfenster je Regel (E-223, E-225, E-247) —, nur **gespiegelt**: Ziel **unter** dem Kurs, Stop **darüber**; Ereignis *−x % vor +x %*;
+  Nullwelt in Short-Richtung.
+- **Ändert sich der Maßstab für Long, folgt Short mit.** Keine Short-Sonderregel ohne gemessenen Grund in der Richtung.
+
+**Folgerung und Lesart:**
+- **Was „trägt“ heißt:** bis auf Weiteres für beide Richtungen *Vorsprung vor dem Zufall* (Bezug: Mittel der Nullwelten, nie unter null,
+  `messnorm` `max(0, nullpunkt)`), **nicht** *im Plus vor Kosten*. Weder die Messnorm noch die Kriterien des Hebelneubaus (B1–B7)
+  prüfen das **Niveau** (Schluss der Vorlage; den Bedarf belegt 2.597, Hebelarm Schritt 1 §5.3: *„Der Hebel braucht die NIVEAUfrage“*).
+  Im Hebelneubau prüfte es die Simulation, nach Kosten (2.690 Kern, 2.703 REGEL0).
+- **Drift Short:** auf der alten Tagesgeometrie negativ (2.435-richtung), auf der Hebel-Geometrie rechnerisch positiv (Spiegel von 2.597);
+  ein Fensterbefund, §5.4 warnt vor Regimewette und Überlebensverzerrung.
+- **Gemeinsame Frage für Hebel Long und Short — vorgemerkt, nicht entschieden** (Vorschlag aus 22 d, nach 22 f): **(a)** Messnorm oder
+  Kriterien des Hebelneubaus (B1–B7; die Messnorm vergleicht Fünftel im Querschnitt, beim Hebel in Spannung zu Regel 3); **(b)**
+  Niveau-Freigabe **brutto** über null (Kosten bleiben nachgelagert, Regel 2). Berührt E-247 und REGEL0 (**R**).
+- **Die Sperre** (`messnorm.Lage` lehnt `richtung='short'` ab) fällt **frühestens in P3** (E-216), vor der ersten Short-Messung, mit
+  Selbsttest auf der Short-Nullwelt. *Bauhinweis:* sie greift heute in den Werkzeugen des Hebelneubaus
+  nicht (Kern-Short lief am 30.09. über `messe_losfahren.py`); wie sie dort ankommt, folgt aus der Antwort auf (a).
+- **Was nicht im Maßstab steckt:** Finanzierungskosten (nachgelagert, Regel 2) und Liquidationsrisiko — dafür braucht Short eine eigene
+  ATR-Stufe (die heutige, 2.681, gibt es nur für Long; Stufe → 22 f, sonst Bau). Ob gemessene Beiträge für Short gelten, ist nicht
+  zu unterstellen (2.287; am 19.09. in `soll_ist.py` als offen notiert).
+- **Die Bedingungen bleiben:** E-156, E-170 F-C (Kern-Short nur mit Änderung von E-156), **K**, Regel 3. Kein Wert wird festgelegt (kein
+  `x`, kein Stop) — das tut der Messplan jeder Regel vorab.
+- **Nachtrag 14.12., Klarstellung auf deine Rückfrage** (nach der Gegenprüfung; *„meinst du short soll invertiert zu long funktionieren
+  oder war das anders gemeind? Es gab bereits die erkenntniss … dass die strategien nicht einfach umgekehrt gesehen werden können.“*):
+  **gespiegelt ist nur der Prüfmaßstab** — wie gemessen und geurteilt wird (Ziel unter dem Kurs, Stop darüber, Nullwelt in Short-Richtung,
+  dieselben Hürden). **Nicht** gespiegelt werden Regeln, Beiträge, Schwellen oder Werte: eine Short-Regel wird **eigens gefunden und eigens
+  gemessen**; keine Long-Regel gilt umgedreht als Short-Regel; Symmetrie (etwa dasselbe `x` in *−x % vor +x %*) höchstens als vorab
+  begründete Annahme, wie bei K1. Die Klarstellung ändert PS1 nicht. **Belege, dass Umdrehen nicht trägt:** 2.435-richtung — *„LONG UND
+  SHORT VERHALTEN SICH VERSCHIEDEN“* (bei Long ein klares Stop-Maximum, bei Short trennt keine Weite) · 2.696 — der umgedrehte Long-Kern
+  (dasselbe Modell, sogar die gespiegelte Long-Schwelle s = 0,035 als Annahme K1, obwohl die Voranalyse vorab riet, sie **nicht** zu
+  übernehmen) hat die Bestätigung **nicht bestanden** (Tagesblock 0/4) — mit echter, aber schwacher Richtung (Nullwelt und Spiegel 4/4) ·
+  2.594 — ein Merkmal wirkt je Richtung verschieden (`vola`: Lift 3,32 für große Anstiege, 1,68 für große Fälle). *Analogie, kein
+  Short-Beleg:* `funding` und `oi_aenderung` wirkten für die Akkumulation umgekehrt wie für den Einstieg (2.287) — daher *„NICHT zu
+  unterstellen“* (`soll_ist.py`, 19.09.); für die Haltefrage lief dagegen keiner umgekehrt (2.473). *Annahme, nicht gemessen:*
+  *„Kryptomärkte fallen aber anders (schneller, mit Liquidationskaskaden)“* (Voranalyse Kern-Short, Erwartung).
+- **Nicht Teil dieser Entscheidung:** der **Nullpunkt** (Teilfrage aus Teil B) — geht in die gemeinsame Frage, 22 d entschied nur die
+  Symmetrie (die Vorlage sagt das offen) · die gemeinsame Frage (a)/(b) · 22 e (H15 für Short) · 22 f (Muss/Soll/Kann samt Schalter).
+
+Nicht gewählt: PS2 (Sonderweg nur für Short: Niveau-Freigabe oder B1–B7 — beide Gründe gelten für den Hebel allgemein) · PS3 (eigener
+Short-Maßstab in P3 — verschiebt die Frage, eigener Selbsttest nötig, nicht vergleichbar) · PS0 (nicht messen, bis Bitpanda Short anbietet —
+E-251/E-252 liefen ins Leere, die Grundlage für Verkaufsfall 4, 2.470, bliebe offen).
+Rückverweise in E-222, E-223, E-225, E-247, E-250, E-251, E-252.
+*Gegenprüfung 14.12. eingearbeitet:* Rückverweise in E-250/E-251/E-252 · Nullpunkt offen als verschoben · Short-Drift je Geometrie ·
+Niveau-Aussage als Schluss der Vorlage, Simulation nach Kosten · „nicht zu unterstellen“ statt neuer Zusage · „Code-Änderung mit deinem
+Ja“ gestrichen · Rückverweis E-247 mit gemeinsamer Frage · Nachteile PS3/PS0 vollständig.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **22 e** (H15 für Short).
+
+*(22 f entschieden: **E-256** — ATR-Stufe für Short ist Muss; die gemeinsame Frage Hebel Long + Short ist damit fällig.)*
+
+
+# E-254 · Zwischenschritt: der Bitpanda-MCP-Server („Plugin für Claude“) bringt dem System keinen Nutzen; Nebenfund nach 22 e (BM1) (14.12.2026)
+
+Nutzer 14.12.: *„… prüfe ob das Plugin für Claude einen Nutzen für uns bringen kann und dann ordnen wir dies ein für unser System.“* → *„denke das Plugin
+bringt keinen nutzen für uns“* → *„bm1 festhalten“* · Anlass: Scheideweg-Voranalyse §27.23 (gegengeprüft).
+
+**Entschieden — BM1 (von BM1, BM2, BM3):**
+- **Kein Einbau, kein Connector.** Der öffentliche Bitpanda-MCP-Server (`mcp.public.bitpanda.com`) ist im Kern eine Hülle um dieselbe
+  REST-Schnittstelle, die das System schon direkt nutzt (E-207); er liefert keine Kursverläufe, **kann aber handeln** (`accept_quote`,
+  Staking, `set_trading_limit` — *„Limits can't be changed after they're set“*). Der Fusion-MCP ist ein anderes Produkt; die Fusion-REST lesen wir schon (`api/bitpanda_fusion.py`).
+- **Der Nebenfund geht nach 22 e:** `/v1/margin/leverage-multipliers` (je Asset, die **dir** verfügbaren Hebel; heute nur LONG) als
+  möglicher Melder, wenn Bitpanda Short freischaltet (zu `direction`: *„SHORT is not offered on Bitpanda yet“*), und für einen Abgleich der
+  Hebel-Liste (2.700) gegen Bitpanda — *Folgerung, ungeprüft*; offen, ob er dann SHORT liefert. Bau frühestens in P3. ⚠️ Ein Melder bei
+  Freischaltung steht nahe an CS5, das E-252 nicht gewählt hat — in 22 e nur als Statusseite/Log, keine Mail.
+- **Fakt übernommen:** Bitpandas Werkzeug-Doku: *„Bitpanda supports long margin positions only; short positions are not available yet.“*
+
+Nicht gewählt: BM2 (Connector nur lesend in unseren Sitzungen — Konto- und Bestandsdaten gingen in die Unterhaltung, Schreibrechte bei
+OAuth ungeklärt) · BM3 (MCP im Betrieb — keine Daten über REST hinaus, LLM-Rollen laufen nicht über Claude, handlungsfähiger Zugang
+widerspricht *Handlung beim Nutzer*).
+Rückverweise in E-207, E-252.
+*Gegenprüfung 14.12. eingearbeitet:* „im Kern“ · Limits-Zitat statt „Tageslimits“ · Nutzerzitat vollständig · `direction`-Zitat ·
+Abgleich Hebel-Liste · Abgrenzung zu CS5.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **22 e** (H15 für Short).
+
+*(22 e entschieden: **E-255** — der Nebenfund steht dort als Bauhinweis (b), nur Statusseite/Log.)*
+
+# E-255 · N Zellen füllen, Frage 22 e: die H15-Ausnahme (eigene Mail) gilt auch für eine gehaltene Short-Position (HS1) (14.12.2026)
+
+Nutzer 14.12.: *„HS1 ja, auch Short“* · Anlass: Scheideweg-Voranalyse §27.22, 22 e (zweimal gegengeprüft).
+
+**Entschieden — HS1 (von HS1, HS2, HS0):**
+- Die Ausnahme aus **E-248** — H15 als **eigene Mail** bei Liquidationsnähe, Stufe **Information**, kein Signal — gilt für **jede gehaltene
+  Hebelposition, auch Short**. Grund wie in E-248: Handlung an einem gehaltenen, gehebelten Bestand gegen einen **nicht umkehrbaren**
+  Verlust; der hängt nicht an der Richtung. Bei Short droht die Zwangsschließung, wenn der Kurs **steigt**.
+- **Damit es greift**, wird der Weg der Positionen (`importer/hebel_buch.py`) so umgebaut, dass er Short-Positionen bildet (heute: Short-
+  Vorgänge liegen in der Tabelle `hebel_buch_vorgang`, sofern über das Wallet `margin-trading` gebucht — das ist für Short unbelegt —, werden
+  beim Bilden der Positionen mit einer Log-Warnung übergangen, Richtung fest `LONG`; auch der alte Rückweg `importer/bitpanda_margin_positions.py`
+  kennt nur LONG). **Bau in P3**; bietet Bitpanda Short schon vorher an, **mit eigener Vorlage**.
+
+**Folgerung und Lesart:**
+- **Keine weitere Ausnahme** vom Ausgabeort (E-223) *(Lesart)*: es ist dieselbe Ausnahme, auf die zweite Richtung erstreckt. Die Spannung zu
+  E-91 bleibt wie in E-248 benannt.
+- **Heute** gibt es keine Short-Position (Bitpanda: *„short positions are not available yet“*, E-254); der Betrieb ändert sich nicht.
+- **Ehrlicher Vorbehalt:** bis zum Umbau ist der Schutz nur auf dem Papier. Was heute geschähe: der Wallet-Abgleich (P11,
+  `agent/hebel_wallet_abgleich.py`) würde **wahrscheinlich** die Mail *„Hebelposition passt nicht zu Bitpanda“* schicken — mit der Art
+  *Wallet ohne Position* und dem Satz, H15 sei nicht verlässlich, aber mit Teilschließung als häufigster Ursache, also nur teilweise
+  zutreffend. Nicht nachgewiesen; es hängt an den Wallet-Namen, die Bitpanda für Short verwenden wird. *Möglich, unbelegt:* Fehlanschlag
+  des Kredit-Abgleichs (summiert Kredit-Wallets ohne Umrechnung, `agent/hebel_wallet_abgleich.py`) und eine falsch umgerechnete
+  Long-Position bei Long **und** Short auf demselben Asset (Wallet-Summe je Asset, Umrechnung in `agent/hebelfuehrung.py` `_nach_wallet`) —
+  beides beim Umbau mitzuprüfen. *Gut daran:* soweit Short-Vorgänge gespeichert werden, gehen sie nicht verloren — ein Umbau kann sie
+  nachträglich durchrechnen.
+- **Zu E-252:** H15 für Short ist jetzt als Ziel festgelegt; dass es vor `beide` stehen muss, bleibt *Folgerung* aus E-252. Die zweite (Schutz am Einstieg, ATR-Stufe nur für Long) bleibt offen (22 f bzw. Bau).
+- **Berichtigt E-248:** dort stand *„technisch führt H15 Short schon“* — das gilt nur für den **Rechenteil** (`agent/hebelfuehrung.py`)
+  und den Lauf ohne Richtungsfilter; eine Short-Position käme heute gar nicht bei H15 an.
+
+**Bauhinweis für P3 (keine Entscheidung):** damit eine Short-Position nie **unbemerkt** läuft — (c) die vorhandene Log-Warnung
+*„SHORT-Vorgang … nicht im Buch“* auf die Statusseite bzw. in die Abgleich-Mail (schlägt bei einer **tatsächlich gehaltenen** Short-Position
+an; der genaueste) · (a) Zusatz in der Abgleich-Mail *„kann eine Short-Position sein — H15 führt sie noch nicht“* · (b)
+`/v1/margin/leverage-multipliers` (E-254) als Hinweis auf eine Freischaltung — nahe an CS5 (in E-252 nicht gewählt), daher allenfalls
+Statusseite oder Log, keine Mail.
+
+**Nicht Teil dieser Entscheidung:** Liquidationsschutz **am Einstieg** (ATR-Stufe für Short, Teil der Einstiegsregel, E-225/E-249) → 22 f
+bzw. Bau · die 72-h-Erinnerung (zu **R**, E-248) · Muss/Soll/Kann (22 f) · Bitpanda Leverage (anderes Produkt).
+
+Nicht gewählt: HS2 (nur Statusseite — derselbe nicht umkehrbare Verlust ungleich behandelt, gegen den Grund von E-248; auch die Statusseite
+braucht den Umbau) · HS0 (erst entscheiden, wenn Bitpanda Short anbietet — am ersten Tag offen, ob und wie gewarnt wird).
+Rückverweise in E-88, E-222, E-223, E-248, E-252, E-254.
+*Gegenprüfung 14.12. eingearbeitet:* Short-Vorgänge nur gespeichert, sofern über `margin-trading` gebucht · Reihenfolge vor `beide` bleibt
+Folgerung · „keine weitere Ausnahme“ als Lesart · Fundstellen der Folgefehler · „gehen nicht verloren“ aus der Vorlage · Rückverweise
+E-88, E-222, E-223.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **22 f** (Muss/Soll/Kann der Zeile Hebel Short samt Richtungsschalter).
+
+*(22 f entschieden: **E-256** — Positionen und H15 für Short sind Muss (SH1), wie hier entschieden; ebenso die ATR-Stufe für Short.)*
+
+# E-256 · N Zellen füllen, Frage 22 f: Zeile Hebel Short — alles Muss, samt Richtungsschalter; `nur_short` beim Bau (SH1) (14.12.2026)
+
+Nutzer 14.12.: *„SH1 alles Muss“* · Anlass: Scheideweg-Voranalyse §27.22, 22 f (zweimal gegengeprüft).
+
+**Entschieden — SH1 (von SH1, SH2, SH5, SH4, SH3, SH0):**
+- **Muss** — P3 sieht es von Anfang an vor (E-223), je Eintrag mit dem Zielbild-Teil der Vorlage:
+  - **Plätze mit Richtung:** Regelwahl, Einstieg, Führung, Ausstieg führen Short-Regeln — dieselben Plätze wie E-249, die Richtung als
+    Angabe (A, B) · **Meiden** für Short (B über E-224).
+  - **Bausteine:** **Mitschreiben und Anzeige auf Abruf** (C, E-252) · **Richtungsschalter** `hebel_richtung_modus` (`beide` · `nur_long`),
+    wirkt auf Versand und Standardanzeige, nicht auf das Rechnen (A, C; übernommen nach E-222, Wirkstellen in P3 neu) · **Erfolgsmessung und
+    Bewährung** je Short-Regel samt Bewährungsstand auf der Statusseite (D; deine Hebel-Trades in EUR fehlen, solange Short nicht
+    ausführbar ist) · **ATR-Stufe für Short**, Liquidation über dem Kurs, Teil jeder
+    Short-Einstiegsregel (F) · **Positionen aus Bitpanda und H15 für Short** (E, wie E-255: Bau in P3) · **Ausführbarkeit Short** —
+    Kursabgleich, Hebelangebot als Daten oder Hinweis (G) · **Positionsgröße, Hebel-Schalter je Asset, Kern-Absicherung** für Short (G,
+    *Lesart*; ob der Hebel-Schalter je Richtung getrennt sein muss: Bau).
+- **Soll, Kann:** leer.
+- **Nicht eingestuft (mit Ort):** Stellung `nur_short` → Bau (E-222, *Folgerung*; *„getrennt schaltbar“* spricht eher für das Zielbild — auf
+  Wunsch eigene kurze Frage) · welche Short-Regeln die Plätze füllen → **K** bzw. Rückstand · Mitschreiben der Liquidationen (W-XVI K4) → wie
+  MH5 (in E-249 nicht gewählt): kein Zielbild-Wort; E-195 · Erinnerungen und Korrekturmail → **R** · Regelwahl aus der langsamen Lage → **F** · Melder vor dem Umbau → Bau
+  (E-255) · gemeinsame Frage Hebel Long + Short (Messnorm oder B1–B7, Niveau-Freigabe brutto) → vorgemerkt (E-253).
+
+**Folgerung und Lesart:**
+- **Maßstab:** jeder Eintrag aus einem Teil des Zielbilds (A)–(G) der Vorlage — nicht „wie Long“; E-251 setzt nur das Ziel. (B) und (G) sind
+  *Lesarten* (deine Worte galten richtungsneutral bzw. REGEL0-Bausteinen).
+- **Ausführbarkeit ist eigene Angabe, kein Grund für Soll** (E-223; wie in 22 b gegen ZK4, E-251). Darum bleibt der Positionsteil Muss,
+  obwohl Bitpanda Short nicht anbietet.
+- **Muss heißt vorsehen** (E-245, E-249). P3 prüft den Rahmen getrennt vom Inhalt heute (E-223). **Ehrlicher Preis:** Positionsweg und
+  Ausführbarkeit für Short lassen sich erst mit Bitpandas Start im Betrieb prüfen (*Labor-only ist Fail*); bis eine Short-Regel trägt, sind
+  die Plätze Rahmen ohne Inhalt; die ATR-Werte für Short sind ungemessen.
+- **Machbarkeit:** für Short gibt es keine REGEL0-Form; übernommen werden der Rechenteil von H15 und der Schalter, alles andere ist für
+  Short neu (Positionsweg, Messstand, `hebel_anker`). Die Mess-Sperre fällt frühestens in P3 (E-253).
+
+Nicht gewählt: SH2 (Positionsteil und Ausführbarkeit Soll — änderte E-255, vermischte Einstufung und Ausführbarkeit) · SH5 (nur
+Ausführbarkeit Soll — dieselbe Vermischung) · SH4 (Meiden Soll — Ziel in ZK1 bestätigt) · SH3 (nur Schalter Muss — E-189 aufgehoben, änderte E-255, CS3
+ohne Strecke) · SH0 (zurückstellen — CS3 ist gerade für „nicht ausführbar“ entschieden, P3 ohne Vorgabe).
+Rückverweise in E-222, E-223, E-224, E-225, E-249, E-250, E-251, E-252, E-253, E-255.
+*Gegenprüfung 14.12. eingearbeitet:* Rückverweise E-224, E-225, E-250, E-251, E-253; E-222-Zeile an die richtige Stelle · Zusätze der
+Vorlage (Hebel-Schalter je Richtung, Hebel-Trades in EUR, Nachteile SH3/SH0) · W-XVI-Formulierung · G18 „Short ✔“.
+**Kein Code geändert. Betrieb unverändert.** Damit sind die **Fragen des Füllens der Zeile Hebel Short** (22 a–22 f: E-250 bis E-253, E-255,
+E-256) entschieden. **Offen bleiben** die vorgemerkte gemeinsame Frage Hebel Long + Short (E-253), R, K, F, die Zeile Spot Alt, Frage 10
+Spot Kern samt §27.20 Teil B und der Ort der fertigen Liste.
