@@ -5193,3 +5193,366 @@ empfohlen — die zweite Prüfung zeigte, dass sie Einstufung und Ausführbarkei
 **Entschieden 14.12.2026 (22 f):** *„SH1 alles Muss“* — alle Plätze mit Richtung, Mitschreiben, Richtungsschalter, Erfolgsmessung,
 ATR-Stufe, Positionen/H15 und Ausführbarkeit für Short sind Muss; Soll und Kann leer; `nur_short` beim Bau → **E-256**. Damit sind die
 Fragen des Füllens der Zeile Hebel Short (22 a–22 f) entschieden.
+
+### 27.24 Gemeinsame Frage Hebel Long + Short, Teil (a): nach welchen Regeln „trägt“ eine Hebel-Regel — Messnorm oder B1–B7? (14.12.2026, zweimal gegengeprüft; Runde 2 auf deine Rückfrage, zweimal gegengeprüft; **entschieden: MA6b → E-257**)
+
+*Begriffe:* **Messnorm** — das Mess-Regelwerk des Projekts (`messnorm.py`, seit 06.09., Standard 09.09.) · **B1–B7** — die Kriterien,
+mit denen der Hebelneubau sein Einstiegssignal bestätigt hat · ⚠️ **zweimal „Kern“:** der **Signal-Kern** ist das rsi-Ersteintritts-Signal
+über **alle** Assets (2.688), aus dem REGEL0 wurde; die **Klasse Kern** ist BTC/ETH/SOL (E-222) — „Kern“ ohne Zusatz meint hier die Klasse ·
+**Nullwelt** — dieselbe Messung ohne echten Zusammenhang (wie gut wäre Raten gewesen?) · **Nullpunkt** — das Mittel der Nullwelten ·
+**P90** — der Wert, den nur jede zehnte Nullwelt übertrifft · **Block** — Stück zusammenhängender Tage, das beim Unsicherheitsband
+gemeinsam gezogen wird · **Trennschärfe** — die kleinste eingepflanzte Wirkung, die die Anlage in mindestens 4 von 5 Ziehungen findet ·
+**KEIN BEFUND** — die Messung hätte eine Wirkung dieser Größe gar nicht sehen können · **Ballung** — Signale, die sich an wenigen
+Markttagen häufen · **unverzerrt** — Assetmengen samt eingestellter Werte (ohne Überlebensauswahl), **bestand** — nach heutigem Bestand.
+
+*Was feststeht:*
+- **Entschieden ist:** Prüfmaßstab jeder Zelle ist die **Messnorm** (E-223; Ausnahme die seltenen Hinweise Spot Kern, E-242); für Hebel
+  Long mit **Messfenster je Regel** (E-225, E-247); Short folgt gespiegelt (E-253). (a) fragt also, ob es dabei bleibt und **in welcher
+  Gestalt** — und, wie in 22 d angekündigt, **gegen welchen Nullpunkt**.
+- **Berichtigung meiner Vorlage 22 d:** dort habe ich die Messnorm mit ihrem **Querschnitts-Rechenweg** gleichgesetzt (*„Ihr Kern ist ein
+  Vergleich nach Fünfteln im Querschnitt“*, so auch in E-253). Das war zu eng. Der Modulkopf von `messnorm.py` nennt die Norm als Regeln
+  „Z bis W“ — darunter **N: „NULLKONTROLLE auf derselben Struktur“**; der Rechenweg ist eine Umsetzung davon:
+  - **die Regeln:** Zielgröße je Lage (Hebel-Einstieg: `barriere`, Ziel vor Stop, als Mittel) · Menge mit Dosis-Wirkung · Kalendertag als
+    Klammer · Kosten 0 (Regel 2) · Band über Blöcke `max(15 T, 3 × H)` mit Prüfung der Abhängigkeit · unter **20 Blöcken KEIN BEFUND** ·
+    Nullkontrolle, Bezug **Nullpunkt** · **Trennschärfe** durch Pflanzung · Urteilsstufen · Pflichtangaben; dazu die stehenden Messregeln
+    (Selbsttest **vor dem ersten Blick** bei jeder neuen Nullwelt, je Handel **und** je Tag, Geltungsbereich im Urteilssatz E-141,
+    Spiegelprobe auf dem Ereignis 2.603).
+  - **der Rechenweg** `messnorm.pruefe`: eine **Beitragsmessung im Querschnitt** — je Kalendertag die freien Werte gegen alle, das obere
+    (oder untere) **Fünftel** nach einer Kennzahl gesperrt (`messe_regel_wirksamkeit.wirkung`, Grenze 0,80); die Nullwelt mischt die Ränge
+    je Tag. *Fakt:* bei drei Werten je Tag bleiben zwei frei, der Rechenweg braucht drei — **die Klasse Kern fällt Tag für Tag heraus**;
+    für die gepoolten Altcoins ist er rechenbar.
+  - Die **Selbsttests** (2.204, 2.485) und die Eichung des Bezugs „Nullpunkt“ (2,7 % Fehlalarm bei 2,5 % Soll) liefen auf dem Querschnitt
+    mit gemischten Rängen (`messnorm_auswahl.pruefe_auswahl`). Für eine andere Nullwelt gelten sie nicht von selbst.
+- **B1–B7** (Voranalyse Kern-Short §3) — B1 über dem Normal (dem erwarteten Ergebnis ohne Signal) in **2025 und 2026 je einzeln** · B2
+  über dem **P90** der Nullwelt · B3 B1 und B2 in ≥ 3 von 4 Mengen, laufen bestand und unverzerrt auseinander, **gilt unverzerrt** (E-30)
+  · B4 ≥ 60 % der Assets (mit ≥ 20 Einstiegen) über dem Normal · B5 mit/ohne 10./11.10.2025 · B6 **Tagesblock**-Band, untere Grenze > 0 ·
+  B7 Spiegel (nur Kern-Short). Dazu der Ablauf: **Wahl auf 2024, einmal ungesehen bestätigt** auf 2025-01..2026-08, mit R-R11-Reproduktion.
+  Die Nullwelt ist schon **zeitlich** (rollierende Modelle auf verschobenem rsi je Asset).
+- **Was B1–B7 geleistet haben — und was nicht:**
+  - **Regime:** der Signal-Kern **bestand B1** (2025 +0,024..+0,034) — und war trotzdem Juli–Dezember 2025 überwiegend negativ (2.688);
+    das Hebelkonto verlor genau dort (2.694: *„Verlust sitzt im Regime: Juli-Dezember 2025 x0,56..x0,80“*). Eine Hürde je
+    **Kalenderjahr** hat den Regime-Schaden nicht verhindert. Vorab erkennbar ist das Regime bisher nicht (2.599).
+  - **Robustheit:** REGEL0 bestand B1–B7 und erwies sich danach als **nicht robust** — der Vorsprung kam allein aus der Reife-Regel am
+    Datenbeginn (E-139); als Hebel-Signalgeber *„nicht geeignet“* (E-140). B1–B7 haben das nicht erkannt; gefunden hat es Messplan R mit
+    Tagesblock-Rang und **je Tag** (beide Kriterien 0 von 6).
+  - **Bezug:** gegen den Nullpunkt statt gegen 0 hätten unverzerrt:2 und :3 schon bei der Festschreibung nicht bestanden (E-36-Nachtrag,
+    E-141). *Was daraus für REGEL0 heute folgt, ist Frage **R**.*
+- **Vorläufer der Messnorm in der Zeit:** L-2 (25.10., `p90`) — Nullwelt aus Zufallsstunden derselben Coins, Tagesblock-Band gegen den
+  Nullpunkt, ≥ 20 Blöcke, Trennschärfe als Auflösungskurve, Urteilsstufen. ⚠️ Kein sauberer: das „trägt“ verlangte zusätzlich *netto über
+  0* (wegen Regel 2 nachträglich berichtigt), und der **Selbsttest** prüfte die Ballung nicht (Zufallsstunden statt Zufallsregeln mit
+  erhaltener Ballung, wie seit Messplan R verlangt, `p83`). Auflösung auf der Klasse Kern, 24 h: geplant 0,62 Pp, im Selbsttest 1,0 Pp —
+  ein REGEL0-großer Effekt (rund 0,55 %) ist **nicht sicher** auflösbar (E-247).
+
+| | Messnorm | B1–B7 |
+|---|---|---|
+| Bezug | **unterer Rand** des Bands über dem **Nullpunkt** | **Punktwert** über **P90** (B2) und Tagesblock-Band über **0** (B6 — von E-141 als Fehler festgestellt). *Welche Prüfung strenger ist, ist ohne Messung nicht zu sagen.* |
+| Mindestumfang | **< 20 Blöcke → KEIN BEFUND** | für das Urteil keiner |
+| Trennschärfe | Pflicht — trennt *trägt nicht* von *nicht sichtbar* | keine |
+| Wahl / Bestätigung | nicht geregelt (Messplan je Regel) | Wahl 2024, **einmal ungesehen** bestätigt |
+| Jahre | getrennt **ausweisen** — dein Wort 30.10.: *„… die Erwartung dass diese das gleiche Ergebnis liefern sollen ist nicht realistisch. Das gilt m.E. fuer alle Messungen …“* | **Hürde** je Jahr (B1) |
+| Mengen | Geltungsbereich im Urteilssatz | Hürde ≥ 3/4, **Urteil auf unverzerrt** (B3) |
+| je Asset | — | Hürde (B4) |
+| Spiegel | Spiegelprobe auf dem Ereignis | B7 |
+
+- **R-R11:** was unter B1–B7 gemessen ist (2.688, 2.696) und die Simulationen unter eigenen Kriterien (2.690, 2.703) bleiben in ihrem
+  Maßstab gültig. Ein Wechsel des Maßstabs widerruft nichts.
+
+*Was (a) entscheidet:* nach welchen Regeln eine Hebel-Regel in P3 „trägt“ — Long und Short, Kern und gepoolt (E-222, E-250) — **und
+gegen welchen Bezug** (Nullpunkt, P90 oder 0). Es **berührt** E-247 (dessen Lesart *„der Kern erreicht die Blockzahl der Messnorm“* setzt
+die zeitliche Form schon voraus) und E-253 (die Beschreibung „Fünftel im Querschnitt“ bekäme einen Nachtrag).
+*Was nicht:* ob zusätzlich ein Niveau verlangt wird (**(b)**, folgt) · REGEL0 heute (**R**) · welche Regeln gemessen werden (**K**) · ob ein
+Querschnitts-Fünftel (etwa `oi_aenderung`, die einzige registrierte Sperre, E-224) beim Hebel als Sperre zulässig ist — die Regel-3-Frage
+aus E-247 (Lesart), bleibt bei **K** · Werte (kein `x`, kein Stop). **Heute: nichts** — keine Messung in P2 (E-216), kein Code, Betrieb
+unverändert.
+
+*Möglichkeiten* (Wirkung · Nachteil · was es für dich heißt):
+- **MA1 — die Messnorm-Regeln, mit einer Nullwelt in der Zeit** — *Empfehlung; als Möglichkeit neu, Vorläufer L-2 (`p90`) und Messplan R
+  (`p83`).* Es bleibt bei der Messnorm, präzisiert für Hebel-Regeln:
+  - **Nullwelt:** dieselbe Regel zu zufälligen Zeitpunkten derselben Assets, mit erhaltener Ballung; eigener Selbsttest vor dem ersten
+    Blick, auch für den Bezug. Den Querschnitts-Rechenweg gibt es weiter für Beiträge im Querschnitt.
+  - **Bezug:** der **Nullpunkt selbst** — das Band muss über dem Mittel der Nullwelt liegen. Die Untergrenze 0 aus dem Querschnitt
+    (`max(0, nullpunkt)`) wird **nicht** übernommen: in der Zeit ist der Nullpunkt bei einer Größe in R die Drift (bei `barriere` die Grundquote, dort stellt sich die Frage nicht), und `max(0, Drift)` wäre für Long (Drift
+    negativ, 2.597) still eine Niveau-Freigabe, für Short nicht — eine Schieflage gegen E-253. Ob ein Niveau verlangt wird, entscheidet (b).
+  - **Ablauf:** Wahl auf einem Fenster, **einmal ungesehen bestätigt** (von B1–B7 übernommen, Pflicht); **Urteil auf unverzerrt**, bestand
+    nur Auskunft (B3, Grundgesamtheit-Regel).
+  - **Pflichtauskunft**, keine Hürde: Jahre und Halbjahre (B1), je Asset (B4), mit/ohne Black Swan (B5), je Handel und je Tag.
+  - Anders als E-242 **keine** eigene, weichere Stufe.
+  *Wirkung:* ein Maßstab im ganzen Projekt, symmetrisch für Long und Short; *nicht sichtbar* und *trägt nicht* werden getrennt; die Klasse
+  Kern wird **rechenbar** (Blockzahl reicht; Auflösung grob, ≈ 0,6–1,0 Pp); für Regeln in der Zeit entfällt die Spannung zu Regel 3.
+  *Nachteil:* (1) **kein Regime-Schutz:** eine Regel kann „Signal“ werden, die in einem Halbjahr verloren hätte — Regeln je Lage (**F**)
+  sind offen, und das Regime war bisher nicht vorab erkennbar (2.599); bis dahin bleibt nur die Auskunft, der Schutz liegt bei (b) und
+  bei der Simulation mit Verlustserie (wie 2.690/2.694); (2) **Bau in P3:** die zeitliche Form gibt es nur in einzelnen Messskripten,
+  nicht als ein Rechenweg in `messnorm` — Ausgangspunkt `p90` plus Ballungs-Selbsttest nach `p83`; offen, wie eine Regel in der Zeit ihre
+  Blöcke zählt (`messnorm` zählt nur Tage mit Werten); dazu der Ort der Short-Sperre (E-253); (3) **seltene Regeln** (Meiden, Termine)
+  bleiben oft KEIN BEFUND und können so nicht „Signal“ werden (E-247 warnt davor) — eine Ereignis-Stufe wie E-242 wäre eine eigene Frage,
+  wenn eine solche Regel ansteht; (4) Ergebnisse unter B1–B7 sind nicht unmittelbar vergleichbar (R-R11).
+  *Für dich:* ein Signal kann kommen, obwohl die Regel in einem Halbjahr verloren hätte — die Mail sagt es dir.
+- **MA5 — wie MA1, dazu „nicht schlechter als Raten“ je Jahr (Punktwert)** — *neu eingebracht.* Der Punktwert muss in jedem Jahr des
+  Prüffensters den Nullpunkt erreichen. *Wirkung:* nimmt den Gedanken von B1 auf — und ist **strenger** als B1, weil der Nullpunkt in der
+  Prüfzeit über 0 lag (+0,013..+0,017, 2.688). *Nachteil:* eine Punktwert-Hürde ohne Band entscheidet im Rauschen — ein volles Jahr hat
+  höchstens ≈ 24 Blöcke, ein Teiljahr oder eine seltene Regel weniger (L-2 2023: 7–10 Blöcke); „Jahr“ ist eine Kalendergrenze, kein
+  Regime — den Gegenwind im 2. Halbjahr 2025 hätte sie so wenig gefangen wie B1; Spannung zu deinem Wort vom 30.10. (*Lesart:* du sprachst
+  von 2022 gegen 2026, ich wende es auf Jahre im selben Prüffenster an). *Für dich:* weniger Signale, ohne dass die gefährlichen Halbjahre
+  sicher wegfallen.
+- **MA5b — wie MA1, dazu „nicht nachweislich schädlich“ je Teilzeitraum (mit Band)** — *neu eingebracht.* In keinem Halbjahr oder Jahr mit
+  ≥ 20 Blöcken darf das **ganze Band unter** dem Nullpunkt liegen. *Wirkung:* sperrt nur, was in einem Abschnitt belegt schadet — nicht im
+  Rauschen. *Nachteil:* bei breiten Bändern fällt fast nie etwas durch, der Schutz ist schwach; Halbjahre erreichen 20 Blöcke kaum
+  (≈ 12). *Für dich:* praktisch wie MA1, mit einer Notbremse für den klaren Fall.
+- **MA2 — B1–B7 statt der Messnorm, für den ganzen Hebel.** *Wirkung:* knüpft unmittelbar an die Messungen des Signal-Kerns (2.688) und
+  Kern-Short (2.696) an; Wahl und ungesehene Bestätigung sind eingebaut. *Nachteil:* B1–B7 haben REGEL0 bestehen lassen, die sich danach
+  als nicht robust erwies (E-139), und den Gegenwind 2025 durchgelassen (2.688/2.694); kein Mindestumfang, keine Trennschärfe; B6 gegen 0
+  schon einmal als Fehler aufgefallen (E-141); zwei Maßstäbe im Projekt, deren Urteile nicht vergleichbar sind — gegen das Nutzerwort im
+  Modulkopf (06.09.: *„… Regeln und Standards haben, die eine saubere Abgrenzung erlauben …“*); E-223, E-247, E-253 wären zu ändern.
+  *Für dich:* Urteile wie bisher im Hebelneubau — mit denselben blinden Flecken.
+- **MA3 — beides als Hürde** (Messnorm **und** B1–B7). *Wirkung:* was besteht, hat beide bestanden. *Nachteil:* B1 je Jahr ist unter der
+  Messnorm oft nicht entscheidbar (≤ 24 Blöcke je Jahr), B2/B6 prüfen den Bezug noch einmal anders — doppelte Hürde, kaum eine Regel kann
+  bestehen; den Regime-Schaden 2025 hätte es trotzdem nicht verhindert. *Für dich:* sehr wahrscheinlich nie ein Hebel-Signal.
+- **MA4 — je Regel im Messplan wählen** (P3). *Wirkung:* jede Regel bekommt die Form, die zu ihr passt. *Nachteil:* die Wahl des Maßstabs
+  je Regel ist die Beliebigkeit, gegen die die Messnorm gebaut wurde (*„Elf Messungen in zwei Tagen haben elf Mal die Grundlage neu
+  gewaehlt“*); Long und Short nur zufällig vergleichbar. *Für dich:* jedes Urteil braucht eine eigene Begründung des Maßstabs.
+- **MA0 — die Messnorm nur im heutigen Rechenweg** (Querschnitts-Fünftel). *Wirkung:* kein neuer Rechenweg, die Selbsttests gelten.
+  *Nachteil:* die Klasse Kern ist nicht messbar, eine Regel in der Zeit wie REGEL0 nicht abbildbar; Hebel-Signale gingen nur aus Fünfteln
+  der gepoolten Altcoins hervor, nahe an Regel 3 (E-247, Lesart); widerspricht der Lesart von E-247. *Für dich:* für BTC/ETH/SOL nie ein
+  Hebel-Signal.
+
+*Meine Empfehlung:* **MA1.** Die Messnorm-Regeln sind das, was das Projekt aus den Fehlern im September und Oktober gelernt hat:
+**Mindestumfang** und **Trennschärfe** fehlen in B1–B7, ihr Bezug (B6 gegen 0) war schon einmal falsch, und die beiden Schwächen, die B1–B7
+nicht gefunden haben (REGEL0 nicht robust, Gegenwind 2025), fand erst die Prüfung je Tag mit Tagesblock-Rang. Was an B1–B7 gut ist — Wahl
+und ungesehene Bestätigung, Urteil auf unverzerrt — übernimmt MA1 als **Pflicht**; Jahre, je Asset und Spiegel bleiben sichtbar. Der ehrliche
+Preis ist das **Regime**: MA1 sperrt eine regimeabhängige Regel nicht, es zeigt sie — eine Hürde je Kalenderjahr (MA5, auch B1) hätte 2025
+aber ebenso wenig gefangen. Wer eine Notbremse für den klaren Fall will, wählt **MA5b**. **Was du merkst, heute: nichts.** Kein Code,
+Betrieb unverändert. Danach: Teil **(b)** (Niveau-Freigabe brutto).
+
+*Gegenprüfungen 14.12. eingearbeitet:* Messnorm als Regeln und Rechenweg statt „Fünftel im Querschnitt“ (Berichtigung 22 d, Modulkopf N) · zwei Bedeutungen von „Kern“ getrennt · Regime als Hauptschwäche von MA1 offen, F offen und Regime nicht vorab erkennbar (2.599) · B1 hat den Gegenwind 2025 nicht verhindert (2.688/2.694), REGEL0 bestand B1–B7 und war nicht robust (E-139/E-140) · MA5 strenger als B1 (Nullpunkt über 0), MA5b gebändert neu · Bezug: Nullpunkt ohne Untergrenze 0, sonst Niveau-Freigabe für Long (b) · Urteil auf unverzerrt, Wahl/ungesehene Bestätigung als Pflicht · L-2 als Vorläufer mit Mängeln (netto, Selbsttest ohne Ballung) · Kern „rechenbar“, Auflösung grob · seltene Regeln und Blockzählung als Nachteil · Regel 3 nur „nahe/Spannung“ (Lesart E-247), Fünftel-Sperre bei K · 30.10. als Lesart · Berührung E-247/E-253/R benannt.
+
+#### 27.24 Runde 2 — was Messnorm und Ausgangsbasis nicht sehen (Vorlage 14.12.2026, zweimal gegengeprüft)
+
+Deine Rückfrage 14.12.: *„ok M1 erscheint aus der Auswahl als besster weg - was mir hier fehlt wäre eine Alternative da wir aktuell davon
+ausgehen dass die Messnorm und die Ausgangsbasis der korrekte Ansatz ist - aber was wenn wir andere Ansätze dadurch nicht prüfen bzw.
+ausgeschlossen werden? Was sagst du als experte ?“*
+
+**In einem Satz:** wir verstecken bekannte Wirkungen verschiedener Art in alten Daten und zählen, wie oft die Messung sie findet — und wie
+oft sie etwas meldet, wo nichts ist. Das beantwortet die Hälfte *Messnorm*; die Hälfte *Ausgangsbasis* (welche Daten, welche Länge,
+welches Universum) prüft keine Messanlage — dafür steht unten eine eigene Folgefrage **(a2)**.
+
+*Begriffe:* **Sichtbarkeitskarte** — je Form und Größe einer Wirkung: wie oft findet die Anlage sie, wie oft meldet sie fälschlich etwas
+(Beispiel: *„Wirkung nur im Gegenwind, Größe +2 Pp Trefferquote: zu 40 % gefunden, 3 % Fehlalarm“*) · **still blind** — die Anlage sagt
+„trägt nicht“, obwohl sie die Wirkung gar nicht hätte sehen können (offen blind ist dagegen KEIN BEFUND — das meldet sie selbst) ·
+**Regeltyp** — eine Einordnung allein aus der Regeldefinition (etwa Richtung, Messfenster), die festlegt, welcher Maßstab urteilt ·
+**Treueprobe** — prüft, ob eine künstliche Welt die echten Daten nachbildet · **Holm** — hebt die Hürde an, wenn mehrere Tests laufen.
+
+*Was feststeht:*
+- **Die Messnorm meldet ihre Grenzen offen** — für die Formen, die eingepflanzt wurden (KEIN BEFUND, TRÄGT NICHT BIS X). Für Formen, die
+  nie eingepflanzt wurden, weiß niemand, ob sie sie sähe. Sie gilt als eher übervorsichtig (2.485: 1 von 100 Fehlalarmen bei 5 % Soll —
+  gemessen auf einer Kunstwelt, Querschnitt).
+- **Der Grundgedanke ist im Hebel-Pflichtablauf schon Pflicht** (`Regelwerk_Hebel_Bewertung_27_09.md`, Fassung 28.09.): Nullwelt durch
+  Zeitverschiebung, gemeinsam für Marktmerkmale (Schritt 12) · Positivkontrolle in eine **wirkungslose, zeitverschobene Kopie** (16) ·
+  Regeltest mit Zufallsmerkmalen und gepflanzter Wirkung vor der Verwendung (17) · Schritt 25: *„sonst ist trägt nicht ein Befund über die
+  Messform, nicht über den Beitrag“*. MA1 übernimmt davon den eigenen Selbsttest. **Neu wäre nur:** eine Karte über **mehrere Formen**
+  statt einer, und eine **Liste** der Maßstäbe.
+- **Einzelne Formen sind schon mit Fehlalarm und Fundquote geprüft:** gleichmäßige Verschiebung (2.204) · Ballung (Messplan R, `p83`:
+  Zufallsstunden 30 % Fehlalarm, Tagesblock-Rang 1 %, E-139) · Regime (E-151) · Regeltest (2.675). Eine **systematische** Karte fehlt.
+- **Belegte stille Blindstelle:** die Kombination als Kurvenmodell (K1 Schritt 2) fand eine Wirkung erst ab +0,16, gesucht waren
+  +0,03…+0,06 — *„trägt nicht“* war ein Befund über die Messform (2.677, Schritt 25).
+- **Künstliche Welten sind gefährlich:** eine war **sechsmal präziser** als die Wirklichkeit (2.212) — eine zu glatte Welt zeigt zu
+  **wenig** Blindstellen; der bessere Prüfstand sind die echten Daten, gemischt (2.213). `selbsttest_welt.py` verbietet darum, mit der
+  eigenen `pflanze` der Norm zu prüfen (*„prüft den Mechanismus mit sich selbst“*).
+- **Maßstäbe gibt es schon mehrere** — Stand nach Durchsicht, keine Inventur:
+
+| Maßstab | gebaut | geeicht (Fehlalarm + Fundquote) |
+|---|---|---|
+| Messnorm-Rechenweg im Querschnitt (Selbsttests über `messnorm_auswahl.pruefe_auswahl`) · `verbilligung` · Randmaßstab (`messnorm_rand.py`, 2.118) | ja | ja (2.204; 2.485 nur Fehlalarm) |
+| Hebel-Pflichtablauf (Fassung 28.09.) · Messplan R (`p83`) | ja | ja (Regeltest 2.675; Ballung E-139) |
+| synthetische Welten mit Treueprobe, Tor 1 (E-180–E-182; Trendfolge M-C: **trägt nicht**) | ja | ja |
+| B1–B7 des Hebelneubaus | ja | **nein** (keine Trennschärfe, kein Mindestumfang — Runde 1); gültig nur für ihre alten Befunde (R-R11) |
+| beschreibende Erfolgsmessung (E-170 F-A, `g18_m0_erfolgsmessung.py`) | Skript | beschreibend, kein Urteil |
+| Ereignis-Maßstab Spot Kern (E-242) · Paar-Nullwelt (E-243) · Bewährung im Betrieb (E-200 B) | nein (entschieden) | offen |
+| zeitliche Messnorm für Hebel-Regeln (MA1) | Vorläufer `p90`, `p83` | vorgeschlagen |
+
+*Die Formen, die MA1 still übersehen könnte* (Einschätzung; die Probe soll sie messen):
+
+| # | Form | warum | Stand | berührt |
+|---|---|---|---|---|
+| 1 | **Größe und Geometrie** | `barriere` zählt *Ziel vor Stop* (Code: *„blind fuer 'wieviel ist zu holen'“*): blind für die Größe **jenseits** des Ziels, für eine Wirkung bei **anderer** Ziel/Stop-Geometrie, und grob, weil Ja/Nein. *Nicht* blind für wenig Treffer mit großem Ziel — die Nullwelt rechnet mit derselben Zielregel¹ | als Auskunft teils abgedeckt (Pflichtablauf Schritte 4 und 14: Lift, Rand); Trailing bewusst draußen (2.656) | **(b)**, Führung/Ausstieg (E-224) |
+| 2 | **nur in einem Regime** | über das Fenster verdünnt | L2-a nicht entscheidbar — 72 Regimewechsel in 12 Jahren, Auflösung erst +3 Pp/Woche (E-151) | **F**, Datenmenge |
+| 3 | **Kombination** | messbar als eine Regel (2.121), aber das Kurvenmodell war zu grob (2.677); und Kombinationen aus **einzeln Verworfenen** entstehen nie (E-156, E-170 F-C). Dein Wort 27.09.: *„Das System basiert grundsätzlich darauf, dass ein Beitrag selbst schwach ist, aber in Kombination der Effekt stärker ist.“* | belegt still blind (2.677) | **K** |
+
+¹ *Berichtigt meine Antwort im Gespräch vom 14.12.*
+
+*Nicht in der Probe, weil keine stille Blindstelle der Messform:* **seltene Ereignisse** (Kaskaden, Termine) — unter 20 Blöcken meldet die
+Norm **offen** KEIN BEFUND; gepoolt kann es reichen (Termin ≤ 1 T: ≈ 71 Blöcke, Arm vorgemerkt, E-178); sonst nur mehr oder unabhängige
+Daten (E-200 A, Weg wie E-242) · **nicht-mechanische Ansätze** — „Signal“ erst, wenn sie als vorab feste Regel vorliegen; die langsame Lage
+ist heute Information (E-170 F-B); ob die Marktlage Regeln wählt, ist **F** · **kleinere Position bei schwächerem Beleg** — der gleiche
+Positionswert ist ein anpassbarer Startwert (E-44, zu R über E-249); eine Abstufung nach Beleg wäre eine Änderung der Stufen (E-223), keine
+Frage des Maßstabs.
+
+*Die Möglichkeiten zur Messform* (kombinierbar mit MA5b wie MA1; die Möglichkeiten aus Runde 1 gelten unverändert):
+- **MA6b — MA1, dazu eine Formenprobe im ohnehin nötigen Selbsttest, und die Maßstäbe als Register** — *neu eingebracht, Empfehlung.*
+  - **Formenprobe:** der Selbsttest, den MA1 vor dem ersten Blick ohnehin braucht, pflanzt nicht nur eine gleichmäßige Wirkung, sondern
+    auch die Formen **1–3** — **zweiseitig**: Fundquote je Form und Größe **und** Fehlalarm in Nullwelten, die die Struktur der Form tragen,
+    aber **anders gebaut sind als die eigene Nullwelt der Anlage** (sonst prüft sie sich selbst, wie die 30 % bei der Ballung zeigen).
+  - **Prüfstand:** echte Daten **vor dem 01.12.**, der echte Zusammenhang zerstört durch eine **gemeinsame, gepaarte Kalenderverschiebung**
+    (Schritt 12; Mindestabstand größer als Messfenster plus Block); die Formen baut ein **eigener Generator**, unabhängig von `messnorm`,
+    ihre wahre Größe wird nachgemessen. Die Ballung als vorab festgelegtes **Band von Mustern** (REGEL0-Muster vor dem 01.12. und
+    Extremfälle). Künstliche Welten nur, wo eine Form es verlangt (Regimelänge), mit Treueprobe. Scheitert die Treue: **abbrechen, nicht
+    nachkalibrieren** (2.212) — die Form bleibt in der Karte *ungeprüft*. Scheitert ein Lauf an **meinem** Parameterfehler: korrigieren,
+    wiederholen, berichten (deine Vorgabe 11.10.).
+  - **Vorab festgelegt:** die Einheit ist die der Zielgröße (bei `barriere` Δ-Trefferquote; Renditen wie REGEL0 ≈ 0,55 % werden umgerechnet);
+    gepflanzt als Kurve; **blind** = Fundquote unter 80 % bei der fachlich relevanten Größe; Fehlalarm-Soll aus der Stufung, mindestens
+    1.000 Ziehungen.
+  - **Register statt Handliste:** die Maßstäbe kommen als **erzeugtes Register** aus `bestand.py`, geprüft von `pruefe_pakete.py`, wie die
+    übrigen Register; Stand durch Inventur. Je Regel **ein** urteilender Maßstab; der **Regeltyp** wird verblindet bestimmt (Kennungen,
+    relative Zeit — E-200 A), vor jedem Blick committet, die Liste steht vor der ersten Hebel-Messung; ein neuer Maßstab gilt nie rückwirkend
+    für schon Gemessenes; die Liste ist abschließend bis zu einer Änderung per Vorlage und deinem Ja. B1–B7 stehen nur für die Gültigkeit
+    alter Befunde darin, nicht als urteilender Maßstab für neue Regeln.
+  - **Was mit Verworfenem geschieht:** zeigt die Karte eine Form als still blind, bekommt ein früheres „trägt nicht“ einen **Vermerk zum
+    Geltungsbereich** (*„schließt Form X bis Größe Y nicht ein“*, Muster E-200) — **nur**, wenn es mit demselben Rechenweg, derselben
+    Zielgröße und demselben Messfenster gefällt wurde; heute betrifft das wenige Hebel-Urteile (L-2, Messplan R). Kein Widerruf (R-R11).
+    Neu gemessen wird nur mit deinem eigenen Ja (Öffnung von E-156 wie E-179), nach Reproduktion (R-R11), auf Daten vor dem 01.12. verblindet;
+    auf der Prüfzeit nur der **eine** Bestätigungstest (E-200, Holm).
+  *Wirkung:* deine Frage bekommt für die Messform je Form eine gemessene Antwort; die Probe nutzt den Selbsttest, der ohnehin kommt; die
+  Maßstäbe werden sichtbar und bewacht. *Nachteil:* Rechenzeit — mindestens 1.000 Ziehungen je Form × Größe × Klasse × Richtung, auf echten
+  Daten mit Tagesblock: **Tage**, nur nach einer Vorprüfung (zum Vergleich: 2.485 brauchte für 100 Ziehungen auf Kunstwelten rund 1,1 h);
+  Reihenfolge erst zeitlicher Rechenweg, dann Probe, dann erste Messung — ein zusätzliches Arbeitspaket vor der ersten Hebel-Messung (Frist
+  und Kriterien von P3, E-206); nie vollständig — nicht gepflanzte Formen bleiben ungeprüft; zeigt die Karte, dass eine REGEL0-große Wirkung
+  auf dem Kern nicht sichtbar ist, berührt das auch **R**. *Für dich:* MA1 als Regel; jede Hebel-Messung sagt, welche Formen sie sehen kann;
+  zeigt die Probe eine Blindstelle, bekommst du eine Vorlage.
+- **MA6 — wie MA6b, aber eine eigene, breite Probe** über weitere Formen und alle Maßstäbe der Liste, unabhängig vom Selbsttest. *Wirkung:*
+  breiter. *Nachteil:* deutlich mehr Rechenzeit, für Formen, die offen KEIN BEFUND melden oder nicht zur Messform gehören (oben).
+- **MA6a — nur die Formenprobe, kein Register.** *Wirkung:* weniger Bauaufwand. *Nachteil:* neue Maßstäbe entstehen weiter verstreut,
+  ihr Status bleibt unklar (wie heute bei E-242/E-243).
+- **MA6c — nur das Register, keine Probe.** *Wirkung:* Ordnung ohne Rechenzeit. *Nachteil:* die Frage *„wird etwas ausgeschlossen?“*
+  bleibt unbeantwortet.
+
+*Die Hälfte Ausgangsbasis — eigene Folgefrage (a2), gleich nach dieser:* die bewussten Setzungen (*Lesart*, was damit ausgeschlossen sein
+kann) — nur **kostenfreie** Quellen, vor allem Kursdaten (E-155/E-156; Orderbuch, Liquidationen, bezahlte On-Chain fehlen) · **Universum**
+= Binance-Messbasis (11 von 31 Bestandswerten außerhalb, E-145) · **Datenlänge** ab etwa 2023 (REGEL0 hing am Datenbeginn, E-139) · Klasse
+Kern = **3 Assets** als Geltungsbereich (Auflösung ≈ 0,6–1,0 Pp in Rendite) · **Kosten 0** (Regel 2, gewollt) · Short gespiegelt nur im
+Prüfmaßstab (*„schnellere Fälle“* ist Annahme, E-253). Vorschlag für (a2): **MA7 „Basis-Gegenprobe“** — jedes Hebel-Urteil zusätzlich auf
+einer **vorab festgelegten zweiten Basis**, wo die Daten es tragen (längere Historie für den Kern; `bewegung_r` oder MFE neben `barriere`),
+**nur als Pflichtauskunft, nie als Hürde**; die Setzungen bei jeder neuen freien Quelle neu vorlegen, auch vorwärts (etwa ein freier
+Liquidationsstrom, nach robots.txt und Bedingungen). *Wirkung:* eine Abhängigkeit von der Basis wird sichtbar, bevor sie schadet — E-139
+fand sie erst hinterher. *Nachteil:* mehr Läufe; Mehrfachtesten bleibt nur gebannt, solange es Auskunft bleibt. Ich lege (a2) mit allen
+Möglichkeiten vor, sobald (a) entschieden ist.
+
+*Meine Empfehlung für (a):* **MA6b.** Deine Frage trifft: die Messnorm prüft, ob **wir uns täuschen**, nicht, ob **sie uns etwas
+vorenthält** — und dass das passiert, ist belegt (2.677). MA6b misst genau die Formen, die still durchfallen können, im Selbsttest, der
+ohnehin kommt, und macht die Maßstäbe zu einem bewachten Register. Die breite Probe (MA6) kostet Tage für Formen, die die Norm ohnehin offen
+meldet. **Was du merkst, heute: nichts** — kein Code, keine Messung in P2 (E-216), Betrieb unverändert.
+
+*Gegenprüfungen 14.12. eingearbeitet (Runde 2):* Ausgangsbasis als eigene Folgefrage (a2) mit MA7 · Maßstäbe mit Status gebaut/geeicht, B1–B7 nicht geeicht, nur für alte Befunde · Vorläufer im Hebel-Pflichtablauf (Schritte 12, 16, 17, 25) — neu nur Karte über mehrere Formen und Register · Kombination belegt still blind (2.677) · Kunstwelt-Gefahr 2.212/2.213, eigener Generator, Prüfstand echte Daten vor 01.12. · zweiseitig (Fehlalarm in anders gebauten Nullwelten) · seltene Ereignisse offen KEIN BEFUND, nicht in der Probe (E-178 gepoolt ≈ 71 Blöcke) · nicht-mechanisch: F offen · Positionsgröße Startwert (E-44, E-249) · Vermerk nur bei gleichem Rechenweg, kein Widerruf · Regeltyp verblindet und committet · Register aus bestand.py · Aufwand Tage, Vorprüfung, R und E-206 berührt · MA6b schlank neu, MA6c · `barriere`-Berichtigung meiner Gesprächsantwort.
+
+**Entschieden 14.12.2026 (a):** *„MA6b“* — Messnorm-Regeln mit Nullwelt in der Zeit (Bezug der Nullpunkt ohne Untergrenze 0, ungesehene Bestätigung und Urteil auf unverzerrt Pflicht), dazu die Formenprobe 1–3 im Selbsttest (zweiseitig, echte Daten vor dem 01.12.) und die Maßstäbe als Register → **E-257**. MA5b ist nicht beschlossen. Weiter mit **(a2) Ausgangsbasis**, danach **(b)**.
+
+### 27.25 Gemeinsame Frage Hebel Long + Short, Teil (a2): die Ausgangsbasis — wie wird verhindert, dass ein Urteil am Datenbeginn hängt? (Vorlage 15.12.2026, zweimal gegengeprüft; **entschieden: MB6 → E-258**)
+
+**Worum es geht:** E-257 legt fest, **wie** eine Hebel-Regel geprüft wird. Offen ist die andere Hälfte deiner Rückfrage vom 14.12.
+(*„… da wir aktuell davon ausgehen dass die Messnorm und die Ausgangsbasis der korrekte Ansatz ist …“*): **worauf** gemessen wird. Ich habe
+die Setzungen der Ausgangsbasis durchgesehen (Tabelle unten). Eine davon hat nachweislich schon ein Ergebnis gemacht: der **Datenbeginn**.
+Darum geht es in dieser Frage. Die Pflichtauskünfte zur Zielgröße und zur handelbaren Menge folgen als eigene kurze Frage **(a3)**.
+
+**In einem Satz:** eine Regel darf nur rechnen, was sie aus einem fest bemessenen Rückblick kennt — und eine schnelle Probe zeigt vor jeder
+Messung, ob ihre Signale gleich bleiben, wenn die Daten früher oder später beginnen.
+
+*Begriffe:* **Setzung** — eine bewusste Festlegung, gewählt, nicht gemessen · **Datenbeginn** — ab wann die Kursreihe eines Assets in unserer
+Datei steht (nicht, ab wann es gehandelt wird) · **Reife-Regel** — bei REGEL0 zählt ein Asset erst ein Jahr nach der ersten Zeile seiner
+Datei mit · **Rückblick** — wie weit eine Regel in die Vergangenheit schaut (etwa ein Jahr für die Reife, einige Wochen für einen RSI) ·
+**Wahl-/Urteilsfenster** — 2023 wird gewählt, ab 2024 geurteilt · **Kern** BTC/ETH/SOL, **gepoolt** alle übrigen Kryptowerte zusammen.
+
+*Was feststeht (Fakten):*
+- **Der Datenbeginn hat schon einmal ein Ergebnis gemacht.** Dieselbe REGEL0, dasselbe Urteilsfenster 2024-01 bis 2026-08, derselbe
+  Lernbeginn 2023-01 — nur die Kursreihen beginnen früher (ab 2019, „Lauf A“): **−0,34 %** statt **+0,15 %** je Handel, beides netto nach
+  0,48 % Kosten; nur 37,5 % gleiche Einstiege (E-136). Schon das Plus war nicht von null zu trennen (Band −0,23 bis +0,59 %, E-138). Ursache:
+  die Reife-Regel zählte ab der ersten Zeile der Datei, und die Datei begann mit den Terminmarktdaten (2021-12; BTC, BNB, SOL, AVAX, XLM erst
+  2023-09, E-138) — sie bestimmte, wer mitmacht (E-139: allein 99,9 % der Referenz). In Lauf A ist jeder Wert reif, sobald er ein Jahr bei
+  Binance gehandelt wurde — dort hat REGEL0 **keinen** Vorsprung (E-157). Entdeckt wurde das **hinterher**.
+- **Messplan R hat sechs Datenbeginne gerechnet** (2019-06 bis 2023-01): die Einstiege ab 2019-06, 2020-06, 2021-06 und 2021-12 sind
+  **byteweise gleich**; erst 2022-06 und 2023-01 weichen ab (`data/_hist/einstiege_R1_*.csv`, heute nachgesehen). Ein Vergleich nur
+  früher Beginne hätte REGEL0 also durchgelassen — gefunden wurde der Fall durch den Vergleich **„Beginn wie in der Messbasis“ gegen „echter
+  Handelsbeginn“**.
+- **Die Daten:**
+  - Stunden-Messbasis `data/stundenkurse.db` und die lange Reihe `data/_hist/stundenkurse.db` haben **dieselben 116 Symbole**; bei **93**
+    beginnt die lange Reihe früher, vor 2022 bei **54** (BTC, ETH ab 2019-06, SOL ab 2020-08). Alle 116 werden noch gehandelt.
+  - **Eingestellte Werte:** `data/eingestellt_historie.db`, **143 Symbole stündlich 2021-12 bis 2026-08** (Marke `_nur_messbasis`). Vor
+    2021-12 gibt es keine.
+  - **SOL** steht in der Stunden-Messbasis erst ab 2023-09 — für die Wahl 2023 auf dem Kern fehlt es dort (in der langen Reihe ab 2020-08).
+  - **Alle Ablagen enden 2026-08/09.** Für ein Urteil bis 30.11. muss ohnehin nachgeladen werden (Download, dein Ja).
+- **Am Notebook** läuft eine rollierende Betriebskopie (500 Tage, deine Vorgabe 20.09.: *„die Trennung ist erforderlich“*); die Regel
+  *Betrieb und Messung dieselbe Grundgesamtheit* besteht seit 20.09. (CLAUDE.md).
+- **Deine Vorgaben zur Zeit:** Wahl 2023, Urteil ab 2024, ältere Jahre nur Auskunft und nie zum Auffüllen (29.09., 08.10.); Epochen getrennt
+  zeigen, kein gleiches Ergebnis erwarten (30.10.). Ab 01.12.2026 Prüfzeit, nur der eine Bestätigungstest (E-200).
+
+*Die Setzungen der Hebel-Messung im Überblick* (Spalte 3 ist Lesart):
+
+| # | Setzung heute | was verborgen bleiben kann | wohin |
+|---|---|---|---|
+| S1 | **Datenbeginn** je Symbol = erste Zeile der Datei | Regel hängt an der Datei statt am Markt (E-136/E-139) | **diese Frage (a2)** |
+| S2 | **Zielgröße** `barriere` (Ziel vor Stop, Ja/Nein) | wie viel zu holen ist (Code: *„blind fuer 'wieviel ist zu holen'“*) | **(a3)** Pflichtauskunft |
+| S3 | **Universum gepoolt** = Binance-Messbasis samt eingestellten Werten | wie es auf deiner Hebel-Liste aussieht (Auswahl trägt selbst, 2.700) | **(a3)** Pflichtauskunft |
+| S4 | **Kursquelle** Binance, **Handelsplatz** Bitpanda | Abweichung bei Dochten (Stop, Liquidation) | Fakt: Bitpanda-Kurse seit 29.11. im Kursjob (E-207; 15 min, ohne Hoch/Tief; bleibt nur, solange das Kürzen K5 aus ist) |
+| S5 | **Stundenkerzen**; Ziel und Stop in derselben Stunde | Reihenfolge in der Stunde unbekannt | **(a3)** — heute gilt im Code schon *„der STOP als zuerst erreicht“* (`agent/szenario_fakten.py`) |
+| S6 | **welche Ablage** die Hebel-Messbasis in P3 ist (`stundenkurse.db`, `eingestellt_historie.db`, `stundenkurse_alle.db`, `_hist`) | eine andere Grundgesamtheit als im Betrieb | **Bau P3**, nach der Grundgesamtheits-Regel |
+| S7 | **bleiben unverändert:** Epoche (Wahl 2023/Urteil 2024) · nur kostenfreie Quellen (Weg vorwärts: Liquidationen mitschreiben, W-XVI K4, offen) · Kosten 0 samt Finanzierung, Funding, Spread (Regel 2) · Messfenster je Regel (E-225) · Spotkurse · Kern = 3 Assets (E-222) · Short nur im Prüfmaßstab gespiegelt (E-253) | — | stehen; Gründe ins Register |
+
+*Die Möglichkeiten für S1:*
+- **MB6 — Bauregel mit Deckungsprüfung und Invarianzprobe** — *neu eingebracht, Empfehlung.*
+  - **Bauregel:** jede Regel nennt im Messplan ihren **Rückblick L** (endlich). Reife und Alter zählen ab dem **echten Handelsbeginn** (erster
+    Monat bei Binance; wo die Daten das nicht hergeben, ab einem festen Kalenderdatum), nie ab der ersten Zeile einer Datei. Größen mit
+    unbegrenzter Erinnerung (EMA, RSI nach Wilder) bekommen ein festes Einschwingfenster.
+  - **Deckungsprüfung:** für jedes Symbol muss die Reihe mindestens L vor dem Wahlbeginn anfangen — sonst wird nachgeladen oder der Zeitraum
+    ausdrücklich ausgenommen und genannt. Am Notebook muss die Betriebskopie L je Symbol decken (500 Tage reichen bei L ≤ rund ein Jahr).
+  - **Invarianzprobe vor der Messung:** die Regel läuft zweimal — Datenbeginn **wie in Messbasis und Betrieb** gegen **echter Handelsbeginn**
+    (lange Reihe), gleiche Symbole, gleiche Fenster. Verlangt sind **bitgleiche Signale** in Wahl- und Urteilsfenster. Ausgegeben werden nur
+    Gleichheitsmaße (Anteil gleich, Zahl, Prüfsumme), keine Signallisten mit Datum (E-200 A), nur Daten vor 01.12. Rechenzeit: Minuten.
+  - **Was eine Abweichung heißt:** die Regel ist **nicht fertig gebaut** (sie hängt an der Datei) oder ihr fehlt Vorlauf — beides wird vor der
+    Messung behoben. Die Probe sieht keine Ergebnisse an; sie ist eine Bau-Prüfung wie ein Test, kein zweites Urteil über den Ertrag.
+  *Wirkung:* trifft den Fall E-139 an der Ursache — auf REGEL0 angewandt ergibt die Bauregel genau Lauf A; billig; kein zweiter Urteiler
+  neben „je Regel **ein** urteilender Maßstab“ (E-257). *Nachteil:* für gepoolt gibt es vor 2021-12 keine eingestellten Werte — die Probe
+  prüft dort den Bau, nicht die Überlebensfrage; der echte Handelsbeginn ist bei Werten, die vor 2019-06 bzw. 2021-12 starteten, nur nach
+  unten begrenzt bekannt (für L bis rund 13 Monate reicht das); Nachladen ist ein Download mit deinem Ja; die Probe prüft nur den Datenbeginn,
+  nicht Universum oder Zielgröße.
+- **MB7 — nur Kürzungsprobe:** auf der vorhandenen Messbasis den Datenbeginn je Symbol **später** setzen und die Signale vergleichen.
+  *Wirkung:* kein Download, eingestellte Werte sind dabei. *Nachteil:* kaum Spielraum — die Messbasis beginnt 2021-12, bei Wahl 2023 und L = 1 Jahr
+  bleibt rund ein Monat; Werte, deren Datei zu spät beginnt (SOL 2023-09), erkennt erst eine Deckungsprüfung — ohne sie bliebe der
+  REGEL0-Fall unentdeckt.
+- **MB8 — Daten statt Regel:** die Messbasis einmal auf den echten Handelsbeginn verlängern, wie Lauf A. *Wirkung:* das Problem verschwindet
+  an der Quelle. *Nachteil:* Download; ein Riegel ist nötig, damit alte Jahre nicht ins Urteil rutschen; für den Betrieb am NB ist nichts
+  gelöst; eine Regel mit unbegrenzter Erinnerung hinge dann am neuen Beginn.
+- **MB9 — nur Bauregel, im Code geprüft** (ein Prüfpaket sucht, ob eine Regel die erste Zeile oder den Reihenbeginn liest). *Wirkung:* am
+  billigsten. *Nachteil:* nur so gut wie die Suche; indirekte Abhängigkeiten (Normal, Trainingsmenge, Schrumpfung über den Querschnitt — bei
+  REGEL0 alle beteiligt, E-138) findet sie nicht.
+- **MB1 — zweite Basis als Gegenmessung** (MA7 aus Runde 2): die ganze Messung samt Nullwelt zusätzlich ab dem echten Handelsbeginn, als
+  Auskunft. *Wirkung:* zeigt auch Ertragsunterschiede. *Nachteil:* doppelte Messzeit — Tage; bei gleichen Signalen gleiches Ergebnis, also
+  kaum mehr als MB6; für gepoolt ohne eingestellte Werte vor 2021-12.
+- **MB5 — Datenbeginn als Ertragshürde** (wie Messplan R): eine Regel trägt nur, wenn sie auf allen Datenbeginnen trägt. *Wirkung:* am
+  strengsten. *Nachteil:* zweiter Urteiler, mehr Tests senken die Fundquote, Tage Rechenzeit. *Lesart:* dein Einwand vom 30.10. (kein gleiches
+  Ergebnis über Epochen erwarten) trifft hier nicht — es ist dasselbe Urteilsfenster, eine Abweichung kommt aus der Konstruktion.
+- **MB1h — wie MB1, eine Abweichung hält die Regel bis zu deinem Entscheid an.** *Wirkung:* du entscheidest jeden Fall. *Nachteil:* eine
+  Hürde durch dich ohne festen Maßstab. *Lesart:* im einzigen Vorfall hast du die Mails weiterlaufen lassen (E-140 C), zugleich aber
+  *„nicht geeignet“* festgehalten — ein Beleg für deine Haltung im Einzelfall ist das nicht.
+- **MB3 — nur festschreiben** (Register), keine Probe. *Wirkung:* Ordnung ohne Aufwand. *Nachteil:* E-139 würde wieder hinterher entdeckt.
+- **MB4 — Setzungen einzeln neu vorlegen.** *Wirkung:* jede wird bewusst bestätigt. *Nachteil:* öffnet stehende Entscheidungen ohne neue
+  Information; keine zeigt, ob ein Urteil an ihr hängt.
+- **MB0 — zurückstellen bis P3.** *Wirkung:* keine Festlegung jetzt. *Nachteil:* P3 startet ohne Vorgabe; die Basis könnte passend zum
+  Ergebnis gewählt werden.
+
+*In jeder Möglichkeit außer MB0:* die Setzungen S1–S7 kommen als eigener Abschnitt (kein Maßstab) ins Register aus E-257 und werden bei jeder
+neuen freien Quelle neu vorgelegt.
+
+*Was keine Möglichkeit löst:* eingestellte Werte vor 2021-12; fehlende Datenarten (nur über neue freie Quellen); Werte außerhalb der
+Binance-Messbasis (11 von 31 Bestandswerten, E-145); ein Markt, der sich nach 2026 wieder ändert.
+
+*Berührt:* **R** (die Bauregel auf REGEL0 ergibt Lauf A, ohne Vorsprung) · **E-257** (Register; die Probe kommt vor die Formenprobe, Arbeitspaket
+P3) · **(a3)** Pflichtauskünfte, folgt · **(b)** Niveau · **E-206** Frist und Kriterien von P3 · **E-247** (SOL fehlt in der Wahl 2023 der
+Messbasis — Blockzahl des Kerns).
+
+*Meine Empfehlung:* **MB6.** Der belegte Fall war eine Konstruktionsfrage, keine Marktfrage. Die Bauregel beseitigt die Ursache, die
+Deckungsprüfung die Datenlücke, die Probe weist beides in Minuten nach — ohne zweiten Urteiler und ohne Tage Rechenzeit. MB7 hat kaum
+Spielraum und braucht die Deckungsprüfung ohnehin, MB9 findet nur einen Teil.
+**Was du merkst, heute: nichts** — kein Code, keine Messung in P2 (E-216), Betrieb unverändert.
+
+*Gegenprüfungen 15.12. eingearbeitet:* Frage auf den Datenbeginn eingegrenzt, Zielgröße/handelbare Menge/Stunden-Reihenfolge nach (a3) · E-136-Zahlen als netto gekennzeichnet, E-138-Band · R1-Einstiege 2019-06 bis 2021-12 byteweise gleich → Pflichtarm „Beginn wie Messbasis und Betrieb“ · Schwelle bitgleich, endlicher Rückblick L, Einschwingfenster, Deckungsprüfung statt Fehlalarm aus Datenlücke · 116/93/54 Symbole, eingestellte Werte 2021-12 bis 2026-08 (143), SOL in der Messbasis erst 2023-09, alle Ablagen enden 2026-08/09 · S9 „Datenbeginn wie Desktop“ ersetzt durch Deckung des Rückblicks am NB · `messe_grundgesamtheit.py` gestrichen · S3 mit Gegenbefund 2.700 · Stop zuerst besteht schon · MB7, MB8, MB9 neu, MB1h als Lesart · nur Gleichheitsmaße (E-200 A).
+
+**Entschieden 15.12.2026 (a2):** *„ja MB6 - mit erneuter Prüfung ob dies die beste Wahl ist oder optimiert werden kann .“* → **E-258**. Die erneute Prüfung bestätigt MB6 als beste der Möglichkeiten; drei Berichtigungen (Ankermenge der Nullwelt, 500 Tage nur für die tägliche Datei, `erster_monat` abgeschnitten) stehen in E-258, dazu als **Vorschlag** (gilt für den Bau in P3, solange du nicht widersprichst) elf Punkte der Ausgestaltung; O5 ist als Berichtigung B4 geführt (Einschwingfenster als abgeschnittener Kern, damit „bitgleich“ erreichbar ist). Eine Erweiterung des Umfangs — **O2 Vorgriffs-Arm** (Daten auch am Ende kürzen) — wird eigens vorgelegt. Danach **(a3)**, dann **(b)**.
+
+**Nachtrag 15.12.2026, O2:** *„Ja, O2 aufnehmen“* — die Invarianzprobe kürzt an 20–50 Zeitpunkten auch das **Datenende**; das Signal muss bitgleich bleiben (Vorgriffs-Arm, in E-258 nachgetragen). Weiter mit **(a3)**, dann **(b)**.
