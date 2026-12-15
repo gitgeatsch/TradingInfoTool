@@ -603,6 +603,7 @@ längeren Punkt behandeln – aktuell sind es nicht so viele Assets mit Hebelsch
 - **Nachtrag 02.10. (Teil 0, 2.708):** Die Regel aus F-a ist in **4 von 4** Mengen erfüllt (3 bitgleich, unverzerrt:3 98,7 %, Betriebsreferenz bitgleich).
   Damit gilt **REGEL0.1** (kausale Schrumpfung aus dem Vormonat) als Fassung für den Betrieb. Das ist **keine neue Nutzerentscheidung**, sondern die Folge der vorab
   festgelegten Regel.
+*(Hebel-Liste neben dem Urteil: **E-260** (HL5) — die F-d-Liste vom NB wird als Auskunft neben dem Hebel-Urteil ausgewertet, mit Zufallslisten; ab 03.10. die jeweils gültige Liste aus `hebel_schalter`.)*
 
 # E-46 · S7-4: die REGEL0 in der Mail, der alte Hebelweg aus (Nutzer 03.10.2026)
 
@@ -613,6 +614,7 @@ prüfen und gegenprüfen"*.
 - **D3:** **kein** Kommentar der LLM-Rollen in dieser Fassung (F2 kommt in der zweiten).
 - **D4:** **Testwoche** bis 10.10. als Vermerk in Betreff und Text (E-43). **O18** behoben: Die Migration der Hebel-Schalter läuft nur einmal, ohne Eintrag gilt *aus*.
 - Mit S7-4 gilt F1 vollständig: **Neue Hebel-Einstiege kommen nur noch aus der REGEL0.** Schalter `alter_hebelweg_aus` in `Basisinfos/regel0_betrieb.yaml`.
+*(Hebel-Liste: **E-260** (HL5) — die stille Migration der Schalter bis 03.10. (O18) begründet den Vermerk „rückschauverzerrt“ für die Zeit davor mit.)*
 
 ---
 
@@ -3653,6 +3655,7 @@ Schritt: **N, Frage 5.**
 *(Gestalt der Messnorm für Hebel-Regeln: **E-257** — Messnorm-Regeln mit Nullwelt in der Zeit, Formenprobe im Selbsttest, Maßstäbe als Register (MA6b); Prüfmaßstab bleibt die Messnorm.)*
 *(H15 für gehaltene Short-Positionen: **E-255** — dieselbe Ausnahme vom Ausgabeort wie E-248, auf Short erstreckt; keine weitere (HS1).)*
 *(Muss/Soll/Kann der Zeile Hebel Short: **E-256** — alles Muss samt Richtungsschalter (SH1); Ausführbarkeit bleibt eigene Angabe.)*
+*(Für die Hebel-Zellen ergänzt durch **E-262** (NF1): „Signal“ verlangt dort neben dem Tragen nach Messnorm eine Niveau-Freigabe brutto — Ergebnis je Handel in ATR im Schnitt über null.)*
 
 # E-224 · N Frage 5: „Meiden“ ist eigene Handlungsphase vor dem Einstieg (M1) (06.12.2026)
 
@@ -3709,6 +3712,7 @@ Nicht gewählt: HZ2 Messfenster fest 24 h · HZ3 Messfenster und Haltedauer fest
 *(Zeile Hebel Short, **E-256**: ATR-Stufe für Short (Liquidation über dem Kurs) als Teil jeder Short-Einstiegsregel ist Muss; ihre Werte sind Messung.)*
 *(Prüfmaßstab einer Hebel-Zelle mit Messfenster je Regel: Gestalt festgelegt in **E-257** (Messnorm in der Zeit).)*
 *(Neben dem Messfenster nennt jede Hebel-Regel nach **E-258** ihren Rückblick L — wie weit sie zurückschaut; er bestimmt Deckungsprüfung und Invarianzprobe.)*
+*(Größe neben dem Urteil: **E-259** (ZA1) — MAE im Messfenster ist nicht das Risiko über die Haltedauer; als Pflichtauskunft ausgewiesen, mit diesem Vorbehalt.)*
 
 # E-226 · N Frage 7: Spot Kern — Sparplan bleibt Grundlinie, am Boden zusätzlich investieren (K2, Lesart); Einstiegszelle „gewichteter Kauf am Boden“ (07.12.2026)
 
@@ -4580,6 +4584,7 @@ Zellen** (Zeile Spot Kern zuerst); Frage 10 später.
 *(Bilanz der Episoden: Muss, **E-245**.)*
 *(Die Zonen-Episode für „bereithalten“ legt **E-246** fest; die Episodendefinition der Paar-Nullwelt („eine Bestätigung je Episode“) bleibt hier offen und ist davon getrennt.)*
 *(Ins Maßstab-Register nach **E-257** — Status „entschieden, nicht gebaut“; Nullwelt und Selbsttest offen.)*
+*(Dieselbe Form für den Hebel: **E-262** (NF1) — der Vorsprung urteilt, das Niveau brutto gibt als Punktwert frei.)*
 
 # E-244 · N Zellen füllen, Frage 20 a: Ziel-Stufe „Signal (Ereignis)“ für alle fünf Hinweis-Gruppen der Zeile Spot Kern (ZS1) (11.12.2026)
 
@@ -4748,6 +4753,7 @@ Rückstand; Meiden als Folgerung gekennzeichnet. Rückverweise in E-196, E-199, 
 *(Prüfmaßstab Hebel Short: **E-253** — derselbe wie hier, gespiegelt; ändert er sich hier, folgt Short mit. Gemeinsame Frage (a) Messnorm oder B1–B7, (b) Niveau brutto — vorgemerkt nach 22 f, berührt diese Entscheidung.)*
 *(Gemeinsame Frage (a) entschieden: **E-257** (MA6b) — „Prüfmaßstab ist die Messnorm“ gilt hier in der Gestalt Messnorm in der Zeit; „der Kern erreicht die Blockzahl“ setzt sie voraus.)*
 *(Nach **E-258**: SOL steht in der Stunden-Messbasis erst ab 2023-09 — für die Wahl 2023 auf dem Kern ist Deckung nötig (Nachladen), sonst fehlt der Zeitraum ausdrücklich; berührt die Blockzahl.)*
+*(Teil (b) entschieden: **E-262** (NF1) — eine Zelle wird Signal, wenn die Regel trägt **und** das Niveau brutto freigibt.)*
 
 # E-248 · N Zellen füllen, Frage 21 b: H15-Hebelführung bleibt eigene Mail (Ausnahme vom Ausgabeort), die 72-h-Erinnerung geht mit der 24-h-Erinnerung zu R (AG5) (13.12.2026)
 
@@ -4860,6 +4866,8 @@ H15-Ausnahme dort gilt) und der Ort der fertigen Liste.
 
 *(Zeile Hebel Short: Klassen **E-250** — Kern · gepoolt (KS1).)*
 *(Richtungsschalter und Muss/Soll/Kann der Zeile Hebel Short: **E-256** — alles Muss, dieselben Plätze mit Richtung (SH1).)*
+*(Größe neben dem Urteil: **E-259** (ZA1) — das Risiko über die Haltedauer deckt die ATR-Stufe, nicht die MAE-Auskunft im Messfenster.)*
+*(Erfolgsmessung: **E-262** (NF1) — die Niveau-Freigabe brutto ist ein Schritt der Erfolgsmessung (Ebene B) vor der Freischaltung.)*
 
 # E-250 · N Zellen füllen, Frage 22 a: Zeile Hebel Short gilt für Kern BTC/ETH/SOL · Altcoins gepoolt, wie Hebel Long (KS1) (13.12.2026)
 
@@ -4935,6 +4943,7 @@ ATR-Stufe „auf der Hebel-Geometrie“ · Zuordnung als übertragene Lesart · 
 *(22 c entschieden: **E-252** — CS3, wie am 05.08.: mitschreiben, keine Mail, Anzeige nur auf Abruf.)*
 *(22 d: **E-253** — Symmetrie entschieden; der Nullpunkt geht in die gemeinsame Frage; „negative Short-Drift“ gilt nur für die alte Tagesgeometrie (2.435-richtung) — auf der Hebel-Geometrie ist sie rechnerisch positiv (Spiegel von 2.597).)*
 *(22 e/f entschieden: **E-255** (HS1), **E-256** (SH1, alles Muss) — Ziel „Signal“ und Einstufung sind getrennt geblieben.)*
+*(Teil (b) entschieden: **E-262** (NF1) — auch Short braucht neben dem Tragen die Niveau-Freigabe brutto, in Positionsrichtung gerechnet.)*
 
 # E-252 · N Zellen füllen, Frage 22 c: solange Short nicht ausführbar ist, wird ein Short-Eintrag mitgeschrieben, nicht gemailt, nur auf Abruf angezeigt — wie am 05.08. (CS3) (14.12.2026)
 
@@ -5041,6 +5050,10 @@ Ja“ gestrichen · Rückverweis E-247 mit gemeinsamer Frage · Nachteile PS3/PS
 *(22 f entschieden: **E-256** — ATR-Stufe für Short ist Muss; die gemeinsame Frage Hebel Long + Short ist damit fällig.)*
 *(Gemeinsame Frage (a) entschieden: **E-257** (MA6b). **Berichtigung:** „die Messnorm vergleicht Fünftel im Querschnitt“ beschreibt nur ihren Rechenweg; für Hebel-Regeln gilt die Messnorm in der Zeit. „Nie unter null (`max(0, nullpunkt)`)“ gilt für Hebel-Regeln nicht mehr — Bezug ist der Nullpunkt ohne Untergrenze 0. Die Spannung zu Regel 3 betrifft nur Querschnitts-Fünftel (K). Ort der Short-Sperre im zeitlichen Rechenweg: Bau P3, offen. Offen: (a2) Ausgangsbasis, (b) Niveau.)*
 *(Die Bau-Prüfung des Datenbeginns nach **E-258** gilt für Short-Regeln ebenso.)*
+*(Größe neben dem Urteil: **E-259** (ZA1) — MFE/MAE in ATR samt Nullwelt als Pflichtauskunft, für Short in Positionsrichtung gespiegelt (Lesart).)*
+*(Hebel-Liste: **E-260** (HL5) — für Short offen: Ziehungsmenge der Zufallslisten (der Endpunkt liefert nur Long) und ob derselbe Schalter je Asset auch für Short gilt.)*
+*(Gleiche Stunde: **E-261** (SZ1) — „Stop zuerst“ mit d je Arm und Grenzen; für Short in Positionsrichtung gespiegelt (`ausgaenge` mit `runter`).)*
+*(Niveau-Freigabe: **E-262** (NF1) — auch für Short, Ergebnis je Handel in Positionsrichtung.)*
 
 
 # E-254 · Zwischenschritt: der Bitpanda-MCP-Server („Plugin für Claude“) bringt dem System keinen Nutzen; Nebenfund nach 22 e (BM1) (14.12.2026)
@@ -5067,6 +5080,7 @@ Abgleich Hebel-Liste · Abgrenzung zu CS5.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **22 e** (H15 für Short).
 
 *(22 e entschieden: **E-255** — der Nebenfund steht dort als Bauhinweis (b), nur Statusseite/Log.)*
+*(Der Nebenfund wird in **E-260** (HL5) zur Ziehungsmenge der Zufallslisten — „mit Hebel handelbar“; bis dahin die heute gehandelten gepoolten Werte.)*
 
 # E-255 · N Zellen füllen, Frage 22 e: die H15-Ausnahme (eigene Mail) gilt auch für eine gehaltene Short-Position (HS1) (14.12.2026)
 
@@ -5157,6 +5171,7 @@ Vorlage (Hebel-Schalter je Richtung, Hebel-Trades in EUR, Nachteile SH3/SH0) · 
 **Kein Code geändert. Betrieb unverändert.** Damit sind die **Fragen des Füllens der Zeile Hebel Short** (22 a–22 f: E-250 bis E-253, E-255,
 E-256) entschieden. **Offen bleiben** die vorgemerkte gemeinsame Frage Hebel Long + Short (E-253), R, K, F, die Zeile Spot Alt, Frage 10
 Spot Kern samt §27.20 Teil B und der Ort der fertigen Liste.
+*(Erfolgsmessung Short: **E-262** (NF1) — Niveau-Freigabe brutto wie bei Long, in Positionsrichtung.)*
 
 
 # E-257 · Gemeinsame Frage Hebel Long + Short, Teil (a): Messnorm-Regeln mit Nullwelt in der Zeit, dazu eine Formenprobe im Selbsttest und die Maßstäbe als Register (MA6b) (14.12.2026)
@@ -5235,6 +5250,10 @@ sieht“, Aufwand, Blockzählung, Short-Sperre, seltene Regeln, Kern rechenbar, 
 22 d · Rückverweise E-170, E-179, E-206 ergänzt, E-156/E-200 präzisiert.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **(a2) Ausgangsbasis**, danach **(b)**.
 *(Teil (a2) entschieden: **E-258** (MB6) — Datenbeginn durch Bauregel, Deckungsprüfung und Invarianzprobe; Setzungen S1–S7 als eigener Abschnitt ins Register; Berichtigung B1: hängt die Ankermenge der Nullwelt in der Zeit am Datenbeginn, verschiebt sich der Nullpunkt bei gleichen Signalen — Abhilfe O1 (Ausgestaltung, Vorschlag); Reihenfolge vor der Formenprobe ebenso Vorschlag (O12).)*
+*(Teil (a3) 26 a entschieden: **E-259** (ZA1) — MFE/MAE in ATR samt Nullwelt, Zeit bis MFE, Prozent nur Regel, als Pflichtauskunft neben den bestehenden; kein Band, kein zweiter Urteiler; Hinweis auf Form 1, kein Ersatz.)*
+*(Teil (a3) 26 b entschieden: **E-260** (HL5) — Auswertung auf der NB-Liste mit Zufallslisten als weitere Auskunft neben dem Urteil; kein zweiter Urteiler.)*
+*(Teil (a3) 26 c entschieden: **E-261** (SZ1) — „Stop zuerst“ urteilt; d je Arm und Grenzen [V − d_N, V + d_R] daneben; ein Kippen gibt einen Vermerk und eine Vorlage, kein zweiter Urteiler; das Band wird dafür zweimal mit den Ausgängen je Handel ausgewertet.)*
+*(Teil (b) entschieden: **E-262** (NF1) — Niveau-Freigabe brutto als Punktwert: Ergebnis je Handel in ATR ohne Hebel im Schnitt über null; im Maßstab-Register als Freigabe, nicht als zweiter Urteiler; der Nullpunkt bleibt ohne Untergrenze.)*
 
 
 # E-258 · Gemeinsame Frage Hebel Long + Short, Teil (a2): der Datenbeginn wird durch Bauregel, Deckungsprüfung und Invarianzprobe abgesichert (MB6) (15.12.2026)
@@ -5336,3 +5355,244 @@ Vorschlag · O5 als Berichtigung B4 · O8 auf vorhandenes Werkzeug und nur bei g
 als Lesart, Menge bestand · Deckung BTC/ETH/SOL genauer · Nachladen mit Ja · Gründe bei MB1, MB3, MB4, MB0 · Rückverweise E-199, E-225,
 E-253 ergänzt, E-157/E-206/E-257 nachgeschärft.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **(a3)**, danach **(b)**.
+*(Teil (a3) 26 a entschieden: **E-259** (ZA1) — die Setzung S2 erhält als Antwort E-259; offen 26 b (S3), 26 c (S5).)*
+*(Teil (a3) 26 b entschieden: **E-260** (HL5) — die Setzung S3 erhält als Antwort E-260; offen nur noch 26 c (S5).)*
+*(Teil (a3) 26 c entschieden: **E-261** (SZ1) — die Setzung S5 erhält als Antwort E-261; damit sind die Setzungen aus (a3) (S2, S3, S5) beantwortet.)*
+*(Teil (b) entschieden: **E-262** (NF1).)*
+
+
+# E-259 · Gemeinsame Frage Hebel Long + Short, Teil (a3) 26 a: neben jedem Hebel-Urteil stehen MFE und MAE in ATR samt Nullwelt als Pflichtauskunft (ZA1) (15.12.2026)
+
+Nutzer 15.12.: *„ZA1“* · Anlass: Scheideweg-Voranalyse §27.26, Teilfrage 26 a (zweimal gegengeprüft).
+
+**Entschieden — ZA1 (von ZA1, ZA1a, ZA1b, ZA1c, ZA2, ZA0), nach der Vorlage, gekürzt:**
+- **Was:** als **Pflichtauskunft** nach E-257: **MFE** (größter Lauf für die Position) und **MAE** (größter Lauf gegen sie) **in ATR**, für
+  die Regel **und** ihre Nullwelt nebeneinander; dazu die **Zeit bis zum MFE** (zählt beim Hebel wegen Haltedauer und Finanzierung); MFE und
+  MAE zusätzlich **in Prozent nur für die Regel**, ohne Nullwelt-Vergleich, gekennzeichnet *„enthält die Schwankung“* (2.657).
+- **Wie gemessen:** regelfrei (ohne Stop und Trailing, wie 2.642; Pflichtablauf Schritt 2 erlaubt MFE/MAE), im Messfenster der Regel ab dem
+  Einstieg; **ATR** = Mittel der Stundenspannen der letzten 24 h, mit √24 auf einen Tag hochgerechnet (dieselbe wie Geometrie 2.597, Messung
+  2.642 und Betriebsstufe), kausal bis zur **Signalstunde**; je Größe Median mit 25./75. Perzentil, **je Handel und je Tag**, **brutto**.
+- **Stellung:** Auskunft, kein Urteil. **Nicht** in `messnorm.ZIELGROESSEN` (dort würde `pruefe()` sie als Urteilsgröße annehmen). Vermerk
+  *„Auskunft, ungeprüft — der Selbsttest eicht `barriere`“*: kein Band, kein „trägt“-Wort, nie allein Grund einer Freischaltung. Sie gibt einen
+  **Hinweis** auf Form 1 der Formenprobe (*Größe jenseits des Ziels*, E-257), ersetzt sie nicht.
+- **Wo sichtbar (Rahmen §27.26):** Messbericht, Vorlage zur Freischaltung, Statusseite; in einer Signalmail nur, wo sie zur Handlung gehört —
+  nie nur in der GUI.
+- **Bewusste Grenzen (aus der Vorlage):** MFE ist kein Ergebnis — niemand verkauft am Hoch; MAE im Messfenster ist nicht das Risiko über die
+  ganze Haltedauer (E-225; das deckt die ATR-Stufe, E-249); die Zeit bis zum MFE ist am Fensterende abgeschnitten; mehrere Zeilen je Regel. Das
+  Positionsergebnis samt Regel kommt erst in der Simulation (Pflichtablauf Schritt 19).
+
+**Nicht gewählt:** ZA1a (nur ATR — nicht in der Einheit von Liquidation und Gewinn lesbar) · ZA1b (Prozent mit Nullwelt — misst teils nur mehr
+Schwankung) · ZA1c (MFE bis zum Stop — regelabhängig, Schritt 2; bei REGEL0 nicht definiert) · ZA2 (`bewegung_r` — nur Endstand, in Tagen, ohne
+Stop kein R, Nullpunkt Drift berührt (b)) · ZA0 (keine Größenzahl — das übergeordnete Ziel bliebe ohne Zahl).
+
+**Folgerung und Lesart (nicht vom Nutzer gesagt):** gilt für jede Hebel-Regel der gemeinsamen Frage (Long/Short, Kern/gepoolt, E-257); für Short
+in Positionsrichtung gespiegelt (E-253) · die Setzung **S2** im Setzungs-Register (E-258) erhält als Antwort E-259 · Ablage als Auskunft, **nicht**
+als Maßstab im Register (wie die Setzungen in E-258 eigener Abschnitt) · Bau in P3 (E-216).
+
+**Nicht Teil dieser Entscheidung:** **26 b** Hebel-Liste (S3) · **26 c** gleiche Stunde (S5) · **(b)** Niveau · S6 Ablage der Messbasis · R, K, F ·
+offen: ob die Schnitte der Pflichtauskünfte aus E-257 (Jahre, Halbjahre, je Asset, mit/ohne Black Swan) auch für MFE/MAE gelten — die Vorlage
+nennt nur je Handel und je Tag.
+
+*Gegenprüfung 15.12. eingearbeitet:* Mail-Satz zu „Ergebnis zum Schlusskurs“ und „Kosten“ gestrichen (nicht Vorlage, vermischte Simulation mit
+echten Trades) · „Bau: Ort“ als Lesart · „ohne Ziel“ gestrichen · Nachteil „mehrere Zeilen“ ergänzt · Mail-Ort im Wortlaut der Vorlage ·
+Rückverweise als Nachträge in E-225, E-249, E-253, E-257, E-258 · Abschnitte wie E-258.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **26 b Hebel-Liste**, dann **26 c**, danach **(b)**.
+*(26 b entschieden: **E-260** (HL5) — Hebel-Liste als Auskunft neben dem Urteil; offen bleibt 26 c (S5).)*
+*(26 c entschieden: **E-261** (SZ1) — (a3) vollständig entschieden.)*
+*(Teil (b) entschieden: **E-262** (NF1) — das Ergebnis je Handel in ATR ist dort die Größe der Freigabe.)*
+
+# E-260 · Gemeinsame Frage Hebel Long + Short, Teil (a3) 26 b: neben dem Hebel-Urteil (gepoolt) steht die Auswertung auf deiner Notebook-Liste mit Zufallslisten, ab 03.10. auf der jeweils gültigen Liste (HL5) (15.12.2026)
+
+Nutzer 15.12.: *„HL5“* · Anlass: Scheideweg-Voranalyse §27.26, Teilfrage 26 b (zweimal gegengeprüft).
+
+**Entschieden — HL5 (von HL5, HL1, HL2, HL3, HL4, HL0), nach der Vorlage, gekürzt:**
+- **Welche Liste:** deine **Notebook-Liste** — der Schalter `asset_hebel_settings` in der Produktionsdatenbank am NB (seit S7-4 Signalkreis,
+  E-45 F-d); dort stehen **25 bis 26** an (02.10. 25 von 44, 14.10. 26, 01.11. 25 von 44). **Nicht** die Desktop-Kopie (43 an, 17 davon
+  nicht auf der NB-Liste; auf ihr lief 2.700). Die Liste kommt über den bestehenden NB-Export an den Desktop (`hebel_pruefung_toggles`,
+  Teilexport „HEBEL-LISTE“); am NB wird nichts geschrieben.
+- **Gerechnet auf der vollen Menge** — die Grundgesamtheit bleibt unverändert; **ausgewertet** auf den Assets deiner Liste mit Daten, Klasse
+  gepoolt. Gezeigt werden der `barriere`-Vorsprung und die Größe aus 26 a (E-259). Die Nullwelt wird dafür **je Asset** mitgeschrieben — der
+  Nullpunkt der Liste ist der ihrer Assets.
+- **Zufallslisten daneben:** viele zufällige Listen **gleicher Größe**, gezogen aus den Werten, die du hättest wählen können (bei Bitpanda mit
+  Hebel handelbar, mit Daten); rechnerisch aus den Ergebnissen je Asset desselben Laufs. Abweichungen in Handelszahl und Datenlänge werden
+  ausgewiesen (2.700: Liste +0,87 % roh je Handel, 1.000 zufällige 25er-Listen +0,59 %, P90 +0,73).
+- **Über die Zeit:** **vor dem 03.10.** die heutige Liste, gekennzeichnet *„rückschauverzerrt“*; **ab 03.10.** die jeweils gültige Liste aus
+  `hebel_schalter` (`regel0_signale.db`) — ohne Rückschau, ohne zusätzlichen Export. Künftige Hebel-Signalablagen (Short) schreiben die
+  Spalte ebenso.
+- **Wirkung:** du siehst, wie eine Regel auf dem aussieht, was du **wirklich** handelst, wie viel davon **nur die Auswahl** ist — und ab
+  Oktober ohne Rückschau.
+- **Wo sichtbar (Rahmen §27.26):** Messbericht, Vorlage zur Freischaltung, Statusseite; in einer Signalmail nur, wo sie zur Handlung gehört —
+  nie nur in der GUI.
+- **Bewusste Grenzen (aus der Vorlage):** eine Auskunftszeile mehr; die rückschaufreie Strecke ist kurz (ab 03.10.); die Ziehungsmenge „mit
+  Hebel handelbar“ braucht den Bitpanda-Endpunkt (E-254: nur Long, ungeprüft, P3) — **bis dahin die heute gehandelten gepoolten Werte**.
+- **Vorbehalte (Fakten der Vorlage):** bis 03.11. konnte ein Lesefehler `hebel_schalter` still auf leer (NULL, „unbekannt“) setzen (G14);
+  ohne Daten bleibt auf der Liste nur **CAT**; AKT, GRIFFAIN, HYPE, KAS liegen nur in `stundenkurse_alle.db` (Bewertung, nicht Messbasis — ob
+  sie in eine Messung dürfen, klärt S6 in P3).
+
+**Nicht gewählt:** HL1 (nur die heutige Liste — die Rückschau bliebe, obwohl der Verlauf da ist) · HL2 (ohne Zufallslisten — erwartbar
+geschönt, ohne Maß dafür) · HL3 (Liste aus dem Bitpanda-Endpunkt — deine Auswahl ginge verloren; nur Long, ungeprüft) · HL4 (Messung nur auf
+der Liste — ändert die Grundgesamtheit, Normal, Modell und Querschnittsgrößen verschieben sich (E-31, 2.487); die Rückschau ginge ins Urteil) ·
+HL0 (keine Auskunft — offen bliebe, ob ein Befund für das gilt, was du handelst).
+
+**Folgerung und Lesart (nicht vom Nutzer gesagt):** Auskunft, kein Urteil — wie E-259 als Pflichtauskunft nach E-257, kein zweiter Urteiler ·
+gilt für jede Hebel-Regel der gemeinsamen Frage (Long/Short); **BTC, ETH, SOL** sind als Kern immer zugelassen (E-167, E-222) — die Liste wirkt
+damit vor allem auf **gepoolt** · die Setzung **S3** im Setzungs-Register (E-258) erhält als Antwort E-260 · Regel 3: die Liste ist
+**Information** neben dem Urteil, kein Auslöser und kein Asset-Rang · ein Teil der Liste wurde bis 03.10. von einer Migration still auf „an“
+gesetzt, nicht gewählt (O18, behoben in E-46 D4) — das begründet den Vermerk *„rückschauverzerrt“* mit · ⚠️ *Grenze aus der Gegenprüfung,
+ungeprüft:* `hebel_schalter` wird nur **je REGEL0-Signal** geschrieben (`agent/regel0_stundenlauf.py`). Für Signale anderer Hebel-Regeln, für
+Short und für die Nullwelt ist der Listenstand damit nur **indirekt** bekannt (letzter bekannter Stand je Symbol, dazu die Stände aus den
+NB-Exporten); für Assets ohne REGEL0-Signal seit 03.10. gibt es keinen Eintrag — *„ohne zusätzlichen Export“* gilt also nicht uneingeschränkt ·
+Bau in P3 (E-216).
+
+**Nicht Teil dieser Entscheidung:** **26 c** gleiche Stunde (S5) · **(b)** Niveau · S6 Ablage der Messbasis (auch: ob die vier Werte aus
+`stundenkurse_alle.db` mitgemessen werden) · R, K, F · Messplan P3: Zahl der Zufallslisten, Ziehungsmenge im Einzelnen, **Rekonstruktion des
+Listenstands zwischen den Signalen** · für Short: Ziehungsmenge (der Endpunkt liefert nur Long) und ob derselbe Schalter je Asset auch für Short
+gilt · offen wie bei E-259: ob die Schnitte der Pflichtauskünfte aus E-257 auch hierfür gelten.
+
+*Gegenprüfung 15.12. eingearbeitet:* Titel auf „gepoolt“ eingegrenzt · „Pflichtauskunft nach E-257“ als Lesart · Wirkung, NB-Zahlen 25/26,
+„17 der 43“ ergänzt · O18 als Lesart · Grenze „`hebel_schalter` nur je REGEL0-Signal“ (am Code nachgesehen) samt offener Short-Fragen ·
+Grenzen und Vorbehalte getrennt · HL4-Grund vollständig · G14 als NULL präzisiert · Rückverweise als Nachträge in E-45, E-46, E-253, E-254,
+E-257, E-258, E-259.
+**Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **26 c gleiche Stunde**, danach **(b)**.
+*(26 c entschieden: **E-261** (SZ1) — der nächste Schritt 26 c ist erledigt; weiter mit (b).)*
+*(Teil (b) entschieden: **E-262** (NF1).)*
+
+# E-261 · Gemeinsame Frage Hebel Long + Short, Teil (a3) 26 c: liegen Ziel und Stop in derselben Stunde, gilt „Stop zuerst“; daneben stehen d je Arm und die Grenzen [V − d_N, V + d_R] (SZ1) (15.12.2026)
+
+Nutzer 15.12.: *„Ok sz1 prüfen gegenprüfen und doku“* · Anlass: Scheideweg-Voranalyse §27.26, Teilfrage 26 c (zweimal gegengeprüft).
+
+**Entschieden — SZ1 (von SZ1, SZ1h, SZ2, SZ3, SZ4, SZ5a, SZ5b), nach der Vorlage, gekürzt:**
+- ⚠️ **Anders als E-259 und E-260 betrifft S5 die urteilende Größe `barriere` selbst;** SZ1 behält den heutigen Stand.
+- **Was urteilt:** wie heute **„Stop zuerst“** — berührt die Stunde, die einen Handel entscheidet, Ziel **und** Stop (*Doppelstunde*), gilt der
+  Stop als zuerst erreicht (`agent/szenario_fakten.py`: *„die pessimistische Annahme“*). Verankert an der bestehenden gemeinsamen Stelle
+  `messe_hebel_geometrie_neutral.ausgaenge` (Zähler `gleichstand`) und als Antwort auf die Setzung **S5** im Setzungs-Register (E-258).
+- **Was daneben steht:** je Handel ein Merker *„in Doppelstunde entschieden“*; daraus **d je Arm** — d_R für die Regel, d_N für die Nullwelt —
+  und die Grenzen **[V − d_N, V + d_R]** für den wahren Vorsprung V. **Kein zweiter Lauf:** `barriere` unterscheidet sich zwischen „Stop
+  zuerst“ und „Ziel zuerst“ genau um d (Rechnung der Vorlage, exakt).
+- **Kippt:** an einer der Grenzen fiele das Urteil in eine **andere Stufe** (TRÄGT / TRÄGT NICHT / KEIN BEFUND). **Folge:** das Urteil
+  **bleibt**, es bekommt einen **Vermerk**, und du bekommst eine **Vorlage zu SZ2** (feinere Kerzen) — gebaut nur mit deinem Ja.
+- **Wirkung:** heutiger Stand, einheitlich; du siehst in der Einheit des Urteils, ob es an dieser Annahme hängt.
+- **Bewusste Grenzen (aus der Vorlage):** ein Merker je Handel, das Band zweimal ausgewertet; wo d groß ist, sind die Grenzen weit — dann sagt
+  der Vermerk nur „offen“.
+- **Wo sichtbar (Rahmen §27.26):** Messbericht, Vorlage zur Freischaltung, Statusseite — **nicht in der Mail**.
+- **Fakten der Vorlage:** Stunden mit Hebel-Geometrie (2.597, rund 3,2 Mio. Anker) 0,002 % Gleichstände — dort bewegt die Regel `barriere`
+  praktisch nicht. Tage 0,63 %, aufgelöst 207 Ziel zuerst gegen 195 Stop zuerst, 21 auch stündlich unklar (2.583; Wirkung auf q +0,0003). Bei
+  engen Prozent-Barrieren auf Tageskerzen dreht die Regel aber das Vorzeichen (2 % Stop, 4 % Ziel: −0,240 gegen +0,309 — gepaarte Werte gegen
+  einen 8-%-Stop, Long H10, keine `barriere`-Quote; im Register *„ein Hinweis, kein Befund“*; 2.435-gleichtag). *Lesart der Vorlage:* es zählt,
+  wo Ziel und Stop **eng zur Stundenspanne** liegen — feste Prozent-Ereignisse, Extremstunden wie 10./11.10.2025, REGEL0 nach einer Ruhephase
+  (kleine ATR, enge Barrieren, danach Unruhe). „Stop zuerst“ ist vorsichtig für die **Quote**, nicht zwingend für den **Vorsprung**.
+- **Vorbehalt:** „ohne jede Annahme“ gilt **relativ zu den Stundenkerzen** — abgeschnittene Archivkerzen bleiben außen vor.
+
+**Nicht gewählt:** SZ1h (Kippen hält das Urteil an — ein zweiter Urteiler neben dem Maßstab, gegen E-257, wie MB1h in E-258) · SZ2 (feinere
+Kerzen — beide Arme gleich, praktisch Minutenkerzen für fast alles; Download, REST-Bedingungen, abgeschnittene Archivkerzen, Markpreis als
+eigene Reihe; bleibt als **Folgevorlage beim Kippen**) · SZ3 (Doppelstunden heraus — nimmt die schwankungsreichsten Fälle heraus, verzerrt) ·
+SZ4 (je Regel im Messplan — Beliebigkeit, wie MA4) · SZ5a („Ziel zuerst“ — zählt Schwankung als Treffer) · SZ5b (halb/halb — nach 2.583 auf
+Tagesdaten nah an der Wahrheit, aber nicht vorsichtig; 50/50 nur für Tag → Stunde belegt, nicht für Stunde → Minute).
+
+**Folgerung und Lesart (nicht vom Nutzer gesagt):** gilt für jede Hebel-Regel der gemeinsamen Frage (Long/Short, Kern/gepoolt); für Short in
+Positionsrichtung gespiegelt (E-253; `ausgaenge` kennt `runter`) · der Vermerk ist **kein zweiter Urteiler**: er hält nichts an, er löst nur
+eine Vorlage aus (E-257) · **d hat dieselbe Bezugsmenge und Gewichtung wie `barriere`** (alle Anker oder nur die aufgelösten, je Handel oder
+je Tag) — nur weil `barriere` ein Mittel ist, ist der Unterschied exakt d · d_N über die Ziehungen der Nullwelt gemittelt wie ihr Nullpunkt; die
+Grenze für den **Nullpunkt** ist damit exakt, das **Band** über Blöcke ist aber kein Mittel — für „kippt“ wird die Messnorm deshalb **zweimal mit
+den Ausgängen je Handel** ausgewertet (Regel „Stop zuerst“ gegen Nullwelt „Ziel zuerst“ und umgekehrt), nicht um ein mittleres d verschoben;
+das ist das „Band zweimal ausgewertet“ der Vorlage, kein neuer Lauf (am Code `ausgaenge` gegengeprüft: die Doppelstunde ist in beiden
+Lesarten dieselbe Entscheidungsstunde, am Horizontende ändert sich nichts) · Liquidation am Markpreis ist in `ausgaenge` nicht abgebildet ·
+Bau in P3 (E-216).
+
+**Nicht Teil dieser Entscheidung:** **(b)** Niveau-Freigabe brutto · S6 Ablage der Messbasis · R, K, F · SZ2 selbst (nur als Vorlage beim
+Kippen) · Positionsergebnis und Liquidation am Markpreis (Simulation, Pflichtablauf Schritt 19) · Messplan P3: Ablage des Merkers je Handel ·
+offen wie bei E-259/E-260: ob d und die Grenzen auch je Schnitt aus E-257 gezeigt werden (Jahre, je Asset).
+
+*Gegenprüfung 15.12. eingearbeitet:* Warnhinweis „urteilende Größe“ und Lesart „eng zur Stundenspanne“ aus der Vorlage ergänzt · 2.583 um
+„21 unklar“ und q +0,0003 · 2.435-gleichtag als gepaarte Werte, „Hinweis, kein Befund“ · Rechnung am Code bestätigt; Bezugsmenge, Band über
+Blöcke (zweimal auswerten statt verschieben) und Kerzenvorbehalt als Lesart · SZ5b-Vorteil · Schnitte-Frage · Rückverweise als Nachträge in
+E-253, E-257, E-258, E-259, E-260.
+**Kein Code geändert. Betrieb unverändert.** Mit E-259 bis E-261 ist **(a3)** vollständig entschieden. Nächster Schritt: **(b)** Niveau-Freigabe brutto.
+*(Teil (b) entschieden: **E-262** (NF1) — das Ergebnis je Handel folgt „Stop zuerst“; Bezugsmenge wie das Urteil.)*
+
+# E-262 · Gemeinsame Frage Hebel Long + Short, Teil (b): ein Hebel-Signal braucht neben dem Urteil eine Niveau-Freigabe brutto — das Ergebnis je Handel in ATR liegt im Schnitt über null, als Punktwert (NF1) (15.12.2026)
+
+Nutzer 15.12.: *„NF1 Punktwert“* · Anlass: Scheideweg-Voranalyse §27.27 (zweimal gegengeprüft).
+
+**Entschieden — NF1 (von NF1, NF1b, NF6, NF1k, NF1s, NF2, NF3, NF4, NF5, NF0), nach der Vorlage, gekürzt:**
+- **Worum es geht:** „trägt“ (E-257) heißt *besser als der Zufall* — gegen den Nullpunkt der Nullwelt in der Zeit, also gegen die Drift des
+  Fensters bzw. die Grundquote. Es heißt **nicht** *im Plus*. Auf denselben Handeln gilt **Niveau ≈ Vorsprung + Drift des Fensters**; die
+  Freigabe fragt damit, ob der Vorsprung die Drift ausgleicht (Nutzer 25.10.: *„der Drift muss über die besseren Assets und optimale
+  Einstiege ausgeglichen werden“*).
+- **Was urteilt:** unverändert der Vorsprung nach E-257 (mit Band, Messnorm in der Zeit).
+- **Was freigibt:** das **Ergebnis je Handel in ATR**, im Schnitt **über null** — als **Punktwert**, in der Form der DCA-Freigabe aus E-243
+  (dort urteilt der Rang, DCA gibt frei; *„kein Band zu setzen“*). Erst wenn **beide** erfüllt sind, wird aus „trägt“ ein **„Signal“**. Im
+  Maßstab-Register (E-257) steht sie als **Freigabe**, nicht als zweiter Urteiler — sie stellt eine **andere Frage** (gegen null statt gegen den
+  Zufall).
+- **Was „Ergebnis je Handel in ATR“ ist:** was ein Handel nach der Regel bringt (Einstieg, Stop, Ziel, Haltedauer, Ausstieg,
+  Liquidationsgrenze der ATR-Stufe als Ausgang; „Stop zuerst“ nach E-261), zum Schlusskurs, geteilt durch die ATR zur Signalstunde (wie
+  E-259); **ohne** Multiplikation mit dem Hebel; **brutto** — ohne Gebühren, Finanzierung, Zins (Regel 2).
+- **Warum ATR:** die ATR-Stufe senkt den Hebel mit der Schwankung — das Mittel in ATR kommt dem Konto damit näher als das Mittel in Prozent,
+  in dem gepoolt die schwankungsstarken Werte das Vorzeichen bestimmen.
+- **Wo gerechnet:** im **selben Fenster** und auf **denselben Handeln** wie das Urteil; gewichtet **je Handel**.
+- **Daneben:** dasselbe **je Tag** und **in Prozent** — weicht ein Vorzeichen ab, gibt es einen **Vermerk**.
+- **Pflichtauskunft:** das **Band** des Niveaus; die **Jahre**; das **Konto mit Hebel** brutto samt Verlustserie (wie 2.690); die **Kosten**
+  als eigene, nachgelagerte Zeile.
+- **Scheitert nur die Freigabe:** **kein Signal**; im Messbericht und in der Vorlage zur Freischaltung *„besser als der Zufall, im Schnitt
+  brutto nicht im Plus“* (in Anlehnung an die Lesart *„Bewertung mit Vorbehalt“* in E-243, die dort die Wechselmail betrifft).
+- **Einordnung:** Ebene **B** (Erfolgsmessung; 2.641 erlaubt dort Erträge), nachgelagerter Schritt **vor der Freischaltung** — **nicht** in der
+  Bewertung (Ebene A; Pflichtablauf Schritt 2 verbietet dort Ertrag aus einer Regel). Die Bewertung bleibt neutral und ohne Ertrag.
+- **Wirkung:** ein Signal heißt *besser als der Zufall* **und** *gleicht im Prüffenster die Drift aus*; ein Fehlschlag ist lesbar (*kein
+  Vorsprung* oder *kein Niveau*).
+- **Bewusste Grenzen (aus der Vorlage):** liegt das wahre Niveau bei null, besteht der Punktwert durch Zufall der Stichprobe in etwa jedem
+  zweiten Fall, unter schon tragenden Regeln eher öfter · im Kern ein **Filter auf das Marktfenster** — sperrt Long in fallenden Fenstern;
+  Short fast nie, **soweit** die positive Short-Drift echt ist (auf der Hebel-Geometrie nur rechnerisch positiv, §5.4 Hebelarm Schritt 1:
+  Kandidat für Regimewette und Überlebensverzerrung) · das Prüffenster ist Vergangenheit, der Marktzustand ist nicht vorab erkennbar (2.599) ·
+  ein positives Mittel je Handel heißt mit Hebel noch nicht, dass das Konto wächst (dafür die Kontozeile) · die Simulation muss vor jeder
+  Freischaltung laufen.
+- **Fakten der Vorlage (Auswahl):** Vorsprung ohne Niveau — `E[R]` brutto in **0 von 60** Zellen positiv bei klarem Vorsprung im Querschnitt
+  (2.597; Hebelarm Schritt 1 §5.3: *„Der Hebel braucht die NIVEAUfrage“*) · das Niveau hängt am Jahr: 2023 und 2026 positiv, 2022, 2024, 2025
+  negativ (2.598) · eine Ausstiegsform kann einen echten Einstiegsvorteil ins Minus drehen (2.702) · beim **Vorsprung** gegen die Drift hat
+  schon die Gewichtung je Handel/je Tag das Vorzeichen gedreht (E-139, E-141) — darum steht je Tag daneben · die Auflösung ist für die Quote
+  belegt (Kern 24 h: 0,62 Pp, E-145), für ein Band des Ergebnisses je Handel nicht gemessen. Weitere Fakten (Simulationen 2.690, 2.694, 2.700,
+  2.703; Kelly-Nullstelle; deine Vorgaben vom 25.10.) in §27.27.
+
+**Nicht gewählt:** NF1b (Band über null — gleich streng wie das Urteil, macht aber nur die Vergangenheit genauer; das Band steht als
+Pflichtauskunft) · NF6 (Vorsprung plus langfristige Drift — unterstellt, dass die Zukunft der langen Drift folgt; Jahre −0,043 bis +0,026) ·
+NF1k (Konto mit Hebel — im Kreis gebaut über die Hebelstufe; steht als Pflichtauskunft) · NF1s („Signal mit Vorbehalt“ — ein Hebel-Signal mit
+erwartbarem Verlust vor Kosten; E-257 lässt keine weichere Stufe zu) · NF2 (Kelly-Nullstelle im Urteil — nur bei zwei Ausgängen richtig,
+Ertrag in Ebene A verboten, `max(0, nullpunkt)` in E-257 nicht übernommen) · NF3 (nur Auskunft — ein Signal könnte brutto im Minus sein; wie W7
+in E-243 nicht gewählt) · NF4 (netto — gegen Regel 2 und die Vorgaben vom 25.10.) · NF5 (jedes Jahr über null — das Rauschen eines Jahres
+entscheidet, wie MA5 in E-257) · NF0 (offen lassen — der Messplan braucht die Antwort vorab). *Nicht vorgelegt:* Niveau je Regime (gehört zu
+**F**).
+
+**Folgerung und Lesart (nicht vom Nutzer gesagt):**
+- Gilt für jede Hebel-Regel der gemeinsamen Frage — Long und Short, Kern und gepoolt gleich; für Short ist das Ergebnis je Handel in
+  **Positionsrichtung** gerechnet (E-253).
+- **Kein zweiter Urteiler** im Sinn von E-257, MB5 (E-258) und SZ1h (E-261): jene hätten **dieselbe** Frage (Vorsprung) ein zweites Mal
+  gestellt oder angehalten; die Freigabe stellt eine **andere** Frage (gegen kein Geschäft), die der Nutzer am 25.10. ausdrücklich
+  *„nachgelagert“* verlangt hat. Das Urteil „trägt“ bleibt bestehen und wird ausgewiesen.
+- **„Über null“ heißt echt größer als null.** E-243 verlangt *„nicht weniger“* als DCA (≥); bei einer stetigen Größe ist genau null
+  praktisch ohne Bedeutung — fällt der Wert doch darauf, gibt es kein Signal (gleich viel wie kein Geschäft, aber mit Risiko).
+- **Bezugsmenge:** **alle** Handel, die die Regel im Urteilsfenster auslöst, **einschließlich Zeitende-Ausgang**, je Handel gewichtet —
+  unabhängig davon, welche Bezugsmenge `barriere` im Urteil bekommt (in E-261 offen: alle Anker oder nur die aufgelösten). Nur aufgelöste zu
+  nehmen, würde bei kurzen Horizonten den größten Teil der Handel weglassen (H6: rund 7 % lösen auf).
+- **Bauabhängigkeit:** die Liquidationsgrenze als Ausgang setzt den **Markpreis** voraus; in `messe_hebel_geometrie_neutral.ausgaenge` ist sie
+  nicht abgebildet (E-261) — im Messplan P3 zu bauen; die ATR-Stufe ist Teil der Einstiegsregel (E-225, E-247).
+- **Schritt 23** des Pflichtablaufs (*„keine Schwelle erst ab X“*) gilt für Achsen als Gewichte, nicht für diese Freigabe bei null (wie die
+  DCA-Schwelle in E-243).
+- E-257 hatte `max(0, nullpunkt)` an (b) verwiesen — mit NF1 ist das Niveau **getrennt** vom Urteil geregelt; der Nullpunkt bleibt ohne
+  Untergrenze. Das ist **nicht** das alte Kriterium B6 (Tagesblock-Band über 0), das E-141 als Fehler im **Bezug des Urteils** festgestellt
+  hat: NF1 ändert den Bezug des Urteils nicht.
+- Kosten und Positionsgröße bleiben in Erfolgsmessung und Positionsführung (Einordnung 30.09. in 2.690), nicht in der Freigabe.
+- **Heute ändert sich nichts:** keine Messung in P2 (E-216), kein Code, Betrieb unverändert; Bau in P3.
+
+**Nicht Teil dieser Entscheidung:** welche Regeln (**K**) · Regeln je Lage (**F**) · REGEL0 heute (**R**) · Werte (Stop, Ziel, Hebelstufe) ·
+Kosten und Positionsgröße · Messplan P3: Ablage der Ergebnisse je Handel, Markpreis für die Liquidationsgrenze · offen wie bei E-259 bis
+E-261: ob die Freigabe auch je Schnitt aus E-257 gezeigt wird (Jahre, je Asset) — die Jahre stehen ohnehin als Pflichtauskunft.
+
+*Gegenprüfung 15.12. eingearbeitet:* Begründung für ATR und Short-Vorbehalt (Drift nur rechnerisch positiv) aus der Vorlage ergänzt · „je Tag,
+in Prozent“ von der Pflichtauskunft getrennt · E-139/E-141 dem Vorsprung zugeordnet · Auflösung E-145 · Kosten nicht unter Schritt 19 (das
+ist die Simulation), sondern 2.690 · E-243 nicht wörtlich zitiert, „Bewertung mit Vorbehalt“ dort Lesart zur Wechselmail · Abweichung ≥ gegen
+> null benannt · Bezugsmenge alle Handel samt Zeitende statt Verweis auf das offene E-261 · Abgrenzung zu MB5 und SZ1h · Bauabhängigkeit
+Markpreis · B6 abgegrenzt · Rückverweise als Nachträge in E-223, E-243, E-247, E-249, E-251, E-253, E-256, E-257, E-258, E-259, E-260, E-261.
+
+**Kein Code geändert. Betrieb unverändert.** Mit E-262 sind **alle Teilfragen** der gemeinsamen Frage Hebel Long + Short entschieden — (a)
+E-257, (a2) E-258, (a3) E-259 bis E-261, (b) E-262. Offen bleiben Bau-Ausgestaltungen: die Schnitte-Frage (E-259 bis E-262), Ort der
+Short-Sperre und Blockzählung (E-257), Ausgestaltung O1/O3–O12 (E-258). **Nächster Schritt:** R, K, F · Zeile Spot Alt · Frage 10 Spot Kern
+samt §27.20 Teil B · Ort der fertigen Liste.
