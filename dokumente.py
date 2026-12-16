@@ -33,7 +33,7 @@ HISTORIE = "HISTORIE – nicht fortschreiben"
 # Art nach dem Anfang des Dateinamens; die erste passende Zeile gewinnt
 ARTEN = (
     ("Plan", ("Gesamtplan", "Plan_", "Bauplan_", "Umbauplan_", "Arbeitsstand_", "UEBERGABE_", "Uebergabe_", "Anleitung_", "Arbeitsplan_",
-              "Plananpassung_", "Offene_Punkte_", "Reparaturliste_")),
+              "Plananpassung_", "Offene_Punkte_", "Reparaturliste_", "Leistungsliste")),
     ("Messplan / Vorabfestlegung", ("Messplan_", "Vorabfestlegung_", "Messkonzept_", "Selektion", "Spiegelprobe", "Zielgroessen",
                                     "Pruefplan_", "Pruefliste_")),
     ("Regelwerk / Methodik", ("Regelwerk", "Spezifikation", "Test_und_Verifikationsmethodik", "MEMORY_SYNC_STRATEGY", "Symbolzuordnung",

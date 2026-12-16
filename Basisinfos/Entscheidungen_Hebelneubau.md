@@ -5727,7 +5727,7 @@ nach N) · Zählung 43 Einträge · Rückverweise als Nachträge in E-206, E-216
 *(Paket Spot Kern §27.31, 31 b entschieden 16.12.: S-b1 → **E-273**.)*
 *(Paket Spot Kern §27.31, 31 c entschieden 16.12.: T-a → **E-274**.)*
 *(Paket Spot Kern §27.31, 31 d entschieden 16.12.: D-a → **E-275**; dazu Nutzer-Eingang „Lage für alle Strategien“ für M/F.)*
-*(Paket Spot Kern §27.31 geschlossen 16.12. (E-272–E-276); N geschlossen außer den F-Vermerken (E-263) → V16 Leistungsliste.)*
+*(Paket Spot Kern §27.31 geschlossen 16.12. (E-272–E-276); N geschlossen außer den F-Vermerken (E-263) → V16 Leistungsliste. Die Vorgaben V1–V18 und V20–V28 (§27.30/§27.31) gelten — zum Widerspruch gestellt, nicht widersprochen; V19 entfällt (E-273). Angelegt 16.12.: `Basisinfos/Leistungsliste.md`.)*
 
 # E-264 · Tragende Komponenten: K reiht die neuen Kandidaten nach Ziel-Lücken, darin neue Information und Kombination zuerst (ZL1) (15.12.2026)
 
