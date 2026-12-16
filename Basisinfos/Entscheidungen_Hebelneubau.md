@@ -3588,6 +3588,7 @@ Makrolage (Kryptozyklus fiele heraus). Berichtigt dabei: E-206 P3-Kriterium (Lan
 **N, Frage 2.** **Betrieb unverändert.**
 *(Nachtrag 16.12.: Makrolage **regional und global** — je Notenbank, Fiskal/Politik, Kredit, Aktien, Risikoappetit; Zustände Schock/Krise und Liquiditätsflut; ersetzt „Regionen keine eigene Achse, EU nachrangig“ — Nutzervorgabe, **E-277**.)*
 *(Nachtrag 16.12.: Die Standzeile „Bärenmarkt ≈ −53 %“ ist überholt — Tief 05.–08.12. rund −68 %, am 16.12. rund −65 % vom ATH 06.10.2025; Lage je Region in M §4.)*
+*(Nachtrag 16.12.: Übergang definiert — **E-278** (Bärenmarkt ab −50 % vom Rekord; Übergang in zwei Stufen „Erholung“ +50 % und „gefestigt“ +100 % vom Tief; bestätigt am neuen Rekord; Vorgaben, widersprechbar).)*
 
 # E-221 · N Frage 2: Strategie-Achse — Hebel Long · Spot Kern · Spot Alt; Short und Multiasset sichtbar; Ereignis und Risiko quer (06.12.2026)
 
@@ -6245,6 +6246,7 @@ ersten) · D-m (zwei Fassungen messen).
 *Gegenprüfung 16.12.:* treu, nichts zu viel entschieden; eingearbeitet: Bärenmarkt-Ausstieg = Übergang E-220 (nicht Handlungsphase Ausstieg), E-135 (T1/T2) und E-132/W-XI/E-124/E-270 verlinkt, F-B wörtlich samt „kein Deckel“ und je Strategie, „Spiegelbild“ als Lesart.
 *(Nachtrag 16.12.: 31 e entschieden — Mail an weiterer Kapitulation, **E-276**.)*
 *(Nachtrag 16.12.: „ob die Lage es zulässt“ je Strategie regional und global; Schock/Krise und Liquiditätsflut als Zustände — **E-277**.)*
+*(Nachtrag 16.12.: Die Nutzerfrage „wann und wo verlassen wir den Bärenmarkt, wie bestätigt“ ist als Definition beantwortet — **E-278**; die Makro-Bestätigung bleibt bei F.)*
 
 # E-276 · Paket Spot Kern, 31 e: „einsetzen“ an einer weiteren Kapitulation als eigene Mail mit Vorbehalt + Statusseite (E1) — Paket Spot Kern geschlossen (16.12.2026)
 
@@ -6359,3 +6361,73 @@ Register-Schlüssel) · Bau · vor Betrieb (V27) · E (Multiasset, E-221) · M (
 **Damit ist N taxativ abgeschlossen** — außer den Vermerken „hängt an F“ (E-263). **Kein Code geändert. Betrieb unverändert.**
 
 *Gegenprüfung 16.12. (zweimal, dazu ein unabhängiger Lücken-Durchgang):* eingearbeitet — V37 von „Signal (Ereignis)“ auf „keine eigene Stufe, Messnorm gepoolt über Regionen“ (E-257 verbietet die weichere Stufe ohne Nutzer-Ja) · V29/V30 Typ erst in P3 (E-268 verblindet) · V30 Ziel Signal statt Bewertung (V3) · V31 Spannung nur gemildert · V34 zuerst als Nutzerfrage 77 a entworfen, nach Gegenprüfung fachlich geklärt („Maximum“ = Ereignis, keine erhöhte Rate entschieden) · V40 ohne Sparplan-Höhen · Teil A um Konjunktur/Währung und die E-220-Treiber ergänzt, „EU nachrangig“ der Quelle §27.6 zugeordnet.
+
+---
+
+# E-278 · M Schritt 3: Definition der Kryptophase samt „Übergang“ — Vorgaben (16.12.2026)
+
+Nutzer 16.12.: *„commit + push, dann weiter mit Definition Übergang“* · Anlass: E-220 (*„Übergang (Boden/Erholung, braucht eine eigene
+Definition; Schwellen aus M)“*) und die Nutzerfrage *„wann und wo verlassen wir den Bärenmarkt, und wie wird das bestätigt“* (E-275) ·
+Ausarbeitung: Voranalyse M §5, Werkzeug `Rechenkern_02_10/uebergang_beschreibung.py` (beschreibend, E-216; hart geschnitten 30.11.2026).
+
+**Gesetzt als Vorgaben (fachlich finalisiert, widersprechbar):**
+- **Bärenmarkt:** Tagesschluss BTC ≤ Rekord × 0,5 (**G = 50 %**, a priori aus `p72`/Memory; Kante offen: 2021 bei −50 %, 2026 bei −51 %).
+  Ab da läuft eine **Bärenmarkt-Episode** mit eigenem Tief.
+- **Übergang** in zwei Stufen, beide **Fakten über den Abstand zum Tief** (keine Wahl „früh gegen sicher“):
+  - **„Erholung“:** Tagesschluss ≥ Tief × 1,5. Früh (2 Wochen bis 3½ Monate nach dem Tief); 4 Rückfälle in 6 Episoden ab 2013.
+  - **„gefestigt“:** Tagesschluss ≥ Tief × 2. Ein Rückfall ab 2013 (2013); 3 bis 11 Monate nach dem Tief.
+  - Angezeigt wird der Fakt: **„+x % vom Tief, Tief hält seit n Tagen“**. Das Wort „Übergang“ ist keine Vorhersage (Regel 4).
+- **Zurückgefallen:** Tagesschluss unter dem Episodentief → wieder Bärenmarkt, Tief neu gesetzt.
+- **Bestätigt (Bärenmarkt-Ausstieg):** **neuer Rekord** → Aufwärts.
+- **Boden:** keine eigene Stufe. Er bleibt im Bärenmarkt als Zusatzfakt sichtbar (q-Bodenzone und Kapitulation E-229, Information V35,
+  sobald q am NB läuft, V2/E-245).
+- **Makro:** neben, nicht in der Definition. Tragend ist **E-220 V1** (zwei gleichrangige Kennzeichnungen), zusätzlich E-135 T1. Ob ein
+  Schritt eine gleichzeitige Makro-Bestätigung braucht, entscheidet **F** (F-B, E-275).
+- **Absturz im Übergang ohne neues Tief** (Corona 03/2020): bleibt Übergang. Der Schock erscheint als Schock/Krise der Makrolage (E-277).
+- **Begriffe:**
+  - Leitwert BTC (E-220).
+  - Tagesschluss UTC. Messbasis CoinMetrics `PriceUSD`; Betrieb Binance BTC/USDT, abzugleichen.
+  - Der Rekord zählt seit 18.07.2010.
+
+**Vermerk Parameter:** Die Vorgaben sind Konventionen eines Fakts. Wird die Kryptophase in F/K **Bedingung einer Regel**, werden G, Stufen
+und Bestätigung zu Parametern. Dann gilt: Auswahlregel vorab, Messung in P3, einmal Bestätigung auf der Prüfzeit (E-200; „Schwelle ist
+Messung“).
+
+**Schutz statt Verblindung (E-200 A):** Die Kryptophase ist nicht verblindbar (Kalenderdatum, Episoden vorbekannt). Darum drei
+Schutzmaßnahmen:
+- Schnitt am 30.11.;
+- Begründung a priori, keine Wahl aus der Tabelle;
+- **Commit vor der Anwendung** auf die Zeit ab 01.12.
+
+Den Verlauf ab 01.12. kennen wir (M §4.5); er ist nicht Grundlage.
+
+**Nicht gewählt:**
+- nur eine Startregel (E-50 oder E-100), weil jede allein „früh“ oder „sicher“ opfert;
+- Q (q > 0,50 nach Zone): am spätesten, 162–500 T nach dem Tief;
+- J (365-T-Schnitt): fügt gegenüber „Erholung“ nichts hinzu, Rückfälle 2014 und 2018;
+- Bestätigung bei Rückgang < 25 %: früher um 3–9 Wochen, aber ein Fehlhinweis 2014 und eine weitere Zahl;
+- G 35 %: Korrektur 07/2017 würde Bärenmarkt;
+- G 60 %: 2026 bis 04.10. kein Bärenmarkt.
+
+**Gegenprüfung 16.12. (zweimal):**
+- Nachrechnung mit eigenem Code: alle Zeilen bestätigt, Lücke 2013-04 ergänzt.
+- Regelprüfung eingearbeitet:
+  - „verblindet“ → nicht verblindbar, drei Schutzmaßnahmen;
+  - Startregel als Vorgabe statt Zahlenwahl (Zwischenstufe);
+  - Rückfälle je Episode ab 2013;
+  - G-Begründung a priori, Kante offen;
+  - −53 % statt −55 %;
+  - Boden ausgewiesen;
+  - „Bärenmarkt-Episode“ statt „Episode“ (E-246);
+  - Makro-Beleg E-220 V1;
+  - Rekord am NB dauerhaft speichern.
+
+**Offen mit Ort:**
+- **Bau:** Rekord, Tief, Stufe und Datum am NB dauerhaft speichern. Der Rekord vom 06.10.2025 fällt am 18.02.2027 aus der
+  500-Tage-Kopie; Startwert aus der Messbasis. Binance gegen CoinMetrics abgleichen. Anzeige im Phasenbild und auf der Statusseite.
+- **F/K:** eigene Mail ja/nein („Jede Mail eine Handlung“), Regelwahl durch die Phase, Makro-Bestätigung.
+- **M:** Schwellen Schock/Krise und Liquiditätsflut (E-277).
+
+**Stand am Datenende 04.10.2026:** Bärenmarkt seit 05.06.2026, Tief 30.06.2026, „Erholung“ nicht erreicht.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**

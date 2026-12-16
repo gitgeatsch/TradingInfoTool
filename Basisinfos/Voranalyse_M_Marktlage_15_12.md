@@ -404,3 +404,131 @@ ohne sie nicht sagen.
   F aufsetzt (E-219). Entschieden wird das in F, nicht hier.
 - **Termine diese Woche** (V38): EZB und BoE (17.12.), BoJ (17./18.12.); EZ-Inflation endgültig 17.12. ⚠ Die Daten-Termine der Regionen
   (Inflation, Arbeit, PBoC-LPR) sind nicht erhoben.
+
+## 5. Schritt 3 — Definition der Kryptophase samt „Übergang“ (Bärenmarkt-Ausstieg), 16.12.2026 → E-278
+
+**Auftrag:** Der Nutzer schrieb am 16.12. *„weiter mit Definition Übergang“*. Zugrunde liegt seine Frage *„wann und wo verlassen wir den
+Bärenmarkt, und wie wird das bestätigt“* (E-275). E-220 legt fest: Kryptophase über den *„Kursrückgang vom Rekord“*, Zustände Aufwärts ·
+Bärenmarkt · Übergang, und der Übergang (*„Boden/Erholung“*) *„braucht eine eigene Definition; Schwellen aus M“*.
+
+**Rahmen:**
+- **Beschreibung, keine Messung (E-216).** Es gibt keinen Ertrag, keine Nullwelt und kein Urteil „trägt“. Gezählt wird nur, **wann** eine
+  Variante einen Zustand ausgerufen hätte und wie oft sie zurückfiel (wie im Präzedenzfall E-246).
+- **Nicht verblindbar (E-200 A), darum diese drei Schutzmaßnahmen:**
+  - Die Kryptophase hat ein Kalenderdatum als Kern. Alle Bärenmärkte 2013–2026 sind mit Datum vorbekannt, auch aus dem Modellwissen.
+  - Schutz 1: Die Daten sind hart am **30.11.2026** geschnitten (CoinMetrics endet am 04.10.2026).
+  - Schutz 2: Die Definition ist **a priori** begründet (§5.2) und wird nicht aus der Tabelle gewählt; die Tabelle ist Anschauung.
+  - Schutz 3: Die Definition wird **committet, bevor** sie auf die Zeit ab 01.12. angewandt wird.
+  - ⚠ Den Verlauf ab 01.12. kennen wir aus §4.5. Er ist nicht Grundlage der Vorgaben.
+- **Werkzeug:** `Rechenkern_02_10/uebergang_beschreibung.py` liest nur `data/_spot/coinmetrics.db` (mode=ro); die Ausgabe steht in
+  `uebergang_beschreibung.txt`. Die Tabelle wurde mit eigenem Code **unabhängig nachgerechnet**, alle Zeilen sind bestätigt.
+- **Fallzahl:** sechs Bärenmarkt-Episoden ab 2013 (2013-04, 2013-12, 2018, 2021, 2022, 2026). Das ist **kein Befund**.
+
+### 5.1 Was es schon gibt (Bestand, nur gelesen)
+
+- **Rückgang vom Rekord:**
+  - `p72_historie_voranalyse.py` (≥ 50 %, Ende nur rückblickend);
+  - `agent/makro_lage.py` `baer_phasen` (20 %, nur Nasdaq; BTC bekommt dort nur „x % vom Hoch“, am NB täglich).
+- **q-Bodenzone** (E-229/E-230): Stufen 0,20 / 0,10 / 0,05. Die Bestätigung ist ein Sturz ≤ −3 σ bei q des Vortags ≤ 0,20. Die
+  **Zonen-Episode** endet bei q > 0,50 (E-246). ⚠ q läuft am NB noch nicht; das ist die Vorbedingung V2 (E-245) für Spot Kern.
+- **Weitere Bausteine:**
+  - Season-Ampel (E-124, *„erkennt den Beginn nicht genau vorab“*);
+  - EMA-Trend und MVRV in `regime.py` (alte Kette);
+  - W-XI Trendzustand (ohne Definition).
+- **Was fehlte:** ein **kausales** Ende-Kriterium für BTC. Bisher endet ein Bärenmarkt erst am neuen Rekord oder rückblickend am Tief.
+
+### 5.2 Die Definition (Vorgaben, widersprechbar)
+
+**Was sie ist:**
+- Jeder Zustand ist ein **Fakt** im Phasenbild. Er wird nur aus Daten bis zum jeweiligen Tag bestimmt, und jeder Wechsel trägt sein Datum
+  („bekannt ab“).
+- Es sind Konventionen eines Fakts (E-220 *„Schwellen aus M“*), keine Signalparameter.
+- **Vermerk:** Wird die Kryptophase in F/K **Bedingung einer Regel**, werden G, Start und Bestätigung zu **Parametern**. Dann gilt:
+  Auswahlregel vorab, Messung in P3, einmal Bestätigung auf der Prüfzeit (E-200; Regel „Schwelle ist Messung“).
+
+| Wechsel | Regel |
+|---|---|
+| Aufwärts → **Bärenmarkt** | Tagesschluss ≤ Rekord × (1 − **G**), **G = 50 %**. Ab da läuft eine **Bärenmarkt-Episode** mit eigenem Tief |
+| Bärenmarkt → **Übergang, Stufe „Erholung“** | Tagesschluss ≥ Tief der Bärenmarkt-Episode × **1,5** (+50 %) |
+| Übergang „Erholung“ → **Übergang, Stufe „gefestigt“** | Tagesschluss ≥ Tief × **2** (+100 %) |
+| Übergang → **Bärenmarkt** („zurückgefallen“) | Tagesschluss **unter** dem Tief der Bärenmarkt-Episode; das Tief wird neu gesetzt |
+| jeder Zustand → **Aufwärts** | **neuer Rekord** (Tagesschluss über dem alten Hoch) = Bärenmarkt-Ausstieg **bestätigt** |
+
+**Begründungen, a priori:**
+
+- **G = 50 %:**
+  - Das ist der Bestand (`p72`, Memory *„20 % gilt für Aktien, nicht für BTC“*). Die Tabelle ist nur Anschauung:
+    - Bei 35 % würde schon die Korrektur 07/2017 mitten im Anstieg zum Bärenmarkt, und die echten Bärenmärkte 2018, 2022 und 2026 begännen
+      früher.
+    - Bei 60 % wäre 2026 bis zum Datenende (04.10.) kein Bärenmarkt, obwohl der Kurs seit Juni rund −51 bis −53 % stand. Auch den Sommer 2021
+      erfasst 60 % nicht.
+  - ⚠ **G liegt auf einer Kante.** 2021 wurde bei genau −50 % überschritten, 2026 bei −51 %. Am NB rechnet Binance statt CoinMetrics, und
+    das kann um Tage verschieben. Der Abgleich gehört zum Bauvermerk.
+  - **Folge:** Der Sommer 2021 (Tief rund −53 %) zählt als kurzer Bärenmarkt. Das ist ein Fakt; der Übergang folgte nach drei Wochen.
+- **Zwei Stufen statt einer Wahl:**
+  - Der Übergang ist *„Boden/Erholung“*. Die frühe Stufe „Erholung“ (+50 %) meldet sich nahe am Tief, die Stufe „gefestigt“ (+100 %)
+    selten falsch.
+  - Beides sind **Fakten über den Abstand zum Tief**. So muss niemand zwischen „früh“ und „sicher“ wählen; es wird beides gezeigt.
+  - Angezeigt wird der Fakt selbst: **„+x % vom Tief, Tief hält seit n Tagen“**. Das Wort „Übergang“ ist keine Vorhersage (Regel 4).
+- **Boden** (E-220 *„Boden/Erholung“*): Er bleibt im Zustand **Bärenmarkt** als Zusatzfakt sichtbar, nämlich als q-Bodenzone und
+  Kapitulation aus E-229 (Information, V35), sobald q am NB läuft (V2).
+  - Eine eigene Stufe „Boden“ gibt es nicht, weil die Bodenzone kein Ende des Bärenmarkts anzeigt: 2018 und 2022 lag sie Monate vor dem
+    Tief.
+- **Bestätigung = neuer Rekord:**
+  - Das ist der eindeutige Fakt ohne eine weitere Zahl.
+  - Die Alternative „Rückgang wieder unter G/2 = 25 %“ wäre 3 bis 9 Wochen früher gewesen (2016-12-22 statt 2017-02-23, 2020-11-05 statt
+    11-30, 2024-02-14 statt 03-04). Sie hatte aber 2014 einen Fehlhinweis (05.01.2014 Aufwärts, 20.02.2014 wieder Bärenmarkt) und braucht eine
+    weitere Zahl.
+- **Makro neben, nicht in der Definition:**
+  - Tragend ist **E-220 V1** (Nutzerentscheid): Kryptophase und Makrolage sind **zwei gleichrangige Kennzeichnungen**. Die Makrolage steht im
+    Phasenbild und in der Mail **neben** dem Übergang (je Region, §4).
+  - Zusätzlich gilt E-135 T1, dass kein Makrokanal den Wenden vorausläuft.
+  - Ob ein Schritt eine **gleichzeitige Makro-Bestätigung** braucht (Sperre oder Gewicht), entscheidet **F** (F-B, E-275, E-277).
+- **Absturz im Übergang ohne neues Tief** (Corona 03/2020): Der Zustand bleibt „Übergang“. Der Schock erscheint als **Schock/Krise** in der
+  Makrolage (E-277, Schwellen im nächsten M-Schritt).
+- **Begriffe:**
+  - Leitwert BTC für den Krypto-Gesamtmarkt (E-220).
+  - Tagesschluss UTC. Messbasis CoinMetrics `PriceUSD`; Betrieb Binance BTC/USDT, abzugleichen.
+  - Der Rekord zählt seit Datenbeginn 18.07.2010; die Ausgabe zeigt ab 2013.
+
+### 5.3 Anschauung: wann hätten die Stufen gemeldet?
+
+Rechnung mit G = 50 % und Bestätigung am neuen Rekord. „+T“ heißt: so viele Tage nach dem Tief der Bärenmarkt-Episode. Rückfälle sind je
+Episode gezählt. Die Vergleichsregeln Q und J stehen dabei, sind aber **nicht gewählt**.
+
+| Bärenmarkt-Episode (Beginn · Tief) | Erholung +50 % | gefestigt +100 % | Q (q > 0,50 nach Zone) | J (365-T-Schnitt) | Bestätigt (Rekord) |
+|---|---|---|---|---|---|
+| 11.04.2013 · 06.07.2013 | 18.04. (Rückfall 05.07.), 17.08. | 23.04. (Rückfall 05.07.), 14.10. | – | – | 05.11.2013 |
+| 18.12.2013 · 14.01.2015 | 03.01.2014 (Rückfall 27.03.), 25.05.2014 (Rückfall 03.10.), 26.01.2015 (+12) | 02.11.2015 (+292) | 28.05.2016 (+500) | 16.08.2014 (Rückfall 03.10.2014), 17.10.2015 (+276) | 23.02.2017 |
+| 01.02.2018 · 15.12.2018 | 17.02.2018 (Rückfall 30.03.), 02.04.2019 (+108) | 11.05.2019 (+147) | 26.05.2019 (+162) | 29.05. und 24.07.2018 (Rückfälle), 03.05.2019 (+139) | 30.11.2020 |
+| 21.06.2021 · 20.07.2021 | 09.08.2021 (+20) | 15.10.2021 (+87) | – | 21.07.2021 (+1) | 19.10.2021 |
+| 09.05.2022 · 09.11.2022 | 29.01.2023 (+81) | 23.10.2023 (+348) | 08.01.2024 (+425) | 14.03.2023 (+125) | 04.03.2024 |
+| 05.06.2026 · 30.06.2026 (Datenende 04.10.) | – | – | – | 18.09.2026 ⚠ | – |
+| **Rückfälle ab 2013** | **4** | **1** | **0** | **3** | |
+
+Was die Tabelle zeigt:
+- **„Erholung“** ist früh (2 Wochen bis 3½ Monate nach dem Tief). Sie fiel in Erholungsrallyes zurück, 4-mal in 6 Episoden. Jeder Rückfall
+  ist selbst ein gemeldeter Fakt.
+- **„gefestigt“** fiel nur einmal zurück (2013), kam aber 3 bis 11 Monate nach dem Tief; 2021 erst 4 Tage vor dem Rekord.
+- **Q** ist noch später und braucht q.
+- **J** hat ähnlich viele Rückfälle wie „Erholung“ und ist meist später.
+- ⚠ **Zur Kontamination:** J hätte am Datenende bereits „Übergang“ gezeigt. Den späteren Verlauf kennen wir; er ist **nicht** Grund der
+  Bewertung. J ist nicht gewählt, weil es gegenüber „Erholung“ nichts hinzufügt (Fehlhinweise 2014 und 2018).
+
+**Stand am Datenende (04.10.2026):** **Bärenmarkt** seit 05.06.2026 (−51 %), Tief 30.06.2026, „Erholung“ noch nicht erreicht. Den Stand ab
+01.12. liefert erst die committete Definition.
+
+### 5.4 Was offen bleibt (mit Ort)
+
+- **Bau:**
+  - Kryptophase am NB: Rekord, Tief, Stufe und Datum werden **dauerhaft gespeichert**, nicht aus der rollierenden 500-Tage-Kopie abgeleitet.
+    Der Rekord vom 06.10.2025 fällt am **18.02.2027** aus dem Fenster.
+  - Der Startwert wird einmal aus der Messbasis gesetzt.
+  - Binance gegen CoinMetrics abgleichen, weil G auf einer Kante liegt.
+  - Anzeige im Phasenbild und auf der Statusseite.
+- **F/K:**
+  - Ob der Übergang eine **eigene Mail** bekommt („Jede Mail eine Handlung“).
+  - Ob die Kryptophase Regeln wählt.
+  - Ob eine Makro-Bestätigung nötig ist (E-219, E-275).
+- **P3:** nur wenn die Phase Bedingung einer Regel wird (Vermerk oben; Muster V35).
+- **M, nächster Schritt:** Schwellen für **Schock/Krise** und **Liquiditätsflut** (E-277), mit denselben drei Schutzmaßnahmen.
