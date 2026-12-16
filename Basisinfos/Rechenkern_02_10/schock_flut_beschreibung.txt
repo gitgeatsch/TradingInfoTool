@@ -1,0 +1,289 @@
+SCHOCK/KRISE je Region - Regel: 20-T- ODER 5-T-Log-Rendite <= -3 sigma (sigma aus 250 vorangehenden Handelstagen); AUS nach 20 T ohne Ausloeser
+Daten hart geschnitten 30.11.2026
+
+USA              SPY   Daten 1993-01-29 bis 2026-09-03, 27 Episoden
+     an 1994-03-29  letzter Ausloeser 1994-04-04  aus 1994-05-03   schlimmste 20-T-Rendite der Episode  -6.0 %   Schock (Woche)
+     an 1994-06-24  letzter Ausloeser 1994-06-24  aus 1994-07-25   schlimmste 20-T-Rendite der Episode  -3.9 %   Schock (Woche)
+     an 1996-01-10  letzter Ausloeser 1996-01-10  aus 1996-02-07   schlimmste 20-T-Rendite der Episode  -3.9 %   Schock (Woche)
+     an 1997-10-27  letzter Ausloeser 1997-10-27  aus 1997-11-24   schlimmste 20-T-Rendite der Episode  -8.6 %   Schock (Woche)
+     an 1998-08-31  letzter Ausloeser 1998-09-02  aus 1998-10-01   schlimmste 20-T-Rendite der Episode -13.8 %   Schock (Woche)
+     an 2000-04-14  letzter Ausloeser 2000-04-14  aus 2000-05-15   schlimmste 20-T-Rendite der Episode  -8.2 %   Schock (Woche)
+     an 2001-09-21  letzter Ausloeser 2001-09-21  aus 2001-10-19   schlimmste 20-T-Rendite der Episode -16.7 %   Schock (Woche)
+     an 2002-07-19  letzter Ausloeser 2002-07-23  aus 2002-08-20   schlimmste 20-T-Rendite der Episode -19.9 %   KRISE ab 2002-07-19
+     an 2006-05-17  letzter Ausloeser 2006-05-17  aus 2006-06-15   schlimmste 20-T-Rendite der Episode  -5.4 %   Schock (Woche)
+     an 2007-02-27  letzter Ausloeser 2007-03-05  aus 2007-04-02   schlimmste 20-T-Rendite der Episode  -5.2 %   Schock (Woche)
+     an 2007-07-26  letzter Ausloeser 2007-08-15  aus 2007-09-13   schlimmste 20-T-Rendite der Episode  -8.7 %   Schock (Woche)
+     an 2008-01-22  letzter Ausloeser 2008-01-22  aus 2008-02-20   schlimmste 20-T-Rendite der Episode -11.0 %   Schock (Woche)
+     an 2008-10-07  letzter Ausloeser 2008-11-20  aus 2008-12-19   schlimmste 20-T-Rendite der Episode -29.8 %   KRISE ab 2008-10-07
+     an 2010-05-20  letzter Ausloeser 2010-05-20  aus 2010-06-18   schlimmste 20-T-Rendite der Episode -11.2 %   Schock (Woche)
+     an 2011-08-02  letzter Ausloeser 2011-08-22  aus 2011-09-20   schlimmste 20-T-Rendite der Episode -16.3 %   KRISE ab 2011-08-04
+     an 2014-10-13  letzter Ausloeser 2014-10-15  aus 2014-11-12   schlimmste 20-T-Rendite der Episode  -7.7 %   Schock (Woche)
+     an 2015-08-21  letzter Ausloeser 2015-08-26  aus 2015-09-24   schlimmste 20-T-Rendite der Episode -10.5 %   Schock (Woche)
+     an 2018-02-02  letzter Ausloeser 2018-02-09  aus 2018-03-12   schlimmste 20-T-Rendite der Episode  -6.0 %   Schock (Woche)
+     an 2018-03-23  letzter Ausloeser 2018-03-23  aus 2018-04-23   schlimmste 20-T-Rendite der Episode  -6.4 %   Schock (Woche)
+     an 2018-10-11  letzter Ausloeser 2018-10-11  aus 2018-11-08   schlimmste 20-T-Rendite der Episode  -9.6 %   Schock (Woche)
+     an 2018-12-20  letzter Ausloeser 2018-12-24  aus 2019-01-24   schlimmste 20-T-Rendite der Episode -12.6 %   Schock (Woche)
+     an 2020-02-25  letzter Ausloeser 2020-03-24  aus 2020-04-22   schlimmste 20-T-Rendite der Episode -31.4 %   KRISE ab 2020-03-09
+     an 2022-01-21  letzter Ausloeser 2022-01-21  aus 2022-02-18   schlimmste 20-T-Rendite der Episode  -9.7 %   Schock (Woche)
+     an 2022-04-26  letzter Ausloeser 2022-05-11  aus 2022-06-09   schlimmste 20-T-Rendite der Episode -11.9 %   Schock (Woche)
+     an 2022-06-13  letzter Ausloeser 2022-06-16  aus 2022-07-18   schlimmste 20-T-Rendite der Episode  -8.7 %   Schock (Woche)
+     an 2024-08-05  letzter Ausloeser 2024-08-07  aus 2024-09-05   schlimmste 20-T-Rendite der Episode  -7.6 %   Schock (Woche)
+     an 2025-04-04  letzter Ausloeser 2025-04-08  aus 2025-05-07   schlimmste 20-T-Rendite der Episode -12.3 %   KRISE ab 2025-04-04
+
+Eurozone         EZU   Daten 2000-07-31 bis 2026-09-03, 22 Episoden
+     an 2001-09-10  letzter Ausloeser 2001-09-25  aus 2001-10-23   schlimmste 20-T-Rendite der Episode -24.8 %   KRISE ab 2001-09-18
+     an 2002-07-23  letzter Ausloeser 2002-08-05  aus 2002-09-03   schlimmste 20-T-Rendite der Episode -22.5 %   KRISE ab 2002-08-05
+     an 2006-05-17  letzter Ausloeser 2006-06-13  aus 2006-07-12   schlimmste 20-T-Rendite der Episode -11.6 %   Schock (Woche)
+     an 2007-03-05  letzter Ausloeser 2007-03-05  aus 2007-04-02   schlimmste 20-T-Rendite der Episode  -6.0 %   Schock (Woche)
+     an 2007-07-26  letzter Ausloeser 2007-08-15  aus 2007-09-13   schlimmste 20-T-Rendite der Episode -12.8 %   Schock (Woche)
+     an 2008-01-22  letzter Ausloeser 2008-01-23  aus 2008-02-21   schlimmste 20-T-Rendite der Episode -13.6 %   Schock (Woche)
+     an 2008-09-29  letzter Ausloeser 2008-11-20  aus 2008-12-19   schlimmste 20-T-Rendite der Episode -37.4 %   KRISE ab 2008-10-08
+     an 2010-05-06  letzter Ausloeser 2010-05-07  aus 2010-06-07   schlimmste 20-T-Rendite der Episode -18.8 %   Schock (Woche)
+     an 2011-08-04  letzter Ausloeser 2011-08-10  aus 2011-09-08   schlimmste 20-T-Rendite der Episode -22.4 %   Schock (Woche)
+     an 2014-10-16  letzter Ausloeser 2014-10-16  aus 2014-11-13   schlimmste 20-T-Rendite der Episode -12.7 %   KRISE ab 2014-10-16
+     an 2015-01-05  letzter Ausloeser 2015-01-06  aus 2015-02-04   schlimmste 20-T-Rendite der Episode -10.7 %   Schock (Woche)
+     an 2016-06-27  letzter Ausloeser 2016-06-28  aus 2016-07-27   schlimmste 20-T-Rendite der Episode -13.7 %   Schock (Woche)
+     an 2018-02-05  letzter Ausloeser 2018-02-09  aus 2018-03-12   schlimmste 20-T-Rendite der Episode  -7.2 %   Schock (Woche)
+     an 2018-05-29  letzter Ausloeser 2018-06-21  aus 2018-07-20   schlimmste 20-T-Rendite der Episode  -6.9 %   Schock (Woche)
+     an 2018-10-24  letzter Ausloeser 2018-10-24  aus 2018-11-21   schlimmste 20-T-Rendite der Episode -13.0 %   KRISE ab 2018-10-24
+     an 2020-02-24  letzter Ausloeser 2020-04-01  aus 2020-04-30   schlimmste 20-T-Rendite der Episode -38.1 %   KRISE ab 2020-03-09
+     an 2021-11-26  letzter Ausloeser 2021-11-26  aus 2021-12-27   schlimmste 20-T-Rendite der Episode  -7.4 %   Schock (Woche)
+     an 2022-02-24  letzter Ausloeser 2022-03-11  aus 2022-04-08   schlimmste 20-T-Rendite der Episode -20.4 %   KRISE ab 2022-03-03
+     an 2022-06-13  letzter Ausloeser 2022-06-15  aus 2022-07-15   schlimmste 20-T-Rendite der Episode -16.5 %   Schock (Woche)
+     an 2024-06-14  letzter Ausloeser 2024-06-14  aus 2024-07-16   schlimmste 20-T-Rendite der Episode  -7.6 %   Schock (Woche)
+     an 2025-04-04  letzter Ausloeser 2025-04-08  aus 2025-05-07   schlimmste 20-T-Rendite der Episode -12.4 %   Schock (Woche)
+     an 2026-03-06  letzter Ausloeser 2026-03-06  aus 2026-04-06   schlimmste 20-T-Rendite der Episode -12.4 %   Schock (Woche)
+
+Japan            EWJ   Daten 1996-03-18 bis 2026-09-03, 19 Episoden
+     an 1997-01-10  letzter Ausloeser 1997-01-13  aus 1997-02-10   schlimmste 20-T-Rendite der Episode -13.0 %   Schock (Woche)
+     an 1997-10-27  letzter Ausloeser 1997-11-12  aus 1997-12-11   schlimmste 20-T-Rendite der Episode -17.9 %   Schock (Woche)
+     an 2001-03-14  letzter Ausloeser 2001-03-14  aus 2001-04-11   schlimmste 20-T-Rendite der Episode -14.2 %   Schock (Woche)
+     an 2006-06-08  letzter Ausloeser 2006-06-13  aus 2006-07-12   schlimmste 20-T-Rendite der Episode -18.0 %   KRISE ab 2006-06-08
+     an 2007-12-14  letzter Ausloeser 2007-12-19  aus 2008-01-18   schlimmste 20-T-Rendite der Episode -10.6 %   Schock (Woche)
+     an 2008-01-22  letzter Ausloeser 2008-01-22  aus 2008-02-20   schlimmste 20-T-Rendite der Episode -10.0 %   Schock (Woche)
+     an 2008-10-03  letzter Ausloeser 2008-10-27  aus 2008-11-24   schlimmste 20-T-Rendite der Episode -26.9 %   KRISE ab 2008-10-09
+     an 2011-03-14  letzter Ausloeser 2011-03-17  aus 2011-04-14   schlimmste 20-T-Rendite der Episode -14.9 %   KRISE ab 2011-03-16
+     an 2011-08-08  letzter Ausloeser 2011-08-10  aus 2011-09-08   schlimmste 20-T-Rendite der Episode -13.3 %   Schock (Woche)
+     an 2013-05-28  letzter Ausloeser 2013-05-30  aus 2013-06-27   schlimmste 20-T-Rendite der Episode -11.5 %   Schock (Woche)
+     an 2015-08-21  letzter Ausloeser 2015-08-25  aus 2015-09-23   schlimmste 20-T-Rendite der Episode -11.2 %   Schock (Woche)
+     an 2018-02-02  letzter Ausloeser 2018-02-09  aus 2018-03-12   schlimmste 20-T-Rendite der Episode  -6.9 %   Schock (Woche)
+     an 2018-10-24  letzter Ausloeser 2018-10-29  aus 2018-11-27   schlimmste 20-T-Rendite der Episode -11.8 %   KRISE ab 2018-10-29
+     an 2018-12-24  letzter Ausloeser 2018-12-24  aus 2019-01-24   schlimmste 20-T-Rendite der Episode  -9.5 %   Schock (Woche)
+     an 2020-02-24  letzter Ausloeser 2020-03-23  aus 2020-04-21   schlimmste 20-T-Rendite der Episode -26.1 %   KRISE ab 2020-02-27
+     an 2021-10-04  letzter Ausloeser 2021-10-04  aus 2021-11-01   schlimmste 20-T-Rendite der Episode  -8.7 %   Schock (Woche)
+     an 2022-06-13  letzter Ausloeser 2022-06-14  aus 2022-07-14   schlimmste 20-T-Rendite der Episode  -9.2 %   Schock (Woche)
+     an 2024-08-05  letzter Ausloeser 2024-08-07  aus 2024-09-05   schlimmste 20-T-Rendite der Episode -10.0 %   Schock (Woche)
+     an 2025-04-04  letzter Ausloeser 2025-04-08  aus 2025-05-07   schlimmste 20-T-Rendite der Episode -12.3 %   Schock (Woche)
+
+Schwellenlaender EEM   Daten 2003-04-14 bis 2026-09-03, 16 Episoden
+     an 2004-04-30  letzter Ausloeser 2004-05-18  aus 2004-06-17   schlimmste 20-T-Rendite der Episode -19.3 %   KRISE ab 2004-05-10
+     an 2006-05-17  letzter Ausloeser 2006-06-13  aus 2006-07-12   schlimmste 20-T-Rendite der Episode -19.7 %   KRISE ab 2006-06-07
+     an 2007-08-15  letzter Ausloeser 2007-08-15  aus 2007-09-13   schlimmste 20-T-Rendite der Episode -15.9 %   Schock (Woche)
+     an 2008-10-07  letzter Ausloeser 2008-11-20  aus 2008-12-19   schlimmste 20-T-Rendite der Episode -44.6 %   KRISE ab 2008-10-10
+     an 2011-08-04  letzter Ausloeser 2011-08-10  aus 2011-09-08   schlimmste 20-T-Rendite der Episode -16.7 %   KRISE ab 2011-08-08
+     an 2011-09-22  letzter Ausloeser 2011-09-23  aus 2011-10-21   schlimmste 20-T-Rendite der Episode -17.5 %   Schock (Woche)
+     an 2013-06-20  letzter Ausloeser 2013-06-24  aus 2013-07-23   schlimmste 20-T-Rendite der Episode -14.2 %   KRISE ab 2013-06-20
+     an 2015-07-08  letzter Ausloeser 2015-07-08  aus 2015-08-05   schlimmste 20-T-Rendite der Episode  -8.9 %   Schock (Woche)
+     an 2015-08-21  letzter Ausloeser 2015-08-25  aus 2015-09-23   schlimmste 20-T-Rendite der Episode -13.9 %   Schock (Woche)
+     an 2018-02-02  letzter Ausloeser 2018-02-08  aus 2018-03-09   schlimmste 20-T-Rendite der Episode  -6.3 %   Schock (Woche)
+     an 2019-08-05  letzter Ausloeser 2019-08-05  aus 2019-09-03   schlimmste 20-T-Rendite der Episode  -9.5 %   Schock (Woche)
+     an 2020-01-27  letzter Ausloeser 2020-01-27  aus 2020-02-25   schlimmste 20-T-Rendite der Episode  -8.0 %   Schock (Woche)
+     an 2020-03-09  letzter Ausloeser 2020-03-23  aus 2020-04-21   schlimmste 20-T-Rendite der Episode -30.2 %   KRISE ab 2020-03-09
+     an 2022-03-07  letzter Ausloeser 2022-03-14  aus 2022-04-11   schlimmste 20-T-Rendite der Episode -14.7 %   KRISE ab 2022-03-11
+     an 2025-04-04  letzter Ausloeser 2025-04-08  aus 2025-05-07   schlimmste 20-T-Rendite der Episode -11.9 %   Schock (Woche)
+     an 2026-03-05  letzter Ausloeser 2026-03-06  aus 2026-04-06   schlimmste 20-T-Rendite der Episode -11.8 %   Schock (Woche)
+
+Kredit USA       HYG   Daten 2007-04-11 bis 2026-09-03, 19 Episoden
+     an 2008-09-15  letzter Ausloeser 2008-11-20  aus 2008-12-19   schlimmste 20-T-Rendite der Episode -25.9 %   KRISE ab 2008-09-17
+     an 2010-05-06  letzter Ausloeser 2010-05-07  aus 2010-06-07   schlimmste 20-T-Rendite der Episode  -7.1 %   Schock (Woche)
+     an 2011-08-04  letzter Ausloeser 2011-08-10  aus 2011-09-08   schlimmste 20-T-Rendite der Episode  -8.2 %   KRISE ab 2011-08-08
+     an 2011-10-03  letzter Ausloeser 2011-10-04  aus 2011-11-01   schlimmste 20-T-Rendite der Episode  -6.6 %   Schock (Woche)
+     an 2013-06-03  letzter Ausloeser 2013-06-25  aus 2013-07-24   schlimmste 20-T-Rendite der Episode  -6.0 %   KRISE ab 2013-06-21
+     an 2014-07-31  letzter Ausloeser 2014-08-01  aus 2014-08-29   schlimmste 20-T-Rendite der Episode  -2.8 %   Schock (Woche)
+     an 2014-09-26  letzter Ausloeser 2014-10-15  aus 2014-11-12   schlimmste 20-T-Rendite der Episode  -3.1 %   Schock (Woche)
+     an 2014-12-01  letzter Ausloeser 2014-12-16  aus 2015-01-15   schlimmste 20-T-Rendite der Episode  -5.1 %   KRISE ab 2014-12-10
+     an 2015-09-28  letzter Ausloeser 2015-09-28  aus 2015-10-26   schlimmste 20-T-Rendite der Episode  -4.2 %   Schock (Woche)
+     an 2015-12-11  letzter Ausloeser 2015-12-14  aus 2016-01-13   schlimmste 20-T-Rendite der Episode  -5.0 %   Schock (Woche)
+     an 2016-01-20  letzter Ausloeser 2016-01-20  aus 2016-02-18   schlimmste 20-T-Rendite der Episode  -4.3 %   Schock (Woche)
+     an 2018-02-02  letzter Ausloeser 2018-02-08  aus 2018-03-09   schlimmste 20-T-Rendite der Episode  -3.2 %   Schock (Woche)
+     an 2018-12-19  letzter Ausloeser 2018-12-24  aus 2019-01-24   schlimmste 20-T-Rendite der Episode  -3.7 %   Schock (Woche)
+     an 2020-02-27  letzter Ausloeser 2020-04-03  aus 2020-05-04   schlimmste 20-T-Rendite der Episode -21.5 %   KRISE ab 2020-03-09
+     an 2022-02-10  letzter Ausloeser 2022-04-11  aus 2022-05-10   schlimmste 20-T-Rendite der Episode  -4.8 %   KRISE ab 2022-02-10
+     an 2022-05-11  letzter Ausloeser 2022-05-11  aus 2022-06-09   schlimmste 20-T-Rendite der Episode  -5.3 %   Schock (Woche)
+     an 2022-06-10  letzter Ausloeser 2022-06-29  aus 2022-07-28   schlimmste 20-T-Rendite der Episode  -8.0 %   KRISE ab 2022-06-28
+     an 2024-12-18  letzter Ausloeser 2024-12-18  aus 2025-01-21   schlimmste 20-T-Rendite der Episode  -1.7 %   Schock (Woche)
+     an 2025-04-04  letzter Ausloeser 2025-04-08  aus 2025-05-07   schlimmste 20-T-Rendite der Episode  -4.0 %   Schock (Woche)
+
+Banken USA       XLF   Daten 1998-12-22 bis 2026-09-03, 21 Episoden
+     an 1999-10-15  letzter Ausloeser 1999-10-15  aus 1999-11-12   schlimmste 20-T-Rendite der Episode  -8.9 %   Schock (Woche)
+     an 2000-10-12  letzter Ausloeser 2000-10-12  aus 2000-11-09   schlimmste 20-T-Rendite der Episode -13.3 %   Schock (Woche)
+     an 2001-09-21  letzter Ausloeser 2001-09-21  aus 2001-10-19   schlimmste 20-T-Rendite der Episode -19.4 %   Schock (Woche)
+     an 2002-07-22  letzter Ausloeser 2002-07-23  aus 2002-08-20   schlimmste 20-T-Rendite der Episode -21.8 %   KRISE ab 2002-07-23
+     an 2007-02-27  letzter Ausloeser 2007-03-05  aus 2007-04-02   schlimmste 20-T-Rendite der Episode  -7.3 %   Schock (Woche)
+     an 2007-07-24  letzter Ausloeser 2007-08-15  aus 2007-09-13   schlimmste 20-T-Rendite der Episode -12.6 %   KRISE ab 2007-08-03
+     an 2007-10-19  letzter Ausloeser 2007-11-21  aus 2007-12-20   schlimmste 20-T-Rendite der Episode -16.1 %   Schock (Woche)
+     an 2008-07-15  letzter Ausloeser 2008-07-15  aus 2008-08-12   schlimmste 20-T-Rendite der Episode -27.2 %   KRISE ab 2008-07-15
+     an 2008-10-07  letzter Ausloeser 2008-10-09  aus 2008-11-06   schlimmste 20-T-Rendite der Episode -36.7 %   Schock (Woche)
+     an 2008-11-20  letzter Ausloeser 2008-11-21  aus 2008-12-22   schlimmste 20-T-Rendite der Episode -35.2 %   Schock (Woche)
+     an 2011-08-04  letzter Ausloeser 2011-08-22  aus 2011-09-20   schlimmste 20-T-Rendite der Episode -21.2 %   KRISE ab 2011-08-08
+     an 2014-10-15  letzter Ausloeser 2014-10-15  aus 2014-11-12   schlimmste 20-T-Rendite der Episode  -7.4 %   Schock (Woche)
+     an 2015-08-21  letzter Ausloeser 2015-08-26  aus 2015-09-24   schlimmste 20-T-Rendite der Episode -10.8 %   Schock (Woche)
+     an 2018-02-05  letzter Ausloeser 2018-02-08  aus 2018-03-09   schlimmste 20-T-Rendite der Episode  -5.8 %   Schock (Woche)
+     an 2018-03-23  letzter Ausloeser 2018-03-23  aus 2018-04-23   schlimmste 20-T-Rendite der Episode  -8.0 %   Schock (Woche)
+     an 2018-12-10  letzter Ausloeser 2018-12-11  aus 2019-01-10   schlimmste 20-T-Rendite der Episode -14.2 %   Schock (Woche)
+     an 2020-02-25  letzter Ausloeser 2020-04-01  aus 2020-04-30   schlimmste 20-T-Rendite der Episode -40.7 %   KRISE ab 2020-02-28
+     an 2022-06-13  letzter Ausloeser 2022-06-14  aus 2022-07-14   schlimmste 20-T-Rendite der Episode -10.5 %   Schock (Woche)
+     an 2023-03-13  letzter Ausloeser 2023-03-15  aus 2023-04-13   schlimmste 20-T-Rendite der Episode -14.8 %   Schock (Woche)
+     an 2024-08-05  letzter Ausloeser 2024-08-06  aus 2024-09-04   schlimmste 20-T-Rendite der Episode  -2.2 %   Schock (Woche)
+     an 2025-03-10  letzter Ausloeser 2025-04-08  aus 2025-05-07   schlimmste 20-T-Rendite der Episode -10.0 %   Schock (Woche)
+
+Energie (Oel WTI CL=F, nur positive Kurse) - Regel gespiegelt: 5-T- oder 20-T-Log-Rendite >= +3 sigma; Daten 2000-08-23 bis 2026-09-03
+     an 2008-09-22   Schock (Woche)   20-T-Rendite  +5.5 %
+     an 2009-01-02   Schock (Woche)   20-T-Rendite  -1.0 %
+     an 2011-02-23   Schock (Woche)   20-T-Rendite +13.8 %
+     an 2015-02-03   Schock (Woche)   20-T-Rendite  +6.0 %
+     an 2015-03-26   Schock (Woche)   20-T-Rendite  +6.8 %
+     an 2015-08-31   Schock (Woche)   20-T-Rendite  +8.9 %
+     an 2018-06-28   Schock (Woche)   20-T-Rendite  +9.6 %
+     an 2020-05-04   Schock (Woche)   20-T-Rendite  +0.4 %
+     an 2022-03-02   Schock (Woche)   20-T-Rendite +25.4 %
+     an 2025-06-17   Schock (Woche)   20-T-Rendite +19.4 %
+     an 2026-03-05   Schock (Woche)   20-T-Rendite +24.4 %
+
+Notfall Fed-Bilanz - Regel: Wochenzunahme >= Mittel + 3 sigma der 52 Vorwochen; Daten 2008-01-02 bis 2026-10-21
+     an 2011-12-14   Wochenzunahme +2.90 %  (Schwelle +2.18 %)
+     an 2012-12-12   Wochenzunahme +2.01 %  (Schwelle +1.95 %)
+     an 2019-09-18   Wochenzunahme +1.99 %  (Schwelle +0.69 %)
+     an 2020-03-04   Wochenzunahme +1.99 %  (Schwelle +1.90 %)
+     an 2023-03-15   Wochenzunahme +3.56 %  (Schwelle +0.55 %)
+     an 2025-12-31   Wochenzunahme +0.90 %  (Schwelle +0.45 %)
+
+Gleichzeitigkeit (Monat: Region = Schock-/Episodenbeginn; Region* = Beginn der KRISE ueber 20 T):
+   1994-03  USA
+   1994-06  USA
+   1996-01  USA
+   1997-01  Japan
+   1997-10  USA, Japan
+   1998-08  USA
+   1999-10  Banken USA
+   2000-04  USA
+   2000-10  Banken USA
+   2001-03  Japan
+   2001-09  USA, Eurozone, Eurozone*, Banken USA
+   2002-07  USA, USA*, Eurozone, Banken USA, Banken USA*
+   2002-08  Eurozone*
+   2004-04  Schwellenlaender
+   2004-05  Schwellenlaender*
+   2006-05  USA, Eurozone, Schwellenlaender
+   2006-06  Japan, Japan*, Schwellenlaender*
+   2007-02  USA, Banken USA
+   2007-03  Eurozone
+   2007-07  USA, Eurozone, Banken USA
+   2007-08  Schwellenlaender, Banken USA*
+   2007-10  Banken USA
+   2007-12  Japan
+   2008-01  USA, Eurozone, Japan
+   2008-07  Banken USA, Banken USA*
+   2008-09  Eurozone, Kredit USA, Kredit USA*
+   2008-10  USA, USA*, Eurozone*, Japan, Japan*, Schwellenlaender, Schwellenlaender*, Banken USA
+   2008-11  Banken USA
+   2010-05  USA, Eurozone, Kredit USA
+   2011-03  Japan, Japan*
+   2011-08  USA, USA*, Eurozone, Japan, Schwellenlaender, Schwellenlaender*, Kredit USA, Kredit USA*, Banken USA, Banken USA*
+   2011-09  Schwellenlaender
+   2011-10  Kredit USA
+   2011-12  Notfall Fed
+   2012-12  Notfall Fed
+   2013-05  Japan
+   2013-06  Schwellenlaender, Schwellenlaender*, Kredit USA, Kredit USA*
+   2014-07  Kredit USA
+   2014-09  Kredit USA
+   2014-10  USA, Eurozone, Eurozone*, Banken USA
+   2014-12  Kredit USA, Kredit USA*
+   2015-01  Eurozone
+   2015-07  Schwellenlaender
+   2015-08  USA, Japan, Schwellenlaender, Banken USA
+   2015-09  Kredit USA
+   2015-12  Kredit USA
+   2016-01  Kredit USA
+   2016-06  Eurozone
+   2018-02  USA, Eurozone, Japan, Schwellenlaender, Kredit USA, Banken USA
+   2018-03  USA, Banken USA
+   2018-05  Eurozone
+   2018-10  USA, Eurozone, Eurozone*, Japan, Japan*
+   2018-12  USA, Japan, Kredit USA, Banken USA
+   2019-08  Schwellenlaender
+   2019-09  Notfall Fed
+   2020-01  Schwellenlaender
+   2020-02  USA, Eurozone, Japan, Japan*, Kredit USA, Banken USA, Banken USA*
+   2020-03  USA*, Eurozone*, Schwellenlaender, Schwellenlaender*, Kredit USA*, Notfall Fed
+   2021-10  Japan
+   2021-11  Eurozone
+   2022-01  USA
+   2022-02  Eurozone, Kredit USA, Kredit USA*
+   2022-03  Eurozone*, Schwellenlaender, Schwellenlaender*
+   2022-04  USA
+   2022-05  Kredit USA
+   2022-06  USA, Eurozone, Japan, Kredit USA, Kredit USA*, Banken USA
+   2023-03  Banken USA, Notfall Fed
+   2024-06  Eurozone
+   2024-08  USA, Japan, Banken USA
+   2024-12  Kredit USA
+   2025-03  Banken USA
+   2025-04  USA, USA*, Eurozone, Japan, Schwellenlaender, Kredit USA
+   2025-12  Notfall Fed
+   2026-03  Eurozone, Schwellenlaender
+
+LIQUIDITAETSFLUT
+
+US-Geldmenge M2 (monatlich) - Regel: Wachstum ueber 12 Monate >= 2 x Median bis zur Vorperiode
+   Daten 1959-03-01 bis 2026-10-01
+   AN 2020-06-01 bis 2021-07-01   Spitze +26.8 % (2021-04-01), Schwelle beim Beginn +13.4 %
+   Stand am Datenende: Wachstum  +5.7 %, Schwelle +13.2 %
+
+Fed-Bilanz WALCL (woechentlich) - Regel: Wachstum ueber 52 Wochen >= 2 x Median bis zur Vorperiode
+   Daten 2008-01-02 bis 2026-10-21
+   AN 2013-08-21 bis 2014-03-05   Spitze +38.7 % (2013-12-25), Schwelle beim Beginn +29.0 %
+   AN 2020-03-11 bis 2021-05-05   Spitze +86.6 % (2020-09-02), Schwelle beim Beginn  +7.0 %
+   AN 2021-06-23 bis 2022-03-09   Spitze +20.7 % (2021-11-10), Schwelle beim Beginn +13.8 %
+   Stand am Datenende: Wachstum  +2.5 %, Schwelle  +3.5 %
+
+G3-Bilanzen Fed+EZB+BoJ in USD (woechentlich, BoJ monatlich gehalten) - Regel: Wachstum ueber 52 Wochen >= 2 x Median bis zur Vorperiode
+   Daten 2008-03-05 bis 2026-10-21
+   AN 2011-05-04 bis 2011-05-04   Spitze +18.8 % (2011-05-04), Schwelle beim Beginn +17.6 %
+   AN 2011-06-08 bis 2011-06-08   Spitze +19.0 % (2011-06-08), Schwelle beim Beginn +18.0 %
+   AN 2011-07-27 bis 2011-07-27   Spitze +18.8 % (2011-07-27), Schwelle beim Beginn +18.7 %
+   AN 2011-08-10 bis 2011-09-14   Spitze +23.3 % (2011-08-24), Schwelle beim Beginn +19.0 %
+   AN 2011-10-05 bis 2011-11-30   Spitze +24.3 % (2011-11-30), Schwelle beim Beginn +20.1 %
+   AN 2011-12-28 bis 2012-01-18   Spitze +26.7 % (2011-12-28), Schwelle beim Beginn +23.7 %
+   AN 2016-03-09 bis 2016-03-16   Spitze +19.7 % (2016-03-09), Schwelle beim Beginn +19.0 %
+   AN 2016-06-15 bis 2016-06-22   Spitze +20.6 % (2016-06-22), Schwelle beim Beginn +19.6 %
+   AN 2016-07-06 bis 2016-08-24   Spitze +23.9 % (2016-08-17), Schwelle beim Beginn +19.9 %
+   AN 2016-09-07 bis 2016-10-05   Spitze +22.3 % (2016-09-07), Schwelle beim Beginn +20.3 %
+   AN 2016-10-26 bis 2016-11-09   Spitze +22.9 % (2016-11-02), Schwelle beim Beginn +20.6 %
+   AN 2020-04-08 bis 2021-06-23   Spitze +58.1 % (2021-02-24), Schwelle beim Beginn +19.7 %
+   Stand am Datenende: Wachstum  -5.7 %, Schwelle +12.0 %
+
+EZB-Bilanz in EUR (woechentlich) - Regel: Wachstum ueber 52 Wochen >= 2 x Median bis zur Vorperiode
+   Daten 2008-01-09 bis 2026-10-21
+   AN 2011-10-05 bis 2012-10-17   Spitze +60.7 % (2012-07-11), Schwelle beim Beginn +12.3 %
+   AN 2015-04-29 bis 2015-04-29   Spitze  +8.8 % (2015-04-29), Schwelle beim Beginn  +8.4 %
+   AN 2015-05-13 bis 2017-09-20   Spitze +39.4 % (2017-04-05), Schwelle beim Beginn  +8.7 %
+   AN 2020-05-20 bis 2021-09-29   Spitze +51.7 % (2021-03-17), Schwelle beim Beginn +17.3 %
+   Stand am Datenende: Wachstum  -4.2 %, Schwelle +11.6 %
+
+BoJ-Bilanz in JPY (monatlich) - Regel: Wachstum ueber 12 Monate >= 2 x Median bis zur Vorperiode
+   Daten 2008-03-01 bis 2026-11-01
+   AN 2010-12-01 bis 2011-01-01   Spitze  +9.0 % (2010-12-01), Schwelle beim Beginn  +6.9 %
+   AN 2011-05-01 bis 2011-11-01   Spitze +17.9 % (2011-06-01), Schwelle beim Beginn  +8.3 %
+   AN 2012-01-01 bis 2012-01-01   Spitze +12.7 % (2012-01-01), Schwelle beim Beginn +11.6 %
+   AN 2012-12-01 bis 2012-12-01   Spitze +15.6 % (2012-12-01), Schwelle beim Beginn +13.3 %
+   AN 2013-03-01 bis 2013-03-01   Spitze +16.7 % (2013-03-01), Schwelle beim Beginn +13.9 %
+   AN 2013-05-01 bis 2016-02-01   Spitze +47.0 % (2014-04-01), Schwelle beim Beginn +14.0 %
+   Stand am Datenende: Wachstum -10.2 %, Schwelle +15.7 %
+
+G3 wechselkursneutral - Regel: 52-W-Wachstum (Kurse von vor 52 W) >= 2 x Median bis zur Vorwoche
+   AN 2011-09-28 bis 2012-07-18   Spitze +28.2 %
+   AN 2012-08-01 bis 2012-08-08   Spitze +23.4 %
+   AN 2020-04-15 bis 2021-05-05   Spitze +50.0 %
+   Stand am Datenende: Wachstum  -3.5 %, Schwelle +18.2 %

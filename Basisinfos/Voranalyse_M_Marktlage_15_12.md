@@ -532,3 +532,188 @@ Was die Tabelle zeigt:
   - Ob eine Makro-Bestätigung nötig ist (E-219, E-275).
 - **P3:** nur wenn die Phase Bedingung einer Regel wird (Vermerk oben; Muster V35).
 - **M, nächster Schritt:** Schwellen für **Schock/Krise** und **Liquiditätsflut** (E-277), mit denselben drei Schutzmaßnahmen.
+
+## 6. Schritt 4 — Schock/Krise und Liquiditätsflut: Definition je Region und global, 16.12.2026 → E-279
+
+**Auftrag:** Nutzer 16.12. *„weiter mit Schock/Krise und Liquiditätsflut“*.
+- E-277 führt die beiden Zustände der Makrolage je Region und global ein, mit den Beispielen *„Corona 03/2020, Bankenstress 03/2023“*
+  und *„massives QE, 2020–21“*.
+- Definition und Schwellen liefert M.
+- Eingang des Nutzers (E-275): *„krisen wie z.B. Corona down und echte Finanzspritzen also massives QE ebenfalls eingeordnet werden“*.
+
+**Rahmen:** wie §5.
+- Beschreibung, keine Messung (E-216).
+- Nicht verblindbar, darum die drei Schutzmaßnahmen: hart geschnitten am 30.11.2026, a priori begründet, Commit vor der Anwendung ab 01.12.
+- Werkzeug `Rechenkern_02_10/schock_flut_beschreibung.py` (nur lesend: `messdaten.db`, `p73_fred.csv`, `p74_fred.csv`), Ausgabe
+  `schock_flut_beschreibung.txt`.
+- Die Ausgabe ist **unabhängig nachgerechnet**. Die dabei gefundenen Skriptfehler sind behoben:
+  - Enddaten lagen eine Periode zu spät.
+  - Monatsreihen griffen vor (jetzt erst ab Monatsanfang + 2 Monate verwendet).
+  - Die G3-Reihe brach früh ab.
+  - Das Krise-Datum war der Episodenbeginn.
+
+**⚠ Was NACH dem ersten Blick dazukam — offen, damit niemand es für a priori hält:**
+- **Vor dem ersten Lauf festgelegt:** nur der 20-Tage-Sturz ≤ −3 σ je Leitreihe und die Flut-Regel „2 × Median“ für M2, Fed-Bilanz und G3
+  in USD.
+- **Anlass der Nachbesserung war der Fehlschlag:** Der erste Lauf verfehlte *Bankenstress 03/2023* (in E-277 genannt) und *Yen-Carry
+  08/2024* (aus §4.6, nicht aus E-277).
+- **Nach dem Blick ergänzt:**
+  - der **Wochensturz** (5 Tage ≤ −3 σ), als Angleichung an das Siegel §27.14 *„Tages- oder 7-Tage-Rendite ≤ −3 σ“*. Dort ist er
+    selbst *„nach dem Blick gesetzt“*. Den Tageskanal habe ich weggelassen, weil ein einzelner Tag bei fetten Rändern zu oft auslöst; das
+    ist eine Begründung, kein Beleg.
+  - der **Bilanzsprung der Fed**, ohne Vorbild und aus dem Fehlschlag begründet;
+  - die **zwei Stufen** Schock und Krise;
+  - die **wechselkursneutrale** G3-Summe, weil 2016 eine „Flut“ aus der Yen-Aufwertung kam;
+  - der **Energie**-Kanal, wegen der Taxativität von E-277.
+- **Folge:** 2023 und 2024 sind damit **In-Sample**, sie bestätigen nichts. Das steht in Spannung zu E-230 (*„Änderung nach diesem Blick
+  wäre Anpassung an die bekannte Stichprobe“*).
+- **Zulässig ist das nur, weil die Zustände Fakten sind, keine Regeln.** Werden sie Bedingung einer Regel, gilt der Vermerk in §6.4.
+- Black Swans bleiben dabei Störfaktor (Memory): Die Definition benennt sie hinterher, sie sagt sie nicht vorher.
+
+### 6.1 Schock/Krise — Definition (Vorgaben, widersprechbar)
+
+**Leitreihen:** Je Region gibt es eine Leitreihe, dazu USA-Unterzeilen für Kredit und Banken. Jeder Zustand ist ein Fakt mit Datum.
+**Maßstab** ist der Sturz gegen die **eigene** Streuung: σ aus den 250 vorangehenden Handelstagen, etwa ein Jahr.
+
+| Stufe | Regel | Bedeutung |
+|---|---|---|
+| **Schock** | 5-Tage-Rendite ≤ −3 σ | schneller Sturz |
+| **Krise** | 20-Tage-Rendite ≤ −3 σ (20 Handelstage ≈ ein Börsenmonat) | tiefer, anhaltender Sturz |
+| **Krise (Bilanzsprung)** | Wochenzunahme der Fed-Bilanz `WALCL` ≥ Mittel + 3 σ der 52 Vorwochen | Notliquidität, Bankenstress |
+| **Energieschock** | Ölpreis (WTI) 5- oder 20-Tage-Rendite ≥ **+3 σ**, dieselbe Regel gespiegelt | Angebotsschock |
+| Ende | 20 Handelstage ohne neuen Auslöser (dasselbe Fenster wie die Krise) | |
+
+**Angezeigt wird der Fakt selbst** (wie E-278): *„20-Tage-Rendite −x %, das sind y σ“*. Der Stufenname ist nur die Kurzform.
+
+| Region | Leitreihe | Datenlage |
+|---|---|---|
+| USA | `SPY` (darunter Kredit `HYG`, Banken `XLF`) | ab 1993 / 2007 / 1998 |
+| Eurozone | `EZU` | ab 2000 |
+| Japan | `EWJ` | ab 1996 |
+| Schwellenländer | `EEM` | ab 2003 |
+| Großbritannien, Schweiz, China | – | keine Leitreihe (Lücke §4.1) |
+| Kredit/Banken außerhalb der USA | – | nicht abbildbar: Gilt-Krise 2022 und CS 2023 fehlen |
+
+⚠ Alle Leitreihen sind **USD-ETFs**. Eine Bewegung der Landeswährung mischt sich ein: Ein Yen-Anstieg dämpft den Sturz bei `EWJ`, ein
+Euro-Fall verstärkt ihn bei `EZU`. Die Flut ist dagegen wechselkursneutral gerechnet; der Dollar wird im Dollar-Kanal gezeigt.
+
+**Global:** die **Zahl der Regionen** im Zustand, gezählt über USA, Eurozone, Japan und Schwellenländer („3 von 4“). Kredit und Banken
+zählen nicht als Regionen. Eine eigene Schwelle gibt es nicht. **Herkunft:** die Region des ersten Auslösers. Den Grund (Pandemie, Bank,
+Zoll, Krieg) liefert die Ereignisspur, nicht die Definition.
+
+**Anschauung — Beginn je Leitreihe** (alle Episoden in der Ausgabe):
+
+| Fall | nur Schock | Krise |
+|---|---|---|
+| 11.09.2001 | USA, Banken | EZ (−25 %) |
+| Finanzkrise 2008 | 01/2008 USA, EZ, Japan; 10/2008 Banken (−36 %) | Banken 07/2008; Kredit 09/2008; USA, EZ, Japan, EM 10/2008 (EM −45 %) |
+| Flash/Euro 05/2010 | USA, EZ, Kredit | – |
+| Fukushima 03/2011 | – | Japan (−15 %) |
+| Euro/US-Rating 08/2011 | EZ, Japan | USA, EM, Kredit, Banken; Bilanzsprung 12/2011 (Swaplinien) |
+| Taper Tantrum 05–06/2013 | Japan | EM, Kredit |
+| China 08/2015 | USA, Japan, EM, Banken | – |
+| Brexit 06/2016 | EZ (−14 %) | – |
+| Volmageddon 02/2018 | alle Reihen | – |
+| Straffung 10–12/2018 | USA, Kredit, Banken | EZ, Japan (10/2018) |
+| Repo 09/2019 | – | Bilanzsprung |
+| **Corona 02–03/2020** | – | alle Reihen + Bilanzsprung (USA −31 %, Banken −41 %) |
+| Ukraine 02–03/2022 | – | EZ (−20 %), Kredit, EM · Energieschock (+25 %) |
+| Straffung 06/2022 | USA, EZ, Japan, Banken | Kredit |
+| **Bankenstress 03/2023** | Banken (−14 %) | Bilanzsprung (+3,6 % in einer Woche) |
+| **Yen-Carry 08/2024** | USA, Japan, Banken | – |
+| Zoll-Schock 03–04/2025 | Banken (03/2025); EZ, Japan, EM, Kredit | USA (−12 %) |
+| Iran-Krieg 03/2026 | EZ, EM · Energieschock (+24 %) | – |
+
+**Lesart und Grenzen:**
+- Der Zustand ist ein **Kursfakt, keine Ursache**. Auch die Straffungsphasen (2018, 2022) lösen aus.
+- **Häufigkeit:** 0,6 (Japan) bis 1,0 (Kredit) Episoden je Jahr und Reihe; Krise seltener (USA 5-mal seit 1993).
+- ⚠ **Die Krise endet, während die Krise läuft.** Weil σ mit der Lage wächst, endet der USA-Zustand am 19.12.2008, und bis 05/2010
+  löst nichts mehr aus. Das Tief 03/2009 bleibt unerfasst; `XLF` gilt 10/2008 trotz −36 % nur als „Schock“. Das ist eine **Grenze**, keine
+  Anlass für eine neue Schwelle nach dem Blick. Abhilfe ist nur eine **Fassung 2 mit Ursache** (etwa σ aus einem längeren, festen Fenster),
+  und dafür gilt der Vermerk §6.4.
+- ⚠ **Bilanzsprung** misst die ganze Fed-Bilanz, nicht die Notkredite. Er löste auch bei Beginn der QE-Käufe (12/2012) und beim
+  Jahresultimo (31.12.2025) aus: 2 von 6 Auslösungen sind kein Stress. Fassung 2 wären die FRED-Teilreihen (Kredite, Swaps).
+- ⚠ **Energieschock** löste auch nach Ölpreis-Tiefs als Erholungssprung aus: 5 von 11 (2009-01, dreimal 2015, 2020-05) sind kein
+  Angebotsschock, zwei weitere unklar (2008-09, 2018-06). Echte Fälle: 2011-02 (Libyen), 2022-03, 2025-06, 2026-03.
+- **Stand am Datenende (03.09.2026):** kein Zustand aktiv. Der KI-Ausverkauf im November liegt außerhalb der Daten.
+- **Deine Frage aus §4.7** („ist der Energieschock 2026 ein ‚Schock‘?“): **ja**. Er ist Energieschock ab 05.03.2026 und Schock in EZ
+  und EM; Krise war er nicht.
+
+### 6.2 Liquiditätsflut — Definition (Vorgaben, widersprechbar)
+
+**Regel:** Die Notenbank-Bilanz wächst über 52 Wochen um mindestens das **Doppelte des üblichen Tempos**: 2 × Median aller bisherigen
+52-Wochen-Raten, kausal, und nur wenn dieser Median über null liegt. Das ist eine Konvention a priori: *„massiv“* heißt *doppelt so
+schnell wie gewöhnlich*. Die Flut endet, sobald die Bedingung nicht mehr gilt. Einzelne Wochen an der Kante können an- und ausspringen;
+angezeigt wird darum der Fakt *„+x % in 52 Wochen, Schwelle y %“*.
+
+| Ebene | Reihe | Flut-Zeiten (bekannt ab, bis 30.11.2026) |
+|---|---|---|
+| **USA** | Fed-Bilanz `WALCL` | 08/2013–03/2014 (QE3) · **03/2020–05/2021** und **06/2021–03/2022** (Spitze +87 %) |
+| **Eurozone** | EZB-Bilanz in EUR | 10/2011–10/2012 (LTRO) · 05/2015–09/2017 (PSPP) · **05/2020–09/2021** |
+| **Japan** | BoJ-Bilanz in JPY | 12/2010–01/2012 in Stücken · **05/2013–02/2016** (Abenomics) |
+| **Global** | G3 Fed+EZB+BoJ, **wechselkursneutral** | 09/2011–08/2012 · **04/2020–05/2021** (Spitze +50 %) |
+| Begleitfakt | US-Geldmenge M2 (ab 1959) | **nur 06/2020–07/2021** (bekannt ab; Spitze +27 %), einmal in 67 Jahren |
+
+⚠ **Grenzen:**
+- Die Bilanzreihen beginnen 2008. Der Median ist darum ein Median der QE-Ära, und die Schwelle wandert. Die Flut 2008/09 ist nicht erfasst,
+  weil die ersten 52 Wochen für den Median fehlen.
+- Liegt der Median nahe null, wird schon ein mäßiges Wachstum zur „Flut“. Heute liegt die Fed-Schwelle bei nur 3,5 %; schon größere
+  Reservekäufe würden sie überschreiten.
+- **Uneinheitliche Basis:** M2 ab 1959, die Bilanzen ab 2008. Mit M2 ab 2008 käme 08–10/2021 dazu.
+- BoE, SNB, PBoC und die Schwellenländer haben keine Reihe (§4.1).
+
+**Zu deiner Sicht „QE 2020–21 als Auslöser für BTC-Top und Altseason“** (Anschauung, kein Befund, E-135 T1/T2):
+- Die globale Flut endete im Mai 2021, die M2-Flut im Sommer 2021 (bekannt ab), nahe dem ersten BTC-Top 04/2021. Die Fed-Flut lief mit
+  kurzer Lücke bis 03/2022, also über das zweite Top 11/2021 hinaus.
+- **Gegenfälle:** Die Fed-Flut 2013/14 und die BoJ-Flut 05/2013–02/2016 decken auch den BTC-Bärenmarkt 2014–15 ab (−85 %). 2022–25 stieg
+  BTC **ohne** Flut.
+- Eine Flut fällt also mal mit einem Anstieg, mal mit einem Bärenmarkt zusammen. Das passt zu E-135: *„kein Makrokanal läuft den
+  BTC-Wenden voraus“*, Geldausweitung ist *„keine Voraussetzung“*.
+
+**Stand am Datenende:** keine Flut auf keiner Ebene. Die Bilanzen schrumpfen: G3 −3,5 %, EZB −4 %, BoJ −10 % über ein Jahr; Fed +2,5 % bei
+einer Schwelle von 3,5 %.
+
+### 6.3 Taxativ: welcher Treiber aus E-277 hat welchen Zustand?
+
+| Treiber (E-277 Teil A) | Schock/Krise | Flut | Wenn nicht: Grund und Ort |
+|---|---|---|---|
+| Aktien je Region | ✔ USA, EZ, Japan, EM | – | GB, CH, China: Datenlücke → Bau |
+| Kredit/Banken | ✔ nur USA (+ Bilanzsprung) | – | Europa/GB (Gilt 2022, CS 2023) nicht abbildbar → Bau |
+| Notenbank-Bilanz | Bilanzsprung (Fed) | ✔ Fed, EZB, BoJ, G3 | BoE, SNB, PBoC → Bau |
+| Geldmenge | – | ✔ M2 USA (Begleitfakt) | M2 übrige Regionen eingefroren (§4.1) → Bau |
+| Energie | ✔ Energieschock (Öl) | – | Gas: gleiche Regel möglich → Fassung 2 |
+| Dollar | – | – | **kein eigener Zustand**: Richtung und Kanal (§4.6); Flut ist wechselkursneutral. Ein Dollar-Sprung wäre Fassung 2 → K |
+| Geopolitik, Zölle | – | – | **kein eigener Zustand**: Herkunft eines Schocks; die Ereignisspur liefert den Grund (GDELT, `ereignis`; §4.1) |
+| Stablecoins | – | – | **offen**: Depeg (USDC 03/2023, 05/2022) braucht Preisreihen der Stablecoins; Mengenflut braucht längere Historie als ab 2020 → Bau/M |
+| Edelmetalle, Rohstoffe | – | – | Gold ist eher Zuflucht als Schockquelle; als Fakt im Phasenbild (§4.5). Eigener Zustand → Fassung 2 |
+
+### 6.4 Gemeinsam für beide Zustände
+
+- **Stellung:**
+  - Fakt der **Makrolage** (E-220 V1), je Region und global, im Phasenbild neben der Kryptophase (E-278).
+  - Keine Begründung (Regel 4).
+  - Ob ein Zustand Regeln wählt, sperrt oder gewichtet, entscheidet **F** (F-B, E-275).
+- **Vermerk Parameter (wie E-278):** Werden Schock/Krise oder Flut in F/K **Bedingung einer Regel**, werden 3 σ, 5/20 Tage, 2 × Median,
+  Leitreihen und alle Nachträge nach dem Blick zu Parametern. Dann gilt:
+  - Auswahlregel vorab, Messung in P3, einmal Bestätigung auf der Prüfzeit (E-200).
+  - Die Fälle 2023 und 2024 zählen dabei nicht als Bestätigung.
+
+### 6.5 Was offen bleibt (mit Ort)
+
+- **Bau / Daten am NB:**
+  - Die Leitreihen sind **Yahoo-ETFs**. Yahoo ist ROT (E-204/E-205); `SPY` und andere stehen am NB seit 27.11. still.
+  - Ob ROT auch für die **Desktop-Historie** gilt, auf der §6 rechnet, ist offen (§4.1, Widerspruch 3).
+  - Ersatz über FRED: `SP500` (nur rund 10 Jahre, Rechte des Anbieters), `NIKKEI225`, `BAMLH0A0HYM2` (ICE, eingeschränkt) und `VIXCLS`.
+    Die Bedingungen sind je Reihe zu prüfen, ebenso robots.txt vor jedem automatischen Abruf.
+  - Für EZ, EM, GB, CH und China ist eine Quelle zu klären.
+  - Notenbank-Bilanzen (EZB, BoJ) laufen am NB nicht. `WALCL` ab 2002 statt 2008 würde 2008/09 erfassen.
+  - Zustände dauerhaft mit Datum speichern (wie E-278).
+- **P3-Vorbedingung (Vorschlag, wie §4.8):** Datenlücken je Region.
+- **F/K:**
+  - Mail bei Schock/Krise ja oder nein („Jede Mail eine Handlung“; mit V31 Alarm-Mail Z-3 abgleichen).
+  - Rolle beider Zustände in der Regelwahl.
+- **M — was noch fehlt:**
+  - Definition und Schwellen für **Straffung · neutral · Lockerung** (§3) und **Risk-on · Risk-off** (E-220).
+  - **Zustand je Region** vergeben (§4.7).
+  - **Wirkungsbild-Zahlen** aus dem Gedächtnis nachprüfen (§4.6).
+  - **Empfindlichkeit je Asset** (§1).

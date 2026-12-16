@@ -6361,6 +6361,7 @@ Register-Schlüssel) · Bau · vor Betrieb (V27) · E (Multiasset, E-221) · M (
 **Damit ist N taxativ abgeschlossen** — außer den Vermerken „hängt an F“ (E-263). **Kein Code geändert. Betrieb unverändert.**
 
 *Gegenprüfung 16.12. (zweimal, dazu ein unabhängiger Lücken-Durchgang):* eingearbeitet — V37 von „Signal (Ereignis)“ auf „keine eigene Stufe, Messnorm gepoolt über Regionen“ (E-257 verbietet die weichere Stufe ohne Nutzer-Ja) · V29/V30 Typ erst in P3 (E-268 verblindet) · V30 Ziel Signal statt Bewertung (V3) · V31 Spannung nur gemildert · V34 zuerst als Nutzerfrage 77 a entworfen, nach Gegenprüfung fachlich geklärt („Maximum“ = Ereignis, keine erhöhte Rate entschieden) · V40 ohne Sparplan-Höhen · Teil A um Konjunktur/Währung und die E-220-Treiber ergänzt, „EU nachrangig“ der Quelle §27.6 zugeordnet.
+*(Nachtrag 16.12.: Schock/Krise und Liquiditätsflut definiert — **E-279** (Sturz ≤ −3 σ in 5/20 Tagen je Region, Bilanzsprung, Energieschock; Flut = Bilanzwachstum ≥ 2 × Median, G3 wechselkursneutral); Rest-M: Straffung/neutral/Lockerung, Risk-on/off.)*
 
 ---
 
@@ -6429,5 +6430,89 @@ Den Verlauf ab 01.12. kennen wir (M §4.5); er ist nicht Grundlage.
 - **M:** Schwellen Schock/Krise und Liquiditätsflut (E-277).
 
 **Stand am Datenende 04.10.2026:** Bärenmarkt seit 05.06.2026, Tief 30.06.2026, „Erholung“ nicht erreicht.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+---
+
+# E-279 · M Schritt 4: Schock/Krise und Liquiditätsflut je Region und global — Vorgaben (16.12.2026)
+
+Nutzer 16.12.: *„commit + push, dann weiter mit Schock/Krise und Liquiditätsflut“* · Anlass: E-277 Teil A (*„Schock/Krise (Corona
+03/2020, Bankenstress 03/2023) und Liquiditätsflut (massives QE, 2020–21) … Definition und Schwellen → M“*) und der Nutzereingang in
+E-275 · Ausarbeitung: Voranalyse M §6, Werkzeug `Rechenkern_02_10/schock_flut_beschreibung.py` (beschreibend, E-216; hart geschnitten
+30.11.2026).
+
+**Gesetzt als Vorgaben (fachlich finalisiert, widersprechbar):**
+- **Schock/Krise je Region**, gemessen als Sturz gegen die eigene Streuung (σ aus 250 vorangehenden Handelstagen):
+  - **Schock:** 5-Tage-Rendite ≤ −3 σ.
+  - **Krise:** 20-Tage-Rendite ≤ −3 σ, oder **Bilanzsprung der Fed** (Wochenzunahme ≥ Mittel + 3 σ der 52 Vorwochen).
+  - **Energieschock:** Ölpreis 5- oder 20-Tage-Rendite ≥ +3 σ.
+  - **Ende:** 20 Handelstage ohne Auslöser.
+  - **Leitreihen:** USA `SPY` (Unterzeilen Kredit `HYG`, Banken `XLF`), Eurozone `EZU`, Japan `EWJ`, Schwellenländer `EEM`.
+  - **Global:** Zahl der Regionen im Zustand (von 4); Herkunft = Region des ersten Auslösers.
+  - **Anzeige:** der Fakt *„20-Tage-Rendite −x %, y σ“*.
+- **Liquiditätsflut:** Wachstum über 52 Wochen ≥ 2 × Median aller bisherigen Raten, kausal und nur bei positivem Median.
+  - Gilt für die Fed, die EZB (in EUR), die BoJ (in JPY) und **G3 wechselkursneutral** (global).
+  - US-M2 ist Begleitfakt (nur 2020–21 in 67 Jahren).
+  - **Anzeige:** *„+x % in 52 Wochen, Schwelle y %“*.
+- **Taxativ je Treiber** (M §6.3):
+  - Dollar, Geopolitik und Zölle: kein eigener Zustand (Kanal bzw. Herkunft).
+  - Stablecoins (Depeg, Mengenflut): offen → Bau/M.
+  - Edelmetalle und Gas: Fassung 2.
+  - GB, CH und China sowie Kredit/Banken außerhalb der USA: Datenlücke → Bau.
+- **Stellung:**
+  - Fakt der Makrolage (E-220 V1), keine Begründung (Regel 4).
+  - Sperre, Gewicht oder Regelwahl entscheidet **F** (F-B, E-275).
+  - **Vermerk Parameter** wie E-278: Als Bedingung einer Regel werden die Werte zu Parametern (Auswahlregel vorab, P3, Bestätigung auf der
+    Prüfzeit). Die Fälle 2023 und 2024 zählen nicht als Bestätigung.
+
+**Offen ausgewiesen — nach dem ersten Blick ergänzt:**
+- **Vor dem Lauf** standen nur der 20-Tage-Sturz und die Flut-Regel für M2, Fed und G3 in USD.
+- Der erste Lauf **verfehlte** Bankenstress 03/2023 und Yen-Carry 08/2024. Danach kamen dazu:
+  - der Wochensturz (Angleichung an das Siegel §27.14, dort selbst „nach dem Blick“);
+  - der Bilanzsprung (ohne Vorbild);
+  - die zwei Stufen;
+  - G3 wechselkursneutral (2016 lag eine Yen-Scheinflut vor);
+  - der Energiekanal (Taxativität).
+- Damit sind 2023 und 2024 **In-Sample**; Spannung zu E-230. Zulässig nur, weil Fakten keine Regeln sind.
+
+**Grenzen:**
+- σ wächst mit der Lage, darum **endet die Krise in der Krise** (USA 19.12.2008, Tief 03/2009 unerfasst).
+- Bilanzsprung: 2 von 6 sind kein Stress (QE-Beginn 12/2012, Ultimo 12/2025).
+- Energieschock: 5 von 11 sind Erholungssprünge nach Tiefs.
+- Flut-Median aus der QE-Ära ab 2008: Die Flut 2008/09 ist nicht erfasst, und die Fed-Schwelle liegt heute bei nur 3,5 %.
+- Abhilfe nur als Fassung 2 mit Ursache.
+
+**Anschauung:** Die BTC-Sicht des Nutzers („QE als Auslöser 2021“) hat Gegenfälle. Die Fed-/BoJ-Flut 2013–16 deckt den Bärenmarkt
+2014–15 ab, und 2022–25 stieg BTC ohne Flut. Das passt zu E-135 T1/T2.
+
+**Gegenprüfung 16.12. (zweimal):**
+- **Nachrechnung mit eigenem Code:** Kernaussagen bestätigt. Skriptfehler behoben (Enddaten, Vorgriff der Monatsreihen, G3-Ende,
+  Krise-Datum).
+- **Regelprüfung eingearbeitet:**
+  - Nachbesserung offen;
+  - „M durch“ gestrichen, Restliste;
+  - Krise-Grenze;
+  - Fälle 2010, 2016, 2018, 2022 ergänzt;
+  - Fukushima berichtigt;
+  - Flut-Gegenfälle;
+  - Global nur Regionen;
+  - USD-Vermerk;
+  - Taxativtabelle;
+  - „Bilanzsprung“ statt „Notkredite“;
+  - Median-Bedingung offen;
+  - V37-Satz gestrichen;
+  - Yahoo-Frage für die Desktop-Historie;
+  - Häufigkeit berichtigt.
+
+**Stand am Datenende** (03.09. bzw. 21.10.2026): kein Schock und keine Krise aktiv; keine Flut (G3 −3,5 %, EZB −4 %, BoJ −10 %, Fed +2,5 % bei
+Schwelle 3,5 %).
+
+**Offen mit Ort:**
+- **Bau:** Quellen am NB (Yahoo ROT; FRED-Ersatz mit Bedingungen je Reihe); EZ, EM, GB, CH, China; EZB-/BoJ-Bilanz; `WALCL` ab 2002;
+  Zustände dauerhaft speichern.
+- **F/K:** Mail bei Schock/Krise, Rolle in der Regelwahl.
+- **M Rest:** Straffung · neutral · Lockerung und Risk-on/off definieren, Zustand je Region vergeben, Wirkungsbild-Zahlen nachprüfen,
+  Empfindlichkeit je Asset.
 
 **Kein Code im Betrieb geändert. Betrieb unverändert.**
