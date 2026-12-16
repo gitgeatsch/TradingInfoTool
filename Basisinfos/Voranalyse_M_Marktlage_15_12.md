@@ -115,3 +115,29 @@ Makro-Pfade; es fehlten genau die **Kursreihen**, die für die Empfindlichkeit j
 
 *Nächster Schritt in M:* Schritt 2 (Lage heute je Treiber, beschreibend) und die Frage, welche Lücken für die **Empfindlichkeit je Asset**
 (K29/K40/K42) geschlossen werden müssten — mit dem Nachtrag oben ist die Kursseite weitgehend da.
+
+## 2. Nutzer-Eingang 16.12.2026 — „Lage für alle Strategien“ (aus E-275)
+
+*Wörtlich in E-275.* Für M festgehalten, nichts entschieden:
+
+- **Anspruch:** Für alle Zeilen (Hebel, Spot, …) muss das System wissen, **wo und wann** wir im Markt stehen und ob die Markt-, Politik- und
+  Finanzlage einen Schritt **zulässt**. Aus Kapitulation und Geldpolitik sind die richtigen Schlüsse zu ziehen.
+- **Nächste Frage:** **Wann und wo verlassen wir den Bärenmarkt**, wie wird das bestätigt, und wie durch Makro untermauert? *Lesart:* das Spiegelbild der Bodenregel
+  E-229; in E-220 die Kryptophase **„Übergang“** (Boden/Erholung, *„Schwellen aus M“*).
+- **Einzuordnen:**
+  - Krisen (Corona-Absturz 03/2020);
+  - **massive Liquiditätsspritzen (QE)**, nach Nutzer der eigentliche Auslöser für BTC-Top und Altseason 2021.
+- **Lageangabe des Nutzers (16.12., nicht geprüft):**
+  - BTC-Bärenmarkt, Kapitulation bzw. Bodenbildung im Gange;
+  - Fed hat Zinsen erhöht, weitere sind möglich;
+  - der Aktienmarkt bricht ein.
+
+  Diese Angaben prüft Schritt 2 (Lage heute je Treiber), mit eigener Recherche.
+- **Spannung zu F-B (E-170):** *„ob die Lage es zulässt“* ist eine Sperre, F-B sagt dagegen „nur Information“ und *„kein Deckel aus Markt oder Makro“* — das betrifft die
+  Regelwahl beim Hebel; beim Spot sind Phasen schon Sperren (E-229, E-272); dazu *Achsen sind Gewichte,
+  keine Blocker*. Das wird in M/F **offen vorgelegt** und nicht still aufgelöst. Die alte Grenze war die Auflösung (wenige Regimewechsel);
+  Lösungswege dafür (Memory-Vorgabe 28.11., E-264): längere Historie, andere Assetklassen und Ereignisse.
+- **Schon behandelt (E-135, Gegenstand für Schritt 2):** *„kein Makrokanal läuft den BTC-Wenden voraus“* (T1); Geldausweitung *„keine
+  Voraussetzung“*, Zyklus 2022–25 bei schrumpfenden Notenbank-Bilanzen (T2, nach E-141 (c) nur Beschreibung). Der Nutzer sieht QE als Auslöser
+  2021 — beides ist in M nebeneinander zu prüfen. Ferner E-132 (Zyklus nur Fakt), W-XI (E-183/E-193), E-124 Season-Ampel.
+- **Zusatz für Schritt 2:** Liquidität und QE (Fed-Bilanz WALCL, Reserven, M2) gehören zu den Treibern; WRESBAL fehlt laut 1.5.

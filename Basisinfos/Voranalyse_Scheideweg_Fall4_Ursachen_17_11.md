@@ -6092,3 +6092,937 @@ Einordnung 30.09. · Pflichtablauf Schritt 19.
 vollständig definiert (Fenster, Kosten, Mengen, Short) · Nähe zu NF4 offen benannt, 30.09. wörtlich als Beleg · „weniger Hebel hilft nicht“
 als Lesart eingeschränkt · „sicher Geld kostet“ gestrichen (Niveau hängt am Fenster) · KB4 und KB5 ergänzt · Zielerreichung, Bewährung und
 Wiedervorlage geklärt · KB3 und KB0 fair dargestellt · E-252 „auf Abruf“ · Ja vor dem Bau nur E-141 · Titel „vor der Mail“.
+
+### 27.30 Bündel N: Zeile Spot Alt, Rest von Frage 10, Ort der Liste, Zuordnung von Phasenbild, Dashboard und Risiko (Vorlage 16.12.2026, dreimal gegengeprüft; 30 a entschieden 16.12.: HA1 → E-267; 30 b entschieden 16.12.: PB1 → E-268; 30 b2 entschieden 16.12.: ST5 → E-269; 30 c → Vorgabe V16; 30 d entschieden 16.12.: RE2 → E-270; 30 e → Vorgabe V17; 30 f entschieden 16.12.: KS4 → E-271)
+
+**Worum es geht:** E-263 bündelt den Rest von N in **eine** Vorlage. Wo die Antwort wie bei Spot Kern oder Hebel ausfällt, steht sie als
+**Vorgabe** in Teil A — jeder kannst du einzeln widersprechen. Gefragt wird nur, wo etwas **abweicht** (Teil B), eine Frage je Antwort.
+Heute wird nichts gebaut und nichts gemessen (E-216).
+
+⚠️ **Fund beim Vorbereiten (Gegenprüfung, nachgerechnet):** Die drei laufenden Spot-Alt-Regeln — Mitnahme ×3 (Spot-B1), Upbit-Verkauf
+(Spot-B3), Abbau unteres Fünftel (Spot-B4) — sind **nicht nach der Messnorm** gemessen, sondern im Oktober nach **eigenen Vorab-Messplänen**
+(Spot §31, §38, §39.6, §42.2, §43: 200 Nullwelt-Ziehungen, eigene Schwellen). Nach der Messnorm wären sie **gar nicht messbar**: der Block ist
+`max(15 T, 3 × H)` (`messnorm.py` Z. 826), bei 12 Monaten Horizont (Mitnahme, Abbau) also **1.095 Tage** — ab 2024 nicht einmal **ein** Block,
+mit Daten ab 2019 zwei bis drei; nötig sind 20 (Z. 689). Beim Upbit-Verkauf (7 T) wäre der Block nur 21 T — dort fehlen die **Fälle** (32). Die Lesart in E-263 *„B1/B4 sind nach Messnorm im Querschnitt gemessen“* ist damit **falsch** (wird dort
+berichtigt). Folge: E-223 erlaubt die Heute-Stufe „Signal“ nur *„wo es nach Messnorm trägt“* — das trifft bei Spot Alt **heute nichts**.
+Deshalb ist das die erste Frage (30 a).
+
+#### Teil B — die Abweichungen, eine je Antwort
+
+| | Frage | warum gefragt |
+|---|---|---|
+| **30 a** | **Heute-Stufe der laufenden Spot-Alt-Regeln** (Spot-B1, -B3, -B4): als Altbefund „Signal“ mit Vorbehalt — oder „Bewertung“? Und wird nachgeprüft? | E-223 verlangt Messnorm; die Regeln laufen seit Oktober |
+| **30 b** | **Prüfmaßstab für Spot-Alt-Regeln** — auch für lange Horizonte (12 M), die die Messnorm nicht messen kann | weder Ereignis-Maßstab (Kern) noch Messnorm in der Zeit (Hebel) passt allein |
+| ~~30 c~~ | Ort der fertigen Leistungsliste — **nach Gegenprüfung Vorgabe V16** (unten) | fachlich beantwortbar |
+| **30 d** | Frage 10 im Kern: Erlös eines Teilverkaufs (K1/K2) — **Rückkauf** in den Bestand oder **Entnahme**? (dein Hinweis: *„der Rückkauf ist mir zu riskant wenn es darum geht zu früh zu verkaufen“*) | E-238 R1: gleichwertig offen |
+| **30 e** | **Wohin der Erlös von Spot Alt geht** (Spot-B1/-B3/-B4 sagen *verkaufen*, nicht *wohin*; Spot §42.4 „B-6“) — Gegenstück zu 30 d | offen, nie gestellt |
+| **30 f** | **Kapitalschutz-Modus S-5** (nicht gebaut): ins Zielbild? | E-210: *„Frage fürs Zielbild (P2)“* |
+| danach | **Paket Spot Kern** (Rest Frage 10, unten), als eine Vorlage mit Vorschlag | N ist erst danach geschlossen |
+
+#### Teil A — Vorgaben
+
+*Zeile Spot Alt (alle Krypto-Bestände außer BTC/ETH/SOL):*
+- **V1 Klassen** H · M · S nach Abbau (Spot-B4) (E-222). Geurteilt wurde gepoolt, je Klasse nur Auskunft (Mitnahme in M +1,2 Pp) — der
+  Geltungsbereich gehört in jeden Urteilssatz (E-141).
+- **V2 Spalten** Meiden · Einstieg · Führung · Ausstieg (E-224); Upbit-Verkauf ist Ausstieg, Auslöser Ereignis (E-221).
+- **V3 Ziel-Stufe** „Signal“ in allen vier Spalten — wie Hebel Long/Short (E-223: *„das Ziel darf ‚Signal‘ sein, auch wenn heute nichts
+  trägt“*; E-247, E-251).
+- **V4 Einstieg = Rolle K: leer, bis eine Lösung funktioniert** (E-89/E-90; Spot §42.5). Mit freien Daten ist ab 2024 kein Einstieg je Asset
+  belegbar (E-102); auch K-1/K-2 (Rally-Einstieg nach Dominanz-Spitze) ist gemessen: nicht entscheidbar, nur Vorwärtsprotokoll, *„kein Weg zum
+  Signal“* (Spot §44.7). Der Spot-Kauf bleibt eine Marktlage-Entscheidung (Season-Ampel)
+  mit geordneter Kandidatenliste.
+- **V5 Season-Ampel-Mail — neue Ausnahme nach dem Muster der Wechselmail im Kern** (E-228 gilt *„für die Zeile Spot Kern“*): die Mail kommt
+  nur beim Wechsel in eine Stufe mit Handlung — Vorlauf, Season-Klima, Überhitzung, Ende (z. B. *„L aufbauen: Kandidaten …“* oder *„kein
+  Neuaufbau“*; `agent/season_ampel.py`) —, ist also eine **Handlungsmail** auf Heute-Stufe **Bewertung** (geprüft an zwei Zyklen, E-124).
+  Läuft seit 18.10.; die Ausnahme hält fest, was läuft. *Widersprechbar* — sonst entfiele die Mail (Rücksprache vor dem Entfernen).
+- **V6 alles Muss — „vorsehen, nicht sperren, nicht vertrauen“** (E-245, E-249, E-256). Plätze: Meiden, Einstieg (Rolle K), Führung, Ausstieg,
+  Season-Ampel, Kandidatenliste.
+- **V7 ausführbar:** ja, durch dich (Spot bei Bitpanda) — je Bestand vor dem Bau als Fakt prüfen; gemessen ist die Kurswirkung, nicht die
+  Handelbarkeit bei Bitpanda (Spot §39.5).
+- **V8 Kosten:** Regel 2 — nie Urteilsgröße; Spot-B1/-B3/-B4 sind freigeschaltet, bei der Mitnahme stehen die Kosten nur als Information in der
+  Mail (E-100). Für neue Spot-Regeln gilt E-266 sinngemäß (du entscheidest je Regel bei der Freischaltung; Spot-Kosten E-146, E-242).
+- **V9 Umsetzung:** neue Spot-Regeln erst, wenn der Hebel trägt (E-169 F2); Spot-B1/-B3/-B4 und die Season-Ampel **laufen weiter**. *Wirkung:*
+  trägt der Hebel nicht, bleibt Spot Alt bei diesen vier.
+- **V10 Marktphase:** Regelwahl aus der Kryptophase **hängt an F** (E-170 F-B, E-220, E-263); Abbau hat keinen Regimeschalter (E-107); bei der
+  Mitnahme hängt die beste Stufe an der Marktphase (Spot §31.7) — Auskunft, kein Schalter.
+- **V11 Grundgesamtheit:** Watchlist-Universum am NB vor jeder Querschnittsregel prüfen (Spot §42.1; §43 Teil G: 2,7 % Fünftelwechsel).
+- **V12 vorgemerkt, nicht eingestuft:** W-XI (Trendzustand als Drift-Information für die 506 übrigen Altcoins, Prüfweg Q5 festgelegt, E-193) ·
+  W-XV (Delisting, Futures-Start, Upbit außerhalb der Stichprobe, E-192) · F2 Börsen-Ereignisse auf der Meideseite (§20.5) — alle bei K.
+
+*Zuordnung von Phasenbild, Dashboard, Risiko (E-263):*
+- **V13 Phasenbild aller Zeilen:** Inhalt und Stufe in **N**, Darstellung in **O** (§27.2, E-216). *Lesart, widersprechbar:* Kryptophase und
+  Makrolage als **Information, Muss**, weil das Phasenbild Inhalt des Mindestziels ist (§27.2, E-197); die Zusätze (Volatilitätsregime, Breite,
+  Dominanz, Kopplung BTC–Nasdaq) bleiben **Kann** (E-220). Definition „Übergang“ aus M; Regelwahl daraus hängt an F.
+- **V14 Mindestziel Dashboard mit Mail, mit und ohne LLM:** **Muss** (E-197: *„das Minimum … unabhängig vom Ausgang der Signalwege“*). A
+  Befund-Karte und B Rückblick tragen die Bewertung, C (LLM) bereitet auf und urteilt nicht (E-187). Stufe A war nach E-188 ab 24.11. fällig; mit E-206/E-216 (Bau erst P3) verschoben. Form und Gerät in O.
+- **V15 Risiko quer:** Z-3 Drawdown-Notbremse **Muss** (RG-6 schützt Z-3, RM-1, RM-5); W-IV Risikobremse bleibt Rückstand bei K, Anwendung
+  braucht F-B (E-196). Offen nur S-5 → 30 f. *(Vermerk: Regelwerksmanual §10 führt S-5 noch als „aktiv“ — widerspricht E-210, wird berichtigt.)*
+
+*Zielerreichung (E-263/E-264), offen:* Einstieg und Meiden von Spot Alt werden mit dieser Zeile **Ziel-Lücken** (E-264); füllen kann sie nur
+neue Information. Mit V9, dem Vorschlag „Hebel zuerst“ und höchstens zwei Vorhaben kommen sie **zuletzt** dran. Führung und Ausstieg
+tragen heute nur nach eigenem Vorab-Messplan — 30 a.
+
+*Rest von Frage 10 (Spot Kern) — wohin er geht:*
+- **Paket Spot Kern nach 30 d** (eine Vorlage mit Vorschlag): Töpfe (einer oder zwei, je Asset oder gemeinsam) · Ziel-Stufe des Rückkaufs
+  (E-244) · Prüfmaßstab K1/K2 gegen Halten · K1/K2 gegen die Bänder, Ausgleich über die Raten, bleibt 70/20/10 Ziel (E-240) · Teilverkauf im
+  Einheitenvergleich W7 F (E-243) — *diese hängen an 30 d.* Ohne Abhängigkeit, im selben Paket: Pause- und Wiederaufnahme-Regel (Vorschlag
+  Rang q, AN3; hängt an F nur, wenn sie die Kryptophase wählt) · Aufteilung q-Stufen/Bestätigung, Menge je Stufe, auf einmal oder gestaffelt
+  (E-231, E-233, E-234) · einmal je Episode oder je Bestätigung, davon die Häufigkeit der Nachfüll-Erinnerung (E-241, E-246) · Ende von
+  „bereit“ (E-235) · Zoneneintritt als Sparplan-Wechsel · „primär BTC“ auch für die Pause-Raten (E-239) · ob „Signal (Ereignis)“ das Kaufen
+  unterdrückt (E-224; bleibt N laut E-263).
+- **Messplan P3:** Messanlage, Daten, Selbsttest (E-242/E-243) · Zeitfrage je Asset (E-241) · Ausgestaltung der Maßstäbe.
+- **vor dem Betrieb:** Bandzahlen, harte Grenze oder Toleranz (E-241).
+
+---
+
+#### 30 a — Heute-Stufe der laufenden Spot-Alt-Regeln
+
+*Was gemessen ist (Oktober 2026, ab 2024, gepoolt; Mitnahme und Abbau auf dem Watchlist-Universum ohne Kern, Abbau Stichtage 02/2024–09/2025;
+Upbit auf allen Upbit-KRW-Listings von Binance-Coins):*
+
+| Regel | Ergebnis | Maßstab damals |
+|---|---|---|
+| Mitnahme ×3 (Spot-B1) | +4,87 Pp gegen Halten, Bootstrap/Rang 1,00, Gegenprobe 4/4; schwächer werdend: 2025 +3,3 Pp, Klasse M +1,2 | Nullwelt: zufällige Positionen desselben Starttags mit zufälligem Verkaufstag (Spot §31, §39.6) |
+| Abbau unteres Fünftel (Spot-B4) | −12,5 Pp in 12 M gegen Zufall der Klasse, Rang 0,000, Selbsttest 4,5 % | beständige Nullwelt: Zufallsfünftel derselben Klasse und desselben Stichtags, Zufallszahl je Coin über alle Stichtage gleich (200); Selbsttest 200 × 1.000 (Spot §43) |
+| Upbit-Verkauf (Spot-B3) | Halten nach dem Listing gegen BTC −10,0 Pp in 7 T, Bootstrap 0,014, Rang 0,00 → **schadet** (also: verkaufen); Halter-Sicht in Dollar: fiel in 25 von 32, −8,5 %, Bootstrap 0,043 (knapp über 0,025); rund ein Fall im Jahr | dieselbe Stunde, zufällige Coins derselben Klasse (200) (Spot §38.2, §38.4, §42.2) |
+
+Nach der Messnorm ist **keine** davon prüfbar (12 M → Block 1.095 T; Upbit: 32 Fälle). E-257 sagt für den Hebel: ein neuer Maßstab gilt
+**nie rückwirkend**, alte Befunde bleiben unter ihrem alten Maßstab gültig — für Spot gilt das nur sinngemäß. E-223 sagt: Heute-Stufe
+„Signal“ nur nach Messnorm. Beides gilt; es widerspricht sich hier. Und die Belege sind **verschieden stark**.
+
+- **HA1 — Altbefund mit Vorbehalt, Nachprüfung in P3** — *Empfehlung.* Heute-Stufe **„Signal (Altbefund)“** für Mitnahme und Abbau, Upbit
+  **„Signal (Altbefund, selten)“** — gegen BTC belegt, in Dollar knapp — mit Geltungsbereich (ab 2024, ohne Kern, gepoolt) und dem Satz *„nach eigenem Vorab-Messplan
+  Okt. 2026, nicht nach Messnorm“*. Im Messplan P3 nachgeprüft nach dem Maßstab aus 30 b, **zuerst reproduziert** (R-R11).
+  *Wirkung:* die Mails laufen unverändert; das Zielbild zählt sie mit sichtbarem Vorbehalt; P3 klärt, ob sie halten.
+  *Nachteil:* eine Ausnahme von E-223 — die einzigen „tragenden“ Regeln des Systems tragen nicht nach Messnorm; das muss offen dastehen.
+  „Signal (Altbefund)“ ist eine **Kennzeichnung**, keine niedrigere Hürde (E-257 lässt *„keine eigene, weichere Stufe“* zu; Vorbild ist
+  „Signal (Ereignis)“ mit eigenem Maßstab, E-242).
+- **HA2 — Bewertung bis zur Nachprüfung.** *Wirkung:* E-223 bleibt ausnahmslos bei der Stufe. Weil eine Bewertung *nie als eigene Mail* und
+  *nie Auslöser* ist (E-223), laufen die drei Mails nur mit einer **Ausgabeort-Ausnahme** wie im Kern (E-228, E-232, E-235, E-237) weiter.
+  *Nachteil:* Führung und Ausstieg von Spot Alt werden Ziel-Lücken, obwohl Befunde vorliegen; da die Messnorm 12 M nie messen kann, bleibt es
+  bei „Bewertung“, bis 30 b einen Weg gibt.
+- **HA3 — Altbefund ohne Nachprüfung.** *Wirkung:* kein Aufwand in P3. *Nachteil:* der Messstand von Oktober bleibt ungeprüft gegen die
+  heutige Anlage; Upbit lag in Dollar schon damals knapp über der Schwelle, die Mitnahme wird schwächer.
+- **HA5 — je Regel verschieden:** Mitnahme und Abbau wie HA1; Upbit als Bewertung oder nach einem Ereignis-Maßstab wie E-242 (wenige Fälle).
+  *Wirkung:* die Stufe folgt der Stärke des Belegs. *Nachteil:* drei Regeln, zwei Behandlungen; Upbit bräuchte als Bewertung die
+  Ausgabeort-Ausnahme aus HA2.
+- **HA4 — aussetzen bis zur Nachprüfung.** *Wirkung:* nichts läuft ohne Messnorm. *Nachteil:* nimmt die einzigen gemessenen Spot-Handlungen aus
+  dem Betrieb (Rücksprache vor dem Entfernen); kein Befund spricht gegen sie — nur die Mitnahme wird schwächer (2025 +3,3 Pp, Klasse M +1,2).
+
+*Empfehlung 30 a:* **HA1** — die Befunde sind echt, aber nach einem anderen Maßstab; das gehört sichtbar in die Stufe und in P3 geprüft.
+**Heute nichts** (keine Änderung an den Mails).
+
+**Entschieden 16.12.:** *„HA1 Altbefund + P3“* → **E-267** — „Signal (Altbefund)“ mit Geltungsbereich und Vorbehalt, Nachprüfung P3 nach
+dem Maßstab aus 30 b, zuerst reproduziert; Mails unverändert.
+
+*Berührt:* E-89/E-90 · E-101 · E-102 · E-124 · E-141 · E-193 · E-197 · E-210 · E-220–E-224 · E-228 · E-257 · E-263 · E-264 · Spot §31, §38, §39.6,
+§42, §43.
+
+*Gegenprüfung 16.12. (dreimal, eingearbeitet):* Fund „nicht nach Messnorm“ von zwei Prüfern unabhängig gefunden und nachgerechnet
+(`messnorm.py` Z. 689, 826) · Upbit-Urteil gegen BTC „schadet“ statt nur Dollar-Sicht · Nullwelten je Regel nach Spot §31.5, §38.2, §43.2 ·
+K-1/K-2 gemessen (§44.7) · Season-Ampel als **neue** Ausnahme nach Muster E-228, alle vier Stufen · HA2 braucht Ausgabeort-Ausnahme · HA5 je
+Regel ergänzt · E-257 nur sinngemäß, „keine weichere Stufe“ · Ort der Liste als Frage statt Vorgabe · Rest Frage 10 vollständig, Bandzahlen
+vor dem Betrieb · Phasenbild „Muss“ als Lesart · Z-3 = Drawdown-Notbremse · Erlös Spot Alt (B-6) als Frage · Zielerreichung offen benannt.
+
+---
+
+#### 30 b — Nach welchem Maßstab wird eine Spot-Alt-Regel geprüft — auch bei 12 Monaten Horizont?
+
+*In einem Satz:* die Messnorm kann Regeln mit langem Horizont nie beurteilen; 30 b legt fest, **womit** sie stattdessen geprüft werden. Wie
+das Ergebnis dann **heißen** darf (Signal oder Bewertung), ist die nächste Frage **30 b2** — eine Entscheidung je Antwort.
+
+*Warum gefragt wird:* E-267 verlangt, die drei Altbefunde in P3 **nach dem Maßstab aus 30 b** nachzuprüfen; neue Spot-Alt-Regeln brauchen
+ihn vor dem ersten Blick. Die Messnorm verlangt mindestens 20 Blöcke über die Zeit, Block `3 × H` (`messnorm.py` Z. 689, 826). Bei 12 M
+sind das ab 2019 zwei bis drei Blöcke; selbst mit Block = 1 × H wären es nur rund 6–7. Schon H 90 T (die eingetragene Spot-Akkumulation)
+liegt nach der Norm unter 20 (Block 270 T: ab 2019 ≈ 10, ab 2024 ≈ 3). Der Faktor 3 ist nur für H 5–20 T gemessen; eine Regel für lange
+Horizonte gibt es weder in `messnorm.py` noch in den F-Nummern. Blöcke verkleinern, um mehr zu bekommen, verbietet die Methodik (2.95).
+
+*Was die Quellen schon anlegen:* Spot §51.10 (zu E-106): *„rund 1,7 unabhängige Jahre … Belegen lässt sich nur der Querschnitt (gegen
+Zufall am selben Stichtag)“*. Der **Abbau**-Messplan (Spot §43.2) löst überlappende 12-M-Fenster mit einer **beständigen Nullwelt** — jeder
+Coin bekommt **eine** Zufallszahl für alle Stichtage, damit die Überlappung auch in der Nullwelt steckt; Messung 200 Ziehungen, Selbsttest
+200 Zufallswerte × 1.000 Ziehungen (Erstlauf mit 40 nicht bestanden, E-101); die einfache Nullwelt war *„fast halb so breit“*, also zu eng.
+Die **Mitnahme** (Spot §31.3) lief gepaart gegen Halten, aber mit Blöcken zu 3 Starttagen bei 365 T Fenster und ohne beständige Nullwelt —
+*Vermutung, nicht gemessen: ihr Band war zu eng (Methodik 2.95: Block länger als die Abhängigkeit); ob Rang 1,00 hält, klärt die
+Reproduktion in P3.*
+
+**Spot Alt hat vier Arten von Regeln:**
+
+| Typ | woran erkannt | Beispiele |
+|---|---|---|
+| kurz | Messnorm hat ≥ 20 Blöcke | künftige Regeln mit Tagen bis Wochen |
+| lang — *welches* Asset | < 20 Blöcke wegen des **Horizonts**; fragt, welche Bestände | Abbau unteres Fünftel (12 M) |
+| lang — *wann* | < 20 Blöcke wegen des **Horizonts**; fragt, wann eine Position verkauft wird | Mitnahme ×3 (12 M), W-XI Trend (zu prüfen) |
+| selten | < 20 Blöcke wegen zu weniger **Fälle** | Upbit-Verkauf (32 Fälle), Delisting, Börsen-Ereignisse F2 |
+
+- **PB1 — fester Maßstab je Typ, als Spot-Alt-Teil des Maßstab-Registers (E-257)** — *Empfehlung.*
+  - **kurz → Messnorm**, wie sie ist (Querschnitt bei *welches*, in der Zeit bei *wann* — E-257).
+  - **lang-welches → Querschnitt je Stichtag mit beständiger Nullwelt** (Muster Abbau, Spot §51.10): je Stichtag und Klasse gegen eine
+    gleich große Zufallsauswahl.
+  - **lang-wann → in der Zeit, gepaart:** Verkauf nach Regel gegen Halten **derselben** Position; Nullwelt = zufälliger Verkaufstag **mit
+    erhaltener Ballung** (die ×3-Auslöser häufen sich in Rallyes — Tagesblock statt Zufallsstunde); beständig über die Stichtage. Die
+    Paarung nimmt die gemeinsame Kursbewegung heraus (Methodik Z. 1576); die Überlappung zwischen Stichtagen bleibt — die trägt die
+    beständige Nullwelt.
+  - **selten → Ereignis-Maßstab** nach E-242/E-243 (Paar-Nullwelt, Rang urteilt).
+  - **Für alle langen:** Selbsttest vor dem ersten Blick mit ≥ 1.000 Ziehungen, Soll aus der Stufung, Pflanzung als Auflösungskurve, Formenprobe
+    Form 2 „nur ein Regime“ (E-257); Pflichtauskunft je Jahr, Halbjahr, Regime, Klasse; **ein** Bestätigungstest auf dem ersten ungesehenen
+    12-M-Fenster (E-200, frühestens 12/2027).
+  - **Zwei Riegel gegen Hintertüren:**
+    1. *Horizont:* er steht mit der Hypothese fest, fachlich begründet, **vor** der Typbestimmung; ihn zu ändern, um den Typ zu wechseln, ist
+       unzulässig (wie PB3, R-R11).
+    2. *Zählung:* die Machbarkeitszeile (E-265) zählt für lange Typen **effektiv unabhängige Stichtage** (Stichtage × Abstand ÷ H) und je
+       Stichtag und Klasse eine Mindestzahl Coins; der Auflösungs-Stopp (6) rechnet mit dieser effektiven Zahl; Hürde vor dem Blick ist die
+       Fehlalarmquote des Selbsttests. Die Mindestzahlen werden im Selbsttest geeicht, nicht gesetzt; der Stopp gilt sofort.
+  - **Zuordnung mechanisch** (Horizont + Frage *welches/wann* + Machbarkeitszeile), verblindet, vor dem Blick committet. Anders als **MA4**
+    (Maßstab je Regel frei gewählt, in E-257 als Beliebigkeit abgewählt) ist die Liste geschlossen; ändern nur per Vorlage und dein Ja.
+  *Wirkung:* jede Spot-Alt-Regel hat ihren Maßstab, bevor jemand in die Daten schaut; die Altbefunde sind in P3 nachprüfbar (R-R11) — Abbau
+  fast unverändert, Mitnahme mit beständiger Nullwelt, Ballung und ehrlicherem Band.
+  *Nachteil:* ein langer Beleg sagt **„besser als Zufall am selben Stichtag bzw. als Halten derselben Position“**, nicht **„hält über
+  Marktphasen“** — dafür gibt es ab 2024 nur rund 1,7 unabhängige Jahre. Er ist damit **weicher** als ein Messnorm-Urteil (wie „Signal
+  (Ereignis)“ nach E-242 auch); wie er heißen darf, entscheidet 30 b2. Zwei neue Rechenwege mit eigenem Selbsttest; das Register wird in P3
+  gebaut; E-265 bekommt für lange Typen eine eigene Zählung.
+- **PB2 — nur die Messnorm.** Lange und seltene Regeln bleiben *„ungemessen — nicht auflösbar“* (E-265). *Wirkung:* ein Maßstab für alles.
+  *Nachteil:* keine Spot-Alt-Regel mit 12 M kann je geprüft werden; die Nachprüfung aus E-267 ist **nicht durchführbar** — die Altbefunde
+  blieben für immer Altbefunde.
+- **PB3 — kürzerer Horizont als Stellvertreter** (z. B. 30 oder 90 T, dann Messnorm). *Wirkung:* Messnorm bleibt. *Nachteil:* misst eine
+  **andere** Regel (R-R11); schon 90 T liegen nach der Norm unter 20 Blöcken.
+- **PB4 — nur vorwärts** (Bewährung im Betrieb, E-200 B; später E-Werte, Methodik Z. 1588). *Wirkung:* nur ungesehene Daten urteilen.
+  *Nachteil:* das erste ungesehene 12-M-Fenster endet frühestens 12/2027; bis dahin nur Zwischengrößen (E-200 B: *z. B. 20 T gegen gleich
+  große Zufallsauswahl*, Zwischenbilanz Mitte 2027 — *„früh widerlegen ja, früh beweisen nein“*); E-Werte sind nicht gebaut.
+- **PB5 — Rang des Endvermögens mit Positivkontrolle** (Muster W-XI Q5, E-193). *Wirkung:* misst, was am Ende im Depot steht. *Nachteil:* die
+  Positivkontrolle *„gibt es bisher für keinen Teil“*; auch das Endvermögen hat nur 1,7 unabhängige Jahre.
+- **PB0 — offen bis P3.** *Nachteil:* E-267 verweist auf einen Maßstab, den es nicht gibt; die Wahl fiele erst beim Messplan — nahe an MA4.
+
+*Empfehlung 30 b:* **PB1** — der einzige Weg, auf dem lange Spot-Regeln überhaupt geprüft werden können; er schreibt fest, was der Abbau
+schon richtig gemacht hat, und schließt die zwei Hintertüren. Dass ein solcher Beleg weicher ist, steht offen da und wird in 30 b2
+entschieden. **Heute nichts.**
+
+**Entschieden 16.12.:** *„PB1 Maßstab je Typ“* → **E-268** — Abbau lang-welches, Mitnahme lang-wann, Upbit selten; Riegel Horizont
+und Zählung; Stufe eines langen Belegs → 30 b2.
+
+*Danach 30 b2 (Vorschau):* wie heißt ein bestandener langer Beleg — „Signal (Querschnitt)“ gleich, „Bewertung“ bis zum bestandenen
+ungesehenen Bestätigungstest und dann „Signal“, oder höchstens „Bewertung“? Die Altbefunde behalten in jedem Fall ihren Status aus E-267.
+
+*Berührt:* E-101 · E-106 · E-193 · E-200 · E-223 · E-242 · E-243 · E-257 · E-265 · E-267 · Spot §31.3, §38.2, §43.2, §51.10 · Methodik 2.95,
+Z. 1576, Z. 1588.
+
+*Gegenprüfung 16.12. (zweimal, eingearbeitet):* H 90 nach der Norm statt nach 1 × H · Methodik Z. 1576 nicht als Lösung der
+Stichtags-Überlappung · „weicher“ offen benannt (E-242 nennt sich selbst weicher) und die Stufe als eigene Frage 30 b2 ausgegliedert ·
+Mitnahme fragt *wann* → in der Zeit, gepaart, mit Ballung · Riegel gegen freie Horizontwahl und aufgeblähte Stichtagszählung · rund 6–7
+Blöcke · Methodik 2.95 statt 2.47 für das Bootstrap-Band · Selbsttest-Zahlen Abbau genauer · E-200 B Zwischengrößen bei PB4 · Zitat
+§51.10 statt E-106.
+
+---
+
+#### 30 b2 — Darf eine neue lange Spot-Alt-Regel vor ihrem Bestätigungstest selbst eine Mail auslösen?
+
+*In einem Satz:* eine lange Regel kann den Maßstab aus E-268 in den alten Daten bestehen; der Test auf **ungesehenen** Daten ist aber
+frühestens **12/2027** möglich (hergeleitet aus E-200: Prüfzeit ab 01.12.2026 plus 12 M, und nur, wenn die Regel vorher committet war).
+Was gilt **dazwischen**?
+
+*Was schon feststeht (Vorgabe, nicht gefragt):*
+- Nach bestandenem Bestätigungstest heißt sie **„Signal (lang)“** — E-257 *„einmal ungesehen bestätigt“* gilt sinngemäß (E-267), E-268 legt
+  den einen Test fest. „Signal (lang)“ bleibt weicher als ein Messnorm-Signal (ein Fenster, nicht über Marktphasen) und sagt das in jeder Mail.
+- **Wen es betrifft:** neue lange Regeln (Typ lang-welches, lang-wann) und — **nach** ihrer Nachprüfung in P3 — Mitnahme und Abbau. Bis zur
+  Nachprüfung bleiben die Altbefunde bei E-267. Der Upbit-Verkauf ist Typ *selten* und folgt dem Ereignis-Maßstab (E-242) — nicht Teil von 30 b2.
+- **Praktisch** werden neue Spot-Regeln ohnehin erst umgesetzt, wenn der Hebel trägt (E-169 F2, Vorgabe V9).
+- „Darf auslösen“ heißt: eigene Handlungsmail. Eine Bewertung kommt nur als Zusatz einer Handlungsmail oder auf die Statusseite (E-223),
+  außer es gibt eine eigene Ausgabeort-Ausnahme (wie E-228, Vorgabe V5).
+
+*Die Möglichkeiten:*
+
+- **ST5 — „Signal (lang, in Bewährung)“** — *Empfehlung.*
+  Ab bestandenem Maßstab **und** deiner Freischaltung (E-266) löst sie aus, mit **Bewährung nach E-200 B**: vorab ein Erwartungsband,
+  ein Stoppkriterium (klar darunter → zurückstufen auf Bewertung), monatliche Zwischenstände auf der Statusseite, Zwischenbilanz Mitte 2027
+  mit kürzeren Zwischengrößen (*z. B. 20 T gegen gleich große Zufallsauswahl*) — *„früh widerlegen ja, früh beweisen nein“*. Nach
+  bestandenem Bestätigungstest: „Signal (lang)“.
+  *Wirkung:* keine Wartefrist (deine Vorgabe 28.11.: *„absichern ja aber keine Wartefristen“*); dieselbe Logik wie bei HA1 für die
+  Altbefunde — handeln mit sichtbarem Vorbehalt, laufend überwacht. Nach ihrer Nachprüfung würden Mitnahme und Abbau ebenso geführt.
+  *Nachteil:* sie löst aus, **bevor** ungesehene Daten sie bestätigt haben — genau die Lage, in der bisher Befunde *„trug in der Wahl, hielt dann nicht“*
+  (§27.29, Art 3). Der Schutz ist das Stoppkriterium; es greift erst nach einigen Monaten.
+- **ST1 — „Bewertung“ bis zum Bestätigungstest, dann „Signal (lang)“.**
+  *Wirkung:* ausgelöst wird nur, was auf ungesehenen Daten gehalten hat — die strengste Antwort auf „hielt nicht“; nahe an E-242, das
+  unabhängige Daten verlangt.
+  *Nachteil:* eine **Wartefrist bis 12/2027** — gegen E-200 B (*„Bewährung statt Wartefrist“*). **Ungleich:** eine neue, strenger geprüfte
+  Regel stünde unter den Altbefunden (die du mit HA1 handeln lässt; HA2 „Bewertung bis zur Nachprüfung“ hast du abgelehnt). Und bei
+  Verkäufen gibt es oft keine Handlungsmail, an die die Bewertung angehängt werden kann — sie stünde dann nur auf der Statusseite.
+- **ST2 — gleich „Signal (lang)“** auf den alten Daten, ohne Bewährung.
+  *Wirkung:* löst nach bestandenem Maßstab und Freischaltung sofort voll aus.
+  *Nachteil:* anders als E-242, das unabhängige Daten verlangt; kein Stoppkriterium; „Signal (lang)“ ohne den Test, der es definiert.
+- **ST3 — höchstens „Bewertung“**, auch nach dem Bestätigungstest.
+  *Wirkung:* E-223 ohne Ausnahme. *Nachteil:* lange Spot-Alt-Regeln werden **nie** Auslöser; das Ziel „Signal“ der Zeile (V3) wäre für
+  Führung und Ausstieg mit langem Horizont unerreichbar.
+- **ST4 — je Regel bei der Freischaltung.** *Wirkung:* Einzelfall mit allen Zahlen. *Nachteil:* die Stufe hinge am bekannten Ergebnis —
+  die Beliebigkeit, gegen die das Register gebaut wurde (MA4, E-257).
+
+*Empfehlung 30 b2:* **ST5** — sie folgt deiner Vorgabe „keine Wartefristen“ und derselben Logik wie HA1, und die Bewährung mit Stopp ist die
+Absicherung, die E-200 B dafür vorsieht. Wer die strengste Absicherung will, nimmt ST1 und akzeptiert die Wartefrist bis 12/2027.
+**Heute nichts.**
+
+**Entschieden 16.12.:** *„ST5 in Bewährung“* → **E-269** — „Signal (lang, in Bewährung)“ mit Erwartungsband, Stopp und
+Zwischenbilanz nach E-200 B; nach bestandenem Test „Signal (lang)“.
+
+*Berührt:* E-169 · E-200 · E-223 · E-228 · E-242 · E-257 · E-266 · E-267 · E-268 · §27.29.
+
+*Gegenprüfung 16.12. (zweimal, eingearbeitet):* ST5 ergänzt (Bewährung nach E-200 B) und empfohlen statt ST1 — ST1 wäre eine Wartefrist
+gegen E-200 B und gegen die Logik von HA1 · ST2 nicht „wie E-242“ (E-242 verlangt unabhängige Daten) · „Signal (lang)“ nach dem Test als
+Vorgabe, offen nur die Stufe dazwischen · Altbefunde nur bis zur Nachprüfung bei E-267, Upbit nicht betroffen · „eigene Mail“ nur ohne
+Ausgabeort-Ausnahme · 12/2027 als hergeleitet · Verkäufe ohne Trägermail · §27.29 Art 3 statt E-141.
+
+---
+
+#### 30 c → Vorgabe V16: Ort der fertigen Leistungsliste (16.12.2026, zweimal gegengeprüft — keine Nutzerfrage)
+
+Die Gegenprüfung zeigte: die Frage ist **fachlich beantwortbar** — die anderen Orte scheiden nach stehenden Regeln aus. Deshalb Vorgabe,
+widersprechbar (wie V1–V15):
+
+- **V16:** beim Abschluss von N entsteht `Basisinfos/Leistungsliste.md` — je Zeile und Spalte die fünf Angaben (E-223); der **Prüfmaßstab
+  nur als Verweis** auf E-Eintrag bzw. Register-Schlüssel, nicht wiederholt (eine Quelle). Im Gesamtplan verlinkt, Rückverweis, über
+  `dokumente.py` im REGISTER_Dokumente. In **P3** wird sie zur Datenquelle in `bestand.py` mit erzeugtem `REGISTER_Leistungsliste.md` und
+  Suite-Prüfung — die Liste geht **je Zelle**, das Maßstab-Register **je Regel** (E-257); die Liste verweist auf dessen Schlüssel, keine
+  zweite Kopie. Ab dann nie von Hand.
+- *Grenze bis P3:* die Suite prüft nur den Rückverweis, nicht den Inhalt gegen die E-Einträge.
+
+**Nicht gewählt, mit Grund:** gleich erzeugtes Register (OL1 — in P2 wird nicht gebaut, E-206; Register erst in P3, E-268) · dauerhaft von
+Hand (OL2 — Register werden *„nie von Hand“* geführt, CLAUDE.md) · Verbleib in §27.20–§27.30 und E-221–E-269 (OL3 — verstreut; verstreute
+Angaben waren der Anlass der Register am 06.09.: drei Kandidaten auf falscher Basis gemessen, `schnitt` mit `schnitt50` verwechselt) ·
+Abschnitt im Gesamtplan (OL4 — ≤ 1.500 Zeichen je Zeile, ≤ 25.000 gesamt, heute rund 600 frei) · YAML jetzt (schlechter lesbar; der
+Umbau in P3 bleibt) · Arbeitsstand (ist Verlauf, kein Zustand) · Excel (kein Diff, keine Suite, am Handy schlecht).
+
+---
+
+#### 30 d — Frage 10 im Kern: was geschieht mit dem Erlös eines Teilverkaufs (K1/K2) — Rückkauf oder Entnahme?
+
+*In einem Satz:* K1 (BTC) und K2 (ETH, SOL) melden *„Teilverkauf erwägen (je ein Zehntel)“*, wenn die Überhitzung kippt (E-232, E-237).
+Offen ist seit E-238, was danach mit dem Geld geschieht. Davon hängen ab: die Zahlen im Vorbehalt jeder K1/K2-Mail, ob ein
+Rückkauf-Hinweis kommt, der Prüfmaßstab K1/K2 und die Töpfe. *(q = Klima-Lage 0 bis 1; „Zone“ = q ≤ 0,20, also eine tiefe, kalte Lage.)*
+
+*Dein Hinweis (E-237/E-238, wörtlich):* *„bin der Meinung der Rückkauf ist mir zu riskant wenn es darum geht zu früh zu verkaufen“* — und:
+*„früh verkaufen und dann wieder einsteigen - das kann meines erachtens nur sinn machen, wenn der Markt eine offensichtliche schwächephase
+z.B. nur ein kurzer black swan, sonstiges Ereignis "voerher" kennt und dann wieder weiter unten einsteigt. Als problematisch sehe ich einen
+zu frühen verkauf und dann wiedereinstieg.“*
+Zwei Lesarten (E-238 v), gleichwertig: stört dich **der frühe Verkauf** — oder **der Wiedereinstieg**? Und: die Schwäche **vorher kennen**
+kann keine Regel (E-238 i).
+
+*Was gemessen ist* (Spot §12.9/§12.10; Rückblick, im Kern **ein** Ereignis 2021, nach der Vorab-Regel nicht stimmig; 1,00 = wie Halten):
+
+| | Rückkauf in der Zone — Stück ÷ Halten | Entnahme — (Rest + Entnommenes) ÷ Halten, Wert |
+|---|---|---|
+| BTC K1 (Start 2015 · 17 · 19 · 21 · 23 · 24) | 0,99 · 1,16 · 1,14 · 1,01 · 1,00 · 1,00 | 0,66 · 0,85 · 0,90 · 0,99 · 1,00 · 1,00 — in **keinem** Start über Halten |
+| ETH K2 (2017 · 19 · 21 · 23 · 24) | 1,86 · 1,20 · 1,05 · 1,01 · 1,00 (1,86 beruht auf **einem** Verkauf 30.01.2018) | 0,92 · 1,00 · 1,02 · 1,01 · 1,00 |
+| SOL K2 (2020 · 21 · 23 · 24) | 1,16 · 1,15 · 1,09 · 1,02 | 0,97 · 1,03 · 1,09 · 1,02 |
+
+- **So läuft der gemessene Rückkauf** (E-69, Spot §12.10): das Geld **wartet**, bis die Zone kommt; dann je ein Drittel bei q ≤ 0,20 / 0,10 /
+  0,05, der Rest spätestens 12 Monate **nach dem ersten Rückkauf in der Zone**. Kommt keine Zone, wartet das Geld — es wird **nie** blind
+  nachgekauft. *(Berichtigung: E-238 (iii) und §27.16 lasen „nach 12 Monaten teurer kaufen, wenn keine Zone kommt“ — das stimmt nicht.)*
+- **Warten kostet Zeit:** am Stichtag warteten unter K2 bei ETH 9 %, bei SOL 30 % des Eingezahlten auf den Rückkauf; unter K1 bei BTC 0 %.
+- **„Weiter unten“ ist nicht gesichert:** die Zone heißt „tiefer in der Lage“, nicht „unter deinem Verkaufskurs“ — K2 auf BTC (nur Auskunft)
+  verkaufte 2024 bei 56.000–68.000 $ und kaufte 2026 in der Zone bei 60.000–70.000 $ zurück.
+- **Entnahme** sichert echtes Geld (BTC K1 ab 2015: das 4,7-Fache des Eingezahlten entnommen) und kostet auf lange Sicht; bei Starts ab
+  2021 fast nichts.
+- **Steuer:** Auskunft, nicht in den Zahlen (brutto, Regel 2). Jeder Teilverkauf kann steuerpflichtig sein — in allen Möglichkeiten gleich;
+  ein Rückkauf macht ihn nicht rückgängig.
+
+*Die Möglichkeiten — Antwort z. B. „RE2“:*
+
+- **RE2 — Entnahme für alle** — *Empfehlung.*
+  *Wirkung:* kein Wiedereinstieg, keine zweite Zeitpunkt-Entscheidung, kein jahrelang wartendes Geld; echtes Geld gesichert. Im Messfokus
+  (Starts ab 2021) kostet die Entnahme bei **allen drei** fast nichts (BTC 0,99 · 1,00 · 1,00; ETH/SOL 1,00–1,09). Keine Trennung nach Assets.
+  *Nachteil:* bei den langen Starts schlägt K1 bei BTC das Halten in **keinem** Start (2015: 0,66) — der BTC-Hinweis ist dann eine
+  Gewinnsicherung mit Preis; das muss jede Mail sagen. Wiederholt sich ein Zyklus wie 2021, kostet sie gegenüber dem Rückkauf. Das
+  Verhältnis 70/20/10 verschiebt sich; der laufende Ausgleich über die Raten (E-69) kauft dann langsam nach — ohne Zeitpunkt-Wette, aber
+  ungemessen (gemessen wurde je Asset ohne Ausgleich).
+- **RE1 — Rückkauf in der Zone für alle** (E-69, die einzige so gemessene Fassung; auf sie stützt sich der K1-Vorbehalt aus E-232).
+  *Wirkung:* in den Rückblicken nie spürbar schlechter als Halten (BTC 2015: 0,99, sonst ≥ 1,00); die Mailzahlen stehen.
+  *Nachteil:* genau der Wiedereinstieg, den du *„zu riskant“* nennst, bei allen drei; Geld wartet womöglich Jahre (SOL 30 %); „in der Zone“
+  heißt nicht „billiger als verkauft“. Der Vorteil hängt an den Starts 2015–2019 und im Kern an einem Ereignis (2021).
+- **RE6 — K1 (BTC) mit Rückkauf in der Zone, K2 (ETH/SOL) mit Entnahme.**
+  *Wirkung:* der Rückkauf bleibt nur dort, wo die Entnahme bei langen Starts am meisten kostet (BTC); bei ETH/SOL kein Wiedereinstieg.
+  *Nachteil:* die Trennung deckt sich 1:1 mit den Assets — der billige Preis der Entnahme bei ETH/SOL kommt vom Asset (ihre Schwäche gegen
+  BTC), nicht von der Regel; die Nähe zum Asset-Vorurteil bleibt offen (Regel 3, E-237 d). Der Wiedereinstieg bleibt gerade bei der größten
+  Position; zwei Zahlenreihen in den Mails.
+- **RE0 — der frühe Verkauf selbst stört:** dann nicht 30 d, sondern **E-237 neu öffnen** (weniger und spätere Verkaufshinweise, V1-artig,
+  oder gar keiner wie früher E-148). *Wirkung:* setzt an der Ursache an, wenn das deine Lesart ist. *Nachteil:* öffnet eine entschiedene
+  Frage; 30 d ruht bis dahin.
+- **RE4 — Erlös in den Topf „bereithalten/einsetzen“** (Boden nach Zone + Kapitulation). *Nachteil:* ein verdeckter Rückkauf mit anderem
+  Zeitpunkt als gemessen; nimmt die Topf-Frage vorweg.
+- **RE5 — du entscheidest je Fall,** die Mail zeigt beide Zahlen. *Nachteil:* der Prüfmaßstab K1/K2 lässt sich nicht festlegen; zwei
+  Zahlenreihen in jeder Mail.
+- **RE7 — K2-Erlös nach BTC umschichten.** *Wirkung:* passt zu „primär BTC“ (E-239). *Nachteil:* nicht gemessen; widerspricht dem Aufbau
+  ohne Verkauf (E-69 R1) und kommt dem Asset-Vorurteil nahe (Regel 3).
+- *Erwogen, nicht aufgenommen:* Rückkauf nur in der Zone ohne 12-Monats-Rest (unterscheidet sich von RE1 nur, wenn die Zone kommt, 0,10/0,05
+  aber nicht) · Kursbedingung „unter dem Verkaufskurs“ (ein Fakt als Auslöser, Regel 4).
+
+*Empfehlung 30 d:* **RE2** — sie nimmt deinen Einwand gegen den Wiedereinstieg ernst, braucht keine Trennung nach Assets, und im Messfokus
+ab 2021 kostet sie bei allen drei fast nichts. Der Vorteil des Rückkaufs liegt in den langen Starts und im Kern in **einem** Ereignis
+(2021). Wer diesen Vorteil behalten will, nimmt **RE1**; stört dich eher der frühe Verkauf, ist **RE0** die ehrlichere Antwort.
+**Heute nichts.**
+
+*Danach:* das Paket Spot Kern (Töpfe, Ziel-Stufe des Rückkaufs, Prüfmaßstab K1/K2, Pause-Regel u. a.) als eine Vorlage mit Vorschlag.
+
+*Berührt:* E-69 · E-148 · E-229 · E-231–E-239 · E-243 · E-244 · E-246 · Spot §12.3, §12.9, §12.10.
+
+*Gegenprüfung 16.12. (zweimal, eingearbeitet):* Nutzerzitat vollständig („vorher kennen“), zwei Lesarten (v) mit RE0 · 12-Monats-Frist ab
+dem ersten Rückkauf in der Zone, ohne Zone wartet das Geld — E-238 (iii) berichtigt · 21 % gehörten zu K2 auf BTC, K1 0 % · Tabelle
+vollständig (SOL/ETH mit Rückkauf), Stück statt Wert · 4,7-Fache (dK1) statt 5,4 (Fassung 1) · „weiter unten“ nicht gesichert (Gegenbeleg
+2024/26) · RE3 (ohne Rest) nur erwogen, RE6 und RE7 ergänzt · Steuerzeile.
+*Dritte Prüfung 16.12.:* RE1 nicht „überall ≥ Halten“ (BTC 2015 0,99) · RE6 deckt sich mit den Assets (Regel 3 offen) · Entnahme verschiebt
+70/20/10 (Ausgleich über die Raten kauft nach) · im Messfokus ab 2021 kostet Entnahme bei allen drei fast nichts → Empfehlung von RE6 auf **RE2**.
+
+*Entschieden 16.12.:* **RE2** (Nutzer: *„ja eher RE2“*) → **E-270**. Dazu vom Nutzer: Reinvestition offen (Spot-Zyklus ~4 Jahre), bei BTC
+u. U. vollständiger Verkauf/Tausch offen, Tausch in EURCV löst in Ö keine Steuer aus und darf genutzt werden (Lesart: Weg der Ausführung).
+
+---
+
+#### 30 e → Vorgabe V17: wohin der Erlös von Spot Alt geht (16.12.2026)
+
+Mit E-270 fällt die Antwort **wie im Kern** aus. Nach E-263 ist das deshalb eine **Vorgabe**, der du widersprechen kannst. V17 **überträgt** die
+Lesart von E-270 (dort nur für K1/K2) auf Spot Alt:
+
+- **V17:** Der Erlös aus Mitnahme ×3, den Verkaufsanlässen B3 (Upbit-Listing, Futures-Start, Delisting) und dem Abbau gilt als **Entnahme**.
+  So ist er in allen Messungen gerechnet: *„In allen Messungen liegt der Erlös in Dollar still“* (Spot §42.4).
+- Die Mails nennen schon heute beide Wege, *„verkaufen oder in EURCV tauschen“* (E-122). Ein Tausch löst nach deiner Angabe in Österreich
+  keine Steuer aus (E-270). Beim **Abbau** wird meist mit Verlust verkauft, und deine Angabe wirkt dort in **beide** Richtungen: ein Verkauf
+  in Fiat realisiert den Verlust, ein Tausch in EURCV schiebt ihn auf. Das steht als Auskunft in der Mail, ohne Empfehlung (Regel 2).
+- Ob und wohin **reinvestiert** wird, bleibt offen wie im Kern. Messbar wäre der Erlös in BTC statt in Dollar (Spot §42.4), gemessen ist
+  das nicht. Es bleibt eine Messidee bei K.
+- Die Entnahme verschiebt den Alt-Anteil im Aufbau 70/20/10 (E-69). Der Ausgleich über die Raten kauft dann langsam nach; das ist ungemessen.
+- *Wirkung:* Am Betrieb ändert sich nichts. Spot Alt und Kern folgen derselben Logik.
+- *Wogegen du widersprechen könntest:* wenn der Spot-Alt-Erlös z. B. grundsätzlich in BTC oder in den Kern gehen soll. Das wäre eine neue,
+  ungemessene Regel.
+
+---
+
+#### 30 f — Kapitalschutz S-5: was wird aus ihm?
+
+*In einem Satz:*
+- **Z-3 (Drawdown-Notbremse)** meldet, wenn das ganze Portfolio mehr als 15 % unter seinem Hoch liegt. Gerechnet wird mengenkonstant, Zu- und
+  Verkäufe sind herausgerechnet; Wertpapiere gehören dazu. Z-3 ist ein Alarm, keine Automatik, denn es gibt keine Handels-API. Z-3 bleibt
+  unantastbar (RG-6, E-210).
+- **S-5** sollte bestimmen, was danach geschieht: *„Kapitalschutz — defensiv, hohe Cash-Quote, automatisch bei Drawdown“*
+  (Regelwerksmanual §10).
+- S-5 ist **nie gebaut** worden. Die Z-3-Mail sagt das seit E-210 selbst.
+- Das Manual führt S-5 als „aktiv“. Das ist falsch und wird berichtigt; S-1 bis S-4 prüfe ich dabei mit.
+- Einen **Platz** gibt es schon: **„Risiko quer“** zu allen Zeilen (E-221: Z-3, W-IV). Offen ist nur, was S-5 darin sein soll.
+
+*Was dagegen spricht, S-5 so zu bauen, wie es im Manual steht:*
+- **Die Regel ist ungemessen.** Dass ein Fakt auslöst, ist nicht das Problem; auch ein ATR-Stopp tut das. Das Problem: Für „−15 % → mehr Cash“
+  gibt es keinen Beleg, dass es besser ist als Halten (Regel 4: ein Fakt ist keine Begründung).
+- **Es widerspricht der Bodenlogik von Spot Kern.** Dort werden Pause-Raten gesammelt und am Boden eingesetzt (E-231, E-233). S-5 würde im
+  Drawdown das Gegenteil tun: Cash aufbauen, wo Spot Kern kaufen will.
+- **Ausführen tust du** (E-69, E-232).
+- **Einen gemessenen Schutzkandidaten gibt es nur für den Hebel.** W-IV senkt die Hebelstufe oder schließt die Position an ungünstigen schnellen
+  Zuständen und Terminen (E-196, auch Führung Hebel Long E-247). Messen ist ohne F-B-Änderung zulässig, für den Betrieb bräuchte es eine
+  Änderung von F-B (die langsame Marktlage ist nur Information, E-170). Für Spot Kern und Spot Alt gibt es **keinen** Kandidaten.
+- **Was heute schon schützt:**
+  - die ATR-Stufe je Einstieg (E-225, E-249)
+  - H15 im Hebel (E-248, E-255)
+  - die Vorbehalte am Boden (E-233)
+  - Z-3 als Alarm
+
+*Die Möglichkeiten — Antwort z. B. „KS4“:*
+
+- **KS4 — KS3, dazu ein Fakten-Zusatz in der Z-3-Mail** — *Empfehlung.*
+  - Wie KS3. Dazu nennt die Z-3-Mail ohne Handlungsempfehlung, was du für deine Entscheidung brauchst: Anteile je Zeile (Hebel, Kern, Alt,
+    Wertpapiere), offenen Hebel, EURCV-Anteil, den Tauschweg und das Lagebild M.
+  - *Wirkung:* Der Alarm wird brauchbar, ohne dass eine ungemessene Regel handelt. Gebaut wird erst in P3.
+  - *Nachteil:* Die Mail bleibt ein Alarm ohne Handlung. Das passt nur knapp zu *„jede Mail eine Handlung“*; die Handlung bist du.
+- **KS3 — S-5 geht im Platz „Risiko quer“ auf; füllen darf ihn nur eine gemessene Regel.**
+  - Für den Hebel ist W-IV der Kandidat. Für Spot wäre ein neuer Kandidat eine messbare Drawdown-Regel bei K, gemessen gegen Halten mit
+    Entnahme (wie E-270).
+  - Bis dahin bleibt Z-3 der Alarm, und die Handlung liegt bei dir.
+  - Im Manual wird S-5 zu „Platz Risiko quer, nicht gebaut“.
+  - *Wirkung:* Z-1 *„Kapitalerhalt vor Gewinn“* behält ein Gegenstück. Ein Kursverlust allein löst nichts aus.
+  - *Nachteil:* Bis eine Regel gemessen ist und trägt, schützt nichts automatisch. Die Aussicht von W-IV ist gemischt (E-196), und für Spot gibt
+    es noch keinen Kandidaten.
+- **KS5 — Schutz als Gewicht statt als Verkauf.**
+  - Im Drawdown werden Hebelstufe oder Positionsgröße neuer Einstiege kleiner. Das passt zu „Achsen sind Gewichte, keine Blocker“.
+  - *Nachteil:* Auch das ist ungemessen. Im Spot widerspricht es der Bodenlogik, weil es dort kleiner kauft, wo E-231 mehr kaufen will.
+- **KS0 — S-5 streichen.** Z-3 bleibt Alarm, die Handlung bei dir.
+  - *Wirkung:* ehrlich zum heutigen Stand.
+  - *Nachteil:* Z-1 hat im Katalog kein Gegenstück mehr. W-IV behält seinen Ort (E-221, E-247). Das Streichen eines Grundsatzes braucht deine
+    Zustimmung (Rücksprache vor dem Entfernen).
+- **KS1 — Z-3-Mail mit Schutz-Hinweis**, z. B. *„Anteil X in EURCV tauschen erwägen“*.
+  - *Nachteil:* Der Hinweis wäre eine ungemessene Regel mit ungemessener Menge. Bei der Trendallokation BTC↔EURCV kam der Ausstieg 54 bis 158
+    Tage nach dem Hoch, und sie trug nicht (E-126).
+- **KS2 — S-5 wie im Manual, automatisch defensiv.**
+  - *Nachteil:* Es gibt keine Handels-API, du führst aus. Die Regel ist ungemessen, widerspricht der Bodenlogik und liegt nahe an F-B. Fachlich
+    ist sie ausgeschlossen.
+
+*Empfehlung 30 f:* **KS4.** Der Kapitalschutz bleibt im Zielbild (Platz „Risiko quer“), füllen darf ihn nur eine gemessene Regel. Bis dahin macht
+die Z-3-Mail dich mit Fakten handlungsfähig, ohne dass ein Kursverlust allein etwas auslöst. **Heute nichts**, außer der Berichtigung des
+Manuals beim nächsten Doku-Schritt.
+
+*Berührt:* E-69 · E-126 · E-170 F-B · E-196 · E-210 · E-211 · E-221 · E-225 · E-231/E-233 · E-247 · E-270 · Regelwerksmanual Z-1, Z-3, §10, RG-6.
+
+*Gegenprüfung 16.12. (zweimal, eingearbeitet):*
+- Platz „Risiko quer“ besteht schon (E-221). W-IV gilt nur für den Hebel, für Spot gibt es keinen Kandidaten.
+- Widerspruch zur Bodenlogik ergänzt; Regel 4 genauer gefasst (ungemessen, nicht „Fakt löst aus“).
+- KS4 und KS5 ergänzt.
+- KS1-Beleg aus E-126 statt einer unbelegten Aussage.
+- V17: B3 vollständig, BTC als Messvariante, Steuer beim Abbau in beide Richtungen, 70/20/10.
+
+*Entschieden 16.12.:* **KS4** (Nutzer: *„KS4 Platz + Fakten“*) → **E-271**. Manual §10 und Z-3-Zeile berichtigt. Fund beim Prüfen von S-1 bis S-4:
+`config.yaml` `strategien` führt S-5 als `aktiv: true`, die alte KI-Analyse bekommt den Namen genannt — Vermerk fürs NB-Bündel/P3.
+
+---
+
+### 27.31 Paket Spot Kern — der Rest von Frage 10 und §27.20 Teil B, eine Vorlage (16.12.2026; 31 a entschieden: AN3s → E-272; 31 b entschieden: S-b1 → E-273; 31 c entschieden: T-a → E-274; 31 d entschieden: D-a → E-275; 31 e entschieden: E1 → E-276 — Paket geschlossen)
+
+*Warum jetzt:* Es ist die letzte Vorlage des Bündels N (E-263). Danach ist N für Spot Kern geschlossen. Was bleibt, gehört in den Messplan P3,
+den Bau oder „vor dem Betrieb“. *Nichts wird gemessen* (E-216), *nichts gebaut* (E-206).
+
+*Ehrlich zum Ziel* (E-264, E-265):
+- Das Paket schließt die Ziel-Lücken **Einstieg** (Wann fließt das gesammelte Geld?) und **Führung** (Pause, Bänder) der Zeile Spot Kern, aber
+  nur als **Bauplan**. Ob es trägt, zeigt erst P3.
+- Der bedingte Sparplan in dieser Form ist **ungemessen** (E-227). Verwandte Formen trugen nicht: Pause ≈ Fassung 2 (gegen DCA 0,82 bis
+  1,21, vorn in 3 von 7 Startjahren), Gewichten ≈ Fassung 3.
+- **Machbarkeit:** 5 Zonen-Episoden nach E-246 in 2015–2026, also etwa ein Boden-Ereignis alle zwei Jahre. Ein „Signal (Ereignis)“ für den Boden ist
+  damit erst nach Jahren Prüfzeit möglich (E-242, ehrliche Grenze).
+- **Was die Freigabe leistet und was nicht:** W7 F verlangt *nicht weniger Einheiten als DCA mit gleichem Kapital* (E-243). Sie verhindert nur,
+  dass eine nicht tragende Pause zum **Signal** wird. Als **Hinweis mit Vorbehalt** käme die Pause-Mail nach E-228 trotzdem, über Jahre bis
+  zur Prüfzeit, und ob du pausierst, entscheidest du.
+
+*Kurz erklärt:*
+- **q** = Klima-Lage von BTC, 0 bis 1 (E-64).
+- **Zone** = q ≤ 0,20, mit den Stufen 0,20 / 0,10 / 0,05.
+- **Bestätigung** = Kapitulationstag: Tages- oder 7-Tage-Rendite ≤ −3 σ, q am Vortag ≤ 0,20 (E-229/E-230/E-234).
+- **Pause-Raten** = Sparraten, die im Bullenmarkt nicht gekauft, sondern gesammelt und am Boden eingesetzt werden (E-231).
+- **K1/K2** = die Teilverkaufs-Hinweise (BTC bzw. ETH/SOL).
+- **W7 F** = der Prüfmaßstab der Pause-Raten (gegen DCA, in Einheiten).
+- **Bänder** = BTC 50–70 %, ETH 20–30 %, SOL 10–20 % (Arbeitswerte, E-241).
+
+**Erledigt durch E-270/E-271:**
+- Rückkauf-Topf und Ziel-Stufe des Rückkaufs entfallen; der Erlös geht **vorerst** in keinen Topf.
+- Der Prüfmaßstab K1/K2 ist festgelegt: gegen Halten mit Entnahme.
+
+#### Teil A — Vorgaben (fachlich beantwortbar; du kannst jeder widersprechen)
+
+- **V18 — Menge je Stufe ⅓ als Ausgangsfassung.** Das ist die einzige Form, die gemessen wurde (Rückkauf b2), aber **nicht als tragend**:
+  gegen Halten lag b2 bei 0,87–1,01. „Gestaffelt“ ist durch E-229 entschieden. Für das Zusatzgeld bleibt die Menge offen; du setzt keinen
+  Betrag (E-233).
+- ~~**V19 — Rest-Regel der Pause-Raten am Zoneneintritt verankert:**~~ *(entfällt mit 31 b = S-b1, E-273: ohne Bestätigung bleibt das Geld sidelined)* ~~Der Rest wird spätestens 12 Monate nach dem **ersten Zonentag** eingesetzt.~~
+  ~~So lief die Frist auch im gemessenen b2 (`t1`). Ohne Zone wartet das Geld. Die genaue Fassung kommt in den Messplan P3.~~
+- **V20 — W7 F misst die Pause-Raten ohne Teilverkauf.** K1/K2 werden getrennt gemessen, die Kombination ist nur Auskunft. Grund: Stufe und
+  Maßstab gelten je Gruppe (E-243, E-244).
+- **V21 — Die Bänder in der K1/K2-Mail sind ein Fakt, keine Sperre.** Die Mail nennt den Anteil vor und nach dem Zehntel. Eine Sperre wäre
+  eine neue, ungemessene Regel und käme zu K.
+- **V22 — Wirkung von E-224** (das entscheidet einen Punkt, den E-244 als offen führt): „Signal (Ereignis)“ zählt in der Zeile Spot Kern
+  als Signal im Sinn von E-224, mit der Freigabe aus E-243.
+  - Der Meide-Eintrag der Zeile ist *„Sparrate aussetzen“*. Erreicht „aussetzen“ mit Freigabe die Stufe „Signal (Ereignis)“, wird die Pause
+    zur **Kaufsperre der Rate**, statt nur Hinweis zu sein (E-243, „Lücke aus W3“).
+  - „einsetzen“ wird davon nicht unterdrückt.
+- **V23 — Ende von „bereit“:** Es endet, wenn q über 0,50 steigt (Episodengrenze E-246). Es steht nur auf der Statusseite, eine Mail gibt es
+  nicht. *Folge:* Nach einem Bärenmarkt ohne Kapitulation (wie 2018) kann bereitgehaltenes Geld monatelang ohne Mail auf der Börse liegen
+  (Verwahrrisiko, FTX). Willst du dafür eine Mail, widersprich.
+- **V24 — BTC-Vollausstieg (E-270):** Er bekommt einen **Platz** in der Spalte Ausstieg, mit der Stufe Muss. Das ist eine Erweiterung von
+  E-245 (alles Muss). Der Inhalt ist eine neue Regel bei K, mit eigenem Maßstab gegen Halten mit Entnahme und gemessen gegen die Bodenlogik
+  (wie E-271). *Auskunft:* höchstens ein Ereignis je Zyklus, also vermutlich lange nicht messbar.
+- **V25 — Reinvestition:** kein Eintrag, nur ein Vermerk bei K (du hast sie offen gelassen, E-270).
+- **V26 — In P3 kein Ausgleich über die Raten** (so steht es schon in E-148). Die Raten sind deine Sparplan-Beträge; die Höhe setzt du selbst,
+  künftig nach BTC > ETH > SOL (E-148-Nachtrag, E-239).
+- **V27 — Später:** Die Bandzahlen, die Frage harte Grenze oder Toleranz und die Frage, ob 70/20/10 Ziel bleibt, kommen vor dem Betrieb.
+  E-241 nennt das für die Bandzahlen selbst. Für die Messung sind die Bänder Arbeitswerte.
+- **V28 — Bauliste:** Darauf steht zum Beispiel, dass „bereithalten“ nennt, für welche Assets „einsetzen“ gilt. In den Messplan P3 gehören:
+  - die Zeitfrage je Asset (E-241)
+  - Messanlage, Daten und Selbsttest (E-242/E-243)
+  - die Vorbedingungen V1/V2 (q am NB, E-245)
+
+#### Teil B — Fragen an dich (eine nach der anderen)
+
+| # | Frage |
+|---|---|
+| **31 a** | Woran hängt die **Pause** im Bullenmarkt: an q, an der Kryptophase — oder gar keine Pause? |
+| 31 b | Pause-Raten: Einsatz **ab Zoneneintritt** an den q-Stufen oder erst **ab der Bestätigung**? |
+| 31 c | Pause-Raten **je Asset** oder **gemeinsam** (gilt „primär BTC“ auch für sie)? „Gemeinsam“ hieße, E-243 zu ändern (Einheiten gelten nur fürs selbe Asset) |
+| 31 d | Was löst nach der ersten Kapitulation die **weiteren Teile** aus (damit: „einsetzen“ einmal oder je Bestätigung)? |
+| 31 e | „einsetzen“ ab der zweiten Kapitulation als **eigene Mail** (Erweiterung der Ausnahme E-235) oder nur Statusseite? |
+
+*Hängt an 31 a:* Bei „keine Pause“ entfallen 31 b und 31 c (es gibt dann keine Pause-Raten).
+
+---
+
+#### 31 a — Woran hängt die Pause im Bullenmarkt?
+
+*In einem Satz:* Du hast den Sparplan **bedingt** gemacht: Pause im Bullenmarkt, Maximum im Absturz (E-227, Nutzerbild *„DCA bis max 70 k“*).
+Für das Maximum am Boden ist entschieden, woran es hängt (Zone + Kapitulation, E-229). Für die **Pause** nicht. Vorgeschlagen war q (AN3, §27.13 b),
+entschieden ist es nie.
+
+*Was die Daten zeigen* (Beschreibung, keine Messung — 2024/25 sind dabei schon angesehen, also kein „vor dem ersten Blick“ mehr):
+- **q war in den stärksten Anstiegsjahren am höchsten:** im Mittel 2017 0,90, 2021 0,79, 2024 0,65, 2025 0,69.
+- **Im ETF-Markt** lag q **nie** über 0,90 (höchstens 0,86 / 0,84) und nur an 45 (2024) bzw. 53 (2025) Tagen bei 0,80 oder mehr. Mit einer hohen Schwelle hätte die Pause also
+  fast nie gegriffen; der Sparplan wäre nahezu DCA gewesen.
+- **Verwandte Pausen trugen nicht:** Fassung 2 kam gegen DCA auf 0,82 bis 1,21 (vorn in 3 von 7 Startjahren; BTC Start 2017 0,82 ×,
+  Zufallszonen 0,59 ×). **Ursache:** Eine Pause an q pausiert genau in den stärksten Jahren (2017, 2021); *„der Trend war stärker als die
+  Rückkehr zum Mittel“* (Spot §8.11). Die Pause **nur im Bullenmarkt** ist ungemessen (E-227).
+
+*Die Möglichkeiten — Antwort z. B. „AN3s“:*
+
+- **AN3s — Pause an q, aber still bis zur Freigabe** — *Empfehlung.*
+  - Die Schwelle wird in P3 vorab festgelegt und nach W7 F gemessen.
+  - **Bis zur Freigabe kommt keine Pause-Mail:** Der Sparplan läuft als DCA, am Boden gelten Zone, Bestätigung und Zusatzgeld wie entschieden.
+    Die Pause erscheint nur auf der Statusseite als Auskunft („q-Pause wäre jetzt aktiv“).
+  - *Wirkung:*
+    - Deine Wahl „bedingt“ (E-227) bleibt, und gemessen wird sie mit dem einzigen Maß, das heute festlegbar ist und für Zone, Bestätigung und
+      K1/K2 schon beschlossen ist.
+    - Es kommt kein unbelegter Pause-Hinweis in genau den Jahren, in denen Pausen bisher kosteten.
+    - Hängt nicht an F.
+  - *Nachteil:*
+    - Weicht für die Pause von E-228 ab (dort: Wechselmail kommt ohnehin als Hinweis mit Vorbehalt).
+    - Bis zur Freigabe, womöglich Jahre, pausiert praktisch nichts.
+    - Dein „Bullenmarkt“ wird nur als q abgebildet, und q war im ETF-Markt selten hoch.
+- **AN3 — Pause an q, Mail wie E-228** (Hinweis mit Vorbehalt schon vor der Freigabe).
+  - *Wirkung:* wie vorgeschlagen seit §27.13 b; du bekommst die Pause gleich als Hinweis.
+  - *Nachteil:* Der Hauptnachteil: Eine Pause an q pausiert genau in den stärksten Jahren (2017, 2021). Das ist die belegte Ursache, warum
+    Fassung 2 und 3 nicht trugen. Folgst du dem Hinweis, trägst du dieses Risiko über Jahre ohne Beleg.
+- **AN1 — Pause an der Kryptophase** („Bullenmarkt“ wörtlich, aus dem Lagebild M).
+  - *Wirkung:* trifft dein Wort am genauesten.
+  - *Nachteil:*
+    - Die Kryptophase hat noch keine Schwellen (M ist erst begonnen) — „hängt an F“, der Punkt bleibt bis F offen.
+    - Die langsame Marktlage war bisher nirgends nachweisbar (E-133, E-151).
+- **P0 — keine Pause:** Du nimmst „bedingt“ (E-227) zurück.
+  - *Wirkung:*
+    - Folgt dem Befund, dass Pausen bisher nicht trugen.
+    - Der Sparplan läuft als DCA. Am Boden bleiben nur Zusatzgeld „bereithalten“ und „einsetzen“ (E-233, E-234).
+    - 31 b und 31 c entfallen.
+  - *Nachteil:* Mit der Pause fallen weg:
+    - die Pause-Raten und das „Maximum“ (sie gehören zur Gruppe aussetzen · wieder aufnehmen · Maximum, E-244);
+    - E-231 (sammeln, am Boden einsetzen);
+    - W7 F hat keinen Gegenstand mehr;
+    - die Muss-Einträge „Pause-Raten“ und „Bilanz der Episoden“ (E-245);
+    - die Wechselmail aus E-228, bis auf den Zusatz „einsetzen“.
+- **AN5 — feste Dollargrenze** (z. B. Pause über einem Kurs).
+  - *Nachteil:* Die Zahl wäre deine Wahl, keine Messung, und veraltet mit jedem Zyklus. Ähnlich AN2, AN4 und AN6 (Realized Price,
+    200-Wochen-Schnitt, Mayer-Multiple): Jedes dieser Maße hat einen belegten Mangel (§27.13 b).
+
+*Empfehlung 31 a:* **AN3s.** Deine Wahl „bedingt“ bleibt und wird mit dem einzigen festlegbaren Maß gemessen. Bis die Messung sie trägt, kommt
+kein Pause-Hinweis in Jahren, in denen Pausen bisher kosteten. Willst du den Hinweis gleich, ist **AN3** richtig, mit dem genannten Risiko.
+Willst du dein „Bullenmarkt“ wörtlich, ist **AN1** richtig. Hältst du nach dem Befund gar keine Pause für sinnvoll, ist **P0** ehrlich. **Heute nichts.**
+
+*Berührt:* E-64 · E-133/E-151 · E-227 · E-229 · E-231 · E-243 · E-263 · E-264 · E-265 · §27.13 b · Spot §12.1.
+
+*Gegenprüfung 16.12. (zweimal, eingearbeitet):*
+- Das Pause-Maß war als Vorgabe verdeckt und ist jetzt Frage 31 a (AN3 nie entschieden), samt der Tatsache, dass q im ETF-Markt selten hoch war.
+- V27 eingeengt; Ausgleich über die Raten als V26 (in P3 kein Ausgleich).
+- „einsetzen einmal oder je Bestätigung“ ist eine offene Frage (31 d).
+- Rest-Regel am Zoneneintritt verankert (sonst greift sie bei „ab Bestätigung“ 2018 nie).
+- Wirkung von E-224 konkret benannt.
+- Ziel-Lücke und Machbarkeit (E-264/E-265) ergänzt; b2 „gemessen, nicht tragend“.
+- *Dritte Prüfung:*
+  - Die Freigabe schützt nicht vor dem Hinweis mit Vorbehalt (E-228/E-243); daraus wurde die neue Möglichkeit AN3s.
+  - V22: Meide-Eintrag ist „Sparrate aussetzen“, und V22 entscheidet einen in E-244 offenen Punkt.
+  - P0 nimmt E-227 zurück; Maximum = Pause-Raten, nicht Zusatzgeld.
+  - Hauptnachteil von AN3 ergänzt (pausiert in den stärksten Jahren).
+  - Fassung 2 als Spanne angegeben.
+- *Für 31 b vorgemerkt:* E-230 („die Bestätigung betrifft nur die übrigen Stufen und das Maximum“) · Nutzerwort zur Kapitulation (E-228) und
+  Wahl W2 beim Zusatzgeld (E-234) · Option S-e (ab Bestätigung, ersatzweise ab q ≤ 0,10) · Messertiefe nach Zoneneintritt (−30 % 2018,
+  −46 % 2022, E-233) · Regel 4 (Zoneneintritt ist ein Fakt, E-235) · 2026-06 als sechste Bestätigung (vorläufig).
+
+*Entschieden 16.12. (31 a):* **AN3s** (Nutzer: *„AN3s q, still“*) → **E-272**: Pause an q, Schwelle Messung P3, still bis zur Freigabe W7 F; bis dahin DCA, Pause nur als Auskunft auf der Statusseite.
+
+---
+
+#### 31 b — Gesammelte Pause-Raten: Einsatz ab Zoneneintritt oder erst ab der Bestätigung?
+
+*In einem Satz:* Mit E-272 sammeln sich Pause-Raten erst **nach** der Freigabe. 31 b legt fest, **welche Einsatzregel** P3 misst und danach
+betrieben wird. Fließt das erste Drittel schon, wenn q in die Zone fällt, oder erst, wenn eine Kapitulation sie bestätigt? *Vor P3 hängt nichts
+davon ab*; deshalb gibt es auch die Möglichkeit, die Frage zurückzustellen.
+
+*Was entschieden ist — es zieht in zwei Richtungen:*
+- **Für „erst an q“:**
+  - **E-229:** die Zonenstufen als *„Kaufstufen des bedingten Sparplans“*; die Kapitulation *„gibt die übrigen Stufen frei — gestaffelt“*.
+  - **E-230:** *„die Bestätigung betrifft nur die übrigen Stufen und das „Maximum““*; 2018 hätte die Staffel über q gegriffen.
+- **Für „erst an der Bestätigung“:**
+  - **Dein Wort (E-228):** *„wichtig wäre die bestätigung über eine kapitulation“*.
+  - **Deine Wahl beim Zusatzgeld (E-234):** **W2** — „bereithalten“ an der Zone, „einsetzen“ erst an der Bestätigung. Nicht gewählt hast du dort W3
+    (schon bei q ≤ 0,10 / 0,05) und W5 (Bestätigung, sonst ersatzweise q ≤ 0,10).
+  - Zum Fall ohne Kapitulation hast du gesagt: *„dann bleibt u.U. Geld Sidelined für später“*. Laut E-234 heißt das: *„bleibt bereit, aber
+    ungenutzt“*. Heute hast du ergänzt, ein Zyklus dauere rund 4 Jahre.
+- **E-229 selbst lässt offen**, *„welcher Topf an q und welcher an der Bestätigung hängt“*.
+
+*Was die Daten zeigen* (Beschreibung bekannter Zyklen, keine Messung; `Rechenkern_02_10/boden_eigene_variante.txt`, §27.14):
+
+| Episode | q ≤ 0,20 erreicht | q ≤ 0,10 erreicht | Bestätigung |
+|---|---|---|---|
+| 2015 | 172 T vor dem Tief, danach noch −71 % | 153 T vorher (Kurs +188 % über dem Tief) | 1 T vorher, am Boden |
+| 2018 | 25 T vorher, danach −26 % | 8 T vorher | **keine** |
+| 2020 | am Tief | nie | 1 T danach |
+| 2022 | ≈ 175 T vorher, danach −45 % | 149 T vorher | 149 T vorher (13.06., +42 % über dem Tief; Zwischentief 2022-06), dann 1 T vorher (08.11.) |
+| 2026-06 (Gegenfall, vorläufig; Bezug ist ein Zwischentief, kein Tief) | 145 T vorher (+8 %) | 25 T vorher | am selben Tag wie q ≤ 0,10 (25 T vorher) |
+
+Die Bestätigung ist **kein Tief-Beweis**: in 3 von 6 Fällen lag sie an keinem Boden.
+
+*Die Möglichkeiten — Antwort z. B. „S-b1“:*
+
+- **S-b1 — alles erst ab der Bestätigung; ohne Bestätigung bleibt das Geld „sidelined“, bis eine kommt** — *Empfehlung.*
+  - *Wirkung:*
+    - **Eine Regel für beides:** Pause-Raten und Zusatzgeld folgen genau deiner Wahl W2 samt deinem „Sidelined für später“. Es gibt **keine**
+      Rest-Regel und keinen blinden Kauf nach Frist; die Vorgabe V19 entfällt dann für die Pause-Raten.
+    - 2015 fließt nichts 150 bis 170 Tage zu früh, sondern erst am Boden.
+    - 2018 hätte das Geld bis zur Bestätigung im März 2020 gewartet. Die kam einen Tag nach dem Corona-Tief.
+  - *Nachteil:*
+    - Das Geld kann lange warten (2018 → 2020 rund 16 Monate). Der Prüfmaßstab W7 F misst gegen DCA mit gleichem Kapital und rechnet dieses
+      Warten voll an.
+    - Damit fällt der Grund, aus dem in E-230 die Fassung 1 blieb: Dort hieß es, 2018 hätte die Staffel über q trotzdem gegriffen. Unter S-b1
+      greift sie 2018 nicht.
+    - Auch die Bestätigung schützt nicht vor dem fallenden Messer: 2022 kam die erste bei +42 % über dem Tief.
+    - Wie die Stufen 2 und 3 nach der Bestätigung ausgelöst werden (tiefere q-Stufe oder weitere Bestätigung; 2020 wurde q ≤ 0,10 nie
+      erreicht), hängt an 31 d.
+- **S-b2 — wie S-b1, aber mit der Rest-Regel V19:** spätestens 12 Monate nach dem ersten Zonentag (2018: etwa 11/2019).
+  - *Wirkung:* Das Geld wartet höchstens ein Jahr.
+  - *Nachteil:* Der Rest-Kauf ist ein Kauf nach Frist ohne Ereignis, also genau das, was „Sidelined für später“ nicht wollte. Pause-Raten und
+    Zusatzgeld folgen dann verschiedenen Regeln.
+- **S-a — ⅓ je q-Stufe ab Zoneneintritt; die Bestätigung gibt den Rest frei.**
+  - *Wirkung:* liest E-229/E-230 am wörtlichsten, hält am wenigsten Geld zurück und greift 2018 rechtzeitig. Der Zoneneintritt wird zum
+    Sparplan-Wechsel, die dritte Mail-Ausnahme aus E-235 entfällt.
+  - *Nachteil:* Das erste Drittel fließt 2015 und 2022 rund 150 bis 175 Tage vor dem Tief, danach fiel der Kurs noch um 45 bis 71 %. Es
+    weicht von deiner Wahl beim Zusatzgeld ab.
+- **S-e — ab der Bestätigung, ersatzweise ab q ≤ 0,10** (wie W5).
+  - *Wirkung:* deckt 2018.
+  - *Nachteil:* 2015 kauft es bei +188 % über dem Tief, 2022 am selben Tag wie die Bestätigung. Gegenüber S-a gewinnt es kaum etwas. Beim
+    Zusatzgeld hast du genau diese Form nicht gewählt.
+- **S-0 — zurückstellen:** Die Fassung wird im Messplan P3 vor dem Blick festgelegt.
+  - *Wirkung:* Nichts hängt vor P3 daran.
+  - *Nachteil:* Die Wirkung einer Zelle bleibt nach E-263 eigentlich in N. Die Frage kommt in P3 wieder, ohne neue Daten.
+- **S-m — zwei Fassungen vorab festlegen (z. B. S-b und S-a), P3 misst beide mit Korrektur.**
+  - *Wirkung:* Die Messung entscheidet.
+  - *Nachteil:* Bei etwa einem Boden-Ereignis alle zwei Jahre teilt sich die ohnehin kleine Trennschärfe; eine Freigabe rückt weiter weg
+    (E-265).
+- **S-c — nur q-Stufen; die Bestätigung ist bloß Information.**
+  - *Wirkung:* die einfachste Regel, ohne Warten auf ein Ereignis.
+  - *Nachteil:* nimmt der Bestätigung die Rolle aus E-229 (Freigabe der übrigen Stufen).
+
+*Alle Möglichkeiten sind ungemessen*; keine löst vor der Freigabe nach W7 F etwas aus (E-272).
+
+*Empfehlung 31 b:* **S-b1.** Pause-Raten und Zusatzgeld folgen derselben Regel, die du beim Zusatzgeld gewählt hast, samt deinem „Sidelined für
+später“. Der Preis ist wartendes Geld, und das rechnet W7 F ehrlich an. Ist dir ein Jahr Warten genug, nimm **S-b2**. Willst du die wörtliche
+Lesart von E-229/E-230, nimm **S-a**. **Heute nichts.**
+
+*Berührt:* E-228 · E-229 · E-230 · E-231 · E-234 · E-235 · E-246 · E-263 · E-265 · E-272 · V18/V19 · §27.14.
+
+*Gegenprüfung 16.12. (zweimal, eingearbeitet):*
+- Der erste Entwurf empfahl S-e mit dem Grund „wie deine Wahl W2“. Das war falsch: S-e entspricht W5, also der beim Zusatzgeld **nicht** gewählten
+  Form. Neue Empfehlung: S-b.
+- Tabelle „was zuerst kommt“ aus `boden_eigene_variante.txt` ergänzt.
+- S-b-Nachteil nach V19 berichtigt (11/2019, nicht 2020).
+- *Dritte Prüfung:*
+  - „Sidelined“ heißt „bereit, aber ungenutzt“, nicht Rest-Regel. Deshalb ist S-b geteilt: S-b1 ohne Rest-Regel (Empfehlung), S-b2 mit.
+  - Bruch mit der Begründung von E-230 als Nachteil ergänzt.
+  - Zeile 2026-06 berichtigt.
+  - Stufen 2/3 → 31 d.
+- Regel-4-Einwand gestrichen (traf alle Möglichkeiten gleich).
+- Kurstiefen ab q ≤ 0,20 aus §27.14 statt der A-Zone.
+- S-0 und S-m ergänzt; S-c mit Wirkung.
+
+*Entschieden 16.12. (31 b):* **S-b1** (Nutzer: *„S-b1 Kapitulation“*) → **E-273**: Pause-Raten erst ab Bestätigung, ohne Bestätigung sidelined, keine Rest-Regel (V19 entfällt).
+
+---
+
+#### 31 c — Gesammelte Pause-Raten: zurück ins eigene Asset oder gemeinsam verteilt wie das Zusatzgeld?
+
+*Vorweg das Praktische:* Setzt du die Sparplan-Höhen wie angekündigt nach BTC > ETH > SOL (heute sind es drei gleiche Beträge, E-239), wirkt
+„primär BTC“ schon über die Ratenhöhe. Dann unterscheiden sich die Möglichkeiten im Ergebnis vor allem **am Rand der Bänder** (E-241 d). *Das ist
+eine Lesart, gerechnet ist es nicht.*
+
+*In einem Satz:* Pausieren die drei Sparpläne (an BTC-q, nach der Freigabe, E-272), sammeln sich die Raten von BTC, ETH und SOL. An der
+BTC-Bestätigung fließen sie gemeinsam zurück (E-236, E-273). Offen ist, **wohin**. Damit entscheidet 31 c auch über das „Maximum“, das zur
+Gruppe der Pause-Raten gehört (E-243/E-244).
+
+*Was entschieden ist:*
+- **Zusatzgeld (E-241, M1):** verteilt im Verhältnis deiner Positionen, begrenzt durch die Bänder. Ein Asset an der Obergrenze bekommt nichts
+  (auch BTC, E-241 c), eines unter der Untergrenze zuerst.
+- **Dein Wort (E-239):** *„Einzig BTC soll zur kapitulation und tiefen bärenmarkt primär akkumuliert werden und dann eth“*. Ob das auch die
+  Pause-Raten und das „Maximum“ meint, ist ausdrücklich offen. Bisher gilt es nur beim Zusatzgeld, und genau das ist diese Frage.
+- **Der Prüfmaßstab W7 F (E-243)** misst in **Einheiten**. Das gilt nur, *„wenn die Raten in dasselbe Asset zurückgehen und dazwischen nichts
+  verkauft wird“*.
+
+*Messbar ist sauber nur T-a. Welche Verteilung du willst, ist dein Aufbau.*
+
+*Die Möglichkeiten — Antwort z. B. „T-a“:*
+
+- **T-a — je Asset: jede gesammelte Rate geht in ihr eigenes Asset zurück** — *Empfehlung.*
+  - *Wirkung:* W7 F misst genau die Zeitfrage (pausieren und am Boden einsetzen gegen DCA), ohne dass eine Umverteilung mitspielt. Deine
+    Aufteilung steuerst du über die Sparplan-Höhen.
+  - *Nachteil:* Am Boden gelten zwei Verteilregeln (Zusatzgeld nach M1, Pause-Raten nach deinen Plänen). Ein stärker gefallenes ETH oder SOL
+    bekommt nur seine eigenen Raten.
+- **T-b — gemeinsam, verteilt wie das Zusatzgeld (M1).**
+  - *Wirkung:* eine Verteilregel für alles Geld am Boden.
+  - *Nachteil:* E-243 muss geändert werden; W7 F rechnet dann in **Wert**. Die Freigabe gegen DCA mischt Zeitpunkt und Umverteilung. Das Rang-Urteil
+    bleibt weitgehend sauber, wenn die noch nicht festgelegte Paar-Nullwelt dieselbe M1-Verteilung anwendet.
+- **T-c — gemeinsam, primär BTC unabhängig von den Bändern.**
+  - *Wirkung:* nimmt E-239 am wörtlichsten.
+  - *Nachteil:* wie T-b, dazu ein BTC-Übergewicht über deine Bänder hinaus. Beim Verhältnis hast du die Bänder gewählt, nicht „BTC zuerst“
+    (E-240 L1, E-239).
+- **T-m — T-a messen, im Betrieb aber nach M1 verteilen.**
+  - *Nachteil:* Messung und Betrieb fallen auseinander; gemessen wäre etwas anderes als das, was läuft (stehende Regel „Messgeometrie ist nicht
+    Betrieb“). Davon rate ich ab.
+- **T-0 — zurückstellen bis zum Messplan P3.**
+  - *Wirkung:* Vor der Freigabe der Pause hängt nichts daran.
+  - *Nachteil:* Der Einheiten-Vergleich von W7 F bleibt unbestimmt, und der Messplan kann nicht fertig werden.
+
+*Empfehlung 31 c:* **T-a.** Die Pause-Raten beantworten eine Zeitfrage, und die lässt sich nur messen, wenn das Geld im selben Asset bleibt.
+„primär BTC“ steuerst du dann über die Sparplan-Höhen und beim Zusatzgeld über die Bänder. Willst du am Boden eine Verteilregel für alles Geld,
+ist **T-b** richtig, mit dem Preis einer unschärferen Messung. **Heute nichts.**
+
+*Berührt:* E-148 · E-231 · E-236 · E-239 · E-240 · E-241 · E-243 · E-244 · E-272 · E-273.
+
+*Gegenprüfung 16.12. (zweimal, eingearbeitet):*
+- „BTC > ETH > SOL“ ist Lesart (heute drei gleiche Beträge).
+- M1 heißt „Positionen in den Bändern“, nicht „primär BTC“.
+- „primär BTC“ bei den Pause-Raten ist offen, genau diese Frage.
+- Paar-Nullwelt „festlegen“ statt „neu bauen“; Zitat E-243 vollständig.
+- Grundlage E-236 ergänzt; „Maximum“ wird mit entschieden.
+- T-m genannt und abgeraten; praktischer Unterschied an den Anfang gestellt.
+
+*Entschieden 16.12. (31 c):* **T-a** (Nutzer: *„T-a je Asset“*) → **E-274**: jede Pause-Rate (auch das „Maximum“) ins eigene Asset; W7 F in Einheiten bleibt.
+
+---
+
+#### 31 d — Nach der ersten Kapitulation: Was löst die weiteren Teile der Pause-Raten aus?
+
+*In einem Satz:* Mit E-273 fließen gesammelte Pause-Raten erst an einer Kapitulation (Bestätigung), und zwar gestaffelt (E-229: *„weil das
+Tief noch folgen kann“*). Offen ist, **was die weiteren Teile auslöst**.
+- Für das **Zusatzgeld** beantwortet 31 d nur das **Wann**: ob „einsetzen“ einmal oder bei jeder Bestätigung kommt (E-241). Die **Menge**
+  bleibt dort deine Sache (E-233), du setzt keinen Betrag.
+- Bei D-b und D-d bleibt die Frage „einmal oder je Bestätigung“ fürs Zusatzgeld offen.
+
+*Zwei Begriffe, damit nichts verwechselt wird:*
+- **Zonen-Episode (E-246):** neu erst, wenn q dazwischen über 0,50 war. E-246 hat sie nur für „bereithalten“ festgelegt. Sie hier auch für den
+  Einsatz zu nutzen, ist eine **Lesart**. Danach gab es 5 Episoden (2015-01 · 2018-11 · 2020-03 · 2022-05 · 2026-02, die noch läuft;
+  q am 04.10.2026: 0,38).
+- **Bestätigungen:** 6 in knapp 12 Jahren (2015 zwei, 2020 eine, 2022 zwei, 2026-06 eine, vorläufig); 3 davon lagen an keinem Boden. **Mehr als
+  zwei in einer Episode gab es nie.**
+
+*Was die bekannten Zyklen zeigen* (Beschreibung, keine Messung, immer dieselben Zyklen, E-63; `boden_eigene_variante.txt`):
+- **2015:** Bestätigungen im Januar (1 Tag vor dem Tief) und im August (an keinem Boden, BTC danach −7 %). q ≤ 0,10 und ≤ 0,05 waren schon vor
+  dem Januar erreicht.
+- **2018:** keine Bestätigung. Alles bleibt sidelined.
+- **2020:** eine Bestätigung, 1 Tag nach dem Tief. q ≤ 0,10 wurde nie erreicht.
+- **2022:** 13.06. (+42 % über dem Tief, am selben Tag q ≤ 0,10) und 08.11. (1 Tag vor dem Tief). q ≤ 0,05 am Tief (09.11.).
+- **2026 (läuft):** eine Bestätigung am 05./06.06. (vorläufig), am selben Tag q ≤ 0,10; q ≤ 0,05 bisher nie.
+
+*Die Möglichkeiten — Antwort z. B. „D-a“:*
+
+- **D-a — je ⅓ an jeder weiteren Kapitulation derselben Episode; was übrig bleibt, wartet auf die nächste Episode** — *Empfehlung.*
+  - So sähe es aus: 2015 ⅓ Jan., ⅓ Aug. · 2020 ⅓ · 2022 ⅓ Juni, ⅓ Nov. · 2026 bisher ⅓ Juni.
+  - *Wirkung:*
+    - Es kaufen nur Kapitulationen. Das folgt deinem Wort (*„wichtig wäre die bestätigung über eine kapitulation“*, E-228) und deiner Wahl S-b1.
+    - Keine neue Zahl.
+    - Der Rest ist eine Reserve für den nächsten Boden, *„Sidelined für später“*.
+  - *Nachteil:*
+    - **Das dritte Drittel wäre in keinem bekannten Zyklus geflossen**, weil es nie mehr als zwei Bestätigungen gab. Höchstens ⅔ kommen
+      je Episode zum Einsatz.
+    - 2020 hätten ⅔ zwei Jahre gewartet.
+    - 2015 floss das zweite Drittel an einer Bestätigung ohne Boden.
+    - *Lesart:* Ob der Rest in der nächsten Episode zum ersten Teil dazukommt oder neu gedrittelt wird, regelt der Messplan P3.
+- **D-h — halbe-halbe: ½ an der ersten, ½ an der zweiten Kapitulation derselben Episode.**
+  - *Wirkung:* Bei bisher höchstens zwei Bestätigungen kann alles Geld fließen (2015, 2022).
+  - *Nachteil:*
+    - Das ändert die Vorgabe V18 (⅓ ist die einzige gemessene Form).
+    - Die Hälfte ist an genau den bekannten Zyklen abgelesen (E-63).
+    - 2015 flösse die Hälfte an einer Bestätigung ohne Boden.
+- **D-b — je ⅓ an der nächsten tieferen q-Stufe (0,10, dann 0,05); eine schon erreichte Stufe zählt sofort.**
+  - *Wirkung:* An den bekannten Zyklen sieht es am besten aus (2015 alles am Boden, 2022 das letzte Drittel am Tief).
+  - *Nachteil:*
+    - Genau der Blick auf dieselben Zyklen (E-63), kein Beleg.
+    - Nach der ersten Kapitulation kaufen q-Stufen statt Kapitulationen.
+    - 2022 flössen ⅔ schon im Juni bei +42 %.
+- **D-x — Mischform:** das zweite Drittel an einer weiteren Kapitulation, das dritte an einer tieferen q-Stufe.
+  - *Nachteil:* zwei Auslösertypen; ebenfalls an denselben Zyklen gebaut.
+- **D-c — was zuerst kommt: weitere Kapitulation oder tiefere q-Stufe.**
+  - *Nachteil:* 2022 flössen ⅔ im Juni.
+- **D-t — Zeitstaffel nach der Kapitulation:** ⅓ sofort, der Rest nach einer festen Zahl Wochen.
+  - *Nachteil:* eine neue Zahl. Und der Takt würde mitentscheiden, wann gekauft wird, nahe an Regel 1 (*„der Takt ist nie Signalgeber“*).
+- **D-d — alles an der ersten Kapitulation.**
+  - *Nachteil:* widerspricht E-229 („gestaffelt“); 2022 flösse alles bei +42 %.
+- **D-m — D-a und D-b vorab festlegen und in P3 beide messen.**
+  - *Nachteil:* Die ohnehin kleine Trennschärfe teilt sich (E-265).
+
+*Empfehlung 31 d:* **D-a.** Es bleibt bei einem einzigen Auslösertyp, der Kapitulation, ohne neue Zahl. Was nicht fließt, wird Reserve für den
+nächsten Boden. Ist dir wichtiger, dass in einer Episode möglichst alles fließt, ist **D-h** die Alternative; der Preis ist eine Zahl, die an
+den bekannten Zyklen abgelesen ist. **Heute nichts.**
+
+*Danach (31 e):* Kommt „einsetzen“ ab der zweiten Kapitulation als **eigene Mail**? Das wäre die Erweiterung, die E-235 offen ließ (berichtigt 16.12.; vorher hier „neue, vierte Ausnahme“); E-235
+nennt „einsetzen“ ausdrücklich *keine neue Ausnahme*. Die Alternative ist nur die Statusseite. Davon hängt ab, ob der Nachfüll-Satz aus E-246
+(gewählt für den Fall „früh eingesetzt, Boden später“, 2022: 13.06. → 09.11.) eine Mail bekommt.
+
+*Berührt:* E-63 · E-223 · E-228 · E-229 · E-233 · E-234 · E-235 · E-241 · E-246 · E-265 · E-273 · E-274 · V18.
+
+*Gegenprüfung 16.12. (zweimal, eingearbeitet):*
+- Beim Zusatzgeld beantwortet 31 d nur das Wann, nicht die Menge.
+- Der Episodenbegriff ist Lesart; 2026 ergänzt.
+- Nachteil „drittes Drittel nie geflossen“ ergänzt.
+- D-h, D-x und D-t ergänzt.
+- 31 e geschärft (nach Gegenprüfung 31 e: die Erweiterung, die E-235 vorsah); Nachfüll-Satz richtig zitiert.
+
+*Entschieden 16.12. (31 d):* **D-a** (Nutzer: *„ja denke D-a“*, dazu Eingang „Lage für alle Strategien“ → M §2) → **E-275**.
+
+---
+
+#### 31 e — „einsetzen“ an einer weiteren Kapitulation: Mail oder nur Statusseite?
+
+*In einem Satz:* An der **ersten** Kapitulation einer Episode kommt „einsetzen“ als Zusatz der Wechselmail „Maximum“ (E-235). Mit D-a (E-275)
+kommt es an jeder **weiteren** Kapitulation derselben Episode wieder. Vor der Freigabe der Pause (E-272) betrifft das nur das **Zusatzgeld**,
+danach auch das nächste Drittel der Pause-Raten. E-235 hat genau diese Frage offen gelassen: *„ob diese Ausnahme auf eine eigene Mail
+„einsetzen“ erweitert wird“*. Und dazu notiert: *„Maximum“ gilt fort* (eine **Annahme**, nicht entschieden).
+
+*Was entschieden ist:*
+- **E-223:** Bewertung und Information kommen *„nie als eigene Mail“*, und *„nie nur in der GUI“*: Statusseite oder Zusatz einer Handlungsmail
+  sind erlaubt.
+- **Ausnahmen für die Zeile Spot Kern:**
+  - die Wechselmail (E-228);
+  - die K1-Mail (E-232, um K2 erweitert in E-237);
+  - „bereithalten“ (E-235).
+
+  „einsetzen“ läuft heute als Zusatz der Wechselmail und ist *„keine neue Ausnahme“* (E-235).
+- **E-246:** Der Nachfüll-Satz (*„die Zone gilt weiter“*) steht im Zusatz „einsetzen“, *„keine zusätzliche Mail“*. Weiter heißt es dort:
+  *„kommt „einsetzen“ nur einmal, braucht der Satz einen eigenen Anlass“*. Mit D-a hat er diesen Anlass jetzt.
+
+*Was die bekannten Zyklen zeigen* (Beschreibung): Eine weitere Kapitulation in derselben Episode gab es zweimal.
+- **2015** im August, an **keinem** Boden: BTC danach −7 %, ETH −66 %.
+- **2022** am 08.11., einen Tag vor dem Tief.
+
+Bisher also **ein Treffer und ein Fehlhinweis**. Die Episode 2026 läuft noch (eine Kapitulation im Juni, q am 04.10. bei 0,38); eine weitere
+Kapitulation wäre genau dieser Fall.
+
+*Die Möglichkeiten — Antwort z. B. „E1“:*
+
+- **E1 — Mail „einsetzen (weitere Kapitulation)“ als Hinweis mit Vorbehalt, dazu die Statusseite** — *Empfehlung.*
+  - Das ist die Erweiterung, die E-235 selbst vorgesehen hat (so wie E-237 die K1-Ausnahme auf K2 erweitert hat).
+  - Inhalt wie im Zusatz der Wechselmail: Kapitulationszählung, Stand je Asset als Fakt, Nachfüll-Satz. Vor der Freigabe nur fürs Zusatzgeld.
+  - *Wirkung:*
+    - Es ist eine Handlung (kaufen).
+    - Der Tag, der 2022 am Boden lag, käme nicht nur auf der Statusseite an.
+    - Selten, bisher höchstens einmal je Episode.
+  - *Nachteil:*
+    - Eine weitere Mail-Ausnahme in der Zeile Spot Kern.
+    - 2015 wäre es ein Fehlhinweis gewesen (danach ETH −66 %). Der Vorbehalt in der Mail muss das sagen: 3 von 6 Kapitulationen lagen an keinem
+      Boden.
+- **E0 — nur Statusseite** („einsetzen am …“).
+  - *Wirkung:* E-223 bleibt wie es ist; die Statusseite ist ein erlaubter Weg.
+  - *Nachteil:* Ein Hinweis auf eine Handlung am Tag selbst geht unter, wenn du die Seite an dem Tag nicht öffnest.
+- **E3 — jedes weitere Drittel gilt als neuer Wechsel („Maximum, Teil 2“)**, dann trägt die Wechselmail aus E-228 den Hinweis.
+  - *Wirkung:* keine neue Ausnahme; der Weg ist derselbe wie an der ersten Kapitulation.
+  - *Nachteil:*
+    - Vor der Freigabe gibt es keine Pause-Raten und damit keinen Wechsel. Für das Zusatzgeld bliebe die Frage offen.
+    - Im Ergebnis ist es dieselbe Mail wie E1, nur anders eingeordnet.
+- **E2 — Mail nur, wenn Geld bereitsteht** (Pause-Raten nach der Freigabe oder eingetragenes Zusatzgeld), sonst Statusseite.
+  - *Nachteil:* Das Zusatzgeld kennt das System nur über deinen Eintrag (E-233). Ohne Eintrag kommt keine Mail, auch wenn du Geld bereit hast.
+- **E4 — als Zusatz der nächsten ohnehin fälligen Mail** (das war O3 in E-235, nicht gewählt).
+  - *Nachteil:* Am Boden steht keine Spot-Kern-Mail an; der Hinweis käme zu spät.
+
+*Empfehlung 31 e:* **E1.** Die Erweiterung ist eng (selten, eine Handlung, Hinweis mit Vorbehalt), und eine Kapitulation am Boden gehört in eine
+Mail. Der Fehlhinweis von 2015 steht ehrlich als Vorbehalt darin. **Heute nichts.**
+
+*Danach:* Das Paket Spot Kern ist mit 31 e geschlossen. Was bleibt, geht in den Messplan P3, in den Bau oder ist eine Frage „vor dem Betrieb“ (V27).
+
+*Berührt:* E-223 · E-228 · E-232 · E-233 · E-235 · E-237 · E-246 · E-272 · E-275.
+
+*Gegenprüfung 16.12. (zweimal, eingearbeitet):*
+- E1 ist die Erweiterung, die E-235 vorgesehen hat, keine „vierte Ausnahme“.
+- „Maximum gilt fort“ ist Annahme.
+- E3 (weiteres Drittel als Wechsel) und E4 (O3) ergänzt.
+- Fehlhinweis 2015 und die laufende Episode 2026 ergänzt.
+- E0-Nachteil richtiggestellt (die Statusseite ist erlaubt).
+- E-246-Zitate vollständig.
+
+*Entschieden 16.12. (31 e):* **E1** (Nutzer: *„E1 Mail + Statusseite“*) → **E-276**. **Paket Spot Kern geschlossen**; N geschlossen außer den Vermerken „hängt an F“ (E-263) → V16 Leistungsliste.

@@ -52,7 +52,7 @@ Diese vier stehen über allen anderen Regeln — jede andere Regel muss sich dar
 |----|-----------|-----------|
 | Z-1 | Kapitalerhalt vor Gewinn | Im Zweifel gewinnt immer "Verlust vermeiden" gegen "mehr Gewinn machen". |
 | Z-2 | Mindest-Chance-Risiko-Verhältnis | Jedes KAUFEN-Signal braucht ein Verhältnis von **mindestens 2,0** — der mögliche Gewinn bis zum Take-Profit muss mindestens doppelt so groß sein wie der mögliche Verlust bis zum Stop-Loss. Konservativ gerechnet (schlechtester Fall der Kurszone). **AKTIV**, hart erzwungen — ein Vorschlag, der das nicht schafft, wird automatisch auf HALTEN korrigiert. |
-| Z-3 | Drawdown-Notbremse | Bei zu großem Gesamt-Portfolio-Verlust Kapitalschutz-Modus (S-5) erwägen. **UMGESETZT 2026-08-04** — Schwelle `ziele.max_drawdown_prozent` (15 %), tägliche Prüfung 6:30 durch `portfolio_wert_job()`. Gerechnet auf einer **mengenkonstanten** Wertreihe: 15 % meint Marktbewegung, Zu-/Verkäufe sind herausgerechnet. Wirkt als dringender Alert (E-Mail), nicht als Automatik — es gibt keine Handels-API. **Seit E-210 (30.11.2026) Mail nur bei neuer Information** (erste Überschreitung, neues Tief, erneute Überschreitung nach Erholung, Ende beim neuen Höchststand); täglich auf Statusseite und im Log. RG-6 unberührt (nichts abgeschaltet). |
+| Z-3 | Drawdown-Notbremse | Bei zu großem Gesamt-Portfolio-Verlust Kapitalschutz-Modus (S-5) erwägen *(S-5 nicht gebaut, siehe §10 und E-271)*. **UMGESETZT 2026-08-04** — Schwelle `ziele.max_drawdown_prozent` (15 %), tägliche Prüfung 6:30 durch `portfolio_wert_job()`. Gerechnet auf einer **mengenkonstanten** Wertreihe: 15 % meint Marktbewegung, Zu-/Verkäufe sind herausgerechnet. Wirkt als dringender Alert (E-Mail), nicht als Automatik — es gibt keine Handels-API. **Seit E-210 (30.11.2026) Mail nur bei neuer Information** (erste Überschreitung, neues Tief, erneute Überschreitung nach Erholung, Ende beim neuen Höchststand); täglich auf Statusseite und im Log. RG-6 unberührt (nichts abgeschaltet). |
 | Z-4 | Nachvollziehbarkeit | Jede Empfehlung braucht Begründung + Datenbasis + Konfidenz-Angabe. **AKTIV** (Top-5-Gründe, Kurszonen, Halte-Kriterium). |
 
 ---
@@ -1226,7 +1226,7 @@ Pro Asset wählbar, der Agent schlägt die zur Marktlage passende Strategie vor.
 | S-2 | DCA | regelmäßige Käufe unabhängig vom Preis (kalenderbasiert) | aktiv |
 | S-3 | Swing-Trading | Ein-/Ausstieg an Support/Resistance und Fibonacci | aktiv |
 | S-4 | Trendfolge | Einstieg bei bestätigtem Trend, Trailing-Stop | aktiv |
-| S-5 | Kapitalschutz | defensiv, hohe Cash-Quote, automatisch bei Drawdown | aktiv |
+| S-5 | Kapitalschutz | defensiv, hohe Cash-Quote, automatisch bei Drawdown | **nicht gebaut** — Platz „Risiko quer“, füllen nur durch eine gemessene Regel; Z-3-Mail mit Fakten-Zusatz in P3 (E-271, 16.12.2026) |
 | S-6 | Hebel-Long | nur Long, strikt nach Risiko-Regeln | **deaktiviert** |
 
 **Terminologie-Klarstellung (2026-07-12):** die gestaffelten Kauf-/Verkaufszonen
