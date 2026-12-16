@@ -1,0 +1,398 @@
+GELDPOLITIK je Notenbank - Regel (Fassung 2): Richtung der juengsten Zinsbewegung >= 0,10 Pp in 91 T, hoechstens 365 T alt; Bilanz 52 W +-5 %; gegenlaeufig = gemischt
+Daten hart geschnitten 30.11.2026; Monatsreihen +2 Monate Verzug
+
+Fed  (Zins ab 1999-01-01, Bilanz ab 2008-01-02)
+   neutral    1999-04-02 bis 1999-06-29  (3 Monate)
+   Straffung  1999-06-30 bis 2001-01-02  (18 Monate)
+   Lockerung  2001-01-03 bis 2004-06-24  (42 Monate)
+   Straffung  2004-06-30 bis 2007-06-29  (36 Monate)
+   neutral    2007-06-30 bis 2007-09-17  (3 Monate)
+   Lockerung  2007-09-18 bis 2009-12-16  (27 Monate)
+   Lockerung  2010-01-06 bis 2010-10-19  (9 Monate)
+   Lockerung  2010-11-24 bis 2012-05-08  (18 Monate)
+   neutral    2012-05-09 bis 2013-02-19  (9 Monate)
+   Lockerung  2013-02-20 bis 2015-04-14  (26 Monate)
+   neutral    2015-04-15 bis 2015-12-15  (8 Monate)
+   Straffung  2015-12-16 bis 2019-07-31  (44 Monate)
+   gemischt   2019-08-01 bis 2019-10-22  (3 Monate)
+   Lockerung  2019-10-23 bis 2022-03-16  (29 Monate)
+   gemischt   2022-03-17 bis 2022-09-13  (6 Monate)
+   Straffung  2022-09-14 bis 2024-09-18  (24 Monate)
+   gemischt   2024-09-19 bis 2025-12-16  (15 Monate)
+   Lockerung  2025-12-17 bis 2026-09-16  (9 Monate)
+   Straffung  2026-09-17 bis 2026-11-30  (laufend)
+   Stand 2026-11-30: Straffung  (Zins 4.00 %, letzte Aenderung >= 0,10 Pp am 2026-09-17, Bilanz 52 W +2.5 % (letzter Bilanzwert 2026-10-21))
+   (Phasen unter 60 Tagen nicht einzeln gelistet)
+
+EZB  (Zins ab 1999-01-01, Bilanz ab 2008-01-04)
+   Lockerung  1999-04-05 bis 1999-11-04  (7 Monate)
+   Straffung  1999-11-05 bis 2001-05-10  (18 Monate)
+   Lockerung  2001-05-11 bis 2002-11-09  (18 Monate)
+   Lockerung  2002-12-06 bis 2004-06-05  (18 Monate)
+   neutral    2004-06-06 bis 2005-12-05  (18 Monate)
+   Straffung  2005-12-06 bis 2008-06-12  (30 Monate)
+   Straffung  2008-07-09 bis 2008-10-07  (3 Monate)
+   Lockerung  2008-10-08 bis 2009-10-15  (12 Monate)
+   gemischt   2009-10-16 bis 2010-01-28  (3 Monate)
+   Lockerung  2010-01-29 bis 2010-09-30  (8 Monate)
+   Lockerung  2010-10-22 bis 2010-12-23  (2 Monate)
+   neutral    2011-02-11 bis 2011-04-12  (2 Monate)
+   Straffung  2011-04-13 bis 2011-08-11  (4 Monate)
+   gemischt   2011-08-12 bis 2011-11-08  (3 Monate)
+   Lockerung  2011-11-09 bis 2013-02-28  (16 Monate)
+   gemischt   2013-03-01 bis 2013-07-11  (4 Monate)
+   Straffung  2013-07-12 bis 2014-06-10  (11 Monate)
+   gemischt   2014-06-11 bis 2015-01-01  (7 Monate)
+   Lockerung  2015-01-02 bis 2018-11-22  (47 Monate)
+   neutral    2019-01-18 bis 2019-09-17  (8 Monate)
+   Lockerung  2019-09-18 bis 2022-07-26  (34 Monate)
+   gemischt   2022-07-27 bis 2022-10-20  (3 Monate)
+   Straffung  2022-10-21 bis 2024-06-11  (20 Monate)
+   gemischt   2024-06-12 bis 2025-04-03  (10 Monate)
+   Lockerung  2025-04-04 bis 2025-07-03  (3 Monate)
+   gemischt   2025-07-04 bis 2025-10-02  (3 Monate)
+   Lockerung  2025-10-03 bis 2026-06-11  (8 Monate)
+   Straffung  2026-06-17 bis 2026-11-30  (laufend)
+   Stand 2026-11-30: Straffung  (Zins 2.50 %, letzte Aenderung >= 0,10 Pp am 2026-09-16, Bilanz 52 W -4.2 % (letzter Bilanzwert 2026-10-16))
+   (Phasen unter 60 Tagen nicht einzeln gelistet)
+
+BoJ  (Zins ab 1999-01-01, Bilanz ab 2008-03-01)
+   Lockerung  1999-05-01 bis 2000-04-30  (12 Monate)
+   neutral    2000-05-01 bis 2000-09-30  (5 Monate)
+   Straffung  2000-10-01 bis 2001-04-30  (7 Monate)
+   Lockerung  2001-05-01 bis 2002-06-01  (13 Monate)
+   neutral    2002-06-02 bis 2006-08-31  (51 Monate)
+   Straffung  2006-09-01 bis 2008-04-30  (20 Monate)
+   neutral    2008-05-01 bis 2008-12-31  (8 Monate)
+   Lockerung  2009-01-01 bis 2010-03-01  (14 Monate)
+   neutral    2010-03-02 bis 2010-11-30  (9 Monate)
+   Lockerung  2010-12-01 bis 2011-02-28  (3 Monate)
+   neutral    2011-03-01 bis 2011-04-30  (2 Monate)
+   Lockerung  2011-05-01 bis 2012-04-30  (12 Monate)
+   neutral    2012-05-01 bis 2012-06-30  (2 Monate)
+   Lockerung  2012-07-01 bis 2019-06-30  (84 Monate)
+   neutral    2019-09-01 bis 2020-04-30  (8 Monate)
+   Lockerung  2020-05-01 bis 2021-10-31  (18 Monate)
+   neutral    2021-11-01 bis 2022-10-31  (12 Monate)
+   neutral    2022-12-01 bis 2023-09-30  (10 Monate)
+   Lockerung  2023-10-01 bis 2024-02-29  (5 Monate)
+   neutral    2024-03-01 bis 2024-09-30  (7 Monate)
+   Straffung  2024-10-01 bis 2026-11-30  (laufend)
+   Stand 2026-11-30: Straffung  (Zins 1.04 %, letzte Aenderung >= 0,10 Pp am 2026-09-01, Bilanz 52 W -10.2 % (letzter Bilanzwert 2026-11-01))
+   (Phasen unter 60 Tagen nicht einzeln gelistet)
+
+BoE  (Zins ab 1999-01-01, keine Bilanzreihe)
+   Lockerung  1999-05-13 bis 1999-07-18  (2 Monate)
+   Straffung  2004-06-10 bis 2004-10-26  (5 Monate)
+   Lockerung  2005-09-05 bis 2005-11-03  (2 Monate)
+   Straffung  2006-07-28 bis 2007-09-26  (14 Monate)
+   Lockerung  2007-11-08 bis 2008-09-14  (10 Monate)
+   Lockerung  2008-10-14 bis 2010-06-30  (21 Monate)
+   neutral    2010-07-01 bis 2011-06-29  (12 Monate)
+   Straffung  2011-06-30 bis 2011-09-28  (3 Monate)
+   Straffung  2011-09-30 bis 2011-12-29  (3 Monate)
+   Lockerung  2011-12-30 bis 2012-12-29  (12 Monate)
+   neutral    2012-12-30 bis 2013-12-30  (12 Monate)
+   Lockerung  2013-12-31 bis 2014-03-31  (3 Monate)
+   Straffung  2014-04-01 bis 2015-09-29  (18 Monate)
+   Lockerung  2015-09-30 bis 2015-12-29  (3 Monate)
+   Lockerung  2015-12-31 bis 2016-03-31  (3 Monate)
+   Straffung  2016-04-01 bis 2016-08-03  (4 Monate)
+   Lockerung  2016-08-04 bis 2017-09-30  (14 Monate)
+   Straffung  2017-11-02 bis 2019-08-02  (21 Monate)
+   neutral    2019-08-03 bis 2020-03-10  (7 Monate)
+   Lockerung  2020-03-11 bis 2021-03-20  (12 Monate)
+   neutral    2021-03-21 bis 2021-12-15  (9 Monate)
+   Straffung  2021-12-16 bis 2024-07-31  (32 Monate)
+   Lockerung  2024-08-01 bis 2026-11-04  (27 Monate)
+   Straffung  2026-11-05 bis 2026-11-30  (laufend)
+   Stand 2026-11-30: Straffung  (Zins 3.99 %, letzte Aenderung >= 0,10 Pp am 2026-11-05)
+   (Phasen unter 60 Tagen nicht einzeln gelistet)
+
+SNB  (Zins ab 1999-01-01, keine Bilanzreihe)
+   Lockerung  1999-06-01 bis 1999-08-30  (3 Monate)
+   Lockerung  1999-09-01 bis 1999-10-31  (2 Monate)
+   Straffung  1999-11-01 bis 2000-01-30  (3 Monate)
+   Straffung  2000-03-01 bis 2001-01-30  (11 Monate)
+   Straffung  2001-02-01 bis 2001-05-02  (3 Monate)
+   Lockerung  2001-05-03 bis 2001-08-30  (4 Monate)
+   Straffung  2001-08-31 bis 2001-10-31  (2 Monate)
+   Lockerung  2001-11-01 bis 2004-05-31  (31 Monate)
+   neutral    2004-06-01 bis 2004-07-31  (2 Monate)
+   Straffung  2004-08-01 bis 2004-10-30  (3 Monate)
+   Straffung  2004-11-01 bis 2005-07-31  (9 Monate)
+   Lockerung  2005-08-01 bis 2006-02-28  (7 Monate)
+   Straffung  2006-03-01 bis 2007-10-30  (20 Monate)
+   Lockerung  2007-10-31 bis 2008-02-29  (4 Monate)
+   Straffung  2008-03-01 bis 2008-05-31  (3 Monate)
+   Lockerung  2008-06-01 bis 2008-08-31  (3 Monate)
+   Straffung  2008-09-01 bis 2008-10-31  (2 Monate)
+   Lockerung  2008-11-01 bis 2010-01-01  (14 Monate)
+   neutral    2010-01-02 bis 2011-09-30  (21 Monate)
+   Lockerung  2011-10-01 bis 2011-12-30  (3 Monate)
+   Straffung  2011-12-31 bis 2012-12-30  (12 Monate)
+   Lockerung  2013-02-01 bis 2013-05-02  (3 Monate)
+   Straffung  2013-05-03 bis 2013-09-30  (5 Monate)
+   Lockerung  2013-10-01 bis 2013-12-31  (3 Monate)
+   Straffung  2014-01-01 bis 2014-05-02  (4 Monate)
+   Lockerung  2014-05-03 bis 2015-05-02  (12 Monate)
+   Straffung  2015-11-01 bis 2016-01-30  (3 Monate)
+   Lockerung  2016-01-31 bis 2016-03-31  (2 Monate)
+   Lockerung  2016-05-02 bis 2016-09-29  (5 Monate)
+   Straffung  2016-11-01 bis 2017-03-31  (5 Monate)
+   Lockerung  2017-04-01 bis 2017-10-31  (7 Monate)
+   Straffung  2017-11-01 bis 2018-01-30  (3 Monate)
+   Lockerung  2018-01-31 bis 2018-07-31  (6 Monate)
+   Straffung  2018-08-01 bis 2019-04-30  (9 Monate)
+   Lockerung  2019-05-01 bis 2019-07-30  (3 Monate)
+   Lockerung  2019-10-01 bis 2019-12-30  (3 Monate)
+   Straffung  2019-12-31 bis 2020-04-30  (4 Monate)
+   Lockerung  2020-05-01 bis 2020-07-30  (3 Monate)
+   Straffung  2020-07-31 bis 2021-07-31  (12 Monate)
+   neutral    2021-08-01 bis 2021-10-30  (3 Monate)
+   Straffung  2021-10-31 bis 2022-01-31  (3 Monate)
+   Lockerung  2022-02-01 bis 2022-05-02  (3 Monate)
+   Straffung  2022-05-03 bis 2024-03-31  (23 Monate)
+   Lockerung  2024-04-01 bis 2024-10-30  (7 Monate)
+   Lockerung  2024-11-01 bis 2026-07-30  (21 Monate)
+   Straffung  2026-07-31 bis 2026-11-30  (laufend)
+   Stand 2026-11-30: Straffung  (Zins -0.30 %, letzte Aenderung >= 0,10 Pp am 2026-09-01)
+   (Phasen unter 60 Tagen nicht einzeln gelistet)
+
+Global - Zeitraeume, in denen alle vier rechenbaren Notenbanken (Fed, EZB, BoJ, BoE) zugleich straffen bzw. lockern:
+   alle vier Straffung 2000-10-01 bis 2000-10-04  (4 Tage)
+   alle vier Straffung 2000-10-06 bis 2000-10-10  (5 Tage)
+   alle vier Straffung 2000-10-23 bis 2000-10-25  (3 Tage)
+   alle vier Straffung 2000-10-31 bis 2000-11-01  (2 Tage)
+   alle vier Straffung 2000-11-07 bis 2000-11-09  (3 Tage)
+   alle vier Straffung 2000-11-14 bis 2000-11-21  (8 Tage)
+   alle vier Straffung 2000-11-23 bis 2000-11-23  (1 Tage)
+   alle vier Straffung 2000-11-30 bis 2000-12-04  (5 Tage)
+   alle vier Straffung 2006-09-01 bis 2007-06-29  (302 Tage)
+   alle vier Straffung 2022-11-01 bis 2022-11-30  (30 Tage)
+   alle vier Straffung 2026-11-05 bis 2026-11-30  (laufend)
+   alle vier Lockerung 2001-05-11 bis 2001-05-13  (3 Tage)
+   alle vier Lockerung 2001-05-17 bis 2001-05-31  (15 Tage)
+   alle vier Lockerung 2001-06-15 bis 2001-07-05  (21 Tage)
+   alle vier Lockerung 2001-07-09 bis 2001-07-10  (2 Tage)
+   alle vier Lockerung 2001-07-18 bis 2001-07-24  (7 Tage)
+   alle vier Lockerung 2001-08-03 bis 2001-08-22  (20 Tage)
+   alle vier Lockerung 2001-08-30 bis 2001-09-11  (13 Tage)
+   alle vier Lockerung 2001-09-13 bis 2001-09-13  (1 Tage)
+   alle vier Lockerung 2001-10-04 bis 2001-10-11  (8 Tage)
+   alle vier Lockerung 2001-10-15 bis 2001-12-02  (49 Tage)
+   alle vier Lockerung 2001-12-07 bis 2001-12-19  (13 Tage)
+   alle vier Lockerung 2001-12-24 bis 2001-12-24  (1 Tage)
+   alle vier Lockerung 2001-12-27 bis 2002-01-16  (21 Tage)
+   alle vier Lockerung 2002-01-21 bis 2002-01-29  (9 Tage)
+   alle vier Lockerung 2002-02-04 bis 2002-02-04  (1 Tage)
+   alle vier Lockerung 2002-02-14 bis 2002-02-18  (5 Tage)
+   alle vier Lockerung 2002-03-06 bis 2002-03-10  (5 Tage)
+   alle vier Lockerung 2002-03-12 bis 2002-04-03  (23 Tage)
+   alle vier Lockerung 2002-04-08 bis 2002-04-08  (1 Tage)
+   alle vier Lockerung 2002-04-10 bis 2002-04-24  (15 Tage)
+   alle vier Lockerung 2002-05-01 bis 2002-05-08  (8 Tage)
+   alle vier Lockerung 2002-05-13 bis 2002-05-15  (3 Tage)
+   alle vier Lockerung 2002-05-21 bis 2002-05-27  (7 Tage)
+   alle vier Lockerung 2009-01-01 bis 2009-10-15  (288 Tage)
+   alle vier Lockerung 2010-01-29 bis 2010-03-01  (32 Tage)
+   alle vier Lockerung 2011-12-30 bis 2012-04-30  (123 Tage)
+   alle vier Lockerung 2020-05-01 bis 2021-03-20  (324 Tage)
+
+Global - Zahl der Notenbanken je Zustand an Stichtagen (Monatsende):
+   2000-06-30  Fed Stra  EZB Stra  BoJ neut  BoE Lock  SNB Stra
+   2000-12-31  Fed Stra  EZB Stra  BoJ Stra  BoE Lock  SNB Stra
+   2001-06-30  Fed Lock  EZB Lock  BoJ Lock  BoE Lock  SNB Lock
+   2001-12-31  Fed Lock  EZB Lock  BoJ Lock  BoE Lock  SNB Lock
+   2002-06-30  Fed Lock  EZB Lock  BoJ neut  BoE Lock  SNB Lock
+   2002-12-31  Fed Lock  EZB Lock  BoJ neut  BoE Stra  SNB Lock
+   2003-06-30  Fed Lock  EZB Lock  BoJ neut  BoE Lock  SNB Lock
+   2003-12-31  Fed Lock  EZB Lock  BoJ neut  BoE Stra  SNB Lock
+   2004-06-30  Fed Stra  EZB neut  BoJ neut  BoE Stra  SNB neut
+   2004-12-31  Fed Stra  EZB neut  BoJ neut  BoE Stra  SNB Stra
+   2005-06-30  Fed Stra  EZB neut  BoJ neut  BoE Stra  SNB Stra
+   2005-12-31  Fed Stra  EZB Stra  BoJ neut  BoE Stra  SNB Lock
+   2006-06-30  Fed Stra  EZB Stra  BoJ neut  BoE Stra  SNB Stra
+   2006-12-31  Fed Stra  EZB Stra  BoJ Stra  BoE Stra  SNB Stra
+   2007-06-30  Fed neut  EZB Stra  BoJ Stra  BoE Stra  SNB Stra
+   2007-12-31  Fed Lock  EZB Stra  BoJ Stra  BoE Lock  SNB Lock
+   2008-06-30  Fed Lock  EZB neut  BoJ neut  BoE Lock  SNB Lock
+   2008-12-31  Fed Lock  EZB Lock  BoJ neut  BoE Lock  SNB Lock
+   2009-06-30  Fed Lock  EZB Lock  BoJ Lock  BoE Lock  SNB Lock
+   2009-12-31  Fed neut  EZB gemi  BoJ Lock  BoE Lock  SNB Lock
+   2010-06-30  Fed Lock  EZB Lock  BoJ neut  BoE Lock  SNB neut
+   2010-12-31  Fed Lock  EZB Lock  BoJ Lock  BoE neut  SNB neut
+   2011-06-30  Fed Lock  EZB Stra  BoJ Lock  BoE Stra  SNB neut
+   2011-12-31  Fed Lock  EZB Lock  BoJ Lock  BoE Lock  SNB Stra
+   2012-06-30  Fed neut  EZB Lock  BoJ neut  BoE Lock  SNB Stra
+   2012-12-31  Fed neut  EZB Lock  BoJ Lock  BoE neut  SNB neut
+   2013-06-30  Fed Lock  EZB gemi  BoJ Lock  BoE neut  SNB Stra
+   2013-12-31  Fed Lock  EZB Stra  BoJ Lock  BoE Lock  SNB Lock
+   2014-06-30  Fed Lock  EZB gemi  BoJ Lock  BoE Stra  SNB Lock
+   2014-12-31  Fed Lock  EZB gemi  BoJ Lock  BoE Stra  SNB Lock
+   2015-06-30  Fed neut  EZB Lock  BoJ Lock  BoE Stra  SNB Stra
+   2015-12-31  Fed Stra  EZB Lock  BoJ Lock  BoE Lock  SNB Stra
+   2016-06-30  Fed Stra  EZB Lock  BoJ Lock  BoE Stra  SNB Lock
+   2016-12-31  Fed Stra  EZB Lock  BoJ Lock  BoE Lock  SNB Stra
+   2017-06-30  Fed Stra  EZB Lock  BoJ Lock  BoE Lock  SNB Lock
+   2017-12-31  Fed Stra  EZB Lock  BoJ Lock  BoE Stra  SNB Stra
+   2018-06-30  Fed Stra  EZB Lock  BoJ Lock  BoE Stra  SNB Lock
+   2018-12-31  Fed Stra  EZB neut  BoJ Lock  BoE Stra  SNB Stra
+   2019-06-30  Fed Stra  EZB neut  BoJ Lock  BoE Stra  SNB Lock
+   2019-12-31  Fed Lock  EZB Lock  BoJ neut  BoE neut  SNB Stra
+   2020-06-30  Fed Lock  EZB Lock  BoJ Lock  BoE Lock  SNB Lock
+   2020-12-31  Fed Lock  EZB Lock  BoJ Lock  BoE Lock  SNB Stra
+   2021-06-30  Fed Lock  EZB Lock  BoJ Lock  BoE neut  SNB Stra
+   2021-12-31  Fed Lock  EZB Lock  BoJ neut  BoE Stra  SNB Stra
+   2022-06-30  Fed gemi  EZB Lock  BoJ neut  BoE Stra  SNB Stra
+   2022-12-31  Fed Stra  EZB Stra  BoJ neut  BoE Stra  SNB Stra
+   2023-06-30  Fed Stra  EZB Stra  BoJ neut  BoE Stra  SNB Stra
+   2023-12-31  Fed Stra  EZB Stra  BoJ Lock  BoE Stra  SNB Stra
+   2024-06-30  Fed Stra  EZB gemi  BoJ neut  BoE Stra  SNB Lock
+   2024-12-31  Fed gemi  EZB gemi  BoJ Stra  BoE Lock  SNB Lock
+   2025-06-30  Fed gemi  EZB Lock  BoJ Stra  BoE Lock  SNB Lock
+   2025-12-31  Fed Lock  EZB Lock  BoJ Stra  BoE Lock  SNB Lock
+   2026-06-30  Fed Lock  EZB Stra  BoJ Stra  BoE Lock  SNB Lock
+
+RISIKOAPPETIT je Region - Regel: Risk-on = ueber 200-T-Schnitt UND 20-T-Schwankung im unteren Drittel (5 J); Risk-off = unter 200 T UND oberes Drittel
+
+USA              SPY  Daten 1996-02-23 bis 2026-09-03   Anteil der Tage: Risk-on 33 %  neutral 49 %  Risk-off 18 %
+     Risk-off 1998-08-27 bis 1998-10-28  (41 Tage im Zustand)
+     Risk-off 1999-09-23 bis 1999-10-27  (18 Tage im Zustand)
+     Risk-off 2000-10-13 bis 2001-01-31  (75 Tage im Zustand)
+     Risk-off 2001-03-09 bis 2001-05-10  (44 Tage im Zustand)
+     Risk-off 2001-09-17 bis 2001-11-13  (28 Tage im Zustand)
+     Risk-off 2002-05-08 bis 2003-01-30  (133 Tage im Zustand)
+     Risk-off 2003-03-13 bis 2003-04-11  (22 Tage im Zustand)
+     Risk-off 2007-08-03 bis 2007-09-10  (12 Tage im Zustand)
+     Risk-off 2007-11-07 bis 2009-07-10  (384 Tage im Zustand)
+     Risk-off 2010-05-20 bis 2010-09-08  (47 Tage im Zustand)
+     Risk-off 2011-08-04 bis 2011-12-28  (96 Tage im Zustand)
+     Risk-off 2015-08-21 bis 2015-10-22  (44 Tage im Zustand)
+     Risk-off 2015-12-09 bis 2016-03-10  (61 Tage im Zustand)
+     Risk-off 2018-10-11 bis 2019-02-01  (71 Tage im Zustand)
+     Risk-off 2020-02-27 bis 2020-06-26  (62 Tage im Zustand)
+     Risk-off 2022-01-21 bis 2022-12-28  (195 Tage im Zustand)
+     Risk-off 2025-03-13 bis 2025-05-09  (39 Tage im Zustand)
+     Stand 2026-09-03: Risk-on  (Kurs +8.7 % zum 200-T-Schnitt, Schwankung 8 % p.a., 7. Perzentil)
+
+Eurozone         EZU  Daten 2003-09-03 bis 2026-09-03   Anteil der Tage: Risk-on 35 %  neutral 47 %  Risk-off 19 %
+     Risk-off 2007-12-20 bis 2008-04-25  (75 Tage im Zustand)
+     Risk-off 2008-06-06 bis 2009-05-19  (219 Tage im Zustand)
+     Risk-off 2010-01-29 bis 2010-03-04  (21 Tage im Zustand)
+     Risk-off 2010-04-27 bis 2010-09-08  (92 Tage im Zustand)
+     Risk-off 2011-06-23 bis 2012-01-09  (128 Tage im Zustand)
+     Risk-off 2012-06-21 bis 2012-08-15  (39 Tage im Zustand)
+     Risk-off 2015-09-10 bis 2015-10-05  (18 Tage im Zustand)
+     Risk-off 2016-01-22 bis 2016-03-07  (31 Tage im Zustand)
+     Risk-off 2016-06-10 bis 2016-07-25  (29 Tage im Zustand)
+     Risk-off 2018-06-06 bis 2018-07-17  (19 Tage im Zustand)
+     Risk-off 2018-10-24 bis 2019-01-23  (56 Tage im Zustand)
+     Risk-off 2019-08-16 bis 2019-08-30  (10 Tage im Zustand)
+     Risk-off 2020-02-24 bis 2020-07-09  (89 Tage im Zustand)
+     Risk-off 2021-12-07 bis 2021-12-31  (18 Tage im Zustand)
+     Risk-off 2022-02-11 bis 2022-11-10  (189 Tage im Zustand)
+     Stand 2026-09-03: Risk-on  (Kurs +5.3 % zum 200-T-Schnitt, Schwankung 8 % p.a., 0. Perzentil)
+
+Japan            EWJ  Daten 1999-04-14 bis 2026-09-03   Anteil der Tage: Risk-on 27 %  neutral 56 %  Risk-off 18 %
+     Risk-off 2000-07-05 bis 2000-07-28  (13 Tage im Zustand)
+     Risk-off 2001-01-03 bis 2001-01-31  (20 Tage im Zustand)
+     Risk-off 2001-03-14 bis 2001-05-15  (44 Tage im Zustand)
+     Risk-off 2001-09-28 bis 2001-10-12  (11 Tage im Zustand)
+     Risk-off 2002-02-22 bis 2002-04-12  (33 Tage im Zustand)
+     Risk-off 2002-07-29 bis 2002-11-12  (51 Tage im Zustand)
+     Risk-off 2006-06-08 bis 2006-08-08  (30 Tage im Zustand)
+     Risk-off 2007-11-20 bis 2009-05-15  (304 Tage im Zustand)
+     Risk-off 2011-03-14 bis 2011-04-14  (13 Tage im Zustand)
+     Risk-off 2011-08-04 bis 2011-12-28  (87 Tage im Zustand)
+     Risk-off 2014-02-18 bis 2014-04-24  (27 Tage im Zustand)
+     Risk-off 2015-08-21 bis 2015-10-22  (44 Tage im Zustand)
+     Risk-off 2015-12-29 bis 2016-05-25  (86 Tage im Zustand)
+     Risk-off 2016-06-24 bis 2016-07-08  (10 Tage im Zustand)
+     Risk-off 2018-10-11 bis 2019-02-01  (67 Tage im Zustand)
+     Risk-off 2019-08-14 bis 2019-08-30  (13 Tage im Zustand)
+     Risk-off 2020-02-24 bis 2020-08-03  (80 Tage im Zustand)
+     Risk-off 2021-10-04 bis 2022-07-12  (147 Tage im Zustand)
+     Risk-off 2022-08-10 bis 2022-12-08  (71 Tage im Zustand)
+     Risk-off 2025-03-31 bis 2025-04-21  (14 Tage im Zustand)
+     Stand 2026-09-03: neutral  (Kurs +10.2 % zum 200-T-Schnitt, Schwankung 17 % p.a., 55. Perzentil)
+
+Schwellenlaender EEM  Daten 2006-05-11 bis 2026-09-03   Anteil der Tage: Risk-on 30 %  neutral 52 %  Risk-off 18 %
+     Risk-off 2006-06-07 bis 2006-07-21  (23 Tage im Zustand)
+     Risk-off 2008-01-16 bis 2008-04-15  (54 Tage im Zustand)
+     Risk-off 2008-06-06 bis 2009-04-28  (213 Tage im Zustand)
+     Risk-off 2010-05-14 bis 2010-06-24  (28 Tage im Zustand)
+     Risk-off 2011-08-08 bis 2011-12-23  (93 Tage im Zustand)
+     Risk-off 2015-07-08 bis 2015-11-09  (72 Tage im Zustand)
+     Risk-off 2015-12-16 bis 2016-04-08  (62 Tage im Zustand)
+     Risk-off 2018-08-15 bis 2019-01-16  (86 Tage im Zustand)
+     Risk-off 2019-08-14 bis 2019-08-30  (13 Tage im Zustand)
+     Risk-off 2020-01-31 bis 2020-07-01  (87 Tage im Zustand)
+     Risk-off 2022-01-31 bis 2022-07-15  (104 Tage im Zustand)
+     Risk-off 2022-10-03 bis 2022-12-08  (48 Tage im Zustand)
+     Risk-off 2025-03-10 bis 2025-04-25  (15 Tage im Zustand)
+     Stand 2026-09-03: neutral  (Kurs +9.5 % zum 200-T-Schnitt, Schwankung 17 % p.a., 55. Perzentil)
+
+Global - Zeitraeume, in denen alle vier Regionen zugleich Risk-off sind (Tage verschmolzen bei <= 20 Handelstagen Abstand, ab 5 Tagen):
+   alle vier Risk-off 2008-01-16 bis 2008-04-15  (53 Tage)
+   alle vier Risk-off 2008-06-11 bis 2009-04-28  (174 Tage)
+   alle vier Risk-off 2011-08-08 bis 2011-12-22  (74 Tage)
+   alle vier Risk-off 2015-09-10 bis 2015-10-05  (18 Tage)
+   alle vier Risk-off 2016-01-22 bis 2016-03-07  (31 Tage)
+   alle vier Risk-off 2018-10-24 bis 2019-01-16  (43 Tage)
+   alle vier Risk-off 2020-02-27 bis 2020-06-26  (62 Tage)
+   alle vier Risk-off 2022-02-11 bis 2022-07-12  (78 Tage)
+   alle vier Risk-off 2022-10-03 bis 2022-11-10  (23 Tage)
+
+Global - Zahl der Regionen (von 4) in Risk-off / Risk-on, Stichtage:
+   2008-10-15  Risk-off 4  Risk-on 0   (USA Risk-off, Eur Risk-off, Jap Risk-off, Sch Risk-off)
+   2011-09-15  Risk-off 4  Risk-on 0   (USA Risk-off, Eur Risk-off, Jap Risk-off, Sch Risk-off)
+   2013-06-24  Risk-off 0  Risk-on 0   (USA neutral, Eur neutral, Jap neutral, Sch neutral)
+   2016-02-11  Risk-off 4  Risk-on 0   (USA Risk-off, Eur Risk-off, Jap Risk-off, Sch Risk-off)
+   2017-06-30  Risk-off 0  Risk-on 3   (USA Risk-on, Eur neutral, Jap Risk-on, Sch Risk-on)
+   2018-12-24  Risk-off 4  Risk-on 0   (USA Risk-off, Eur Risk-off, Jap Risk-off, Sch Risk-off)
+   2020-03-20  Risk-off 4  Risk-on 0   (USA Risk-off, Eur Risk-off, Jap Risk-off, Sch Risk-off)
+   2021-06-30  Risk-off 0  Risk-on 1   (USA neutral, Eur neutral, Jap neutral, Sch Risk-on)
+   2022-06-16  Risk-off 4  Risk-on 0   (USA Risk-off, Eur Risk-off, Jap Risk-off, Sch Risk-off)
+   2022-10-12  Risk-off 4  Risk-on 0   (USA Risk-off, Eur Risk-off, Jap Risk-off, Sch Risk-off)
+   2023-03-15  Risk-off 0  Risk-on 0   (USA neutral, Eur neutral, Jap neutral, Sch neutral)
+   2024-06-28  Risk-off 0  Risk-on 2   (USA Risk-on, Eur neutral, Jap neutral, Sch Risk-on)
+   2024-08-07  Risk-off 1  Risk-on 0   (USA neutral, Eur neutral, Jap Risk-off, Sch neutral)
+   2025-04-08  Risk-off 4  Risk-on 0   (USA Risk-off, Eur Risk-off, Jap Risk-off, Sch Risk-off)
+   2026-03-20  Risk-off 1  Risk-on 0   (USA neutral, Eur Risk-off, Jap neutral, Sch neutral)
+   Datenende 2026-09-03  Risk-off 0  Risk-on 2   (USA Risk-on, Eur Risk-on, Jap neutral, Sch neutral)
+
+Begleitfakt USA (keine Regel): VIX und Kreditaufschlag BAA10Y, Perzentil im 5-J-Fenster
+   VIXCLS  2008-10-15  69.25  100. Perzentil
+   VIXCLS  2011-09-15  31.97   83. Perzentil
+   VIXCLS  2013-06-24  20.11   45. Perzentil
+   VIXCLS  2016-02-11  28.14   93. Perzentil
+   VIXCLS  2017-06-30  11.18    5. Perzentil
+   VIXCLS  2018-12-24  36.07  100. Perzentil
+   VIXCLS  2020-03-20  66.04  100. Perzentil
+   VIXCLS  2021-06-30  15.83   54. Perzentil
+   VIXCLS  2022-06-16  32.95   94. Perzentil
+   VIXCLS  2022-10-12  33.57   95. Perzentil
+   VIXCLS  2023-03-15  26.14   79. Perzentil
+   VIXCLS  2024-06-28  12.44    3. Perzentil
+   VIXCLS  2024-08-07  27.85   85. Perzentil
+   VIXCLS  2025-04-08  52.33  100. Perzentil
+   VIXCLS  2026-03-20  26.78   90. Perzentil
+   VIXCLS  2026-11-30  21.85   76. Perzentil
+   BAA10Y  2008-10-15   4.94  100. Perzentil
+   BAA10Y  2011-09-15   3.31   79. Perzentil
+   BAA10Y  2013-06-24   2.86   32. Perzentil
+   BAA10Y  2016-02-11   3.63  100. Perzentil
+   BAA10Y  2017-06-30   2.09    0. Perzentil
+   BAA10Y  2018-12-24   2.35   53. Perzentil
+   BAA10Y  2020-03-20   4.23  100. Perzentil
+   BAA10Y  2021-06-30   1.87   12. Perzentil
+   BAA10Y  2022-06-16   2.13   56. Perzentil
+   BAA10Y  2022-10-12   2.27   73. Perzentil
+   BAA10Y  2023-03-15   2.22   62. Perzentil
+   BAA10Y  2024-06-28   1.55    6. Perzentil
+   BAA10Y  2024-08-07   1.80   21. Perzentil
+   BAA10Y  2025-04-08   2.00   59. Perzentil
+   BAA10Y  2026-03-20   1.79   47. Perzentil
+   BAA10Y  2026-11-30   1.58   25. Perzentil
+

@@ -3589,6 +3589,7 @@ Makrolage (Kryptozyklus fiele heraus). Berichtigt dabei: E-206 P3-Kriterium (Lan
 *(Nachtrag 16.12.: Makrolage **regional und global** — je Notenbank, Fiskal/Politik, Kredit, Aktien, Risikoappetit; Zustände Schock/Krise und Liquiditätsflut; ersetzt „Regionen keine eigene Achse, EU nachrangig“ — Nutzervorgabe, **E-277**.)*
 *(Nachtrag 16.12.: Die Standzeile „Bärenmarkt ≈ −53 %“ ist überholt — Tief 05.–08.12. rund −68 %, am 16.12. rund −65 % vom ATH 06.10.2025; Lage je Region in M §4.)*
 *(Nachtrag 16.12.: Übergang definiert — **E-278** (Bärenmarkt ab −50 % vom Rekord; Übergang in zwei Stufen „Erholung“ +50 % und „gefestigt“ +100 % vom Tief; bestätigt am neuen Rekord; Vorgaben, widersprechbar).)*
+*(Nachtrag 16.12.: Geldpolitik je Notenbank und Risikoappetit je Region definiert — **E-280** (Zinsrichtung der jüngsten Bewegung + Bilanz, gemischt bei Gegenlauf; Risk-on/off = 200-T-Linie und Schwankungsdrittel); Zustand je Region am Datenende: Fed, EZB, BoJ, BoE straffen.)*
 
 # E-221 · N Frage 2: Strategie-Achse — Hebel Long · Spot Kern · Spot Alt; Short und Multiasset sichtbar; Ereignis und Risiko quer (06.12.2026)
 
@@ -6362,6 +6363,7 @@ Register-Schlüssel) · Bau · vor Betrieb (V27) · E (Multiasset, E-221) · M (
 
 *Gegenprüfung 16.12. (zweimal, dazu ein unabhängiger Lücken-Durchgang):* eingearbeitet — V37 von „Signal (Ereignis)“ auf „keine eigene Stufe, Messnorm gepoolt über Regionen“ (E-257 verbietet die weichere Stufe ohne Nutzer-Ja) · V29/V30 Typ erst in P3 (E-268 verblindet) · V30 Ziel Signal statt Bewertung (V3) · V31 Spannung nur gemildert · V34 zuerst als Nutzerfrage 77 a entworfen, nach Gegenprüfung fachlich geklärt („Maximum“ = Ereignis, keine erhöhte Rate entschieden) · V40 ohne Sparplan-Höhen · Teil A um Konjunktur/Währung und die E-220-Treiber ergänzt, „EU nachrangig“ der Quelle §27.6 zugeordnet.
 *(Nachtrag 16.12.: Schock/Krise und Liquiditätsflut definiert — **E-279** (Sturz ≤ −3 σ in 5/20 Tagen je Region, Bilanzsprung, Energieschock; Flut = Bilanzwachstum ≥ 2 × Median, G3 wechselkursneutral); Rest-M: Straffung/neutral/Lockerung, Risk-on/off.)*
+*(Nachtrag 16.12.: Straffung · neutral · Lockerung je Notenbank und Risk-on · Risk-off je Region definiert, Zustand je Region vergeben — **E-280**; Lücken SNB, PBoC, Schwellenländer-Notenbanken, GB/CH/China → Bau.)*
 
 ---
 
@@ -6514,5 +6516,79 @@ Schwelle 3,5 %).
 - **F/K:** Mail bei Schock/Krise, Rolle in der Regelwahl.
 - **M Rest:** Straffung · neutral · Lockerung und Risk-on/off definieren, Zustand je Region vergeben, Wirkungsbild-Zahlen nachprüfen,
   Empfindlichkeit je Asset.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+---
+
+# E-280 · M Schritt 5: Geldpolitik (Straffung · neutral · Lockerung) je Notenbank, Risikoappetit (Risk-on · Risk-off) je Region, Zustand je Region — Vorgaben (16.12.2026)
+
+Nutzer 16.12.: *„commit + push, dann weiter mit Straffung/neutral/Lockerung und Risk-on/off“* · Anlass: E-220 (Makrolage: Geldpolitik,
+Risikoappetit), E-277 Teil A (je Notenbank/Region und global) · Ausarbeitung: Voranalyse M §7, Werkzeuge
+`Rechenkern_02_10/geldpolitik_risiko_beschreibung.py` und `hole_m7_fred.py` (beschreibend, E-216; hart geschnitten 30.11.2026).
+
+**Gesetzt als Vorgaben (fachlich finalisiert, widersprechbar):**
+- **Geldpolitik je Notenbank:**
+  - **Zins:** Richtung der jüngsten Bewegung ≥ 0,10 Pp binnen 91 Tagen, gültig höchstens 365 Tage ab dem Schritt; sonst neutral.
+  - **Bilanz:** 52 Wochen ≥ +5 % Ausweitung, ≤ −5 % Abbau, sonst flach.
+  - **Gesamt:** die gerichtete Seite; beide neutral → neutral; gegenläufig → **gemischt**.
+  - **Global:** Zahl der Notenbanken je Zustand.
+  - **Reihen:** Fed-Zielsatz, EZB-Einlagensatz (amtlich, täglich); BoJ (OECD-Tagesgeld, +2 Monate Verzug); BoE (SONIA); Bilanzen Fed,
+    EZB, BoJ.
+  - **Lücken → Bau:** SNB (Reihe untauglich), PBoC, Notenbanken der Schwellenländer.
+- **Risikoappetit je Region** (Leitreihen wie E-279):
+  - **Risk-on:** über dem 200-T-Schnitt **und** 20-T-Schwankung im unteren Drittel des 5-J-Fensters.
+  - **Risk-off:** unter 200 T **und** oberes Drittel.
+  - sonst neutral.
+  - **Global:** Zahl der Regionen.
+  - **Begleitfakt USA:** VIX/`BAA10Y` (K9/K6).
+  - **Taxativ:** Dollar, Yen und Gold sind Begleitfakt; Krypto bewusst nicht (E-220).
+- **Zustand je Region am Datenende** (erledigt §4.7):
+  - Fed, EZB, BoJ und BoE **straffen alle vier** (zuletzt so 09/2006–06/2007); Bilanzen flach bzw. BoJ im Abbau; keine Flut.
+  - Kein Schock; Risikoappetit am 03.09. USA/EZ Risk-on, Japan/EM neutral.
+  - Für November ist der Risikoappetit nicht feststellbar (Kursdaten enden 03.09.; VIX 30.11. oberes Drittel).
+- **Stellung:**
+  - Fakt der Makrolage (E-220 V1), keine Begründung (Regel 4); Rolle entscheidet **F** (F-B, E-275).
+  - **Vermerk Parameter** wie E-278/E-279. Der Fall Fed/BoE 2026 zählt nicht als Bestätigung.
+
+**Offen ausgewiesen — nach dem ersten Blick geändert (Fassung 2 mit Ursache):**
+- **Fassung 1** (Nettoänderung über 12 Monate) zeigte Fed und BoE am Datenende „neutral“ trotz frischer Erhöhung. Die Nettoänderung
+  hinkt bei schneller Umkehr nach.
+- **Neu:** jüngste Bewegung; BoE über SONIA statt OECD-Monatswert; PBoC gestrichen. **In-Sample**, Spannung zu E-230.
+- Zulässig nur, weil Fakten keine Regeln sind.
+- Fassung 2 kippt schon bei einem einzelnen Gegenschritt.
+
+**Bestand:**
+- `makro_lage` (K1–K9, nur USA): Drittelung übernommen.
+- `kategorie_thesen.py:323` hat eine **eigene Risk-on/off-Regel** (Bärenmarkt oder VIX > 30, nur USA). Zwei Wahrheiten → beim Bau
+  angleichen oder als Altbestand kennzeichnen (Rücksprache).
+
+**Gegenprüfung 16.12. (zweimal):**
+- **Nachrechnung mit eigenem Code:** Kernaussagen bestätigt. Behoben: Fed „gemischt“ 08–10/2019 ergänzt, Japan Risk-off 17,6 %.
+  Skriptfehler behoben:
+  - Alter der Zinsbewegung ab dem Schritt (war bis 456 Tage);
+  - Rundung an der Schwelle (EZB-Senkung 09/2019 fehlte);
+  - Ausgabe „Zins 12 M“ aus Fassung 1 entfernt;
+  - toten Code entfernt.
+- **Regelprüfung eingearbeitet:**
+  - zweites Bestandsschema benannt;
+  - Fassung 2 vollständig offen;
+  - Satz „frühere Fälle gingen einer Krise voraus“ gestrichen, globale Zeiträume vollständig aus der Ausgabe;
+  - Flut ≠ Ausweitung;
+  - BoJ 1,04 % (Verzug);
+  - Lücken mit Ort, „weltweit“ → „alle vier rechenbaren“;
+  - Taxativtabelle Risikoappetit;
+  - Risk-off-Gleichzeitigkeit vollständig;
+  - Rechte Dritter je Reihe, Schreiber `hole_m7_fred.py`;
+  - Restliste vollständig.
+
+**Offen mit Ort:**
+- **Bau:** Leitzinsen am NB über FRED, Zustände speichern, Kursdaten nach Yahoo-ROT, amtliche Leitzinsen SNB/PBoC/Schwellenländer,
+  Leitreihen GB/CH/China, `kategorie_thesen`.
+- **F:** Rolle in der Regelwahl, Mail.
+- **M Rest:**
+  - Wirkungsbild-Zahlen prüfen, Empfindlichkeit je Asset;
+  - Leerstellen der Abdeckungsmatrix, Stablecoins;
+  - Termine je Region, Yahoo-ROT Desktop-Historie.
 
 **Kein Code im Betrieb geändert. Betrieb unverändert.**

@@ -717,3 +717,189 @@ einer Schwelle von 3,5 %.
   - **Zustand je Region** vergeben (§4.7).
   - **Wirkungsbild-Zahlen** aus dem Gedächtnis nachprüfen (§4.6).
   - **Empfindlichkeit je Asset** (§1).
+
+## 7. Schritt 5 — Geldpolitik (Straffung · neutral · Lockerung) und Risikoappetit (Risk-on · Risk-off), Zustand je Region, 16.12.2026 → E-280
+
+**Auftrag:** Nutzer 16.12. *„weiter mit Straffung/neutral/Lockerung und Risk-on/off“*.
+- Die beiden Kennzeichnungen stammen aus E-220 (Makrolage) und gelten nach E-277 **je Notenbank bzw. Region und global**.
+- Damit ist auch der offene Punkt aus §4.7 zu erledigen: den **Zustand je Region** vergeben.
+
+**Rahmen wie §5/§6:**
+- Beschreibung, keine Messung (E-216). Hart geschnitten am 30.11.2026; Commit vor der Anwendung ab 01.12.
+- Werkzeug `Rechenkern_02_10/geldpolitik_risiko_beschreibung.py` (nur lesend), Ausgabe `geldpolitik_risiko_beschreibung.txt`.
+- Unabhängig nachgerechnet; zwei Skriptfehler sind dabei behoben (Alter der Zinsbewegung, Rundung an der Schwelle).
+- **Daten:** am 16.12. einmalig über die **FRED-API des Projekts** geholt (FRED GRÜN, §4.1; kostenfrei; Schlüssel wie im Betrieb).
+  - Schreiber: `Rechenkern_02_10/hole_m7_fred.py`; Ablage `data/_ra/m7_fred.csv`.
+  - Amtlich: Fed-Zielsatz, EZB-Einlagensatz.
+  - **Rechte Dritter**, vor jedem Betriebseinsatz zu prüfen: OECD (Tagesgeld BoJ/SNB), Bank of England (SONIA), Cboe (VIX), Moody's
+    (`BAA10Y`), IMF (PBoC-Diskontsatz).
+  - Mitgeholt, aber nicht verwendet, weil sie früh enden: BoE Bank Rate (bis 2017), OECD-Notenbanksätze Japan/China (bis 2023).
+- **Bestand zuerst gesucht — zwei Schemata gibt es schon:**
+  - `agent/makro_lage.py` (Makro K1–K9, im Betrieb, Statusseite/Mails): **nur USA**, Rückenwind/Gegenwind in Dritteln eines
+    5-J-Fensters. Eine Kennzeichnung der Geldpolitik je Notenbank fehlt dort. **Übernommen:** die Drittelung und K6/K9 als Begleitfakt.
+  - `agent/kategorie_thesen.py:323` (Multiasset-Thesen, `aktien`/`hedge`/`kategorie_synthese`):
+    *Risk-off = S&P/Nasdaq im Bärenmarkt oder VIX > 30; Risk-on = kein Bärenmarkt und VIX < 20*. Das ist **nur USA** und arbeitet mit
+    absoluten VIX-Bändern.
+    - **Abgrenzung:** Die neue Definition ist regional und für alle vier Regionen gleich gebaut.
+    - ⚠ Damit gibt es **zwei Wahrheiten**. Beim Bau wird `kategorie_thesen` auf die M-Definition umgestellt oder ausdrücklich als
+      Altbestand gekennzeichnet; vor dem Entfernen gibt es Rücksprache.
+  - Übernommen ist außerdem die 200-Tage-Linie, ein bestehender Filter („Nasdaq/BTC 200 T“).
+
+**⚠ Nach dem ersten Lauf geändert — offen ausgewiesen (Fassung 2, mit Ursache):**
+- **Vor dem Lauf** stand: Zins = Nettoänderung über 12 Monate (≥ +0,25 Pp Straffung); BoE über den OECD-Monatswert; PBoC über den
+  Diskontsatz.
+- **Was der Lauf zeigte:** Am Datenende standen Fed und BoE auf „neutral“, obwohl beide gerade erhöht hatten (Fed 17.09.2026, BoE
+  05.11.2026).
+- **Ursache:** Die Nettoänderung hinkt bei einer **schnellen Umkehr** nach (Fed: Senkung 12/2025, Erhöhung 09/2026). An den Wenden
+  12/2015, 03/2022 und 09/2024 hätte Fassung 1 dagegen rechtzeitig umgeschaltet.
+- **Anlass war also die bekannte Lage.** Das ist In-Sample; es gilt die Spannung zu E-230 wie in §6.
+- **Nach dem Blick gesetzt:**
+  - Zinsrichtung als **jüngste Bewegung** mit den Werten 0,10 Pp, 91 Tage und 365 Tage;
+  - BoE über **SONIA** (täglich); mit dem OECD-Monatswert und 2 Monaten Verzug hätte keine Fassung die Erhöhung vom 05.11. zeigen
+    können;
+  - PBoC gestrichen, weil die Reihe nicht taugt.
+- **Zulässig nur, weil der Zustand ein Fakt ist, keine Regel.**
+- **Eigenschaft von Fassung 2:** Schon **ein einzelner Gegenschritt** kippt den Zustand. Die BoE stand nach 27 Monaten Lockerung mit
+  einer Erhöhung auf Straffung. Das ist gewollt (Richtung jetzt), aber ein Einzelschritt kann sich als Ausreißer erweisen.
+
+### 7.1 Geldpolitik je Notenbank — Definition (Vorgaben, widersprechbar)
+
+**Der Zustand richtet sich nach dem, was die Notenbank tut, nicht nach dem, was der Markt erwartet.** Der eingepreiste Zinspfad
+(2-J-Rendite, K4) bleibt Begleitfakt.
+
+| Teil | Regel | Begründung (nach dem Blick gesetzt, siehe oben) |
+|---|---|---|
+| **Zins** | Richtung der jüngsten Bewegung um mindestens 0,10 Pp binnen 91 Tagen. Sie gilt **ab dem Tag des Schritts höchstens 365 Tage**, sonst **neutral** | 0,10 Pp ist der kleinste übliche Schritt (BoJ 03/2024). 91 Tage glätten Monatsmittel. Nach einem Jahr ohne Schritt ist ein Zyklus vorbei |
+| **Bilanz** | Wachstum über 52 Wochen: ≥ +5 % **Ausweitung**, ≤ −5 % **Abbau**, sonst flach. Nur Fed, EZB und BoJ (ab 2008) | Annahme: Bis etwa 5 % im Jahr wächst die Bilanz passiv mit dem Bargeld. Das ist nicht je Währung belegt |
+| **Gesamt** | Zins und Bilanz gleichgerichtet, oder eine Seite neutral/flach: die gerichtete Seite. Beide neutral: **neutral**. Gegenläufig: **gemischt** (beide Teile werden gezeigt) | Bei Nullzins (2009–15) lockert die Bilanz. Gegenläufig heißt etwa: Senkung bei laufendem QT (2024–25) |
+| **Global** | Zahl der Notenbanken je Zustand | keine eigene Schwelle (wie E-279) |
+
+- **Flut ist eine eigene Kennzeichnung** (E-279) mit eigener, wandernder Schwelle. Sie ist **nicht** die Steigerung von „Ausweitung“:
+  Heute liegt die Flutschwelle der Fed bei 3,5 %, also unter 5 %. Eine Flut kann darum bei „Bilanz flach“ vorliegen.
+- **Angezeigt wird der Fakt:** *„Fed: Erhöhung am 17.09.2026 auf 4,00 %; Bilanz +2,5 % in 52 Wochen (Stand 21.10.)“*.
+
+**Anschauung je Notenbank** (Phasen ab 60 Tagen):
+
+| Notenbank | Zustände |
+|---|---|
+| **Fed** | Lockerung 09/2007–04/2015 (neutral 05/2012–02/2013; ab 2009 über die **Bilanz**, Zins bei null) · Straffung 12/2015–07/2019 · **gemischt** 08–10/2019 (Senkung bei noch schrumpfender Bilanz) · Lockerung 10/2019–03/2022 · **gemischt** 03–09/2022 (Erhöhung bei noch wachsender Bilanz) · Straffung 09/2022–09/2024 · **gemischt** 09/2024–12/2025 (Senkung bei QT) · Lockerung 12/2025–09/2026 · **Straffung seit 17.09.2026** |
+| **EZB** | Lockerung 10/2008–2010 · Straffung 04–08/2011 · Lockerung 11/2011–02/2013 · Straffung 07/2013–06/2014 (**Bilanzabbau** durch LTRO-Rückzahlung, Zins unverändert) · Lockerung 01/2015–11/2018 · Lockerung 09/2019–07/2022 · Straffung 10/2022–06/2024 · gemischt bzw. Lockerung 2024–26 · **Straffung seit 17.06.2026** |
+| **BoJ** | Straffung 09/2006–04/2008 · Lockerung über weite Strecken 2009–2021 (Bilanz) · überwiegend neutral 11/2021–09/2024 · **Straffung seit 10/2024**. Wegen des Verzugs kommt das spät; die erste Erhöhung 03/2024 bleibt mit 0,1 Pp im Monatsmittel unerfasst |
+| **BoE** | Straffung 12/2021–07/2024 · Lockerung 08/2024–11/2026 · **Straffung seit 05.11.2026** |
+
+⚠ **Grenzen:**
+- **SNB ist nicht tauglich:** Das OECD-Tagesgeld rauscht um den Leitzins. 2011–2021 wechselt die Regel 31-mal zwischen Straffung und
+  Lockerung, obwohl der Leitzins (−0,75 % ab 2015) unverändert war. Auch der Stand heute („Straffung“) ist Rauschen. Die Schweiz bleibt
+  **Datenlücke** → Bau (SNB-Datenportal).
+- **BoE vor 2018:** SONIA erzeugt bei Nullzins Fehlsignale (2011, 2014–15). Seit der SONIA-Reform 2018 folgt sie der Bank Rate eng.
+- **BoJ 11/2022** steht nur über den Bilanzabbau (−5,3 %, knapp an der Schwelle) auf Straffung; der Zins wurde nicht bewegt.
+- **PBoC:** Der Diskontsatz ist nicht das Steuerinstrument (das sind LPR und Mindestreserve), und die Reihe endet 06/2025. Im Betrieb
+  läuft die LPR nur über Eastmoney (inoffiziell, §4.1). China bleibt **Datenlücke**.
+- **Notenbanken der Schwellenländer** (Indien, Brasilien, Türkei u. a.; §4.6): keine Reihe geholt → Bau.
+- **Bilanzen von BoE, SNB, PBoC:** keine Reihe → Bau.
+- **Verzug:** Monatsreihen (BoJ, SNB) wechseln bis zu 3 Monate spät. Der Bilanzstand am 30.11. ist rund 6 Wochen alt (Fed 21.10., EZB
+  16.10.).
+
+**Anschauung global — alle vier rechenbaren Notenbanken (Fed, EZB, BoJ, BoE) zugleich, vollständig aus der Ausgabe:**
+
+| Zustand | Zeiträume |
+|---|---|
+| **alle vier straffen** | Herbst 2000 (8 Stücke von 1–8 Tagen, BoE-Rauschen) · **09/2006–06/2007** (302 Tage) · 11/2022 (30 Tage, BoJ nur über die Bilanz) · **seit 05.11.2026** |
+| **alle vier lockern** | 2001–02 (in Stücken) · **01–10/2009** · 02/2010 · 12/2011–04/2012 · **05/2020–03/2021** |
+
+Das ist eine **Aufzählung, keine Folgerung**. Was danach kam, ist hier bewusst nicht ausgewertet: Bei 2–3 Fällen und Krisen in fast
+jedem Jahr (E-279) wäre jeder Zusammenhang Zufall (Regel 4, E-216).
+
+### 7.2 Risikoappetit je Region — Definition (Vorgaben, widersprechbar)
+
+**Leitreihen wie E-279:** USA `SPY`, Eurozone `EZU`, Japan `EWJ`, Schwellenländer `EEM`.
+
+| Zustand | Regel | Begründung |
+|---|---|---|
+| **Risk-on** | Kurs **über** dem 200-Tage-Schnitt **und** 20-T-Schwankung im **unteren** Drittel des eigenen 5-J-Fensters | Steigender Markt bei geringer Angst. Beide Teile müssen stimmen; das ergibt ohne weitere Schwelle eine neutrale Mitte |
+| **Risk-off** | Kurs **unter** dem 200-Tage-Schnitt **und** Schwankung im **oberen** Drittel | Fallender Markt bei hoher Angst |
+| neutral | alles andere | z. B. steigend, aber unruhig |
+| **Global** | Zahl der Regionen in Risk-on bzw. Risk-off (von 4) | wie E-279 |
+
+**Häufigkeit:** Risk-on 27–35 %, neutral 47–56 %, Risk-off 18–19 % der Tage je Region (Japan 17,6 %).
+
+**Anschauung:**
+- **USA, Risk-off-Strecken:** 2000–03 · 11/2007–07/2009 · 2010 · 08–12/2011 · 2015–16 · 10/2018–02/2019 · 02–06/2020 · 01–12/2022 (in 12
+  Stücken) · 03–05/2025.
+- **Alle vier Regionen zugleich in Risk-off** (vollständig, ab 5 Tagen):
+  - 01–04/2008 · 06/2008–04/2009
+  - 08–12/2011
+  - 09–10/2015 · 01–03/2016
+  - 10/2018–01/2019
+  - 02–06/2020
+  - 02–07/2022 · 10–11/2022
+  - Die vier Regionen in **04/2025** waren nur kurz gleichzeitig (am 08.04. alle vier).
+- **Nicht Risk-off:** Taper Tantrum 06/2013 und Bankenstress 03/2023 (alle neutral), Yen-Carry 08/2024 (nur Japan). Kurze Stürze
+  zeigt der **Schock** (E-279), der Risikoappetit die **Lage über Wochen**; beide ergänzen sich.
+
+**Taxativ — welcher Treiber des Risikoappetits ist wie abgebildet?**
+
+| Treiber | Stellung |
+|---|---|
+| Aktien je Region | ✔ Regel (USA, EZ, Japan, EM). GB, CH, China: Lücke → Bau |
+| Angst (implizite Schwankung) | VIX nur USA, Begleitfakt (K9). VSTOXX und Nikkei-VI sind nicht frei → Lücke |
+| Kredit | `BAA10Y` nur USA, Begleitfakt (K6). Kredit außerhalb der USA: Lücke → Bau |
+| Dollar, Yen, Gold als Fluchtwerte | **Begleitfakt** im Wirkungsbild (§4.6; K8 Dollar). Kein Teil der Regel, sonst würde der Kanal doppelt zählen → Fassung 2 |
+| Krypto | **bewusst nicht**: Die Makrolage ist alles außer Krypto (E-220, Nutzer 28.11.); Krypto hat die Kryptophase (E-278) |
+
+⚠ **Grenzen:**
+- Die Schwankung ist **realisiert**, nicht implizit. Sie reagiert also nach dem Sturz, nicht davor.
+- Alle Leitreihen sind USD-ETFs (Vermerk wie §6.1).
+- Yahoo-Frage wie §6.5. Die Kursdaten enden am **03.09.2026**.
+
+### 7.3 Zustand je Region — Stand am Datenende (erledigt den offenen Punkt aus §4.7)
+
+| Region | Geldpolitik (30.11.) | Bilanz (Stand Okt.) | Schock/Krise (E-279) | Flut (E-279) | Risikoappetit (03.09.) |
+|---|---|---|---|---|---|
+| **USA** | **Straffung** (Erhöhung 17.09. auf 4,00 %; am 10.12. auf 4,25 %, nach dem Schnitt) | +2,5 %, flach | keiner | nein | Risk-on (+8,7 % zum 200-T-Schnitt, Schwankung 7. Perzentil) · **VIX am 30.11. im 76. Perzentil, oberes Drittel** |
+| **Eurozone** | **Straffung** (06 und 09/2026, Einlagensatz 2,50 %) | −4 %, flach | keiner (Schock 03/2026 abgelaufen) | nein | Risk-on |
+| **Japan** | **Straffung** (seit 10/2024; Tagesgeld 1,04 %, bekannt am 30.11.; Oktoberwert 1,23 % erst ab 01.12.) | −10 %, **Abbau** | keiner | nein | neutral |
+| **Großbritannien** | **Straffung** (05.11.2026) | Lücke → Bau | Lücke | Lücke | Lücke |
+| **Schweiz** | Lücke (Reihe untauglich) | Lücke | Lücke | Lücke | Lücke |
+| **China** | Lücke (PBoC) | Lücke | Lücke | Lücke | Lücke |
+| **Schwellenländer** | Lücke (Notenbanken nicht geholt) → Bau | Lücke | keiner (`EEM`) | Lücke | neutral |
+| **Global** | **alle 4 rechenbaren Notenbanken straffen** (SNB, PBoC, Schwellenländer nicht rechenbar; PBoC lockert laut §4.6) | G3 −3,5 % | keiner | nein | 2 Risk-on, 0 Risk-off (Stand 03.09.) |
+
+**Lesart (Fakt, keine Begründung):**
+- Am Datenende straffen alle vier rechenbaren Notenbanken, bei schrumpfender Liquidität (G3 −3,5 %).
+- Der Risikoappetit stand bis September auf Risk-on. Für Ende November ist er **nicht feststellbar**, weil die Kursdaten fehlen. Der VIX
+  im oberen Drittel und M §4 (KI-Ausverkauf, S&P −19,8 % bis 20.11.) weisen auf Unruhe hin. Belegt ist der Zustand erst mit Kursdaten
+  über September hinaus (Bau, §6.5).
+- Zu deiner Lageangabe (*„Zinsen Fed wurden erhöht und weitere sind möglich, der Aktienmarkt bricht gerade ein“*):
+  - Der **Geldpolitik-Teil deckt sich** (Fed Straffung, am 10.12. die nächste Erhöhung).
+  - Der **Aktien-Teil** ist mit den vorhandenen Kursdaten nicht abbildbar (Stand 03.09.: Risk-on).
+
+### 7.4 Stellung und offen (mit Ort)
+
+- **Stellung:**
+  - Fakten der Makrolage (E-220 V1), keine Begründung (Regel 4).
+  - Ob sie Regeln wählen, sperren oder gewichten, entscheidet **F** (F-B, E-275).
+  - **Vermerk Parameter** wie E-278/E-279: Als Bedingung einer Regel werden 0,10 Pp, 91/365 Tage, ±5 %, 200 Tage und die Drittel
+    zu Parametern (Auswahlregel vorab, P3, Bestätigung auf der Prüfzeit). Der Fall Fed/BoE 2026 zählt dabei nicht als Bestätigung.
+- **Bau / Daten:**
+  - Leitzinsen am NB über FRED; ECBDFR liegt im Betrieb schon in `api/macro.py`.
+  - Zustände dauerhaft speichern.
+  - Kursdaten der Leitreihen nach Yahoo-ROT (§6.5).
+  - Amtliche Leitzinsen für SNB, PBoC (LPR) und die Schwellenländer sowie die BoE-Bank-Rate; Bilanzen von BoE, SNB und PBoC.
+  - Leitreihen für GB, CH und China.
+  - `kategorie_thesen` angleichen oder als Altbestand kennzeichnen (Rücksprache).
+- **M — was jetzt noch fehlt (vollständig aus §1, §3, §4.6–4.8, §6.5):**
+  1. **Wirkungsbild-Zahlen** aus dem Gedächtnis nachprüfen (§4.6). Dazu gehören: Brexit nicht recherchiert, ETF als eigene Klasse,
+     Altcoins nur 2018 und 2021.
+  2. **Empfindlichkeit je Asset** (§1; Bausteine K29/K40/K42, E-135 T4).
+  3. **Leerstellen der Abdeckungsmatrix** (§4.7):
+     - Kredit/Banken außerhalb der USA und China;
+     - Fiskal GB/CH/Schwellenländer;
+     - Konjunktur Japan/Schwellenländer;
+     - Treasury-Finanzierung/QRA;
+     - Immobilien;
+     - aus §1.3: Repo/SOFR, Fed-Funds-Futures, Yen-Carry.
+  4. **Stablecoins** (Depeg, Mengenflut; §6.3) → Bau/M.
+  5. **Termine je Region** und der Vorschlag *„Datenlücke als P3-Vorbedingung“* (§4.8).
+  6. **Yahoo-ROT für die Desktop-Historie** klären (§4.1, §6.5).
+  - Punkte 1–2 sind inhaltlich, 3–6 sind Daten bzw. Bau. Danach ist M bereit für **F**.
