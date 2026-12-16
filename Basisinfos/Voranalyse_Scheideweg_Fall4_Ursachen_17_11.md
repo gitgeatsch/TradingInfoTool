@@ -2053,7 +2053,7 @@ Welle ist dort konstant = Regimefilter, Fall L2-a); (7) „kausal“ ist durch 2
 Treasury-Konto), Aktien/KI (Nasdaq, SOX), Volatilität/Kredit (VIX, Spreads), Bankenstress, Immobilien (US-Hypothekenzins, Gewerbe,
 China), Yen-Carry (USD/JPY, BoJ), Energie/Geopolitik (Öl, Krieg, Zölle), Edelmetalle, Stablecoins als T-Bill-Nachfrager.
 **Regionen** sind **keine eigene Achse**, sondern Herkunft dieser Treiber (USA: Fed, ETF, Dollar · Japan: BoJ, Yen · China: Immobilien,
-PBoC · EU nachrangig); freie Daten je Region sind vorhanden (§22).
+PBoC · EU nachrangig); freie Daten je Region sind vorhanden (§22). *(Ersetzt 16.12. durch E-277: Makrolage regional und global, keine Region nachrangig.)*
 
 **Je Horizont:**
 

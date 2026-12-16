@@ -141,3 +141,37 @@ Makro-Pfade; es fehlten genau die **Kursreihen**, die für die Empfindlichkeit j
   Voraussetzung“*, Zyklus 2022–25 bei schrumpfenden Notenbank-Bilanzen (T2, nach E-141 (c) nur Beschreibung). Der Nutzer sieht QE als Auslöser
   2021 — beides ist in M nebeneinander zu prüfen. Ferner E-132 (Zyklus nur Fakt), W-XI (E-183/E-193), E-124 Season-Ampel.
 - **Zusatz für Schritt 2:** Liquidität und QE (Fed-Bilanz WALCL, Reserven, M2) gehören zu den Treibern; WRESBAL fehlt laut 1.5.
+
+## 3. Nutzervorgabe 16.12.2026 — regional und global (E-277)
+
+*„FED, Zinsen ist nur ein Beispiel du musst das auf reginale und globale Ebene heben“* — gilt für M und N (E-277 Teil A).
+
+- **Ebenen:** je Region (USA · Eurozone · Japan · China · Großbritannien/Schweiz · Schwellenländer) und global.
+- **Je Region:**
+  - Geldpolitik je Notenbank (Fed, EZB, BoJ, PBoC, BoE, SNB, …) samt Bilanz (QE/QT);
+  - Fiskal und Politik;
+  - Kredit und Banken;
+  - Aktien;
+  - Risikoappetit.
+- **Global:**
+  - Weltliquidität;
+  - Dollar;
+  - Welthandel und Zölle;
+  - Geopolitik;
+  - Energie;
+  - Rohstoffe und Edelmetalle;
+  - Stablecoins.
+- **Zustände:** Straffung · neutral · Lockerung; dazu **Schock/Krise** und **Liquiditätsflut**. Definition und Schwellen liefert M.
+- **Schritt 2 neu gefasst:**
+  - *Lage heute* je Region und global, beschreibend, selbst recherchiert, mit Quelle und Datum.
+  - Vorher eine *Datenabdeckung je Region*: was ist frei und am NB vorhanden, was fehlt. Nur kostenfreie Quellen; robots.txt und Bedingungen vor jedem automatischen Abruf.
+  - Die Lageangabe des Nutzers (§2) wird dort geprüft.
+
+- **Wirkungsbild je Markt (Nutzer 16.12., nachgereicht):** *„je markt eine Abhängigkeit und Auswirkung zeigen - z.B. Japan, USA, was passiert je
+  Assetklasse wenn diese Märkte, Politik und Finanz sich in eine Richtung entwickeln“*. Schritt 2 liefert deshalb je Region und global:
+  - die Richtung (z. B. BoJ strafft · Fed lockert · China stützt · Zölle steigen);
+  - die Abhängigkeit (Übertragungsweg: Zins, Dollar, Yen-Carry, Liquidität, Risikoappetit, Kredit);
+  - die Auswirkung je Assetklasse (Krypto Kern, Altcoins, Aktien, ETF, Rohstoffe/Metalle; Anleihen/Dollar), als Rückblick je Ereignis mit
+    ehrlicher Fallzahl, beschreibend (E-216), Daten vor dem 01.12. (E-200).
+
+  Bestehende Bausteine: Empfindlichkeit je Asset K29/K40/K42 (§1), E-135 (T1–T4, z. B. Kopplung BTC–Nasdaq).

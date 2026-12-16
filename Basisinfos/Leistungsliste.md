@@ -2,13 +2,13 @@
 
 > 🧭 **Laufender Plan:** [`Gesamtplan.md`](Gesamtplan.md) – Ziel, Betrieb, Vorhaben, offene Punkte und Dokumentenlandkarte.
 
-**Stand 16.12.2026** · angelegt nach **Vorgabe V16** (Voranalyse Scheideweg §27.30, „30 c → Vorgabe V16“), als N geschlossen war (E-276).
+**Stand 16.12.2026** · angelegt nach **Vorgabe V16** (Voranalyse Scheideweg §27.30, „30 c → Vorgabe V16“); N taxativ abgeschlossen mit E-277.
 
 - **Inhalt:** je Zeile und Spalte die fünf Angaben aus E-223. Der Prüfmaßstab steht **nur als Verweis** (E-Nummer; Register-Schlüssel ab P3).
 - **Eine Quelle:** Begründungen stehen nur in [`Entscheidungen_Hebelneubau.md`](Entscheidungen_Hebelneubau.md) (E-220–E-276) und in der Voranalyse §27.6–§27.31. Hier stehen Ergebnis und Beleg.
 - **Führung:** von Hand bis P3; dann aus `bestand.py` erzeugt (`REGISTER_Leistungsliste.md`, Suite-Prüfung), ab dann nie von Hand (V16). Bis P3 prüft die Suite nur den Rückverweis, nicht den Inhalt.
-- **Geltung:** N ist geschlossen **außer den Vermerken „hängt an F“** (E-263, E-276; Liste in §7). Die Vorgaben V1–V18 und V20–V28 aus §27.30/§27.31 **gelten** — sie standen zum Widerspruch, widersprochen wurde nicht; V19 entfällt (E-273).
-- *Lesart* ist gekennzeichnet, wo eine Angabe nicht vom Nutzer entschieden, sondern gefolgert ist.
+- **Geltung:** N ist **taxativ abgeschlossen** außer den Vermerken „hängt an F“ (E-263, E-277; Liste in §7). Es gelten die Vorgaben V1–V18 und V20–V28 aus §27.30/§27.31 (zum Widerspruch gestellt, nicht widersprochen; V19 entfällt, E-273) sowie V29–V40 aus E-277.
+- *Lesart* zeigt, was gefolgert und nicht vom Nutzer entschieden ist; die in V40 aufgezählten Lesarten gelten als Vorgaben (widersprechbar).
 
 ---
 
@@ -34,7 +34,7 @@
 
 **Assetklasse:** je Zeile der Geltungsbereich, in dem gemessen wird bzw. der Betrieb läuft (E-222, A1). Einzelasset ist keine Achse; Bewertung je Asset samt Gründen in der Mail (Regel 3).
 
-**Marktphase** = Kryptophase + Makrolage (E-220, V1), eingetragen **nur, wo die Leistung abweicht**. Sie ist **Fakt** im Phasenbild, keine Begründung; ob sie Regeln wählen darf, entscheidet **F** (E-220).
+**Marktphase** = Kryptophase + Makrolage (E-220, V1), eingetragen **nur, wo die Leistung abweicht**. Die **Makrolage** wird **regional und global** geführt (Nutzervorgabe, E-277): je Region (USA · Eurozone · Japan · China · Großbritannien/Schweiz · Schwellenländer) Geldpolitik je Notenbank samt Bilanz, Fiskal/Politik, Konjunktur/Inflation/Arbeitsmarkt, Währung, Kredit/Banken, Aktien, Risikoappetit (die Treiber aus E-220 bleiben, den Regionen zugeordnet); global Weltliquidität, Dollar, Welthandel/Zölle, Geopolitik, Energie, Rohstoffe/Edelmetalle, Stablecoins (Regionenliste offen für weitere, wo ein Treiber herkommt). Zustände: Straffung · neutral · Lockerung, dazu **Schock/Krise** und **Liquiditätsflut** (massives QE). *„Ob die Lage es zulässt“* wird je Zeile regional und global beurteilt; ob das sperrt oder gewichtet → F. Sie ist **Fakt** im Phasenbild, keine Begründung; ob sie Regeln wählen darf, entscheidet **F** (E-220).
 
 **Die fünf Angaben je Zelle** (E-223, L1):
 - **Ziel-Stufe:** Signal · Bewertung · Information · leer.
@@ -43,7 +43,7 @@
 - **Prüfmaßstab:** nur Verweis (V16, E-257).
 - **ausführbar:** ja/nein als Fakt.
 
-**Gekennzeichnete Signal-Stufen** (je eigener Maßstab, keine weichere Hürde): „Signal (Ereignis)“ Spot Kern (E-242) · „Signal (Altbefund)“ nur Spot-B1/-B3/-B4 (E-267) · „Signal (lang, in Bewährung)“ → „Signal (lang)“ (E-269) · Hebel: „Signal“ = trägt nach Messnorm **und** Niveau-Freigabe brutto (E-262).
+**Gekennzeichnete Signal-Stufen** (je eigener Maßstab, keine weichere Hürde): „Signal (Ereignis)“ Spot Kern (E-242) · „Signal (Altbefund)“ nur Spot-B1/-B3/-B4 (E-267) · „Signal (lang, in Bewährung)“ → „Signal (lang)“ (E-269) · Hebel: **keine** eigene Ereignis-Stufe, seltene Termin- und Meide-Regeln nach Messnorm gepoolt über alle Regionen (V37) · Hebel: „Signal“ = trägt nach Messnorm **und** Niveau-Freigabe brutto (E-262).
 
 **Ausgabeort:** Bewertung und Information nie als eigene Mail, nie nur in der GUI — Zusatz einer Handlungsmail oder Statusseite (E-223). Ausnahmen stehen je Zeile.
 
@@ -57,12 +57,12 @@
 
 **Für die ganze Zeile**
 - **Klassen:** Kern BTC/ETH/SOL · Altcoins gepoolt; H/M/S als W-XIV vorgemerkt (E-222, E-191).
-- **Marktphase:** die Zelle füllen **Tageszustand und Ereignisse** (auch FOMC, CPI, BoJ, QRA); Kryptophase/Makrolage nur Information (E-220). Regelwahl aus der langsamen Lage → **hängt an F** (E-220, E-249).
+- **Marktphase:** die Zelle füllen **Tageszustand und Ereignisse** — Termine **aller Regionen** (Notenbanken Fed, EZB, BoJ, PBoC, BoE, SNB …, Inflation, Arbeitsmarkt, Wachstum, Staatsfinanzierung; V38), welche davon Regeln werden → K; Kryptophase/Makrolage nur Information (E-220). Regelwahl aus der langsamen Lage → **hängt an F** (E-220, E-249).
 - **Horizont:** Messfenster je Regel vorab (Vorgabe 24 h, bis 5 T), Haltedauer aus dem Ausstieg der Regel (E-225).
 - **Ziel-Stufe:** Signal in allen vier Spalten, beide Klassen (E-247, ZH1).
 - **Muss/Soll/Kann:** alles **Muss** — fünf Plätze (vier Spalten + Regelwahl) und verallgemeinerte Bausteine (E-249, MH1).
 - **Prüfmaßstab:** E-257 (Messnorm in der Zeit, Formenprobe, Maßstab-Register) · E-258 (Datenbeginn) · Pflichtauskünfte E-259, E-260, E-261 · Niveau-Freigabe E-262. *Vorprüfung, kein Maßstab:* Machbarkeitszeile E-265. Register-Schlüssel → P3.
-- **ausführbar:** ja, durch dich — Long mit Hebel bei Bitpanda; das System meldet nur (§27.21 Teil A; *kein E-Eintrag*).
+- **ausführbar:** ja, durch dich — Long mit Hebel bei Bitpanda; das System meldet nur (V33, E-277).
 - **Heute-Stufe:** nach Messnorm trägt nichts (E-247). REGEL0 läuft unverändert, Stufe → **R** (E-199).
 
 **Plätze** (Ziel Signal, E-247; Muss, E-249)
@@ -120,7 +120,7 @@
 
 **Hinweise und Ausgabeort**
 - **aussetzen / wieder aufnehmen** — Maß q; Pause-Schwelle ist Messung in P3 (E-272), *Lesart* auch die Wiederaufnahme-Schwelle. **Still bis zur Freigabe** (W7 F): keine Mail, nur Statusseite *„q-Pause wäre jetzt aktiv“*; danach Wechselmail mit Vorbehalt (E-228, E-272). Erst mit Heute-Stufe „Signal (Ereignis)“ (Rang auf Prüfzeit-Ereignissen **und** Freigabe, E-243) wird der Meide-Eintrag zur **Kaufsperre der Rate** (V22).
-- **Maximum (Pause-Raten einsetzen)** — erst ab der Kapitulation (Bestätigung), je ⅓ (V18, E-273); weitere ⅓ nur an **weiteren Kapitulationen derselben Zonen-Episode** (E-275); ohne Bestätigung „sidelined“, keine Rest-Regel (E-273); **je Asset** zurück ins eigene (E-274). Vor der Freigabe entstehen keine Pause-Raten (E-272).
+- **Maximum (Pause-Raten einsetzen)** — erst ab der Kapitulation (Bestätigung), je ⅓ (V18, E-273); weitere ⅓ nur an **weiteren Kapitulationen derselben Zonen-Episode** (E-275); ohne Bestätigung „sidelined“, keine Rest-Regel (E-273); **je Asset** zurück ins eigene (E-274). Vor der Freigabe entstehen keine Pause-Raten (E-272). „Maximum“ ist ein **Ereignis** (Einsatz an der Kapitulation), kein Dauerzustand; es endet mit dem Einsatz, ohne Ende-Mail; eine erhöhte laufende Rate ist nicht vorgesehen (V34).
 - **bereithalten** — **eigene Mail** mit Vorbehalt + Statusseite, höchstens eine je Zonen-Episode; neue Episode erst nach q über 0,50 (E-234, E-235, E-246). Ende von „bereit“: nur Statusseite (V23).
 - **einsetzen** — Zusatz der **Wechselmail „Maximum“** + Statusseite, mit Nachfüll-Satz (E-235, E-246); an jeder **weiteren Kapitulation eigene Mail** + Statusseite (E-275, E-276). Kein Betrag (E-233); primär BTC, dann ETH (E-239); verteilt nach Positionen innerhalb der Bänder, Arbeitswerte BTC 50–70 · ETH 20–30 · SOL 10–20 % (E-240, E-241).
 - **K1 / K2** — Mail mit Vorbehalt + Statusseite; je Regel höchstens drei je Zyklus, Sammelmail am selben Tag (E-232, E-237). Erlös = **Entnahme**, Tausch in EURCV als Weg (E-270); Bänder in der Mail als Fakt, keine Sperre (V21).
@@ -128,9 +128,9 @@
 
 **Mail-Ausnahmen von E-223 in dieser Zeile:** Wechselmail (E-228) · K1/K2 (E-232, erweitert E-237) · „bereithalten“ (E-235) · „einsetzen (weitere Kapitulation)“ als Erweiterung von E-235 (E-276).
 
-**Begleitende Information — Muss** (E-245): Kapitulationsmarken „k von n“, sperren nichts, mitgeschrieben ab Start (E-229) · Pause-Raten samt Stand des Sparplans · q-Stufen als Dollar-Grenzen · Kanal (fremd, im Nachhinein gesetzt; Messkandidat) · Fakt je Asset (E-236) · Bestand je Asset (E-240, E-241) · K1/K2-Status · Bilanz der Episoden in Einheiten (E-243) · Vorbehalt je Hinweis.
+**Begleitende Information — Muss** (E-245): Kapitulationsmarken „k von n“, sperren nichts, mitgeschrieben ab Start (E-229; als Bedingung wären sie ein K-Kandidat, V35) · Pause-Raten samt Stand des Sparplans · q-Stufen als Dollar-Grenzen · Kanal (fremd, im Nachhinein gesetzt; Messkandidat) · Fakt je Asset (E-236) · Bestand je Asset (E-240, E-241) · K1/K2-Status · Bilanz der Episoden in Einheiten (E-243) · Vorbehalt je Hinweis.
 
-**Vorbedingungen P3** (E-245, *Folgerung, vom Nutzer nicht eigens entschieden*): Coin-Metrics-Bedingungen · lange Tagesreihen am NB in eigener Datei. *(Nicht verwechseln mit den Vorgaben V1/V2 aus §27.30.)*
+**Vorbedingungen P3** (E-245; Vorgabe nach V40): Coin-Metrics-Bedingungen · lange Tagesreihen am NB in eigener Datei. *(Nicht verwechseln mit den Vorgaben V1/V2 aus §27.30.)*
 
 ---
 
@@ -147,11 +147,13 @@
 - **Umsetzung:** neue Spot-Regeln erst, wenn der Hebel trägt; B1/B3/B4 und Season-Ampel laufen weiter (V9, E-169 F2).
 - **Kosten:** nie Urteilsgröße; Kosten der Mitnahme als Information in der Mail (V8, E-100); neue Regeln je Regel bei Freischaltung (E-266).
 - **Grundgesamtheit:** vor jeder Querschnittsregel am NB prüfen (V11).
-- **Erlös** aus B1/B3/B4 = **Entnahme**; Mail nennt „verkaufen oder in EURCV tauschen“; Steuer beim Abbau in beide Richtungen nur Auskunft; Reinvestition offen, Erlös in BTC als Messidee bei K (V17, E-122, E-270).
+- **Erlös** aus B1/B3/B4 = **Entnahme**; Mail nennt „verkaufen oder in EURCV tauschen“; Steuer beim Abbau in beide Richtungen nur Auskunft; Reinvestition → K, Erlös in BTC als Messidee bei K (V17, E-122, E-270).
 
-**Meiden** — Ziel Signal (V3) · Muss (V6) · Heute nichts; Meiden ist Ziel-Lücke (§27.30, E-267). F2 Börsen-Ereignisse auf der Meideseite → K (V12).
+**Meiden** — Ziel Signal (V3) · Muss (V6) · Heute nichts (V32); Meiden ist Ziel-Lücke (§27.30, E-267). F2 Börsen-Ereignisse auf der Meideseite → K (V12).
 
-**Einstieg** — Ziel Signal · Muss · **Rolle K: leer, bis eine Lösung funktioniert** (V4); Kandidatenliste geordnet (V4, V6). **Season-Ampel-Mail:** Heute-Stufe Bewertung (E-124); Mail nur beim Wechsel in eine Stufe mit Handlung — Ausnahme nach dem Muster E-228 (V5). Einstieg ist Ziel-Lücke (E-264).
+**Einstieg** — Ziel Signal · Muss · **Rolle K: leer, bis eine Lösung funktioniert** (V4); Kandidatenliste geordnet (V4, V6). **Season-Ampel** (V29): Ziel Signal · Heute **Bewertung** (E-124) · Muss · Prüfmaßstab E-268, Typ in P3 · ausführbar ja; Mail nur beim Wechsel in eine Stufe mit Handlung — Ausnahme nach dem Muster E-228 (V5). **Kandidatenliste** (V30): Ziel **Signal als Teil der Einstiegsregel** (Potential im Vergleich) · Heute Bewertung als Zusatz der Season-Ampel-Mail · Muss · Prüfmaßstab E-268, Typ in P3. Einstieg ist Ziel-Lücke (E-264).
+
+**Gewichtung nach der Lage** (dein Eingang E-239, *„stärker auf bestimmte altcoins wenn es der Markt zulässt“*; V36): Ziel Signal in Einstieg und Meiden · Heute nichts, Träger der Information ist die Season-Ampel · ob die Phase Regeln wählt → F · die Regel → K.
 
 **Führung / Ausstieg** (Verkauf oder Abbau eines Bestands, E-224)
 - **Spot-B1 Mitnahme ×3** — Signal (Altbefund) · Typ lang-wann (E-267, E-268).
@@ -174,21 +176,22 @@
 ## 6. Quer
 
 ### 6.1 Ereignis
-- Auslösertyp quer, keine Zeile (E-221): Spot Alt B3 (E-103) · Hebel Makro-Termine FOMC/CPI (E-220).
-- **Maßstab je Zeile:** Spot Kern E-242 · Spot Alt Typ „selten“ (E-268) · Hebel: eine Ereignis- oder Meide-Regel darf ein längeres, vorab festgelegtes Fenster haben (E-225); eine eigene Ereignis-Stufe für den Hebel wäre eine eigene Frage (E-257).
+- Auslösertyp quer, keine Zeile (E-221): Spot Alt B3 (E-103) · Hebel-Termine aller Regionen (E-220, V38).
+- **Maßstab je Zeile:** Spot Kern E-242 · Spot Alt Typ „selten“ (E-268) · Hebel: eine Ereignis- oder Meide-Regel darf ein längeres, vorab festgelegtes Fenster haben (E-225); seltene Termin- und Meide-Regeln des Hebels: Messnorm, gepoolt über die Termine aller Regionen, keine eigene Stufe (V37).
 - W-XV (Delisting, Futures-Start, Upbit außerhalb der Stichprobe): bei K (V12).
 
 ### 6.2 Risiko
 - **Platz „Risiko quer“** nimmt Kapitalschutz S-5 auf; **füllen darf ihn nur eine Regel, die nach ihrem Maßstab trägt** (E-271, KS4).
 - Kandidaten: Hebel **W-IV** (Betrieb braucht Änderung von F-B → F; E-196) · Spot **keiner** — eine Drawdown-Regel wäre K, gemessen gegen Halten mit Entnahme und gegen die Bodenlogik (E-271).
-- **Z-3 Drawdown-Notbremse:** Muss (V15); bleibt Alarm, unverändert (E-210, E-271). Offene Spannung: Alarm ohne Handlung gegen *„jede Mail eine Handlung“* (E-271). Ein Kursverlust allein löst nichts aus.
-- **Fakten-Zusatz der Z-3-Mail** (Anteile je Zeile, offener Hebel, EURCV-Anteil, Tauschweg, Lagebild M): Bau P3 (E-271).
+- **Z-3 Drawdown-Notbremse** (V31): Ziel und Heute **Information** (ein Drawdown ist ein Fakt) · Muss (V15) · kein Prüfmaßstab · ausführbar entfällt (V39); die Alarm-Mail nennt als Handlung *Bestand und offene Hebel prüfen* — die Spannung zu *„jede Mail eine Handlung“* ist gemildert, nicht aufgelöst. Bleibt Alarm, unverändert, geschützt RG-6 (E-210, E-271). Ein Kursverlust allein löst nichts aus.
+- **Fakten-Zusatz der Z-3-Mail** (Anteile je Zeile, offener Hebel, EURCV-Anteil, Tauschweg, Lagebild M): Information, ausführbar entfällt (V39), Bau P3 (E-271, V31).
 - **Vermerk NB-Bündel/P3:** `config.yaml` führt S-5 unter `strategien` als `aktiv: true` und reicht die Namen an die alte KI-Analyse (E-271).
 
 ### 6.3 Phasenbild und Dashboard (V13, V14)
-- **Phasenbild aller Zeilen:** Inhalt und Stufe in N, Darstellung in O (V13). Kryptophase + Makrolage = **Information, Muss** (V13); Zusätze Volatilitätsregime, Breite, Dominanz, Kopplung BTC–Nasdaq = Kann (E-220, V13). Definition „Übergang“ aus M; Regelwahl daraus → F.
-- **Nutzer-Eingang „Lage für alle Strategien“** (E-275): wo/wann im Markt, Bärenmarkt-Ausstieg = Übergang der Kryptophase (E-220), Krisen und QE einordnen → M und F; nichts entschieden.
-- **Mindestziel Dashboard mit Mail, mit und ohne LLM:** Muss (V14, E-197). Befund-Karte und Rückblick tragen die Bewertung, das LLM bereitet auf und urteilt nicht (E-187). Form und Gerät → O.
+- **Phasenbild aller Zeilen:** Inhalt und Stufe in N, Darstellung in O (V13). Kryptophase + Makrolage **regional und global** (E-277) = **Information, Muss** (V13); ausführbar entfällt (V39); Zusätze Volatilitätsregime, Breite, Dominanz, Kopplung BTC–Nasdaq = Kann (E-220, V13). Definition „Übergang“ aus M; Regelwahl daraus → F.
+- **Wirkungsbild je Markt** (E-277): je Region und global Richtung → Abhängigkeit (Zins, Dollar, Yen-Carry, Liquidität, Risikoappetit, Kredit) → **Auswirkung je Assetklasse** (Krypto Kern, Altcoins, Aktien, ETF, Rohstoffe/Metalle; Anleihen/Dollar als Übertragungsweg). Bewertung (Rückblick je Ereignis) bzw. Information, Muss; Inhalt → M, Prüfung → P3, Sperre oder Gewicht → F.
+- **Nutzer-Eingang „Lage für alle Strategien“** (E-275): wo/wann im Markt, Bärenmarkt-Ausstieg = Übergang der Kryptophase (E-220), Schock/Krise und Liquiditätsflut (QE) sind Zustände der Makrolage (E-277); Definition und Schwellen → M, Regelwahl → F.
+- **Mindestziel Dashboard mit Mail, mit und ohne LLM:** Muss (V14, E-197); ausführbar entfällt (V39). Befund-Karte und Rückblick tragen die Bewertung, das LLM bereitet auf und urteilt nicht (E-187). Form und Gerät → O.
 
 ---
 
@@ -204,13 +207,12 @@
 
 ---
 
-## 8. Offen — mit Ort
+## 8. Offen — nicht N, mit Ort
 
 - **R:** REGEL0-Stufe samt Signalmail-Zeilen, Korrekturmail, 24-h- und 72-h-Erinnerung, Bewährung REGEL0 (E-248, E-249).
-- **K:** Regeln für die Hebel-Plätze (E-249, E-256) · Short-Regeln eigens (E-253) · Querschnitts-Fünftel als Sperre (E-264) · Inhalt BTC-Vollausstieg (V24) · Reinvestition (V25, E-270) · Spot-Alt-Einstieg Rolle K (V4) · W-XI/W-XV/F2 (V12) · Spot-Schutzregel (E-271).
-- **P3 (Messplan):** Messanlage, Daten, Selbsttest, Nullwelten (E-242, E-243) · Pause- und Wiederaufnahme-Schwelle (E-272) · Schwelle der Fehlhinweise „bereithalten“ (E-244) · Rest der Drittel in der nächsten Episode (E-275) · W-XII (E-247) · Fenster-Abgleich E-262/E-266 · Nachprüfung Spot-B1/-B3/-B4 (E-267) · Zeitfrage je Asset Spot Alt (E-241, V28) · Register-Schlüssel aller Prüfmaßstäbe (E-257, E-268).
-- **Bau:** `nur_short` (E-256) · Ziehungsmenge der Zufallslisten, Schalter je Asset für Short (E-260, E-253) · Startzustand K1/K2/„bereithalten“, q Tag oder Vortag (E-245, E-246) · Sammelmails · Restverteilung (E-241) · Plan-Führung (E-248).
+- **K:** Regeln für die Hebel-Plätze (E-249, E-256) · Short-Regeln eigens (E-253) · Querschnitts-Fünftel als Sperre (E-264) · Inhalt BTC-Vollausstieg (V24) · Reinvestition (V25, E-270) · Spot-Alt-Einstieg Rolle K (V4) · Gewichtung der Altcoins nach der Lage (V36) · W-XI/W-XV/F2 (V12), welcher Prüfweg bei W-XI urteilt (E-268) · Spot-Schutzregel (E-271) · Kapitulationsmarken als Bedingung (V35) · welche Termine Hebel-Regeln werden (V38) · Reihenfolge der Ziel-Lücken zwischen den Zellen (E-264).
+- **P3 (Messplan):** Messanlage, Daten, Selbsttest, Nullwelten (E-242, E-243) · Pause- und Wiederaufnahme-Schwelle (E-272) · Schwelle der Fehlhinweise „bereithalten“ (E-244) · Rest der Drittel in der nächsten Episode (E-275) · W-XII (E-247) · Fenster-Abgleich E-262/E-266 · Schnitte-Frage (E-259–E-262) · Bezugsmenge `barriere` (E-261) · Ort der Short-Sperre und Blockzählung (E-257, E-265) · O1/O3–O12 (E-258) · Nachprüfung Spot-B1/-B3/-B4 (E-267) · Zeitfrage je Asset Spot Alt (E-241, V28) · Register-Schlüssel aller Prüfmaßstäbe (E-257, E-268) · Grundgesamtheit 398/517 als Vorbedingung (E-249).
+- **Bau:** `nur_short`, Hebel-Schalter je Richtung (E-256) · Ziehungsmenge der Zufallslisten, Schalter je Asset für Short (E-260, E-253) · Startzustand K1/K2/„bereithalten“, q Tag oder Vortag (E-245, E-246) · K1-Schwelle ≥ oder > 0,90, Fakt je Asset in der K1/K2-Mail (E-237) · Wortlaut des Nachfüll-Satzes, auch auf der Statusseite? (E-246) · Verhältnis als Zahl in der Mail (E-240) · Sammelmails · Restverteilung (E-241) · Plan-Führung (E-248).
 - **vor Betrieb:** Bandzahlen, harte Grenze oder Toleranz, ob 70/20/10 Ziel bleibt (V27, E-241).
-- **eigene Frage, nicht gestellt:** Kapitulationsmarken als Bedingung (E-244) · *„Maximum gilt fort“* bleibt Annahme (E-235, E-276).
-- **Nicht eigens gesetzt:** Ziel-/Heute-Stufe und Maßstab von Season-Ampel und Kandidatenliste über V3/E-124 hinaus · Stufe von Z-3 und Fakten-Zusatz (nur Muss, V15).
-- **E:** Multiasset (E-221). **M / F:** Lagebild, Übergang (Bärenmarkt-Ausstieg), QE und Krisen (E-275).
+- **M:** Lagebild je Region und global, Datenquellen je Region, Definition „Übergang“ (Bärenmarkt-Ausstieg), Schwellen für Schock/Krise und Liquiditätsflut (E-275, E-277).
+- **F:** Vermerke §7. **E:** Multiasset (E-221).

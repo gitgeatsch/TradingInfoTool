@@ -3586,6 +3586,7 @@ Entwurf gegengeprüft, 3 harte + 4 mittlere Fehler eingearbeitet).
 Nicht gewählt: A (Phase = nur Handlungsphase, Marktphase nur Information) · V2 nur Kryptophase (widerspricht 28.11.) · V3 nur
 Makrolage (Kryptozyklus fiele heraus). Berichtigt dabei: E-206 P3-Kriterium (Landkarte aus E-188, nicht E-197). Nächster Schritt:
 **N, Frage 2.** **Betrieb unverändert.**
+*(Nachtrag 16.12.: Makrolage **regional und global** — je Notenbank, Fiskal/Politik, Kredit, Aktien, Risikoappetit; Zustände Schock/Krise und Liquiditätsflut; ersetzt „Regionen keine eigene Achse, EU nachrangig“ — Nutzervorgabe, **E-277**.)*
 
 # E-221 · N Frage 2: Strategie-Achse — Hebel Long · Spot Kern · Spot Alt; Short und Multiasset sichtbar; Ereignis und Risiko quer (06.12.2026)
 
@@ -4164,6 +4165,7 @@ Episodenbeginn; Datenstand; Zählung „k von n“ als Lesart; Fakt/Regel 4 ausd
 *(Ziel-Stufe: **E-244** — „Signal (Ereignis)“; Muss/Soll/Kann: **E-245** — Muss.)*
 *(Episodenregel: **E-246** — auf den bekannten Daten 5 Zonen-Episoden statt 8, 0 statt 2 ohne Boden; die Zahlen hier (8 Episoden, ≈ 0,7 je Jahr) galten für die 30-T-Setzung.)*
 *(Nachtrag 16.12.: „einsetzen“ an weiterer Kapitulation als eigene Mail mit Vorbehalt + Statusseite — die hier offen gelassene Erweiterung, **E-276**.)*
+*(Nachtrag 16.12.: „Maximum“ ist ein Ereignis (Einsatz an der Kapitulation), kein Dauerzustand — die Annahme „gilt fort“ entfällt, V34 — **E-277**.)*
 
 # E-236 · N Frage 11 a: die BTC-Lage steuert alle drei Sparpläne Spot Kern; die Wechselmail zeigt je Asset den eigenen Stand als Fakt (G1+) (08.12.2026)
 
@@ -4669,6 +4671,7 @@ Nicht gewählt: ZS4 (K2 Ziel Bewertung) · ZS2 (Signal nur für Pause-Raten und 
 *Gegenprüfung 11.12. eingearbeitet:* Prüfmaßstäbe aus dem Entschieden-Block in die Lesart (wie bei E-242), „bereithalten“ Schwelle offen; „Signal (Ereignis)“ statt Messnorm-Signal bei der Bestätigung von E-226; E-224 wirkt erst über die Heute-Stufe; Grundlage 24.11.; Rückverweise in E-223, E-224, E-243 ergänzt.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: **20 b — Muss/Soll/Kann je Eintrag.**
 *(Muss/Soll/Kann der Zeile: **E-245** (MS6, alles Muss).)*
+*(Nachtrag 16.12.: Kapitulationsmarken als Bedingung = K-Kandidat, Messung P3; keine N-Frage — V35, **E-277**.)*
 
 # E-245 · N Zellen füllen, Frage 20 b: Zeile Spot Kern — alles Muss (MS6) (12.12.2026)
 
@@ -5315,6 +5318,7 @@ sieht“, Aufwand, Blockzählung, Short-Sperre, seltene Regeln, Kern rechenbar, 
 *(**E-265** (16.12.): erster, ergebnisfreier Teil der Vorprüfung festgelegt — Machbarkeitszeile mit zwei Stopps (< 20 Blöcke; grobe Auflösung ≥ 2 × relevante Größe); E-174 bleibt; der Selbsttest bleibt das Maß.)*
 *(Nachtrag 16.12.: „nie rückwirkend“ und „keine weichere Stufe“ für Spot Alt sinngemäß angewendet — **E-267**.)*
 *(Nachtrag 16.12.: Spot-Alt-Teil des Maßstab-Registers — fester Maßstab je Typ kurz / lang-welches / lang-wann / selten — **E-268**.)*
+*(Nachtrag 16.12.: Ereignis-Stufe für den Hebel — „Signal (Ereignis)“ nach dem Muster E-242, Vorgabe V37 — **E-277**.)*
 
 
 # E-258 · Gemeinsame Frage Hebel Long + Short, Teil (a2): der Datenbeginn wird durch Bauregel, Deckungsprüfung und Invarianzprobe abgesichert (MB6) (15.12.2026)
@@ -5728,6 +5732,7 @@ nach N) · Zählung 43 Einträge · Rückverweise als Nachträge in E-206, E-216
 *(Paket Spot Kern §27.31, 31 c entschieden 16.12.: T-a → **E-274**.)*
 *(Paket Spot Kern §27.31, 31 d entschieden 16.12.: D-a → **E-275**; dazu Nutzer-Eingang „Lage für alle Strategien“ für M/F.)*
 *(Paket Spot Kern §27.31 geschlossen 16.12. (E-272–E-276); N geschlossen außer den F-Vermerken (E-263) → V16 Leistungsliste. Die Vorgaben V1–V18 und V20–V28 (§27.30/§27.31) gelten — zum Widerspruch gestellt, nicht widersprochen; V19 entfällt (E-273). Angelegt 16.12.: `Basisinfos/Leistungsliste.md`.)*
+*(N taxativ abgeschlossen 16.12. außer den F-Vermerken — Restlücken V29–V40, Makrolage regional/global — **E-277**.)*
 
 # E-264 · Tragende Komponenten: K reiht die neuen Kandidaten nach Ziel-Lücken, darin neue Information und Kombination zuerst (ZL1) (15.12.2026)
 
@@ -6096,6 +6101,7 @@ KS2 (automatisch defensiv — fachlich ausgeschlossen: keine Handels-API; dazu u
 **Kein Code geändert. Betrieb unverändert.**
 
 *Gegenprüfung 16.12.:* treu, nichts Unvorgelegtes, Nachträge richtig platziert; eingearbeitet: Maßstab-Register E-257 statt nur E-268, „Spannung“ statt „Ausnahme“ (E-210), KS2-Gründe vollständig, Zusage S-1 bis S-4 eingelöst (Fund: config `strategien` S-5 `aktiv: true` geht an die alte KI-Analyse).
+*(Nachtrag 16.12.: Z-3 Information, Handlung „Bestand und offene Hebel prüfen“ — Spannung aufgelöst, V31 — **E-277**.)*
 
 # E-272 · Paket Spot Kern, 31 a: die Pause des bedingten Sparplans hängt an q und bleibt still bis zur Freigabe (AN3s) (16.12.2026)
 
@@ -6237,6 +6243,7 @@ ersten) · D-m (zwei Fassungen messen).
 
 *Gegenprüfung 16.12.:* treu, nichts zu viel entschieden; eingearbeitet: Bärenmarkt-Ausstieg = Übergang E-220 (nicht Handlungsphase Ausstieg), E-135 (T1/T2) und E-132/W-XI/E-124/E-270 verlinkt, F-B wörtlich samt „kein Deckel“ und je Strategie, „Spiegelbild“ als Lesart.
 *(Nachtrag 16.12.: 31 e entschieden — Mail an weiterer Kapitulation, **E-276**.)*
+*(Nachtrag 16.12.: „ob die Lage es zulässt“ je Strategie regional und global; Schock/Krise und Liquiditätsflut als Zustände — **E-277**.)*
 
 # E-276 · Paket Spot Kern, 31 e: „einsetzen“ an einer weiteren Kapitulation als eigene Mail mit Vorbehalt + Statusseite (E1) — Paket Spot Kern geschlossen (16.12.2026)
 
@@ -6269,3 +6276,85 @@ danach geschlossen“*) → **V16:** jetzt entsteht `Basisinfos/Leistungsliste.m
 **Kein Code geändert. Betrieb unverändert.**
 
 *Gegenprüfung 16.12.:* treu; eingearbeitet: „N geschlossen“ auf „außer den F-Vermerken“ (E-263) eingegrenzt, Nachtrag E-223 als Erweiterung, Voranalyse-Stellen „neue/vierte Ausnahme“ berichtigt.
+
+# E-277 · N taxativ abgeschlossen: Makrolage regional und global (Nutzervorgabe, ändert E-220); Restlücken als Vorgaben V29–V40 finalisiert (16.12.2026)
+
+Nutzer 16.12.: *„ok - ist N nun taxativ abgeschlossen - ich gebe immer nur hinweise du musst du punkte finalisieren - FED, Zinsen ist nur ein
+Beispiel du musst das auf reginale und globale Ebene heben !!!!“* — und gleich danach: *„vorsicht - meine Vorgabe die gerade genannt habe geht
+auch auf N!!“* · Anlass: Leistungsliste (V16) führte noch Punkte als „offen / nicht eigens gesetzt / eigene Frage, nicht gestellt“.
+
+**Teil A — Nutzervorgabe: die Makrolage wird regional UND global geführt (ändert E-220)**
+- **Regionen:** USA · Eurozone · Japan · China · Großbritannien/Schweiz · Schwellenländer (Liste offen für weitere, wo ein Treiber
+  herkommt). **Global:** Weltliquidität, Dollar, Welthandel/Zölle, Geopolitik, Energie, Rohstoffe/Edelmetalle, Stablecoins.
+- **Je Region dieselben Kennzeichnungen:** Geldpolitik **je Notenbank** (Fed, EZB, BoJ, PBoC, BoE, SNB, …) Straffung · neutral ·
+  Lockerung, samt **Bilanz** (QE/QT); Fiskal und Politik; Konjunktur, Inflation, Arbeitsmarkt; Währung; Kredit und Banken; Aktien; Risikoappetit Risk-on · Risk-off. Die
+  Treiber aus E-220 (u. a. Treasury-Finanzierung, Immobilien/China, Yen-Carry, Volatilität/Kredit, Bankenstress) **bleiben** und werden den
+  Regionen bzw. Global zugeordnet. **Global** fasst sie
+  zusammen und führt die übergreifenden Treiber. Fed und Zinsen sind **ein** Beispiel, nicht der Umfang.
+- **Ersetzt:** in E-220 *„Regionen sind Herkunft der Treiber, keine eigene Achse“*, in §27.6 (Voranalyse) *„EU nachrangig“*. Neu: Regionen und Global
+  sind die **zwei Ebenen der Makrolage**. Das **Raster** bleibt (Zeilen, vier Spalten); eingetragen wird je Marktphase weiter nur, wo die
+  Leistung abweicht (E-220 B).
+- **Gilt für jede Zeile:** *„ob die Lage es zulässt“* (E-275) wird je Strategie **regional und global** beurteilt; ob das sperrt oder nur
+  gewichtet, entscheidet **F** (Spannung zu F-B bleibt offen vorgelegt, E-275).
+- **Zustände, die dazukommen** (dein Eingang E-275: *„krisen wie z.B. Corona down und echte Finanzspritzen also massives QE ebenfalls
+  eingeordnet werden“*): je Region und global die Kennzeichnung **Schock/Krise** (Corona 03/2020, Bankenstress 03/2023) und
+  **Liquiditätsflut** (massives QE, 2020–21) neben Straffung · neutral · Lockerung. Definition und Schwellen → **M**.
+- **Wirkungsbild je Markt** (Nutzer 16.12., nachgereicht: *„wichtig ist diese sollen je markt eine Abhängigkeit und Auswirkung zeigen -
+  z.B. Japan, USA, was passiert je Assetklasse wenn diese Märkte, Politik und Finanz sich in eine Richtung entwickeln“*): je Region und
+  global zeigt das Phasenbild nicht nur den **Zustand**, sondern
+  - die **Richtung** (z. B. BoJ strafft, Fed lockert, China stützt, Zölle steigen),
+  - die **Abhängigkeit** (Übertragungsweg: Zins, Dollar, Yen-Carry, Liquidität, Risikoappetit, Kredit),
+  - die **Auswirkung je Assetklasse**: Krypto Kern, Altcoins; dazu Aktien, ETF, Rohstoffe/Metalle (Schema E-222), Anleihen und Dollar als
+    Übertragungsweg.
+  - **Stufe:** Bewertung (Rückblick-Statistik je Ereignis mit ehrlicher Fallzahl, E-220 *„je Ereignis gemessen“*), sonst Information —
+    nie allein Begründung (Regel 4), je Assetklasse statt je Asset (Regel 3) · **Muss** (Teil des Phasenbilds, V13) · Inhalt und
+    Beschreibung → **M** (in P2 beschreibend, E-216), Prüfung → **P3** · ob es sperrt oder gewichtet → **F** · ausführbar entfällt (V39).
+- **Stellung unverändert:** die Marktphase ist Fakt im Phasenbild, keine Begründung (Regel 4); Information, Muss (V13).
+- **Was M daraus macht:** Bestandsaufnahme der Datenquellen **je Region** (nur kostenfrei; robots/Bedingungen vor jedem Abruf) und Schritt 2
+  „Lage heute“ je Region und global.
+
+**Teil B — Restlücken, finalisiert (Vorgaben, widersprechbar wie V1–V28)**
+- **V29 Season-Ampel (Spot Alt · Einstieg):** Ziel-Stufe Signal (V3) · Heute **Bewertung** (E-124) · Muss (V6) · Prüfmaßstab: fester
+  Maßstab je Regeltyp (E-268); der **Typ** wird nach E-268 mechanisch und verblindet in **P3** zugeordnet, nicht hier · ausführbar ja, durch dich (V7). Mail nach V5.
+- **V30 Kandidatenliste (Spot Alt · Einstieg):** Ziel-Stufe **Signal als Teil der Einstiegsregel** (V3; sie ordnet das Potential
+  *„verglichen mit allem anderen“*) · Heute **Bewertung** (Zusatz der Season-Ampel-Mail, V4/V5) · Muss (V6) · Prüfmaßstab E-268, Typ in P3 ·
+  ausführbar ja.
+- **V31 Z-3 Drawdown-Notbremse (Risiko quer):** Ziel- und Heute-Stufe **Information** — ein Drawdown ist ein Fakt (Regel 4) · Muss (V15) ·
+  kein Prüfmaßstab (kein Auslöser) · Ausgabe: die bestehende **Alarm-Mail** bleibt (geschützt RG-6, E-210, E-271); die Mail nennt als
+  Handlung *Bestand und offene Hebel prüfen* — die Spannung zu *„jede Mail eine Handlung“* ist damit **gemildert, nicht aufgelöst** (bleibt
+  vermerkt) · ausführbar entfällt (V39). Fakten-Zusatz = Information (E-271).
+- **V32 Spot Alt · Meiden:** Ziel Signal (V3) · Heute **nichts** · Muss (V6) · Inhalt K (Ziel-Lücke, E-264); dein Eingang *„stärker auf
+  bestimmte Altcoins, wenn es der Markt zulässt“* (E-239) gehört mit V36 hierher und in den Einstieg.
+- **V33 Hebel Long · ausführbar:** **ja, durch dich** (Long mit Hebel bei Bitpanda); das System meldet nur (§27.21 Teil A — jetzt im Register).
+- **V34 „Maximum“ ist ein Ereignis, kein Dauerzustand** (fachlich geklärt, Gegenprüfung der Frage 77 a): „Maximum“ ist der **Einsatz der
+  gesammelten Pause-Raten an der Kapitulation** (E-226 *„gewichteter Kauf am Boden“*, E-243, E-272–E-275) — eine **erhöhte laufende Rate**
+  ist nirgends entschieden. Es **endet mit dem Einsatz**; keine Ende-Mail (E-227 kennt keine). Weitere Drittel kommen über E-275/E-276
+  (eigene Mail an jeder weiteren Kapitulation), nicht als neuer Wechsel (E-276, E3 nicht gewählt). Die Statusseite zeigt den Stand der
+  Episode bis q über 0,50 (E-246). Damit entfällt die Annahme *„Maximum gilt fort“* (E-235, E-276). *„Das Maximum herausholen“* (E-227)
+  tragen Pause-Raten und Zusatzgeld (E-233) gemeinsam.
+- **V35 Kapitulationsmarken bleiben Information** (*„sperren nichts“*, E-229). Als **Bedingung** wären sie eine neue Regel → Kandidat
+  bei **K**, gemessen in **P3** (Schwelle ist Messung). Damit ist die „eigene Frage“ aus E-244 beantwortet: keine N-Frage.
+- **V36 Spot Alt × Marktphase** (dein Eingang E-239, *„beim Füllen“*): **Gewichtung** der Altcoins nach der Lage — Kryptophase und Makrolage
+  regional/global — ist Ziel **Signal** in Einstieg und Meiden (V3) · Heute nichts; Träger der Information heute die **Season-Ampel** (V29) ·
+  ob die Phase Regeln wählt → **F** · die Regel selbst → **K**.
+- **V37 keine eigene Ereignis-Stufe für den Hebel** — E-257 bleibt (*„Keine eigene, weichere Stufe“*; Register nur per Vorlage und
+  Nutzer-Ja). Seltene Termin- und Meide-Regeln werden nach **Messnorm** gemessen, **gepoolt über die Termine aller Regionen** (V38) — das
+  vervielfacht die Fallzahl. Reicht die Blockzahl nicht, greift E-265 (nicht messen); der Platz bleibt Muss. Eine Ereignis-Stufe käme nur
+  als eigene Vorlage.
+- **V38 Hebel-Termine regional und global:** Zielbild sind die Termine **aller** Regionen — Notenbanken (Fed, EZB, BoJ, PBoC, BoE, SNB, …),
+  Inflation, Arbeitsmarkt, Wachstum je Region, Staatsfinanzierung (QRA u. a.) — nicht nur FOMC/CPI/BoJ/QRA (E-220). Welche davon Regeln
+  werden → **K**.
+- **V39 ausführbar bei Information:** Phasenbild, Dashboard und Fakten-Zusätze sind keine Handlung — „ausführbar“ **entfällt**; Z-3 siehe V31.
+- **V40 Lesarten in N gelten als Vorgaben** (widersprechbar), damit nichts offen liegt: H15 = Information (E-248) · ein Ausstieg, der Teil der
+  Einstiegsregel ist, trägt deren Stufe (E-247) · Prüfmaßstäbe „bereithalten“/„einsetzen“ (E-244) und K1/K2 (E-270) · Wiederaufnahme-Schwelle ist Messung P3 (E-272) · B1/B4 Führung, B3 Ausstieg · Short-Bausteine (E-256) ·
+  Vorbedingungen P3 (E-245) · Zonen-Episode auch für den Einsatz (E-275). **Nicht** darunter: die Sparplan-Höhen
+  (BTC > ETH > SOL, E-274) — die setzt du selbst, sie sind keine Systemvorgabe. Der Eingang **„dynamisches DCA nach Risk Score“** (§27.15) ist
+  durch E-272/E-273 erledigt (Pause und Einsatz an q).
+
+
+**Nicht N, mit Ort und Grund** (bleiben in der Leistungsliste §8): R (REGEL0, E-199) · K (Regeln für die Plätze) · P3 (Messungen, Schwellen,
+Register-Schlüssel) · Bau · vor Betrieb (V27) · E (Multiasset, E-221) · M (Lagebild, Datenquellen je Region) · F (Vermerke §7).
+
+**Damit ist N taxativ abgeschlossen** — außer den Vermerken „hängt an F“ (E-263). **Kein Code geändert. Betrieb unverändert.**
+
+*Gegenprüfung 16.12. (zweimal, dazu ein unabhängiger Lücken-Durchgang):* eingearbeitet — V37 von „Signal (Ereignis)“ auf „keine eigene Stufe, Messnorm gepoolt über Regionen“ (E-257 verbietet die weichere Stufe ohne Nutzer-Ja) · V29/V30 Typ erst in P3 (E-268 verblindet) · V30 Ziel Signal statt Bewertung (V3) · V31 Spannung nur gemildert · V34 zuerst als Nutzerfrage 77 a entworfen, nach Gegenprüfung fachlich geklärt („Maximum“ = Ereignis, keine erhöhte Rate entschieden) · V40 ohne Sparplan-Höhen · Teil A um Konjunktur/Währung und die E-220-Treiber ergänzt, „EU nachrangig“ der Quelle §27.6 zugeordnet.
