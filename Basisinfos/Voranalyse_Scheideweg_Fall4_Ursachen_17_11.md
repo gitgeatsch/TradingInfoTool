@@ -5757,8 +5757,8 @@ bei Long in fallenden Fenstern; bei Short mit positiver Drift praktisch nie.
   REGEL0 2025–26 ohne Kosten in **4 von 4** Mengen positiv (2.703); auf der Hebel-Liste +0,87 % roh, mit Rückschau-Vorbehalt (2.700).
 - **Gewichtung kann das Vorzeichen drehen:** REGEL0, Vorsprung gegen die Drift, je Handel +0,12…+0,39 % (echter Datenbeginn), je Tag überall
   negativ (Referenz −0,24 %; E-139, E-141).
-- **Auflösung:** der Kern erreicht auf 24 h die Blockzahl der Messnorm, kleinster nachweisbarer Effekt **0,62 Pp auf der Quote** (E-145,
-  E-245); für ein Band des Ergebnisses je Handel ist sie nicht gemessen.
+- **Auflösung:** der Kern erreicht auf 24 h die Blockzahl der Messnorm, kleinster nachweisbarer **Vorsprung je Handel** geplant 0,62 Pp (E-145,
+  E-245), im Selbsttest 1,0 Pp (§27.24) *(berichtigt 15.12.: stand „0,62 Pp auf der Quote“)*; für ein Band des Ergebnisses je Handel ist sie nicht gemessen.
 - **Keiner der bisherigen Maßstäbe prüft das Niveau** (Messnorm, B1–B7; §27.22). E-257 hat `max(0, nullpunkt)` nicht übernommen (für Long
   still eine Niveau-Freigabe, für Short nicht) und die Frage an (b) verwiesen.
 - **Short:** Drift auf der alten Tagesgeometrie negativ (2.435-richtung), auf der Hebel-Geometrie rechnerisch **positiv** — §5.4: Kandidat für
@@ -5844,3 +5844,251 @@ Ergebnis je Handel in ATR (ohne Hebel, brutto, alle Handel samt Zeitende, je Han
 daneben mit Vermerk; Band, Jahre, Konto mit Hebel und Kosten als Pflichtauskunft; scheitert nur die Freigabe, kein Signal. Gegenprüfung
 des Eintrags eingearbeitet (u. a. Short-Vorbehalt, Bezugsmenge, ≥ gegen > null, Abgrenzung MB5/SZ1h/B6, Markpreis als Bauabhängigkeit).
 Damit sind alle Teilfragen der gemeinsamen Frage Hebel Long + Short entschieden (E-257 bis E-262).
+
+---
+
+### 27.28 Rest von P2 — Arbeitsweise (15.12.2026, entschieden: A → E-263)
+
+Nach E-262 vorgelegt (ohne eigene Vorlage, in der Antwort): N hat seit 05.12. 43 Einträge gebraucht (E-220–E-262); M ist entgegen
+E-219 nicht begonnen; §27.24–§27.27 waren im Kern Messplan P3. **A** (gewählt): Rest von N gebündelt mit Vorgaben „wie Spot Kern/Hebel“
+und Fragen nur bei Abweichungen, Ausgestaltung der Messung in den Messplan P3, M parallel. **B** (nicht gewählt): Frage für Frage.
+
+**Entschieden 15.12.2026:** Nutzer *„ja können wir gerne nach deinem Vorschlag machen - also bündeln …“* → **E-263**. Das Bündel umfasst
+Zeile Spot Alt, Frage 10 samt §27.20 Teil B, Ort der Liste, dazu die Zuordnung von Phasenbild aller Zeilen, Mindestziel Dashboard (W-I)
+und Risiko quer; „hängt an F“-Teile bleiben bis F offen; der Prüfmaßstab je Zelle bleibt Frage von N (E-223). Gegenprüfung eingearbeitet.
+**Nutzerhaltung:** Fokus Zielerreichung und tragende Komponenten; *„nur diesmal wird erst gebaut wenn es sinn ergiebt“*.
+
+---
+
+### 27.29 Tragende Komponenten: woran wir gescheitert sind und wie K die neuen Kandidaten reiht (Vorlage 15.12.2026, dreimal gegengeprüft; 29 a entschieden 15.12.: ZL1 → E-264; 29 b: MZ3b → E-265; 29 c: KB0 → E-266 — abgeschlossen)
+
+**Worum es geht:** Du hast am 15.12. gesagt: *„Mein Problem ist noch immer der erste Punkt mit der Zielerreichung und tragenden
+Komponenten“*; bisher seien wir *„an allen Methoden eigene oder sonstige Literaturvorgaben gescheitert“*, und *„nur diesmal wird erst
+gebaut wenn es sinn ergiebt“* (E-263). Diese Vorlage sagt, **woran** wir gescheitert sind, was davon **schon abgesichert** ist, was das
+für die **vorhandenen** Kandidaten heißt — und fragt dann **eine** Sache: wie K die **neuen** Kandidaten reiht (**29 a**). Zwei kleinere
+Folgefragen (29 b, 29 c) stehen am Ende.
+
+*Woran wir gescheitert sind — fünf Arten:*
+
+| | Art | Beleg in Klartext |
+|---|---|---|
+| **1** | **Besser als der Zufall, aber kein Geld** | Hebelarm Schritt 1: klarer Vorsprung, aber brutto in 0 von 60 Zellen im Plus (2.597). Kern-Richtung beim Hebel (rsi-Ersteintritt, alle Assets): Vorteil je Handel +0,12 bis +0,17 % gegen 0,48 % Kosten eines Tageshandels (2.690); mit dem Filter „48 h Ruhe“ (die REGEL0-Form) +0,29 bis +0,31 %, die Lücke halbiert sich, das Hebelkonto verliert trotzdem in 3 von 4 Mengen (2.694) |
+| **2** | **Zu klein, um gesehen zu werden** („blind“, nicht „ausgeschlossen“) | Auf den REGEL0-Einstiegen sieht die Anlage sicher erst ab ≈ 0,94 % je Handel; ein REGEL0-großer Effekt (≈ 0,5 %) bliebe unentdeckt — größere Wirkungen sind dort aber **ausgeschlossen** (§5.1 P-U1). Auf dem Kern BTC/ETH/SOL ist ein REGEL0-großer Effekt ebenfalls nicht sicher auflösbar (§27.24) |
+| **3** | **Trug in der Wahl, hielt dann nicht** (Regime, Epoche, Überanpassung) | Auf 2024 gewählte Ausstiegsform 72 h mit Stop: ungesehen 0 von 4 (2.702). rsi-Ersteintritt: ungesehen 4 von 4, aber stark regimeabhängig, 2. Halbjahr 2025 negativ (2.688). REGEL0 hängt an der Datenlänge (E-136, E-139). Niveau je Jahr von −0,043 bis +0,026 R (2.598); der Marktzustand ist nicht vorab erkennbar (2.599) |
+| **4** | **Das Maß war falsch gebaut** | das alte Kriterium B6 als Bezug des Urteils (E-141) |
+| **5** | **Die Bauform zerstört den Vorteil** | 2.702: die Einstiege tragen weiter über der Nullwelt, die gewählte Ausstiegsform (72 h, Stop 1,5 ATR) dreht den Vorteil je Handel von +0,33…+0,58 % auf −0,24…−0,35 % (ob Haltedauer oder Stop, ist nicht getrennt) |
+
+Dazu zwei Einordnungen: Was trägt, trägt bisher im **Querschnitt** und auf der **Meide- und Ausstiegsseite** (B1, B4, ATR, B3) — als
+**Schadensbegrenzung, nicht als Rendite-Vorsprung** (§19.1); im Einstiegszeitpunkt hat nichts nach Messnorm gehalten. Und Literatur
+verliert außerhalb der Stichprobe: bei US-Aktien im Mittel rund ein Viertel, nach der Veröffentlichung gut die Hälfte (McLean/Pontiff 2016;
+Aktien, nicht Krypto) — ein Teil des Scheiterns war **erwartbar**, ein völliges Verschwinden erklärt das aber nicht.
+
+*Was davon schon abgesichert ist — „erst bauen, wenn es Sinn ergibt“ steht großteils schon fest:*
+
+| Art | Absicherung |
+|---|---|
+| 1 | Niveau-Freigabe brutto (E-262); Simulation samt Kontozeile und Kosten vor jeder Freischaltung (Pflichtablauf Schritt 19, E-262); Vorlage zur Freischaltung (E-261, E-262) und dein Ja vor jedem Bau (E-141) |
+| 2 | Selbsttest mit Auflösungskurve vor dem ersten Blick, „blind“ bei Fundquote unter 80 % (E-257); Messnorm mit Trennschärfe für jede Zelle (E-223), Ereignisse nach E-242 |
+| 3 | **nur teilweise:** Wahl auf einem Fenster, einmal **ungesehen** bestätigt (E-257); im Betrieb Bewährung mit Erwartungsband, Stoppkriterium, Zwischenbilanz Mitte 2027 (E-200 B); neue Regeln verblindet entwickelt (E-200 A). Einen Regime-Schutz im Urteil gibt es **nicht** (MA5b nicht beschlossen, E-257) |
+| 4 | Formenprobe 1–3 im Selbsttest, Maßstab-Register; B1–B7 nur noch für die Gültigkeit alter Befunde (E-257) |
+| 5 | Niveau-Freigabe über den **ganzen** Handel samt Stop, Ziel, Haltedauer und Ausstieg (E-262; Haltedauer aus dem Ausstieg der Regel, E-225) |
+
+*Was das für die vorhandenen Kandidaten heißt — ehrlich:*
+- **Hebel Long:** der stärkste vorhandene Kandidat ist **REGEL0** (rsi-Ersteintritt mit 48 h Ruhe). Er ist **gesehen**, er gehört zu **R**,
+  nach der neuen Bauregel zeigt er auf einem Lauf **keinen Vorsprung** (E-258, Lesart), sein Vorteil liegt unter der Auflösung des Kerns,
+  und eine Neumessung bräuchte die Öffnung von E-156 (E-170 F-C). Durch die neue Kette käme er sehr wahrscheinlich **nicht**.
+- **Hebel Short:** kein Kandidat — der umgedrehte Kern trug nicht (2.696, E-253).
+- **Spot Kern:** die Hinweise werden nach dem Ereignis-Maßstab gemessen; unabhängige Fälle bringt erst die Prüfzeit (E-242).
+- ⚠️ **Daraus folgt der Kern deiner Sorge:** mit dem, was wir **haben**, wird die neue Kette sehr wahrscheinlich **nein** sagen. Eine
+  tragende Komponente kann nur aus **neuen** Kandidaten kommen — neue Information (für Hebel-Einstiege ohnehin Pflicht, E-156, E-170 F-C),
+  verblindet entwickelt (E-200 A), einmal gemessen, dann Bewährung (E-200 B). Das ist Forschung mit **offenem Ausgang**; was gilt, wenn
+  nichts trägt, legt **H** fest (E-197: das Mindestziel Dashboard mit Mail bleibt).
+
+---
+
+#### 29 a — Wie reiht K die neuen Kandidaten?
+
+E-216 legt für K nur *„Rang und Auswahl aus dem Ideenkatalog“* fest, kein Kriterium; der Katalog führt je Idee meine **Aussicht**
+(§20.5: *„Keine Idee hat eine belegte gute Aussicht“*).
+
+- **ZL1 — nach Ziel-Lücken, innerhalb jeder Lücke neue Information und Kombination zuerst** — *Empfehlung.*
+  - K reiht nach den **Zellen mit Ziel „Signal“**, für die kein Kandidat die ganze Kette bestanden hat — heute alle: Hebel Long, Hebel
+    Short, Spot Kern (E-244, E-247, E-251); Spot Alt, sobald seine Zeile im Bündel N steht.
+  - Innerhalb einer Zelle Vorrang für **neue Information** (unabhängig von den ausgereizten Kurs- und Volumenmerkmalen) und
+    **Kombination** (deine Vorgabe 27.09.: *„Das System basiert grundsätzlich darauf, dass ein Beitrag selbst schwach ist, aber in Kombination der Effekt stärker ist.“*); verblindet entwickelt (E-200 A).
+  - Höchstens **zwei** Vorhaben gleichzeitig (§20.6, Bedarf 5).
+  *Wirkung:* K richtet sich nach dem Ziel — Signale je Zelle — statt nach meiner Einschätzung; die Suche geht dorthin, wo nach der eigenen
+  Ursachenanalyse der Engpass liegt (Information über das Asset, §5.1).
+  *Nachteil:* alle Signal-Zellen sind Lücken — die Reihung **zwischen** den Zellen bleibt offen (Vorschlag: Hebel Long zuerst, E-169:
+  Spot wird erst umgesetzt, wenn der Hebel trägt); neue Informationsquellen sind wenige und brauchen teils Monate Sammlung; die
+  Marktlage-Ideen aus M tragen den Vermerk F-B und sind beim Hebel nur Information (E-170 F-B) — sie hängen an **F**; offener Ausgang.
+- **ZL2 — erst ein Durchstich mit REGEL0**, ob die Kette überhaupt *ja* sagen kann. *Wirkung:* testet die Kette an echten Daten.
+  *Nachteil:* sehr wahrscheinlich *nein* (siehe oben), damit wenig Erkenntnis; das ist **R**; braucht die Öffnung von E-156; das ungesehene
+  Fenster aus E-257 gibt es nur in der Prüfzeit — es würde den einen Bestätigungstest verbrauchen.
+- **ZL3 — neue Information zuerst, unabhängig von den Zellen** (Marktlage je Asset aus M, Börsen-Ereignisse F2). *Wirkung:* setzt direkt am
+  Engpass an. *Nachteil:* nicht am Ziel ausgerichtet; Marktlage-Ideen hängen an F.
+- **ZL4 — nach der Bilanz der Seite** (dort suchen, wo bisher etwas trug). *Nachteil:* die Register haben kein Feld „Seite“ — die Zählung wäre
+  eine Zuordnung von Hand; die Messnorm war für den Querschnitt geeicht; was trägt, ist Schadensbegrenzung — ein Rückzug darauf
+  widerspricht deiner Vorgabe, den Vorsprung auszubauen.
+- **ZL0 — K ohne Regel.** *Nachteil:* die Reihung bleibt meine Einschätzung.
+
+**Entschieden 15.12. — ZL1** (Nutzer: *„ZL1 Ziel-Lücken“*) → **E-264**.
+
+*Empfehlung 29 a:* **ZL1.** Sie richtet K auf das Ziel aus und auf das, was nach unserer eigenen Analyse fehlt — neue Information. Sie
+verspricht kein Ergebnis; das kann ehrlich niemand. **Heute: nichts** — keine Messung in P2 (E-216); K kommt am Ende von P2.
+
+*Berührt:* E-156 · E-169 · E-170 F-C · E-197 · E-198 · E-200 · E-216 (K, H) · E-223 · E-244/E-247/E-251 · E-257 · E-258 · E-262 · E-263 ·
+R · F · Regel 3.
+
+---
+
+*Folgefragen nach 29 a (kurz, noch nicht zur Entscheidung):*
+- **29 b — Machbarkeitszeile im Katalog:** für Hebel-Regeln ist die Vorab-Prüfung Pflicht (E-257, Schritt 25), für jede Zelle gilt die
+  Messnorm (E-223). Offen ist nur, ob Katalog-Ideen **vor** der Vorabfestlegung eine kurze Zeile bekommen (Relevanzgröße, erwartete
+  Auflösung, Regime-Abdeckung, Prüfdaten). Vermutlich klein.
+- **29 c — Kosten vor dem Bau:** heute sind die Kosten Pflichtauskunft, entschieden wird bei der Freischaltung durch dich (E-262, E-141).
+  Offen ist, ob eine Regel, die netto Geld verliert, **automatisch** nicht gebaut wird (feste Sperre) — das käme in der Wirkung dem
+  abgewählten NF4 nahe, nur an späterer Stelle (Erfolgsmessung und Positionsführung, nicht Bewertung). Lösungsweg dazu: eine andere
+  Kostenbasis (2.690 L1, vertagt).
+
+*Gegenprüfung (dreimal, unabhängig):* Runde 1 (Fakten und Konzept getrennt) — der erste Entwurf (ein Tor mit drei Fragen vor jeder Messung)
+hätte nur gefiltert, die Auflösungsprüfung ist für Hebel-Regeln schon Pflicht (Schritt 17/25, E-257), die häufigste Fehlerart fehlte,
+„Positivkontrolle“ ist im Projekt anders belegt, 0,62 Pp war Vorsprung je Handel (nicht Quote; berichtigt in E-262 und §27.27). Runde 2 — die
+Lenkung nach vier Achsen stützte sich auf einen falsch gelesenen Beleg (48 h Ruhe ist ein Filter, kein Horizont), widersprach der Einordnung
+vom 30.09. (Kosten nie in die Beitragsauswahl), las Regel 3 zu weit und war nicht zählbar. Runde 3 — der Durchstich-Kandidat war falsch
+zusammengesetzt (2.692 „beide oben“ ist ema + volumenschub), der stärkste ist REGEL0 und damit R, E-156, E-258; Absicherungstabelle
+berichtigt (Art 3 nur teilweise, Art 5 über E-262; Ja vor dem Bau E-141). Alles eingearbeitet.
+
+#### 29 b — Machbarkeitszeile: was vor der Messung einer neuen Idee feststehen muss (Vorlage 15.12.2026, zweimal gegengeprüft; entschieden 16.12.: MZ3b → E-265)
+
+**Die Frage:** Soll eine Idee, die nach unserer Norm sicher **kein Urteil** liefern kann, gar nicht erst gemessen werden — und gilt das
+auch, wenn sie nur **zu ungenau** wäre, um einen Effekt der gesuchten Größe zu sehen?
+
+*Was es schon gibt:*
+- Unter **20 Blöcken** gibt die Messnorm keinen Befund. Bei einer 24-h-Regel ist ein Block 15 Tage; 20 Blöcke sind also rund 300 Tage
+  **mit Fällen** (Messnorm).
+- Vor dem Selbsttest ist eine **Vorprüfung** Pflicht, ihr Inhalt ist nicht festgelegt. „Blind“ heißt: Fundquote unter 80 % bei der
+  vorab festgelegten relevanten Größe (E-257, Pflichtablauf Schritt 25).
+- Datenquellen mit NB-Nachweis vor jedem Bau (Vorgabe 07.10.).
+- Der Katalog führt keine Spalte für Fallzahl, Blöcke oder Auflösung (E-198).
+
+*Ehrlich vorweg:* das findet nichts. Es verhindert Vorhaben, die nach unserer eigenen Norm leer ausgehen müssen. Gerade der Kern zeigt,
+dass genug Blöcke nicht reichen: er hat sie (E-145), sieht einen REGEL0-großen Effekt aber trotzdem nicht sicher (§27.29, Art 2).
+Neue Information hat oft wenig Historie — viele Ideen werden als „noch nicht messbar“ dastehen.
+
+*Die Zeile (Inhalt der Vorprüfung, nur Zahlen, nie ein Regelergebnis):*
+1. **Blöcke** je Urteilsfenster und Menge (Kern, gepoolt), beide Zählweisen (Tage mit Fällen, Kalenderblöcke mit Fall), bis der Bau
+   nach E-257 die Zählung für Regeln in der Zeit festlegt.
+2. Verteilung der Fälle in **relativer Zeit** und je **Marktlage als verblindete Kennung** (Regime-Abdeckung) — Jahre und Halbjahre
+   erst in der Messung (E-257, E-200 A).
+3. Fälle der Prüfzeit nur **hochgerechnet** aus der Rate vor dem 01.12. (E-200).
+4. **Ausstieg** festgelegt, bei Einstiegsregeln (E-225); sonst „entfällt“.
+5. **Daten** kostenfrei, Bedingungen geprüft, am NB vorhanden oder anbindbar.
+6. Grobe **Auflösung** aus Blockzahl und Streuung der Zielgröße, ohne Regelergebnis (Muster E-145): *„sieht sicher erst ab X“*.
+
+*Wann:* in **K** nur aus der Datenlage der Quelle (Tage mit Daten, Zahl der Termine), ohne eine Regel laufen zu lassen — Blockzahl als
+Voranalyse wie bei R (E-216), der Katalog bleibt ohne Blick in die Ergebnisse (E-198). Die Fälle einer Regel erst nach ihrer
+verblindeten Entwicklung, nur als Zahlen, keine Listen mit Datum (Muster E-258).
+
+**Möglichkeiten:**
+
+- **MZ3b — Stopp bei zu wenig Blöcken oder klar zu grober Auflösung** — *Empfehlung.*
+  Nicht gemessen wird, wenn (1) unter 20 Blöcken liegt **oder** (6) mindestens **doppelt so groß** ist wie die relevante Größe.
+  Dazwischen wird gemessen, mit Hinweis *„knapp auflösbar“*. Die Idee fällt nicht: sie wird registriert als *„ungemessen — nicht
+  auflösbar bis …“* mit Auslöser und **Lösungsweg** (Zusammenlegen über Assets oder Klassen, andere Märkte, Ereignis-Stufe, längere
+  Sammlung — neue Fälle ab 01.12. dienen nur dem einen Bestätigungstest). Für Zellen mit Ereignis-Maßstab (Spot Kern, E-242) ist alles
+  nur Auskunft.
+  *Wirkung:* fängt beide bekannten Leerläufe vor der Messung ab — „kein Befund“ und „zu klein, um gesehen zu werden“. Beides sind nur
+  **vorgezogene** bestehende Regeln (20 Blöcke, Schritt 25). Ein Fehlstopp kostet Zeit, keine Idee.
+  *Nachteil:* die grobe Auflösung ist eine Schätzung. Der Faktor 2 ist vorläufig und wird im Bau geeicht am Abstand zwischen Schätzung und
+  Selbsttest (Kern: geplant 0,62 Pp, im Selbsttest des Vorläufers L-2 1,0 Pp — dieser war nach §27.24 kein sauberer, die
+  Richtung aber: die Schätzung war eher zu optimistisch). Die Sperre bei (1) wirkt erst, wenn die
+  Blockzählung feststeht.
+- **MZ1 — Stopp nur bei zu wenig Blöcken**, die Auflösung als Auskunft. *Wirkung:* nur die harte Norm entscheidet, keine Schätzung.
+  *Nachteil:* eine Idee wie der Kern mit genug Blöcken, aber zu grober Auflösung läuft trotzdem in eine tagelange Messung mit
+  vorhersehbar „blind“.
+- **MZ2 — Zeile nur als Auskunft.** *Wirkung:* volle Sicht, keine neue Regel. *Nachteil:* auch eine Idee mit 8 Blöcken wird gemessen.
+- **MZ4 — erwartete Wirkung als Schwelle** („nur messen, wenn X % zu erwarten“). *Wirkung:* filtert am schärfsten. *Nachteil:* eine
+  **Bewertung** vor dem Datenblick, gefärbt durch mein Vorwissen (E-200 A).
+- **MZ0 — keine Zeile.** *Wirkung:* nichts Neues. *Nachteil:* der Mangel zeigt sich erst nach Vorabfestlegung und Selbsttest.
+
+**Entschieden 16.12. — MZ3b** (Nutzer: *„MZ3b beide Stopps“*) → **E-265**. ⚠️ *Berichtigt nach der Gegenprüfung von E-265:* am Kern greift Stopp (6) **nicht** (Faktor ≈ 1,1–1,8 < 2) — er wäre
+„knapp auflösbar“ und würde gemessen; „fängt beide Leerläufe ab“ gilt nur für **klar** zu grobe Fälle. Verhältnis zu E-174: die Zeile ist ein
+ergebnisfreier Teil vor der Vorprüfung, E-174 bleibt.
+
+*Empfehlung 29 b:* **MZ3b** — beide Stopps sind bestehende Regeln, nur früher angewandt; nichts fällt, alles bekommt einen Lösungsweg.
+**Heute nichts** außer der Regel.
+
+*Berührt:* E-145 · E-198 · E-200 · E-216 · E-225 · E-242 · E-257 · E-258 · E-264 · Messnorm · Pflichtablauf Schritt 25.
+
+*Gegenprüfung (zweimal):* Blockzählung für Regeln in der Zeit offen — beide Zählweisen · Sperre hätte Ereignis-Zellen getroffen — dort
+Auskunft · Jahre/Halbjahre und Prüfzeit-Fälle hätten E-200 verletzt — relative Zeit, Hochrechnung · Zählen in K nur aus der Datenlage
+(E-198, E-200 A) · „blind“ ist nicht „kein Befund“ · MZ3 war unfair dargestellt — als MZ3b mit Spielraum zur Empfehlung geworden ·
+„anderes Messfenster“ als Lösungsweg gestrichen (beim Hebel bleibt der Block 15 T bis H = 5 T, und E-225 verbietet die Suche nach dem
+Blick) · Regime-Abdeckung als verblindete Kennung ergänzt.
+
+#### 29 c — Kosten vor der Mail: was mit einer Hebel-Regel geschieht, die brutto trägt, aber nach Kosten je Handel verliert (Vorlage 16.12.2026, zweimal gegengeprüft; entschieden 16.12.: KB0 → E-266)
+
+**Die Frage:** Eine Hebel-Regel hat das Urteil (E-257) und die Freigabe brutto (E-262) bestanden. Nach den echten Bitpanda-Kosten bleibt
+je Handel aber **nichts** übrig. Geht dann eine Signal-Mail hinaus — oder nicht?
+
+*Was schon feststeht:*
+- Die Bewertung ist neutral; Kosten gehören nur in Erfolgsmessung und Positionsführung (Einordnung 30.09., 2.690). Dein Wortlaut dazu:
+  *„die Börse ist kein Thema, erst mit Eröffnen des Trades und der Positionsführung wird es eines“* (30.09.).
+- Netto als **Freigabe** (NF4) und das Konto mit Hebel als Freigabe (NF1k) sind abgewählt (E-262); die Kosten stehen als eigene,
+  nachgelagerte Zeile in der Pflichtauskunft; vor jeder Verwendung im Betrieb läuft die Simulation auf ungesehenen Monaten (Pflichtablauf
+  Schritt 19); vor jedem Bau gibst du dein Ja (E-141).
+- ⚠️ **Offen benannt:** jede Sperre nach Kosten kommt in der **Wirkung** dem abgewählten NF4 nahe. Der Unterschied: das **Signal** bleibt
+  brutto bewertet und freigegeben (Ebene B); die Kosten entscheiden nur, ob **gehandelt** wird — also an der Stelle, die du am 30.09.
+  genannt hast.
+
+*Warum die Frage nicht theoretisch ist:* beim rsi-Ersteintritt auf allen Assets (2.690) schlug das Signal den Zufall klar, der Vorteil je
+Handel lag 2025–26 aber bei +0,12 bis +0,33 % gegen 0,48 % Kosten eines Tageshandels — das Hebelkonto verlor in 4 von 4 Mengen. Weniger
+Hebel verkleinert den Verlust, dreht aber das Vorzeichen nicht (Lesart aus 2.690; dort lag auch Spot ohne Hebel nur um null). 2024 lag
+derselbe Vorteil bei +0,95 % — das Niveau hängt am Marktfenster.
+
+*Das Kriterium (für jede Möglichkeit mit Sperre gleich):* **netto je Handel ohne Hebel** — mittleres Ergebnis je Handel in % des
+Positionswerts, brutto, **minus** die Kosten je Handel bei Bitpanda (0,30 % + 0,18 % je Tag Haltedauer, 2.679); auf dem **ungesehenen**
+Fenster und **denselben Handeln** wie Urteil und Freigabe (E-257, E-262), Kern und gepoolt je für sich (E-247, E-250). Es hängt nicht an der
+Hebelstufe (anders als ein Konto). Hebel Short: gilt erst, wenn Short bei Bitpanda handelbar ist; bis dahin regelt E-252 (keine Mail).
+
+**Möglichkeiten:**
+
+- **KB1 — netto je Handel nicht über null: keine Mail, aber mitschreiben** — *Empfehlung.*
+  Die Regel wird mitgeschrieben (Protokoll, Anzeige auf Statusseite und Dashboard **auf Abruf**, wie Hebel Short nach E-252), registriert
+  als *„trägt brutto, bei Bitpanda netto nicht nutzbar“*, mit **Lösungsweg** (andere Kostenbasis, 2.690 L1, Phase 4/5 · längeres Halten ohne
+  Hebel als eigene Regel, L3 · ein zweiter tragender Beitrag in Kombination, L4) und **Auslöser** für die Wiedervorlage (Kostenbasis ändert
+  sich, oder der monatliche Bewährungsstand nach E-200 B zeigt netto je Handel über null → Vorlage an dich). Die Zelle bleibt **Ziel-Lücke**
+  im Sinne von E-264, mit Vermerk „brutto erreicht“.
+  *Wirkung:* keine Handlung, die nach Kosten im Prüffenster Geld verlor; das Gefundene bleibt erhalten und zuschaltbar.
+  *Nachteil:* nähert sich NF4 in der Wirkung (siehe oben); es ist ein Wert aus der Vergangenheit — in einer besseren Marktphase sperrt KB1
+  mit, bis der Auslöser greift; ohne Mail gibt es keine echten Handel in EUR als zweite Bewährungsgröße, nur die mitgeschriebene.
+- **KB4 — Mail mit Kostenzeile**, du entscheidest je Handel. *Wirkung:* nichts wird automatisch zurückgehalten. *Nachteil:* eine Mail, deren
+  Handlung im Schnitt Geld verlor — ähnelt den nicht gewählten Formen „Signal mit Vorbehalt“ (NF1s, E-262) und „Mail mit Vorbehalt“
+  (CS2, E-252).
+- **KB2 — harte Sperre:** gar nicht gebaut, nur registriert mit Lösungsweg. *Wirkung:* kein Bauaufwand. *Nachteil:* keine Betriebsdaten;
+  ändert sich die Kostenbasis, beginnt der Bau von vorn.
+- **KB3 — Sperre mit Band:** netto auch am unteren Rand des Bands über null. *Wirkung:* am strengsten. *Nachteil:* strenger als die Freigabe
+  selbst (dort Punktwert, die Band-Form NF1b ist abgewählt) — Kosten würden schärfer urteilen als die Bewertung.
+- **KB5 — freischalten ohne Hebel.** *Nachteil:* das ist eine andere Regel in einer anderen Zelle (Spot), mit eigener Messung — gehört in
+  den Lösungsweg (L3), nicht in diese Frage.
+- **KB0 — wie heute:** die Kostenzeile steht in der Vorlage zur Freischaltung, du entscheidest je Regel. *Wirkung:* keine neue Regel; weil
+  du jede Freischaltung ohnehin bestätigst, ist der Unterschied zu KB1 im Alltag klein. *Nachteil:* keine feste Linie; was mit einer nicht
+  freigeschalteten Regel geschieht (mitschreiben, Lösungsweg, Wiedervorlage), bleibt ungeregelt.
+
+**Entschieden 16.12. — KB0**, abweichend von der Empfehlung (Nutzer: *„denke eher KB0 - hierfür brauchen wir einen validen einstieg, das
+liefert Regel0 aktuell nicht.“*) → **E-266**. Damit ist §27.29 abgeschlossen.
+
+*Empfehlung 29 c:* **KB1** — das Signal bleibt brutto bewertet, die Kosten entscheiden nur über die Handlung, und nichts geht verloren:
+mitgeschrieben, mit Lösungsweg und Wiedervorlage. **Heute nichts**; gilt ab der ersten Freischaltung in P3.
+
+*Geltungsbereich:* Hebel Long (Short erst, wenn handelbar). Eine Entscheidung zu Spot-Kosten gibt es nicht (Regel 2; Nutzer 25.10., Nachtrag zu E-146; Lesart in E-242: Gebühren nachgelagert);
+sie wäre im Bündel N mit der Zeile Spot Alt zu stellen.
+
+*Berührt:* E-141 · E-200 B · E-243 · E-247 · E-250 · E-252 · E-257 · E-262 (NF1b, NF1k, NF1s, NF4) · E-264 · E-265 · 2.598 · 2.679 · 2.690 ·
+Einordnung 30.09. · Pflichtablauf Schritt 19.
+
+*Gegenprüfung (zweimal):* Kriterium vom Konto mit Hebel (= abgewähltes NF1k netto) auf **netto je Handel ohne Hebel** umgestellt und
+vollständig definiert (Fenster, Kosten, Mengen, Short) · Nähe zu NF4 offen benannt, 30.09. wörtlich als Beleg · „weniger Hebel hilft nicht“
+als Lesart eingeschränkt · „sicher Geld kostet“ gestrichen (Niveau hängt am Fenster) · KB4 und KB5 ergänzt · Zielerreichung, Bewährung und
+Wiedervorlage geklärt · KB3 und KB0 fair dargestellt · E-252 „auf Abruf“ · Ja vor dem Bau nur E-141 · Titel „vor der Mail“.
