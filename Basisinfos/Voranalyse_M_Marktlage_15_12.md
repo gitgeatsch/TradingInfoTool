@@ -175,3 +175,232 @@ Makro-Pfade; es fehlten genau die **Kursreihen**, die für die Empfindlichkeit j
     ehrlicher Fallzahl, beschreibend (E-216), Daten vor dem 01.12. (E-200).
 
   Bestehende Bausteine: Empfindlichkeit je Asset K29/K40/K42 (§1), E-135 (T1–T4, z. B. Kopplung BTC–Nasdaq).
+
+## 4. Schritt 2 — Lage heute je Region und global, mit Wirkungsbild (16.12.2026)
+
+*Beschreibend, keine Messung (E-216), keine Anlageberatung.* Die Angaben stammen aus einer Web-Recherche am 16.12. in vier getrennten
+Durchgängen (USA · Europa · Asien/Schwellenländer · Global/Krypto). Viele Quellen sind Sekundärquellen. ⚠ markiert Unbelegtes oder
+Widersprüche. Die Quellenlisten liegen in den Durchgangsberichten (Arbeitsstand 16.12.); unten ist je Punkt die Hauptquelle genannt.
+Die Fallzahl der Episoden ist klein (je Mechanismus 1–4): das sind **Anschauung, kein Beleg**.
+
+### 4.1 Datenabdeckung je Region (Code und Daten, nur gelesen)
+
+- **Kernbefund:** Am NB läuft außer den USA **keine Region**.
+  - Fremde Leitzinsen und M2 sind seit 17.10. eingefroren (alte Kette).
+  - EZB- und BoJ-Bilanz sowie EUR/USD und USD/JPY gibt es nur am Desktop (`p74_fred.csv`, bis 10/2026).
+  - Für Großbritannien, die Schweiz und China (außer LPR und M2) gibt es nichts.
+- **Kursseite je Region:** am Desktop gut belegt (`messdaten` bis 03.09.). Es fehlen ein China-Index, ein Index für GB/CH und Währungsreihen.
+- **USA:** am NB laufend mit Historie (Leitzins, Nettoliquidität, CPI) oder nur als Tagesstand (DGS2, Dollar, Renditen, Kredit, VIX).
+  `macro_snapshot`, SPY, ^NDX und GC=F stehen seit 27.11. still.
+- **Mit kostenfreien Quellen schließbar** (nur benannt, nicht abgerufen; robots.txt und Bedingungen vor jedem automatischen Abruf):
+  - **FRED** (Schlüssel am NB vorhanden; am Desktop unklar, §1.4 Nr. 5):
+    - USA: SOFR, WRESBAL, T10YIE, UNRATE, PAYEMS, ICSA, INDPRO, STLFSI4;
+    - Eurozone: ECBASSETSW, €STR, DEXUSEU;
+    - Japan: JPNASSETS, DEXJPUS;
+    - GB: SONIA, DEXUSUK;
+    - Schweiz: DEXSZUS;
+    - China: DEXCHUS;
+    - Dollar gegen Schwellenländer: DTWEXEMEGS;
+    - 10-J-Renditen DE/JP/GB/CH als OECD-Kopien (⚠ viele OECD-/IMF-Kopien bei FRED sind eingestellt; je Reihe prüfen).
+  - **Weitere Datenportale:** ECB Data Portal (schon im Code) · BoJ Time-Series · BIS Data Portal (Leitzinsen von rund 40 Notenbanken) ·
+    BoE IADB · SNB-Datenportal · Eurostat · IMF.
+  - **Global:** NY Fed GSCPI, Geopolitical-Risk-Index, Unsicherheitsindizes (Wirtschaftspolitik, Handelspolitik), CPB World Trade Monitor,
+    CFTC-COT für Öl (Code vorhanden, NB-Job fehlt).
+  - **Nicht frei oder unklar:** Fed-Funds-Futures (Zinserwartung), MOVE/VSTOXX außerhalb von Yahoo (ROT), China-Primärquellen.
+- **Offen** (aus §1): Gilt die Einstufung Yahoo ROT auch für die vorhandene Desktop-Historie? Sammelt das NB `ereignis`?
+
+### 4.2 USA
+
+- **Fed:** am **09.12.2026 um 25 Bp auf 4,00–4,25 % erhöht** (12:0), die zweite Erhöhung 2026 nach September; Vorsitz Warsh, gegen öffentlichen
+  Druck des Präsidenten auf Senkungen (federalreserve.gov 09.12.).
+  - Dot-Plot: Median Ende 2027 bei 4,6 % (4,625), also etwa zwei weitere Erhöhungen; ⚠ wie viele Teilnehmer drei sehen (8 oder 9), ist uneinheitlich.
+  - Markt: rund 83–85 % Wahrscheinlichkeit für eine Erhöhung im Januar.
+  - Bilanz 6,74 Bio. USD, seit November flach. Die Reservekäufe ruhen seit 14.08.; ⚠ der Stand im Dezember ist offen.
+- **Wirtschaft:**
+  - CPI November 3,7 %, Kern 2,9 %.
+  - Arbeitsmarkt November −6.000 Stellen, Revisionen −78.000; die Arbeitslosenquote fiel auf 4,0 %, aber nur durch einen Rückgang der
+    Erwerbsbeteiligung.
+  - BIP Q3 +4,3 % annualisiert.
+- **Anleihen und Dollar:** 2 J rund 4,8 %, 10 J rund 4,9 % (Anfang Dezember kurz über 5 %); der Abstand 2/10 J beträgt nur 13 Bp. Dollar
+  sieben Wochen in Folge stärker, Broad Index 125,2 (FRED 11.12.).
+- **Politik:**
+  - Midterms 03.11.: Die Demokraten haben beide Kammern gewonnen, die Regierung ist geteilt.
+  - Shutdown am 11.12. abgewendet, Übergangshaushalt bis 19.03.2027.
+  - Zölle: IEEPA-Zölle im Februar gekippt, Ersatzzölle nach Section 122/301, ⚠ teils gerichtlich angegriffen.
+- **Aktien:** S&P 500 Rekord am 06.10. bei 7.819; tiefster Schluss am 20.11. bei −11,6 %; am 14.12. rund −10,7 %. Nasdaq-100 am 20.11.
+  bei −19,8 %. VIX am 20.11. 35,9, am 10.12. rund 26. Ursache: Zweifel an KI-Investitionen und Straffung in die Abschwächung hinein.
+  ⚠ Kreditspreads und Bankenstress im Dezember sind nicht belegt.
+- **Deine Lageangabe geprüft:**
+  - *„Zinsen Fed wurden erhöht und weitere sind möglich“*: **stimmt**.
+  - *„Aktienmarkt bricht gerade ein“*: **teilweise**. Es ist eine Korrektur von rund 10–12 % (S&P) bzw. 15–20 % (Nasdaq), kein
+    Bärenmarkt von −20 % beim S&P.
+
+### 4.3 Eurozone, Großbritannien, Schweiz
+
+- **Lage:** Seit dem Iran-Krieg (ab 28.02.2026) wirkt ein **Energieschock**; Brent lag im Oktober im Schnitt bei 108 $ (BoE).
+- **Notenbanken:**
+  - **EZB:** Einlagesatz 2,50 % nach Erhöhungen im Juni und am 10.09.; für **17.12.** wird +25 Bp auf 2,75 % erwartet. Lagarde geht,
+    ab Februar 2027 folgt Hernández de Cos.
+  - **BoE:** auf 4,00 % erhöht (Sitzung 04./05.11., verkündet 05.11.; ⚠ Abstimmung 8:1 oder 9:0 je Quelle), die erste Erhöhung seit 2023; Entscheid am 17.12.
+  - **SNB:** 0 % (10.12.), „wachsamer“, bereit zu Devisenmarkt-Eingriffen.
+- **Wirtschaft:**
+  - Eurozone: Inflation November 3,7 % (Schnellschätzung, endgültig am 17.12.), Kern 2,4 %, Energie +18 %; BIP Q3 +0,4 %.
+  - Länder in Q3: Deutschland +0,1 % (Beschäftigung −222.000), Frankreich leicht negativ, Italien 0. Das ist **Stagnation**, keine technische
+    Rezession.
+  - UK: Inflation 3,6 %.
+- **Anleihen, Währung, Fiskal:**
+  - Bund 10 J rund 3,1 %. Abstand Italien–Bund rund 102 Bp; Abstand Frankreich–Bund 132 Bp, im Oktober Hoch bei rund 175 Bp.
+  - EUR/USD 1,0745, −8,5 % in 12 Monaten; der Franken ist als sicherer Hafen schwach.
+  - Deutschland: Haushalt 2027 mit Verteidigung 110 Mrd. €, Neuverschuldung rund 210 Mrd. €.
+  - Frankreich: Defizit 5,4–5,5 %, keine Mehrheit der Regierung.
+- **Aktien:** Stoxx 600 vier Tage in Folge schwächer (15.12.), Banken −2,5 %; FTSE 100 noch am 07.12. auf Rekord. Ein Rückgang, kein Crash.
+- **MiCA:** Die Übergangsfrist endete am 01.07.2026 ohne Verlängerung; USDT ist laut einer Sekundärquelle nicht zugelassen.
+
+### 4.4 Japan, China, Schwellenländer
+
+- **Japan:**
+  - **BoJ** 1,25 % (Erhöhung im September, ⚠ Tag 18.09. nur aus Sekundärquelle); für **17./18.12.** wird +25 Bp auf **1,5 %** erwartet, das wäre der höchste Stand seit 31 Jahren.
+  - Rendite JGB 10 J 2,56 %, ein 7-Monats-Tief (⚠ nur eine Quelle, TE; kurz vor einer erwarteten Erhöhung auffällig).
+  - **USD/JPY rund 161–162** (161,2 am 11.12., 160,8 am 14.12., 162,1 laut TE 16.12.), der schwächste Yen seit Juli; im Juli/August gab es Interventionen.
+  - Der **Zinsabstand zu den USA ist gewachsen** (Fed 4,00–4,25 % gegen BoJ 1,25 %). Ob Carry-Positionen gewachsen sind, ist
+    offen: ⚠ Positionierungsdaten nicht gefunden.
+  - Fiskal expansiv (Regierung Takaichi). Nikkei rund 58.000, im Herbst 63–66 Tsd.
+- **China:**
+  - PBoC: LPR 3,0/3,5 % seit 18 Monaten unverändert, „locker, aber keine Eile“.
+  - BIP Q3 4,5 %, im November schwächer. CPI +0,6 %, **PPI +5,3 %** (⚠ Ursache nicht geprüft).
+  - Immobilien: Neubaupreise im 41. Monat in Folge rückläufig.
+  - Kredit (TSF) +7,0 %, **Kreditimpuls schwächer**.
+  - Die Wirtschaftsarbeitskonferenz (11.12.) beschloss für 2027 eine „proaktivere“ Fiskalpolitik und eine lockere Geldpolitik.
+  - Yuan über ein Jahr +4,5 %. Hang Seng auf 19-Monats-Tief (−13,8 % über ein Jahr). Handelswaffenruhe mit den USA, Verlängerung über den
+    10.01.2027 von Trump angekündigt. Krypto-Verbot auf dem Festland, Stablecoin-Lizenzen in Hongkong.
+- **Schwellenländer:**
+  - IIF: Zuflüsse 2026 rund 1,66 Bio. USD; als Risiken nennt es eine KI-Korrektur und weitere Fed-Erhöhungen.
+  - Notenbanken: **Indien +50 Bp auf 6,0 %** (04.12.); Brasilien 13,75 %; Türkei 36 %.
+  - Der Won ist schwach, Ausländer verkaufen Aktien in Korea.
+
+### 4.5 Global und Krypto
+
+- **Liquidität:** Die Fed strafft (Zins), ihre Bilanz ist flach. EZB, BoE und BoJ bauen ihre Bilanzen ab (⚠ das ist ein **Ausblick vom
+  Januar 2026**, −1 bis −1,2 Bio. USD, kein Dezember-Stand). Die **Richtung ist straffend**. ⚠ Globale M2 und die Summe der Notenbankbilanzen sind für Dezember als Zahl nicht belegt.
+- **Dollar:** 20-Monats-Hoch.
+- **Energie:** Brent widersprüchlich: 101 $ Spot (EIA 08.12.) gegen unter 85 $ Termin (11.12.) ⚠. Gasöl fast −40 % seit September.
+- **Gold:** 3.666 $ (14.12.), Rekord 5.589 $ am 28.01.2026, also **rund −34 %**; seit Jahresbeginn **fallend**. Silber rund 42 $ (im Januar über 100 $).
+- **Geopolitik:** Iran-Krieg 2026 mit zweimaliger Sperre der Straße von Hormus im April und Interimsabkommen im Juni; im Dezember weiter Angriffe
+  auf Tanker.
+- **Stablecoins:** 283 Mrd. USD, −11 % seit dem Hoch im Mai, zuletzt stabil.
+- **Krypto am 16.12. (CoinGecko):**
+  - **BTC 44.249 USD**, ATH rund 126.200 USD am 06.10.2025, also **−65 %**. Tief 40.700–41.300 USD am 05.–08.12. (rund **−68 %**). Der
+    Bärenmarkt läuft seit dem ATH 436 Tage (Quelle: „rund 425“), nach Quelle der längste bisher.
+  - ETH 1.378 USD, SOL 55 USD. BTC-Dominanz 53 %. Am 05.12. erreichten 21 der Top 100 an einem Tag ein Allzeittief.
+  - ⚠ Die Gegenprüfung fand 46.900 USD am 14.12. (Fortune), andere Quellen 47–48 Tsd.; der Kurs schwankt stark (Rückprall über 51 Tsd. am 09.12., wieder
+    abgegeben).
+- **Kapitulationszeichen auf Rekordwerten** (laut K33 Research, Sekundärquelle via FXStreet, 09.12.; nicht zu verwechseln mit den
+  Katalognummern K29/K40):
+  - realisierter Verlust 23,6 Mrd. USD an einem Tag (2022: 15,5 Mrd.);
+  - 61 % des Angebots im Verlust;
+  - 39 % unter dem 200-Wochen-Schnitt;
+  - Fear & Greed seit zehn Tagen bei 5–7;
+  - ETF-Abflüsse auf Rekord, danach wieder Zuflüsse;
+  - Miner-Erlös (Hashprice) auf Rekordtief.
+- **Deine Lageangabe geprüft:**
+  - *Bärenmarkt*: **belegt**.
+  - *Kapitulation im Gange*: **belegt im Sinn der Marktberichte**. Im Sinn des Systems (E-229, Bodenzone und q) **nicht ausgewertet**;
+    E-276 sagt dazu heute nichts.
+  - *Bodenbildung*: **nicht belegt**. Der Rückprall ist abgegeben, das Tief wurde noch nicht erneut getestet. Es gibt Gegenstimmen mit
+    Kursen in den niedrigen 30 Tsd. (zitierte Einzelmeinung, 12.12.).
+  - Zur Einordnung in die eigene Regel: Die **Bodenzone und Kapitulationszählung des Systems** (E-229, q) sind hier nicht ausgewertet; das
+    wäre ein Blick in den laufenden Betrieb, keine Messung.
+  - ⚠ Die Standzeile in E-220 (05.12., „Bärenmarkt ≈ −53 %“) ist überholt: am Tief rund −68 %, heute rund −65 % (Nachtrag dort).
+
+### 4.6 Wirkungsbild je Markt — Richtung → Übertragungsweg → Auswirkung je Assetklasse
+
+**Heute, je Region** (Richtung):
+- **USA:** Straffung in die Abschwächung, starker Dollar, rund 5 % Rendite, flache Kurve, KI-Zweifel.
+- **Eurozone/UK:** energiegetriebene Erhöhungen in der Stagnation; Haushaltsrisiko Frankreich.
+- **Japan:** Straffung bei schwachem Yen; ein großer Zinsabstand hält den Carry-Trade offen.
+- **China:** vorsichtige Lockerung bei schwachem Kredit; Fiskal 2027 expansiver.
+- **Schwellenländer:** Druck durch Dollar und Fed; Indien strafft.
+- **Global:** straffende Liquidität, Dollar-Hoch, Energieschock abklingend (⚠ widersprüchlich), Gold fallend, Stablecoins seit Mai
+  schrumpfend, zuletzt stabil.
+
+**Übertragungswege** (gängige Lesarten aus den Sekundärquellen, **nicht geprüft**; n = Zahl der Episoden unten):
+- **(a) Realzins und Dollar** entziehen weltweit Liquidität; nach dieser Lesart trifft das langlaufende Wachstumswerte (Tech, Krypto)
+  zuerst. ⚠ Für BTC widerspricht E-135 T4: 2026 hat sich BTC vom Nasdaq gelöst; und T1: kein Makrokanal läuft den Wenden voraus.
+- **(b) Yen-Carry:** In den Fällen wirkte ein **plötzlicher, starker Yen-Anstieg** (08/2024), angekündigte BoJ-Erhöhungen nicht
+  (12/2025, 09/2026) — n = 1 gegen 2, kein Muster.
+- **(c) Energie → Inflation → Zinsen** (Europa am stärksten).
+- **(d) Risikoappetit:** KI-Bewertungen bewegen USA und Asien gemeinsam.
+- **(e) China-Kredit und Stimulus** → Rohstoffe und asiatische Aktien; Krypto reagierte im einen Fall (09/2024) kaum, n = 1.
+- **(f) Haushalt und Renditeabstände** (Frankreich, Italien) → Banken.
+
+**Episoden** (je Assetklasse; Krypto Kern / Altcoins · Aktien · Anleihen · Gold · Rohstoffe · Dollar; alle **vor** dem 01.12.2026). ⚠ ETF
+als eigene Klasse (E-222) ist nicht gesondert erhoben; Altcoins nur 2018 und 2021, beides ⚠:
+- **Straffung 2018** (Erhöhungen + QT): BTC rund −73 %, Altcoins stärker (ETH rund −80 % ⚠). Anleihen, Gold und Öl im Minus.
+- **Straffung 2022 + Energieschock:** BTC −65 %, Nasdaq −33 %, S&P −18 %, Anleihen weltweit −17 %, Gold ±0, Rohstoffe +16–22 %, Dollar
+  +8,5 % (im 4. Quartal −10 %).
+- **Lockerung 2019** (drei Senkungen, Ende der QT): S&P +29 %, Gold +16–18 %, BTC stark im Plus, aber −45 % ab Juni.
+- **Schock Corona 12.03.2020:** BTC −25 bis −27 % an einem Tag (über −50 % seit Februar), S&P −9,5 %, Gold −3 %. **Alles fiel gemeinsam, es
+  gab keinen sicheren Hafen.**
+- **Liquiditätsflut 2020–21:** Fed-Bilanz von rund 4,2 auf 8,9 Bio. USD. BTC-Top bei rund 69 Tsd. USD im November 2021, Altseason mit
+  BTC-Dominanz rund 70 → 40 % ⚠ (Zahlen aus dem Gedächtnis der Durchgänge, nicht nachgeprüft). Das fällt mit deiner Sicht *„QE als
+  Auslöser“* zeitlich zusammen; die Zahlen sind nachzuprüfen.
+- **Yen-Carry-Abbau 05.08.2024:** Nikkei −12,4 %, VIX intraday 65, S&P −3,0 %, BTC Tief 49 Tsd. (−8 % in 24 h), Gold −0,8 %. Bei den
+  BoJ-Erhöhungen 12/2025 und 09/2026 wurde der Yen **schwächer**, BTC stieg.
+- **China-Stimulus 24.09.2024:** CSI 300 +14,5 % in einer Woche, Kupfer +6,7 %; **BTC reagierte kaum**.
+- **Yuan-Abwertung 11.08.2015:** Rohstoffe, Schwellenländer und Aktien weltweit fielen; ⚠ BTC mit eigenen Ursachen.
+- **Bankenstress März 2023:** USDC verlor die Bindung (Tief rund 0,90), danach BTC +18 % in 24 h.
+- **Europa** (⚠ aus dem Gedächtnis der Durchgänge, nicht per Quelle nachgeprüft):
+  - Euro-Schuldenkrise 2011/12: Rendite Italien zeitweise über 7 %, Bund unter 1,5 %, Euro Stoxx 50 rund −35 % (Mitte bis September
+    2011), Gold mit Rekord im September 2011; Krypto zu klein.
+  - SNB-Aufhebung des Mindestkurses 15.01.2015: EUR/CHF im Handelsverlauf rund −30 %.
+  - Gilt-Krise 09/2022: GBP/USD rund 1,035 (Rekordtief), Notkäufe der BoE; zugleich Fed-Straffung (Ursachen vermischt).
+  - Brexit-Votum 06/2016: nicht recherchiert.
+
+**Gegenbelege, ehrlich:**
+- **2026 selbst** widerspricht einer einfachen Liquiditätsregel: Die QT der Fed endete zum 01.12.2025, danach kaufte die Fed Reserven
+  (bis 14.08.2026) — und trotzdem lief der Bärenmarkt (begonnen am ATH 06.10.2025) weiter.
+- Die rollierende Korrelation BTC–M2 schwankte seit 2021 zwischen +0,95 und −0,90 (CryptoSlate, Fenster dort; **keine eigene Messung**).
+- Das passt zu **E-135**:
+  - T1 *„kein Makrokanal läuft den BTC-Wenden voraus“*;
+  - T2: Geldausweitung ist *„keine Voraussetzung“* (Zyklus 2022–25 bei schrumpfenden Bilanzen) — Vorbehalt E-141 (c): Beschreibung,
+    kein Messbefund.
+- Deine Sicht (QE 2021 als Auslöser) und E-135 stehen damit **nebeneinander**: Die Flut fiel mit dem Top 2021 zusammen, aber die Liquidität
+  läuft den Wenden nicht verlässlich voraus.
+
+### 4.7 Abdeckung je Region × Kennzeichnung (E-277 Teil A)
+
+✔ recherchiert · teilw. = teilweise · ⚠ unsicher/widersprüchlich · — nicht recherchiert
+
+| Region | Zins | Bilanz | Fiskal/Politik | Konjunktur/Inflation/Arbeit | Währung | Kredit/Banken | Aktien | Risikoappetit |
+|---|---|---|---|---|---|---|---|---|
+| USA | ✔ | ✔ (Reservekäufe Dez. ⚠) | ✔ (Treasury-Finanzierung/QRA —) | ✔ (Immobilien —) | ✔ | ⚠ nicht belegt | ✔ | ✔ VIX |
+| Eurozone | ✔ | ⚠ Bestand Ende 2025 | ✔ DE/FR | ✔ | ✔ | ⚠ Banken −2,5 %, Ursache offen | ✔ | — (VSTOXX) |
+| Großbritannien | ✔ | ⚠ Bestand, Tempo offen | — | teilw. (Inflation; Arbeit veraltet) | ⚠ GBP offen | — | ✔ FTSE | — |
+| Schweiz | ✔ | — | — | teilw. (Inflation, BIP-Prognose) | ⚠ CHF-Kurs offen | — | — (SMI) | — |
+| Japan | ✔ | — | teilw. (Paket ⚠) | teilw. (Inflation/Löhne ⚠; Konjunktur, Arbeit —) | ✔ | — | ✔ | — |
+| China | ✔ | — | ✔ | ✔ | ✔ | ✔ (TSF) | ✔ | — |
+| Schwellenländer | teilw. (IN, BR, TR) | — | — | — | teilw. (KRW) | — | teilw. | — |
+
+**Global:** Weltliquidität ⚠ (nur Prognose) · Dollar ✔ · Welthandel teilw. (nur US-Zölle) · Geopolitik teilw. (Nahost, Ukraine) · Energie ✔
+(⚠ widersprüchlich) · Edelmetalle ✔ · Industriemetalle — · Stablecoins ✔.
+
+**Zustand je Region** (Straffung/neutral/Lockerung, Schock/Krise, Liquiditätsflut, Risk-on/off): hier **nicht vergeben**. Die Zustände
+brauchen erst ihre Definition und Schwellen aus M (E-277). Ob etwa der Energieschock 2026 ein „Schock“ im Systemsinn ist, lässt sich
+ohne sie nicht sagen.
+
+### 4.8 Was daraus für die nächsten Schritte folgt (Lesart, nichts entschieden)
+
+- **Übergang (Bärenmarkt-Ausstieg, E-220):** Ob heute ein Übergang vorliegt, ist **ohne Definition nicht feststellbar**. Die Definition
+  wird **blind gegenüber den Daten ab 01.12.** festgelegt (E-200); §4.5 hat den Verlauf ab 01.12. beschrieben, er darf nicht in die
+  Definition einfließen. Kandidaten aus den Episoden, getrennt nach den zwei gleichrangigen Kennzeichnungen (E-220 V1):
+  - **Kryptophase:** Rückgang vom Rekord, Ende der Zonen-Episode (q über 0,50, E-246), Rückeroberung des 200-Wochen-Schnitts.
+  - **Makrolage-Wende:** Ende der Straffung bzw. Wende der Notenbanken, Dollar-Wende, Liquiditätswende, Wende der Stablecoin-Menge.
+  - Jeder Kandidat ist ein **Fakt im Phasenbild**. Als Bedingung wäre er eine neue Regel → K, gemessen in P3 (Muster V35).
+- **Schock/Krise und Liquiditätsflut** (E-277): Vorbilder für die Definition in M sind Corona 03/2020 und Bankenstress 03/2023
+  (Schock/Krise) sowie 2020–21 (Liquiditätsflut).
+- **Datenlücke je Region** (§4.1, §4.7): **Vorschlag zur Abstimmung** — als Vorbedingung vor P3 aufnehmen. Ob es eine Vorbedingung wird,
+  ist eine Vorgabe und noch nicht entschieden.
+- **F:** Offen bleibt die Spannung zu F-B: Sperrt die Lage oder gewichtet sie nur (E-275, E-277)? §4 ist der **M-Zwischenstand**, auf den
+  F aufsetzt (E-219). Entschieden wird das in F, nicht hier.
+- **Termine diese Woche** (V38): EZB und BoE (17.12.), BoJ (17./18.12.); EZ-Inflation endgültig 17.12. ⚠ Die Daten-Termine der Regionen
+  (Inflation, Arbeit, PBoC-LPR) sind nicht erhoben.

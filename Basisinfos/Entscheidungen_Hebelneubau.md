@@ -3587,6 +3587,7 @@ Nicht gewählt: A (Phase = nur Handlungsphase, Marktphase nur Information) · V2
 Makrolage (Kryptozyklus fiele heraus). Berichtigt dabei: E-206 P3-Kriterium (Landkarte aus E-188, nicht E-197). Nächster Schritt:
 **N, Frage 2.** **Betrieb unverändert.**
 *(Nachtrag 16.12.: Makrolage **regional und global** — je Notenbank, Fiskal/Politik, Kredit, Aktien, Risikoappetit; Zustände Schock/Krise und Liquiditätsflut; ersetzt „Regionen keine eigene Achse, EU nachrangig“ — Nutzervorgabe, **E-277**.)*
+*(Nachtrag 16.12.: Die Standzeile „Bärenmarkt ≈ −53 %“ ist überholt — Tief 05.–08.12. rund −68 %, am 16.12. rund −65 % vom ATH 06.10.2025; Lage je Region in M §4.)*
 
 # E-221 · N Frage 2: Strategie-Achse — Hebel Long · Spot Kern · Spot Alt; Short und Multiasset sichtbar; Ereignis und Risiko quer (06.12.2026)
 
