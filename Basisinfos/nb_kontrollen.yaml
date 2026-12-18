@@ -13,7 +13,7 @@
 #   3. kein Betriebs-Commit ohne Eintrag: die Suite verlangt, dass diese Datei nicht aelter ist als der juengste Commit an
 #      Betriebscode (agent/, scheduler/, importer/, remote/, ui/, database/, Basisinfos/regel0_*.yaml).
 #   4. eine Quelle: das Memory verweist nur noch hierher.
-stand: "2026-11-29"
+stand: "2026-12-18"
 kontrollen:
   # ---- offen ------------------------------------------------------------------------------------------------------------
   - id: K-ANK-1
@@ -778,6 +778,15 @@ kontrollen:
     status: erfuellt
     erfuellt_am: "2026-11-30"
     beleg: "NB-Export 30.11. 05:00 (NB auf 0422e46c, 72 h Log): Log 21:30 'Zinskurve: Quelle aus (quellen_schalter yahoo_zinskurve, E-205)'; Datenfrische zinskurve Urteil 'aus', keine Mail; netto_liquiditaet und fear_greed 'frisch'; llm_aufrufe_heute alle 0. Statusseite nicht gesehen (Nutzerblick)"
+  - id: K-OB13-1
+    titel: "Energieoptionen am NB + Lesepunkte OB13-S + Chrome-Remote-Desktop-Probe (E-301): Standby/Ruhezustand bei Netzbetrieb ausgeschlossen? Fakt fuer O (Voranalyse O 8.2 Nr. 5, Befund 2.482), keine Codeaenderung"
+    seit: "2026-12-18"
+    paket: O
+    commit: ""
+    art: manuell
+    nachweis: "am NB nur LESEN (keine Aenderung): powercfg /query SCHEME_CURRENT SUB_SLEEP (STANDBYIDLE, HIBERNATEIDLE - je Netz AC und Akku DC) und powercfg /query SCHEME_CURRENT SUB_BUTTONS LIDACTION (Deckel zuklappen, AC und DC). Soll fuer 24/7: AC Standby/Ruhezustand = 0 (nie), Deckel bei AC = nichts tun; DC (Akku, z. B. Stromausfall) Standby moeglichst spaet, kritischer Akkustand: powercfg /query SCHEME_CURRENT SUB_BATTERY (BATACTIONCRIT); BIOS Power On with AC Attach nur ansehen. Ergebnis + Datum hier eintragen. Zusaetzlich fuer OB13-S (nur lesen): Windows-Edition und -Version (winver), ESU registriert + Datum letztes kumulatives Update, TPM-Version (tpm.msc), Kontoart (lokal/Microsoft) und Nur-Windows-Hello-Schalter, BitLocker an? (manage-bde -status C:), (nur Information) Tailscale-Einstellung Run unattended an?, Schalter Anmeldeinformationen nach Update verwenden (Einstellungen > Konten > Anmeldeoptionen), Nutzungszeit. Lesen Chrome Remote Desktop (E-301): Dienst Chrome Remote Desktop Service in services.msc (Status, Starttyp Soll Automatisch), Host-Version, war das NB in der Geraeteliste nach dem letzten Neustart online? EINZIGE HANDLUNG (Ausnahme vom Nur-Lesen, deine Wahl wann): beim naechsten ohnehin faelligen Neustart (nicht zwischen :03 und :15) ihn aus der Chrome-Remote-Desktop-Sitzung selbst ausloesen, dann am Handy zuerst Geraeteliste pruefen (online?), dann verbinden - Anmeldebildschirm erreicht, Anmeldung gelingt? Sperrt CRD beim Trennen selbst? DANACH Programm per Verknuepfung starten, Tray gruen pruefen, Sitzung TRENNEN (nicht abmelden). Ergebnis eintragen. Abgrenzung: Einstellung ansehen, KEINE Ursachensuche im Ereignisprotokoll (Nutzer 20.09.)"
+    faellig_bis: "2027-01-08"
+    status: offen
   - id: K-O-1
     titel: "Statusseite Port 8765: aus dem WLAN/LAN erreichbar (nicht nur ueber Tailscale)? Fakt fuer O (Voranalyse O 3.3), keine Codeaenderung"
     seit: "2026-12-17"

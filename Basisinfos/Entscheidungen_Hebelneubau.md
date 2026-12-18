@@ -7525,3 +7525,92 @@ Beträge). Damit ist die CLAUDE.md-Anforderung „Desktop-Benachrichtigungen“ 
 Windows-Programm aus demselben Code). Die Abnahme ist eine **technische** Prüfung im Bau, keine Messung nach Messnorm (E-216 bleibt unberührt).
 
 **Damit ist OB12 abgeschlossen** (E-298 + E-299). Offen in O: OB13 (offline, NB-Ausfall), K-O-1 (WLAN-Fakt). Am Betrieb ändert sich nichts.
+
+---
+
+# E-300 · O: Externer Wächter bei NB-Ausfall = Wächter-Skript im Google-Konto (OB13-W = W-b) (18.12.2026)
+
+**Nutzer 18.12.:** *„W-b Google-Skript“*. Vorlage: `Voranalyse_O_Oberflaeche_17_12.md` §8 (Fassung 2 nach Gegenprüfung).
+
+**Anlass:** Fällt das NB oder die Anwendung aus, meldet heute keine Stelle den Ausfall, solange er dauert; die Stillstand-Mail kommt erst nach dem
+Neustart (03./04.12.: 30,3 h, erst danach erfahren). Ein totes NB kann seinen Ausfall nicht selbst melden.
+
+**Entschieden:** Den Ausfall des NB meldet ein **Google-Apps-Script im Google-Konto, über das das NB schon mailt**:
+- das NB schickt aus einem **Scheduler-Job** ein Lebenszeichen an eine geheime Adresse des Skripts (Web-App; kein Schlüssel am NB); Inhalt nur
+  Zeitpunkt und „Hebel offen ja/nein“ — keine Bestände, Beträge oder Texte;
+- das Skript prüft alle 5 min das Alter des letzten Lebenszeichens und mailt bei Ausbleiben — Kennung **[ALARM]**, wenn beim letzten Lebenszeichen ein
+  Hebel offen war, sonst **[SYSTEM]** (E-295);
+- **ein Ausfall, eine Meldung:** keine Erinnerungen, keine „wieder da“-Meldung; die Stillstand-Mail nach dem Neustart bleibt der Abschluss (nennt
+  „extern gemeldet um …“) — begründete Ausnahme zu „ein Ereignis, eine Mail“ (O §5.2 Nr. 5), weil der Absender unabhängig sein muss;
+- **planmäßiges Beenden** (Pull, USB-Kopie, Urlaub) meldet das NB beim Skript ab — kein Fehlalarm bei Wartung; stürzt das Programm ab, meldet der
+  Watchdog es dem Skript sofort statt selbst zu mailen;
+- **Schwelle** höchstens 45 min (wie die Stillstand-Mail heute), so kurz wie die Wartungslücken erlauben — gemessen beim Bau aus dem
+  Laufzeitprotokoll;
+- Meldung per **Mail** (FCM-Klingel siehe Präzisierung Nr. 5; der FCM-Schlüssel des NB verlässt das NB nie, E-292).
+
+**Fachlich dazu (O §8.2, gilt unabhängig von der Wahl):** „Stand vor x min“ an jedem Bereich der App mit NB-Zeitstempel; Postausgang mit Nachsenden
+(setzt die Sperre der Mailart, abgelaufene [HANDLUNG] als „Frist abgelaufen“); dauerhaft scheiternder Mailversand → [SYSTEM]-Klingel; freier
+Speicher wird geprüft; NB-Kontrolle **K-OB13-1** (Energieoptionen, nur lesen).
+
+**Grenzen (bekannt, hingenommen):** Google gibt keine Zusage für die Pünktlichkeit der Zeitauslöser; das Skript (~50 Zeilen) liegt in deinem Konto und
+wird mitgepflegt; von außen ist „NB tot“ nicht von „Internet am NB weg“ zu unterscheiden. Fällt der Wächter selbst aus, bleibt die App-Anzeige
+„Stand vor x min“ der zweite Weg.
+
+**Wer was tut:** das Skript legst **du** in deinem Konto an (Vorlage und Anleitung kommen beim Bau); Claude legt keine Konten an und sieht keine
+Zugangsdaten. **Bau in P3**; am Betrieb ändert sich jetzt nichts.
+
+**Präzisiert nach Gegenprüfung (18.12., fachlich, keine neue Wahl):**
+1. **Kennung des Abschlusses:** hat der Wächter gemeldet, trägt die Stillstand-Mail nach dem Neustart **[ENTWARNUNG]** und klingelt nicht; [ALARM]
+   trägt sie nur, wenn der Wächter **nicht** gemeldet hat (sonst klingelt derselbe Ausfall zweimal laut).
+2. **Abschluss auch ohne Prozesslücke:** war nur das Internet am NB weg (Prozess lief durch), gibt es keine Stillstand-Mail — dann schickt das NB nach
+   Rückkehr des Netzes über den Postausgang eine leise **[ENTWARNUNG]** „extern gemeldet um …, Netz zurück um …“.
+3. **Abmeldung nur ausdrücklich und mit Ablauf:** abgemeldet wird nur durch eine bewusste Handlung („Wartung bis …“), nie über den Exit-Code oder das
+   Herunterfahren (sonst blieben Fenster-Schließen und Update-Neustart stumm, wie 03./04.12.); ohne Ablaufzeit keine Abmeldung.
+4. **Die Adresse des Skripts ist ein Geheimnis** wie `.env` (wer sie kennt, kann Lebenszeichen fälschen): nie in Export, Log oder Repo. Absendername
+   neutral.
+5. **FCM-Klingel aus dem Skript** bräuchte ein eigenes Dienstkonto bzw. Cloud-Projekt (zweites Geheimnis) — eine eigene Entscheidung beim Bau; bis
+   dahin meldet der Wächter per **Mail**. Der Mail-Wächter bleibt in einem eigenen, einfachen Skript.
+6. **Gemeinsame Abhängigkeit:** wird das Google-Konto gesperrt, fallen Mail vom NB und Wächter zugleich aus — hingenommen; die App-Anzeige „Stand vor x
+   min“ bleibt der zweite Weg. Bis zur Mail vergehen Schwelle + bis 5 min Prüfraster.
+
+**Nicht entschieden:** OB13-S (startet das Programm nach einem Windows-Neustart von selbst?), K-O-1 (WLAN-Fakt), K-OB13-1 (Energieoptionen).
+
+---
+
+# E-301 · O: Fernzugang auf das NB = bestehender Chrome Remote Desktop (OB13-S1) (18.12.2026)
+
+**Nutzer 18.12.:** *„Ein Fernzugriff ist jedenfalls erforderlich und aktuell ist dies bereits über Chrome umgesetzt.“* Vorlage:
+`Voranalyse_O_Oberflaeche_17_12.md` §8.4.1 (Fassung 3).
+
+**Berichtigung:** Fassung 2 der Vorlage schlug Windows-Remotedesktop im Tailnet vor und übersah, dass Chrome Remote Desktop seit 16.07.2026 am NB
+eingerichtet ist (Regelwerksmanual, Memory). Die Option entfällt.
+
+**Entschieden:** Fernzugang zum NB ist **erforderlich**; er ist **derzeit Chrome Remote Desktop** (seit 16.07., Vollzugriff auf den Bildschirm);
+daneben die Statusseite über Tailscale.
+
+**Fachlich dazu:** Kommt ein Alarm des Wächters (E-300), wird darüber gehandelt: anmelden, nach Absturz „Neu starten“ im Tray. Sitzungen **trennen,
+nie abmelden** (Abmelden beendet Watchdog und Programm); sperren (Win+L) ist unschädlich. Belegt ist die Verbindung bis zum Windows-Anmeldebildschirm
+(Google-Cloud-Anleitung) und der Host als Windows-Dienst (Chromium); am T440 unbelegt ist, ob er nach Neustart zuverlässig „online“ kommt. Chrome Remote Desktop hängt wie Mail und Wächter am
+Google-Konto — gemeinsame Abhängigkeit, hingenommen; die Statusseite über Tailscale bleibt unabhängig. Daher Lesepunkte und **Probe in K-OB13-1**. Im Standby ist das NB nicht erreichbar (K-OB13-1). Am Betrieb
+ändert sich nichts.
+
+**Offen:** OB13-S2 (Autostart nach Windows-Neustart), K-O-1, K-OB13-1.
+
+---
+
+# E-302 · O: Programm startet bei deiner Anmeldung von selbst (OB13-S2 = S2-b) — OB13 abgeschlossen (18.12.2026)
+
+**Nutzer 18.12.:** *„S2-b Autostart“*. Vorlage: `Voranalyse_O_Oberflaeche_17_12.md` §8.4.2 (Fassung 3, gegengeprüft).
+
+**Entschieden:** Eine Verknüpfung zum Watchdog kommt in den **Autostart-Ordner** von Windows: meldest du dich an — am NB oder per Chrome Remote Desktop
+(E-301) —, startet das Programm von selbst. Keine automatische Anmeldung, keine gespeicherten Anmeldedaten.
+
+**Fachlich dazu (O §8.4):** die Haltung vom 13.07. bleibt — kein Dienst, kein Neustart nach Absturz, nichts „bei Fehler neu starten“; kein Start ohne
+Anmeldung. Die Verknüpfung legst **du** an, sinnvoll **mit dem PID-Fix in P3** (die PID-Datei bleibt nach jedem Neustart liegen und kann einen Start
+still verhindern; dazu die Startfehler-Mail vor dem Fehlerfenster). Legst du sie früher an: nach jeder Anmeldung Tray grün prüfen. Nach einem
+Update-Neustart läuft das Programm erst nach deiner Anmeldung; ab P3 meldet der Wächter (E-300) die Lücke, bis dahin die Stillstand-Mail danach.
+Scheitert die Chrome-Remote-Desktop-Probe in K-OB13-1, lege ich S2-c/S2-d als **Ergänzung** vor.
+
+**Damit ist OB13 abgeschlossen** (E-300–E-302) und **alle in O vorzulegenden Entscheidungen sind getroffen** (E-291–E-302). Beim Bau vorgemerkt:
+FCM-Klingel des Wächters (E-300 Nr. 5); bedingt: Folgefrage aus K-O-1 (Bindung der Statusseite, nächstes NB-Bündel oder P3), S2-c/S2-d nur bei
+gescheiterter Probe. Offen bleiben die Fakten K-O-1 und K-OB13-1 (fällig 08.01.2027). Am Betrieb ändert sich jetzt nichts. Nächster Block: IK (E-290).

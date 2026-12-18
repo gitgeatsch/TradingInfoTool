@@ -2,7 +2,7 @@
 
 > 🧭 **Laufender Plan:** [`Gesamtplan.md`](Gesamtplan.md). Vorgänger: [`Voranalyse_F_Regelwahl_16_12.md`](Voranalyse_F_Regelwahl_16_12.md) (F abgeschlossen, E-289). Nachfolger: Block IK (E-290), Literatur [`Recherche_LLM_Einsatz_17_12.md`](Recherche_LLM_Einsatz_17_12.md).
 
-> **Stand:** Fassung 2 nach Regelprüfung (17.12.). Kein Bau (E-216), nur Recherche, Abstimmung und Ansicht als Entwurf.
+> **Stand:** Fassung 2 nach Regelprüfung (17.12.); OB1–OB15 entschieden bzw. vorgegeben bis 18.12. (E-291–E-302, §8.5). Kein Bau (E-216), nur Recherche, Abstimmung und Ansicht als Entwurf.
 
 ## 0. Auftrag
 
@@ -30,8 +30,8 @@ Abgeleitet aus: §27.2 Zeile O · allen Verweisen „→ O“ in N und F · alle
 
 | # | Punkt | Art |
 |---|---|---|
-| OB1 | **Form und Gerät** des Dashboards | fachlich vorgegeben, widersprechbar (§3.3) |
-| OB2 | **Benachrichtigung am Handy** (Mail, Push, Klingel) | **deine Entscheidung** (§3.4) |
+| OB1 | **Form und Gerät** des Dashboards | ✔ native Android-App mit Flutter (E-291, §3.7) |
+| OB2 | **Benachrichtigung am Handy** (Mail, Push, Klingel) | ✔ FCM nur Klingel + Tunnel für Inhalte (E-291/E-292, §3.8) |
 | OB3 | **Gliederung** des Dashboards: Bereiche und Reihenfolge — Lage/Phasenbild (V13), Makrolage je Region und global (E-277), Wirkungsbild je Markt, Lage-Ereignisse + Auswirkung (E-288), **Potential je Asset im Vergleich samt Bewertungsgründen** (übergeordnetes Ziel, Regel 3), Signale je Strategie, Bestand/Risiko, Termine, Systemzustand | Inhalt aus N/F vorgegeben; Reihenfolge = Entwurf OB10 |
 | OB4 | **„Statusseite“ in den Entscheidungen = Dashboard aus OB1.** Inventar der 32 Einträge, die dort etwas zeigen: E-223, E-224 (Meiden als Zusatz), E-227, E-228/E-229/E-232–E-237 (Spot Kern: bereithalten/einsetzen, K1/K2, Zone), E-242, E-245 (Kapitulationsmarken „k von n“, Pause-Raten, q-Stufen, Episodenbilanz), E-246, E-248/E-255 (H15), E-249, E-252 (Short nur auf Abruf, Umschalter „alle“), E-254, E-256/E-269 (Bewährungsstand), E-259–E-261 (Pflichtauskünfte), E-267, E-272 („q-Pause wäre jetzt aktiv“), E-276, E-277, E-278, E-283, E-284, E-286; dazu V23, V29 (Season-Ampel), V30 (Kandidatenliste), E-282 (Anzeige „Lücke“); **nachgetragen 17.12.** (Suche „Statusseite | Phasenbild | Dashboard | Anzeige“): E-220, E-221, E-279 („20-Tage-Rendite −x %, y σ“), E-288 (Phasenbild immer, Liquiditätsaussicht), E-289 (Kumulation); Zuordnung je Eintrag in §4.3 | fachlich vorgegeben (bereits entschieden) |
 | OB5 | **Kennzeichnung und Pflichtangaben** quer über alle Bereiche: Ziel- und Heute-Stufe · gekennzeichnete Signal-Stufen (Ereignis, Altbefund, „lang, in Bewährung“) · Vorbehalt · „ungeprüft“ beim LLM-Teil (E-187) · „gesehen am (Verblindung)“ (E-288; nicht als Lesebestätigung, die heißt „gelesen“) · Pflichtauskünfte **neben jedem Hebel-Urteil** (MFE/MAE samt Nullwelt, Notebook-Liste gegen Zufall, d je Arm, „kippt“; E-259–E-261, nicht in der Mail) · „gemessen bis“, Fallzahl bzw. „zu wenige Fälle“ (E-286) · „unterdrückt wegen …“ · „Stand der Regel“ je Strategie · „bekannt am“ und Zeitstempel (E-281) · Quellenangaben (CoinGecko, Fear & Greed, Coin Metrics) | fachlich vorgegeben |
@@ -39,10 +39,10 @@ Abgeleitet aus: §27.2 Zeile O · allen Verweisen „→ O“ in N und F · alle
 | OB7 | **Mail-Gestaltung**: Handlungsmail mit Zusätzen, Lage-Mail, Alarm; **Kennung im Betreff je Mailart** (z. B. [ALARM], [LAGE], [SIGNAL] — *abgelöst durch §5.2: ALARM · HANDLUNG · LAGE · SYSTEM · ENTWARNUNG*); Bündelungszeit; Reihenfolge; kein Doppelversand | ✔ Mail-Gestaltung §5 (E-295, OB7-S = S-c) |
 | OB8 | **Zugang und Sicherheit** | vorgegeben, ein Fakt offen (§3.3) |
 | OB9 | **Datenteil**: Daten getrennt von der Anzeige, eine Schnittstelle für Handy, Mail und GUI | fachlich vorgegeben (§27.2); Übernahme von Bestehendem → P3 |
-| OB10 | **Ansicht als Entwurf** (Mockup) | Arbeitsergebnis nach OB2 |
+| OB10 | **Ansicht als Entwurf** (Mockup) | ✔ Probeansicht mit Beispieldaten (privates Artefakt); Reihenfolge endgültig im Bau |
 | OB11 | **Eingaben und Schalter** (heute GUI): Bestand eintragen, Watchlist übernehmen, `hebel_richtung_modus`, Hebel-Schalter je Asset, Positionsgröße mit anpassbaren Werten (E-44/E-249) — Inventar, bevor über die GUI entschieden wird | ✔ OB11 abgeschlossen: W-a (E-296), A-ja (E-297), §6 |
 | OB12 | **Desktop-GUI und Desktop-Benachrichtigung** (CLAUDE.md-Anforderung): Zukunft → P3, Rücksprache vor jedem Entfernen | ✔ D-a Web-App/PWA mit FCM-Web-Push (E-298), Abnahme-Schwellen G-a (E-299), §7 |
-| OB13 | **Systemzustand**: „Stand vor x min“ an jedem Bereich (Pflicht); Meldung, wenn das NB selbst ausfällt (Push und Mail kommen beide vom NB) | Pflicht bzw. **Kann** |
+| OB13 | **Systemzustand**: „Stand vor x min“ an jedem Bereich (Pflicht); Meldung, wenn das NB selbst ausfällt (Push und Mail kommen beide vom NB) | ✔ Wächter-Skript (E-300), Fernzugang Chrome Remote Desktop (E-301), Autostart bei Anmeldung (E-302), §8; Fakten K-OB13-1 |
 | OB14 | **Ort des Lage-Dashboards** (§4.6) | ✔ eigener Reiter „Lage“ (E-293) |
 | OB15 | **Bedeutung der Farben** (§4.6) | ✔ Farbe = Bewertung je Strategie (E-294) |
 
@@ -303,7 +303,7 @@ Die Web-App bleibt die Rückfall-Lösung, falls der Bau in P3 hakt; Datenteil un
 | 5 | **Potential** | Wo ist am meisten zu holen? | Potential je Asset im Vergleich samt Gründen (Heute Bewertung, Ziel Signal), Season-Ampel, Kandidatenliste. **Nie** Hebel-Auswahl oder Hebelgröße (Regel 3); das Hebel-Potential steht im Detail der Regel |
 | 6 | **Termine** | Was kommt? | Vorschau aller Regionen und Verfall. Je Termin Information + Bewertung (E-286) und **Stand der Risiko-Regel** (heute trägt keine). Was E-285 zulässt: nur Senken/Schließen laufender Hebel, nur wenn gemessen; kein Meiden, kein Auslöser, nicht Spot |
 | 7 | **Bewährung** | Wie gut waren die Signale? | Bewährungsstand monatlich (E-256, E-269), Short-Bewährung als Zusammenfassung, Signalbilanz je Strategie und Asset, Erfolgsmessung |
-| 8 | **System** | Läuft alles? | Datenfrische je Quelle, Ausfälle, Jobs, Kontrollen, Kontingente je Verbraucher (CoinGecko, LLM), letzte Fehler, Hinweis zur Short-Freischaltung, die 4 Aktionen, **lesend** die Schalter und Parameter; Meldung bei NB-Ausfall (Kann) |
+| 8 | **System** | Läuft alles? | Datenfrische je Quelle, Ausfälle, Jobs, Kontrollen, Kontingente je Verbraucher (CoinGecko, LLM), letzte Fehler, Hinweis zur Short-Freischaltung, die 4 Aktionen, **lesend** die Schalter und Parameter; Meldung bei NB-Ausfall (Wächter-Skript, E-300) |
 
 **Reiter Assets:** Liste aller Assets (Bestand, Watchlist, Kandidaten) mit Suche; je Asset die **Asset-Karte**:
 - Bestand und Wert;
@@ -911,3 +911,167 @@ kein HTTPS). Scheitert Flutter insgesamt → Empfehlung schlanke Weboberfläche 
 | G-c lockerer | z. B. Laden ≤ 5 s, Push ≤ 5 min | leichter zu erfüllen; 5 min Verzug ist bei REGEL0 (stündlich) tragbar, bei [ALARM] nicht |
 
 **Empfehlung G-a:** Dort unterscheidet sich eine Web-App nicht mehr spürbar von einem Programm, und [ALARM] kommt noch rechtzeitig.
+
+## 8. OB13 — Systemzustand und Ausfall des NB (Fassung 2 nach Gegenprüfung, 18.12.) ✔ (E-300–E-302)
+
+**Frage:** Woran erkennst du in App und Mail, wie frisch ein Stand ist — und wer meldet es, wenn das NB **selbst** ausfällt? Push und Mail kommen beide
+vom NB; ein totes NB kann seinen Ausfall nicht melden (§5.2 Nr. 11). Rahmen: Nutzerentscheidung **13.07.: kein Windows-Dienst, kein Auto-Restart, der
+Mensch bleibt in der Schleife** (Grund damals: eine kaputte Neustart-Schleife wäre selbst ein stilles Fehlerbild); E-292 Nachtrag (ohne Tunnel letzter
+Stand); E-295 (Kennungen, kein Doppelversand, S-c); E-298 (NB künftig ohne Fenster, Watchdog misst den Scheduler).
+
+**Gegenprüfung 18.12. (Fassung 1 → 2), 6 Muss-Befunde und 14 Hinweise eingearbeitet:**
+- Die NB-Kontrolle K-OB13-1 war unsichtbar (ohne `status`) und hätte die Suite abbrechen lassen; ihr Nachweis ließ Deckel und Akkubetrieb aus.
+- Beim externen Wächter waren Kennung, Zustellweg und Doppelversand nicht zu Ende gedacht (E-295).
+- Die Option **Apps Script** war unfair schwach dargestellt — sie ist jetzt die Empfehlung.
+
+### 8.1 Bestand heute (Inventar 18.12., Code nur gelesen)
+
+**Kernbefund: Fällt das NB oder die Anwendung aus, meldet das keine Stelle, solange der Ausfall dauert.** Die einzige Ausfallmail („STUNDEN STILLSTAND“,
+ab 45 min Lücke) schickt das NB selbst — **nach** dem Neustart, 15 min nach dem Start. Jüngster Fall: **03.12. 07:46 bis 04.12. 14:02, 30,3 h**, erfahren erst
+über diese Mail.
+
+| Ausfall | heute | erfährst du es unterwegs? |
+|---|---|---|
+| Programm stürzt ab | kein Neustart (13.07.), Tray rot — nur am NB-Bildschirm sichtbar | erst nach deinem Neustart |
+| Scheduler steht, GUI lebt | Tray bleibt **grün** (Herzschlag nur von der GUI); Statusseite: veraltete Preise ab 30 min, Job-Alter gelb ab 26 h | nur, wenn du die Statusseite öffnest |
+| Fenster geschlossen | alles steht, Watchdog endet mit, **nichts wird rot** | erst nach dem Neustart |
+| Windows-Neustart/Update | **kein Autostart** im Repo | erst nach dem Neustart |
+| Strom/Akku/Standby | keine Schlafsperre im Code. Befund 2.482: drei Lücken in 72 h (10,2 %), Kandidaten Standby, Neustart, Abmeldung, Speichermangel — nicht bewiesen | erst nach dem Aufwachen |
+| Internet am NB weg | Jobs scheitern; Ereignismails (Stillstand, Jobfehler) **gehen verloren**; Zustandsmails mit Sperre nur bei Erfolg kommen beim nächsten Lauf wieder | teils |
+| Mailversand scheitert | nur Log; **kein zweiter Kanal** | nein |
+| Platte voll | **nicht überwacht** (freier Speicher nur im Teilexport auf Anforderung) | kaum |
+| Datenquelle tot | Kurse: „KEINE ANALYSE“ nach ~15–30 min; übrige Quellen: Datenfrische 06:40 (bis 24 h) | ja |
+| Job fehlt still | nur gelbe Anzeige ab 26 h | nein |
+
+- **„Stand vor x min“ je Bereich gibt es heute nicht**; die Statusseite zeigt „zuletzt aktualisiert“ in **Browserzeit**.
+- **Ein externer Wächter existiert nicht**; der Watchdog hat keinen Mailweg.
+
+### 8.2 Fachlich vorgegeben (keine Entscheidung für dich, widersprechbar)
+
+1. **„Stand vor x min“ an jedem Bereich** der App (Pflicht, §2 OB13): jeder Datenstand trägt den **Zeitstempel des NB** (UTC); die App rechnet das Alter
+   gegen die eigene Uhr und prüft bei Verbindung die Uhrabweichung. Oben in der App ein **Systemzustand**: Alter des NB-Herzschlags, offene Störungen,
+   letzter Abgleich.
+2. **Der Herzschlag kommt aus einem Scheduler-Job** (nicht aus der GUI, nicht aus einem eigenen Faden) — nur so wird „Programm hängt“ erkannt. Für den
+   externen Wächter (Nr. 4) wird das **vorgezogen**: das Lebenszeichen nach außen schickt der Scheduler selbst, unabhängig vom späteren Umbau des
+   Watchdogs (E-298 Nr. 1).
+3. **Was das NB noch melden kann, meldet es:**
+   - **Postausgang mit Nachsenden:** eine Mail, die wegen fehlenden Netzes nicht rausgeht, wird gespeichert und nachgesendet, gekennzeichnet „verspätet,
+     entstanden …“. Der Postausgang setzt die Sperre der Mailart (sonst Doppelversand, E-295). Eine nachgesandte [HANDLUNG] mit abgelaufener Frist
+     (E-56) kommt als „Frist abgelaufen“, nicht als Handlung.
+   - **Mailversand scheitert dauerhaft** (z. B. Zugang widerrufen): [SYSTEM]-Klingel über FCM — eine Aufgabe nach S-c.
+   - **Freier Speicher** wird mitgeprüft; zu wenig → [SYSTEM]. Die Schwelle ist technisch und wird beim Bau gesetzt.
+4. **Was das NB nicht melden kann** (tot, Strom, Internet am NB weg, Windows-Neustart, Scheduler steht), meldet ein **Wächter außerhalb** (§8.3). Dabei:
+   - **ein Ausfall, eine Alarmmeldung:** der Wächter ist der **einzige** Live-Melder. Stürzt das Programm ab, meldet der Watchdog das **an den Wächter**
+     (sofortiges „Fehler“-Signal) statt selbst zu mailen; keine Erinnerungen, **keine** „wieder da“-Meldung des Wächters. Die Stillstand-Mail nach dem
+     Neustart bleibt und ist der **Abschluss** (nennt „extern gemeldet um …“) — eine begründete **Ausnahme** zu „ein Ereignis, eine Mail“ (§5.2 Nr. 5),
+     weil der Absender unabhängig sein muss;
+   - **planmäßig beendet ist kein Ausfall:** beim normalen Beenden (Pull, USB-Kopie, Urlaub) meldet sich das NB beim Wächter ab; bei W-a geht das nur von
+     Hand im Dashboard des Dienstes (sonst Fehlalarm);
+   - übertragen wird **nur ein Lebenszeichen** (neutraler Absendername), nie Bestände, Beträge oder Text; einzig der Zustand „Hebel offen ja/nein“, wo der
+     Wächter ihn auswerten kann (W-b);
+   - **Kennung:** [ALARM], wenn beim letzten Lebenszeichen eine Hebel-Position offen war (Schutz blind, E-295), sonst [SYSTEM] — *Lesart:* der letzte
+     bekannte Zustand gilt; ist er unbekannt (W-a), immer [ALARM];
+   - **Schwelle:** höchstens die heutigen 45 min, so kurz wie die Wartungslücken erlauben — gemessen beim Bau aus dem Laufzeitprotokoll (eine Schwelle ist
+     eine Messung). Mit Abmeldung beim planmäßigen Beenden fallen Wartungsneustarts ohnehin weg. Zur Einordnung: 45 min sind bei offenem Hebel drei
+     verpasste Läufe der Hebelführung;
+   - **Zustellung:** Mail an dein übliches Postfach (wie alle Systemmails) mit Kennung vorn; die FCM-Klingel nur, wo der Wächter FCM ohne den Schlüssel
+     vom NB senden kann (E-292: der Schlüssel verlässt das NB nie);
+   - **von außen ist „NB tot“ nicht von „Internet am NB weg“ zu unterscheiden** — das kann nur ein Gerät im selben Netz (NAS, Raspberry Pi).
+5. **Standby ist eine Einstellung, kein Code:** ob Standby, Ruhezustand oder Deckel-Zuklappen das NB anhalten, prüft die manuelle NB-Kontrolle
+   **K-OB13-1** (nur lesen, `powercfg /query`, Netz **und** Akku; keine Ursachensuche im Ereignisprotokoll — deine Vorgabe 20.09.). Steht dort Standby an,
+   kannst du es in den Energieoptionen sofort selbst ändern (kein Code, E-206 berührt es nicht); eine Schlafsperre im Programm wäre die Folgeoption gegen
+   Leerlauf-Standby (nicht gegen den Deckel).
+6. **Bau in P3** (bis auf die Einstellung in Nr. 5); am Betrieb ändert sich jetzt nichts. Konten bzw. Skripte in deinem Google-Konto legst **du** an
+   (ich lege keine Konten an).
+
+### 8.3 Deine Entscheidung 1 — OB13-W: Wer meldet, wenn das NB selbst ausfällt? ✔ **W-b (E-300, 18.12.)**
+
+| Option | was | Auswirkung |
+|---|---|---|
+| **W-b Wächter-Skript in deinem Google-Konto** *(Empfehlung)* ✔ **gewählt** | ein kleines Google-Apps-Script im Konto, über das das NB schon mailt: es nimmt das Lebenszeichen über eine geheime Adresse an (kein Schlüssel am NB) und prüft alle 5 min dessen Alter | **kein neuer Anbieter, kein neues Konto** — Google hat die Mails ohnehin. Betreff frei, also **[ALARM]/[SYSTEM] vorn** wie E-295; kennt „Hebel offen ja/nein“ aus dem Lebenszeichen; **Abmeldung beim planmäßigen Beenden** möglich, also keine Fehlalarme bei Wartung. FCM-Klingel ggf. über dein eigenes Google-Konto (beim Bau prüfen, ob das Firebase-Projekt dazu passt). Google gibt keine Zusage für die Pünktlichkeit der Zeitauslöser; das Skript (~50 Zeilen) liegt in deinem Konto und muss mitgepflegt werden. Bau mittel |
+| W-a Totmannschalter healthchecks.io | das NB pingt den Dienst; bleibt der Ping aus, mailt der Dienst (Kanäle auch ntfy, Telegram, Signal — kostenfrei) | Bau klein; quelloffen (ließe sich später selbst betreiben). Aber: **neuer Anbieter mit Konto** (Ein-Personen-Firma in Lettland, Server bei Hetzner, Sicherungen bei AWS; keine Zusage, Kündigung jederzeit möglich laut Bedingungen); Betreff fest („DOWN \| Name“), Kennung nur im Namen, **Hebel-Zustand unbekannt → immer [ALARM]**; „wieder da“-Meldung muss abgeschaltet werden; **planmäßiges Beenden nur von Hand pausierbar**, sonst Fehlalarm. Übertragen: Ping, Zeit, IP, Absendername |
+| W-c Die Handy-App wacht | die App fragt im Hintergrund alle ≥ 15 min das NB | kein Dritter. Android verzögert Hintergrundarbeit im Ruhezustand stundenlang und drosselt eine 8 Tage nicht geöffnete App auf 1× täglich (abmilderbar mit „Akku uneingeschränkt“ oder Widget); Fehlalarm, wenn das Handy selbst kein Netz hat. **Als alleiniger Wächter ungeeignet** — die App-Anzeige „Stand vor x min“ (Nr. 1) ist ohnehin der zweite Weg |
+| W-d Kein externer Wächter | nur §8.2 Nr. 1–3 | kein Dritter. Einen Totalausfall merkst du erst beim Blick in die App („Stand vor 30 h“) oder nach dem Neustart — wie am 03./04.12. |
+
+Weitere kostenlose Dienste (Better Stack, Monitor.io/ex Cronitor, Dead Man's Snitch) gleichen W-a, sind im Gratisumfang aber kleiner; ein Gerät im Haus
+(NAS/Pi) ginge zusätzlich, nur falls vorhanden.
+
+**Empfehlung W-b:** der Wächter meldet einen Totalausfall **unterwegs und von selbst**, hält dabei **alle Regeln aus E-295** ein (Kennung vorn,
+[ALARM] nur bei offenem Hebel, keine Fehlalarme bei Wartung, keine Entwarnung mit Alarm-Kennung) und braucht **keinen neuen Anbieter**. W-a ist kleiner
+gebaut, verletzt aber zwei dieser Regeln und bringt ein weiteres Konto.
+
+**Präzisierungen nach Gegenprüfung von E-300 (18.12.):** Abschluss-Mail mit [ENTWARNUNG], wenn der Wächter gemeldet hat; leise [ENTWARNUNG] nach
+Netzrückkehr, wenn keine Prozesslücke entstand; Abmeldung nur ausdrücklich mit Ablaufzeit, nie über Exit-Code/Herunterfahren; Skript-Adresse ist ein
+Geheimnis wie `.env`; FCM-Klingel aus dem Skript ist eine eigene Bauentscheidung (zweites Geheimnis), bis dahin Mail — Wortlaut in E-300.
+
+### 8.4 OB13-S: Wie kommt das Programm nach Absturz oder Windows-Neustart wieder in Gang? (Fassung 3, 18.12.: S1 entfällt als Wahl, E-301; S2 bleibt)
+
+*Gegenprüfung Fassung 1 → 2: 5 Muss-Befunde (falsche Handlungsanweisung beim Absturz, fehlende Regel „trennen, nicht abmelden“, Tailnet-Beschränkung
+nicht von selbst, zwei Fragen vermischt, verdeckte Wahl in Nr. 2) und 10 Hinweise eingearbeitet. Die Frage ist jetzt in **zwei** Entscheidungen geteilt.*
+
+**Bestand:** Start heute nur von Hand (Verknüpfung → Watchdog → Programm). Kein Autostart, keine Aufgabe, kein Dienst. Der Watchdog braucht eine
+**angemeldete** Sitzung (Tray). Nach einem Update-Neustart steht Windows am **Anmeldebildschirm**. Ist das Programm tot, gibt es unterwegs **weder
+Statusseite noch „App neu starten“** (beide leben im Programm). Gerät: ThinkPad T440 — offiziell nicht Windows-11-fähig (CPU 4. Generation, TPM 1.2),
+läuft also vermutlich unter Windows 10 (Support endete 10/2025, Sicherheitsupdates nur mit ESU-Registrierung). Edition, Version, BitLocker, Kontoart und
+Tailscale „unbeaufsichtigt“ sind unbekannt → Lesepunkte in K-OB13-1.
+
+**Fachlich vorgegeben (keine Entscheidung für dich, widersprechbar):**
+1. **Die Haltung vom 13.07. bleibt:** kein Dienst, **kein Neustart nach Absturz**, nichts „bei Fehler neu starten“. *Lesart:* ein **einmaliger Start bei
+   der Anmeldung** ist keine Neustart-Schleife und widerspricht ihr nicht.
+2. **Kein Start beim Hochfahren ohne Anmeldung** (Aufgabe „unabhängig von der Anmeldung“): das Tray wäre unsichtbar, und der Weg kommt dem am 13.07.
+   abgelehnten Dienst gleich. **Wenn Autostart, dann über den Autostart-Ordner** — bei gleicher Wirkung wie die Aufgabenplanung sichtbar und einfach
+   (Einstellungen › Apps › Autostart).
+3. **Zwei Fehler im Startweg werden beim Bau behoben** (für jede Option): die PID-Datei bleibt nach **jedem** Neustart, jeder Abmeldung und jedem
+   Stromausfall liegen und kann einen Start still verhindern — künftig wird geprüft, ob wirklich der Watchdog dahinter läuft; die Startfehler-Mail geht
+   **vor** dem Fehlerfenster raus (in einer gesperrten Sitzung klickt niemand). Bis P3 gilt das Risiko weiter; auch der Alarm aus E-300 kommt erst ab P3.
+4. **Bedienregeln** (in die Anleitung): eine Remote-Sitzung wird **getrennt, nie abgemeldet** — Abmelden beendet Watchdog und Programm. Nach einem
+   **Absturz** startet „Neu starten“ im Tray-Menü das Programm; die Verknüpfung hilft nur, wenn auch der Watchdog weg ist. Vor einem **selbst
+   ausgelösten** Neustart beim Wächter „Wartung bis …“ melden (E-300).
+5. **Updates seltener:** Nutzungszeit (max. 18 h) und Pausieren (max. 35 Tage) sind deine Windows-Einstellungen; über die Einstellungen verhindern sie
+   Neustarts nicht.
+6. **Was eingerichtet wird, richtest du ein**; ich ändere nichts am NB. Kostenpflichtiges (z. B. Upgrade auf Pro) scheidet aus (nur kostenfrei).
+
+#### 8.4.1 OB13-S1 Fernzugang ✔ **besteht: Chrome Remote Desktop (E-301, 18.12.)**
+
+*Fassung 3 (18.12.): Fassung 2 schlug Windows-Remotedesktop vor und **übersah**, dass seit **16.07.2026** Chrome Remote Desktop (Google) am NB
+eingerichtet ist (Regelwerksmanual „Zusätzlicher Fernzugriffsweg“, Memory). Nutzer 18.12.: „Ein Fernzugriff ist jedenfalls erforderlich und aktuell ist
+dies bereits über Chrome umgesetzt.“ Remotedesktop/F-a entfällt.*
+
+**Was am NB besteht (laut Regelwerksmanual/Memory 16.07.; den Ist-Zustand am NB liest K-OB13-1 nach — Dienst „Chrome Remote Desktop Service“
+Status/Starttyp, Host-Version, „online“ nach dem letzten Neustart):** Vollzugriff auf den Bildschirm über Chrome Remote Desktop, unabhängig von Tailscale; daneben die
+Statusseite über Tailscale für den schnellen Blick. Zwei getrennte Wege — fällt Tailscale aus, bleibt Chrome Remote Desktop und umgekehrt.
+
+**Belegt:** Zugang mit Google-Konto + PIN, Sitzungen vollständig verschlüsselt, Trennen beendet die Sitzung (Google-Hilfe); Verbindung bis zum
+**Windows-Anmeldebildschirm** und Anmeldung dort mit dem Windows-Passwort (Google-Cloud-Anleitung); der Host läuft als Windows-Dienst unter SYSTEM
+(Chromium-Architektur). **Am T440 unbelegt:** ob der Host nach einem Neustart zuverlässig wieder „online“ ist (Nutzerberichte: „ausgegraut nach
+Neustart“) — daher Lesepunkte und Probe in K-OB13-1.
+Im Standby ist das NB auch so nicht erreichbar.
+
+**Fachlich daraus:** die Bedienregeln aus §8.4 Nr. 4 gelten für Chrome Remote Desktop genauso (**trennen, nie abmelden**; **sperren mit Win+L ist
+unschädlich**; nach Absturz „Neu starten“ im Tray). Der Lesepunkt „Tailscale unbeaufsichtigt“ betraf den entfallenen Remotedesktop-Vorschlag und ist
+nur noch Information. Der Fernzugang hängt wie Mail und Wächter (E-300) am Google-Konto — gemeinsame Abhängigkeit, hingenommen; die Statusseite über Tailscale ist
+davon unabhängig.
+
+#### 8.4.2 Deine Entscheidung 2 — OB13-S2: Startet das Programm nach einem Windows-Neustart von selbst? (Fassung 3) ✔ **S2-b (E-302, 18.12.)**
+
+| Option | was | Auswirkung |
+|---|---|---|
+| S2-a nein | du startest nach jeder Anmeldung von Hand (Verknüpfung) | wie heute; nach einem Neustart meldest du dich per Chrome Remote Desktop an und startest selbst |
+| **S2-b Autostart bei deiner Anmeldung** *(Empfehlung)* ✔ **gewählt** | Verknüpfung zum Watchdog in den Autostart-Ordner (du legst sie an, **mit dem PID-Fix in P3**) | meldest du dich an — am NB oder per Chrome Remote Desktop —, startet das Programm von selbst; ein Handgriff weniger und kein vergessener Start. **Keine Anmeldedaten auf der Platte**, kein Neustart nach Absturz (13.07. bleibt). Nach einem Update-Neustart läuft es erst, wenn du dich anmeldest — ab P3 meldet der Wächter die Lücke, bis dahin nur die Stillstand-Mail danach. **Vor P3** kann die liegengebliebene PID-Datei den Autostart still verhindern; richtest du ihn früher ein, gilt: nach jeder Anmeldung Tray grün prüfen |
+| S2-c S2-b + automatische Anmeldung nach Update (ARSO) | Windows meldet dich nach dem Neustart an und sperrt sofort | Update-Neustarts laufen von selbst weiter. Greift auf privaten Geräten auch bei selbst ausgelösten Neustarts. Anmeldedaten liegen kurz auf der Platte (Microsoft rät bei stehlbaren Geräten ab); hängt an BitLocker — **am T440 (TPM 1.2) unbelegt** |
+| S2-d S2-b + automatische Anmeldung bei jedem Start | Windows-eigene automatische Anmeldung, danach sperren | jeder Start läuft von selbst, auch nach Stromausfall. Sicherheit am schwächsten: Passwort für Administratoren auslesbar |
+
+**Empfehlung S2-b:** Mit Chrome Remote Desktop kannst du dich nach einem Neustart **selbst** anmelden; dann reicht der Start bei deiner Anmeldung, und
+es braucht keine gespeicherten Anmeldedaten. S2-b gilt unabhängig von der Probe (hilft auch bei Anmeldung am NB); **scheitert** die Probe in K-OB13-1,
+lege ich S2-c/S2-d als **Ergänzung** vor.
+
+### 8.5 Stand O nach OB13 (18.12.)
+
+**Alle in O vorzulegenden Entscheidungen sind getroffen** (E-291–E-302); **OB13 abgeschlossen**. Beim Bau vorgemerkt: FCM-Klingel des Wächters
+(E-300 Nr. 5). Bedingt: Folgefrage aus K-O-1, S2-c/S2-d nur bei gescheiterter Probe. Zurückgestellt außerhalb von O: Zuordnungsfenster B4/Sparplan
+(→ R/K), Import `Assets.xlsx` (bis P3), Schlafsperre als Folgeoption (§8.2 Nr. 5). Offen sind sonst nur zwei **Fakten** am NB, die du nachliest:
+- **K-O-1** — ist die Statusseite aus dem WLAN erreichbar? Wenn ja, folgt eine kleine Frage (Bindung im nächsten NB-Bündel oder in P3, §3.3 Nr. 5).
+- **K-OB13-1** — Energieoptionen, Lesepunkte, Chrome-Remote-Desktop-Probe. Scheitert die Probe, lege ich S2-c/S2-d als Ergänzung vor; zeigt sie
+  Standby, änderst du die Energieoptionen selbst.
+
+Beide sind bis 08.01.2027 fällig. Nächster Block nach Plan: **IK** (E-290), danach E, R, K/H.
