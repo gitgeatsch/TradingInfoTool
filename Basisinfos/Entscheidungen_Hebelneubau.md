@@ -589,6 +589,8 @@ baue es so, dass dies einfach und flexibel angepasst werden kann bei Bedarf."*
 
 *(Muss/Soll/Kann der Zeile Hebel Long, **E-249**: die **Rechnung** der Positionsgröße mit anpassbaren Werten ist Muss; die REGEL0-Ausgestaltung (gleicher Positionswert, Richtwert ohne Sperre) geht mit REGEL0 zu **R**.)*
 
+*(Nachtrag 18.12., **E-296**: Ort der Werte wird **mit dem Bau in P3** (Maske nach R) die Einstellungs-Ablage **am NB**, änderbar aus der App; die Datei liefert dann nur den Startwert, eine spätere Dateiänderung meldet die Prüfung, `pruefe_pakete.py --paket Regel0Betrieb` wird umgebaut. **Bis dahin gilt die Datei.** Die Werte bleiben deine Sache, kein neuer Deckel.)*
+
 # E-45 · S7-2 Betriebsrechnung: Teil 0, Grundgesamtheit, ein Rechenkern, Signalkreis (Nutzer 02.10.2026)
 
 **02.10.2026** · Nutzer: *„Ja F-a bis F-d wie vorgeschlagen, prüfen und gegenprüfen – das Thema Einstiege und Anzahl der Signale müssen wir als eigenen und
@@ -1725,6 +1727,7 @@ Der Engpass ist die **Information**, nicht das Modell. Dazu kommt ein Kontaminat
   - Rezessionen kosteten den Nasdaq jedes Mal 24–68 %.
   - Die Zinskurve invertierte 2022–24 zum ersten Mal seit 1976 ohne folgende Rezession; Sahm 0,00.
 - **T4:** Anleihen teilweise kritisch (10J 5,31 %, höchster Stand seit 2002), Währungen nur beim Yen und in Schwellenländern. KI-Investitionen teilweise (freier Cashflow −24 %, aber Gewinne +30 %). 2026 gibt es keine Geldflut; der Auslöser ist ein Ölschock. BTC löst sich 2026 vom Nasdaq (−26 % gegen +14 %).
+  - *Nachtrag 16.12. (E-282, M §9.2, nachgerechnet nach R-R11):* Das gilt für das **Niveau über 12 Monate** (22.10.2025–22.10.2026: BTC −26,2 % gegen Nasdaq +14,4 %; im Kalenderjahr bis 23.10. nur −7,6 % gegen +11,7 %). Im **Wochentakt** lief BTC 2026 weiter mit dem Nasdaq: r +0,42, n 49, wie 2025. Die Lücke im Niveau stammt aus dem Kryptozyklus, nicht aus einem Wegfall des Gleichlaufs.
 
 **Folge:** Kandidat vorhanden ⇒ zur Abstimmung: REGEL0-Historie 2020–23 (Download-Ja) und F-1 Fassung 2 mit Fear & Greed; dazu das Lagebild Gesamtmarkt als Fakt. **Betrieb:** unverändert.
 
@@ -2444,6 +2447,9 @@ Die **Diagnose** bekommt `spot_b4_fuenftel` (K-B4-D1).
 *(Nach **E-257**: F-A (beschreibende Erfolgsmessung) kommt ins Maßstab-Register; F-C (Kombination aus einzeln Verworfenen) ist Form 3 der Formenprobe.)*
 *(**E-264** (15.12.): F-C bleibt unverändert — Hebel-Einstiege nur aus neuer Information, alte Kandidaten nur mit Änderung von E-156; ZL1 reiht innerhalb dieses Rahmens.)*
 *(Nachtrag 16.12.: Nutzer-Eingang „ob die Lage es zulässt“ für alle Strategien — Spannung zu F-B offen in M/F vorzulegen — **E-275**.)*
+*(**E-283** (16.12.): F-B erweitert, „Ereignisroute“ — Ereignisse der Lage aus M gelten als neue Information; eine Regel darf daran auslösen oder für ein festes Fenster sperren, **erst wenn sie nach Maßstab trägt**; der Dauerzustand bleibt Information plus Bewertung, kein Deckel; Risikoseite → F3.)*
+
+*(**E-284** (17.12.): F-B gilt auch für die Risikoseite laufender Trades — Senken/Schließen an Ereignissen, gemessen; vor Terminen nur das (E-285, E-287).)*
 
 # E-171 · G19 nur als Unterbau: Fakt-Sammler (B2) und Job mit Protokoll (B4) jetzt; Befund-Karte und Anzeige mit B3 (07.11.2026)
 
@@ -2539,6 +2545,10 @@ Die **Diagnose** bekommt `spot_b4_fuenftel` (K-B4-D1).
 - **Vorgemerkt:** der Arm **„Termin ≤ 1 T“ ohne LLM** als mögliche eigene Vorab-Messung (R-R11), gepoolt 2023-02 bis 2026-10 (122 Tage, ≈ 71 Blöcke), gegen BTC |ertrag_s| H = 1. **Jetzt nicht gemessen.** Er kommt bei den W-Wegen als Baustein zur Sprache. Ein Ergebnis ändert den Betrieb nur, wenn F-B (E-170, kein Deckel aus Markt/Makro) ausdrücklich geändert wird.
 - Damit ist die Fall-5-Frage beantwortet, als Nächstes kommt **Fall 4** (Ursachenanalyse, dann die W-Wege einzeln).
 - Nicht gewählt: a) abschließen ohne Vormerkung · b) Stufe 5 nur für S8 (≈ 350 Aufrufe, laut Zählung höchstens 9 Blöcke → wieder KEIN BEFUND; Wissensstand gpt-oss-120b ungeprüft).
+
+*(**E-283** (16.12.): die F-B-Bedingung ist für Lage-Ereignisse erfüllt (F-B Fassung 2); Termine sind schon gemessen → alter Kandidat (Riegel 4), Risikoseite → F3.)*
+
+*(**E-285** (17.12.): vor dem Termin nur Senken/Schließen laufender Hebel-Positionen, gemessen.)*
 
 # E-179 · E-156 geöffnet für drei Charttechnik-Fragen, Tor 1 wird vorbereitet (17.11.2026)
 
@@ -2720,6 +2730,8 @@ Nutzer 24.11.: *„Als W-XV vormerken“* · Anlass: Scheideweg-Voranalyse §13 
 - Damit ist **P2 (Signal-Landkarte) abgeschlossen**: L1 W-XII, L2 zurückgestellt, L3 W-XIV, L4 W-XV, L5 W-XIII. Nächster Punkt P3 W-XI.
 - Nicht gewählt: sofort Voranalyse; zurückstellen.
 
+*(**E-285** (17.12.): Punkt 4 als Teil von W-IV anwendbar, sobald es trägt.)*
+
 # E-193 · Scheideweg P3: W-XI geht mit festgelegtem Prüfweg Q5 je Wert in den Grundsatz-Durchgang (25.11.2026)
 
 Nutzer 25.11.: *„1 Prüfweg Q5 festlegen“* · Anlass: Scheideweg-Voranalyse §14 (P3 W-XI im Detail), Empfehlung 1.
@@ -2805,6 +2817,10 @@ Nutzer 26.11.: *„W-III/W-IV vorlegen“* → Vorlage mit Empfehlung 2 → *„
 *(Platz für W-IV: die Zeile Hebel Long hat Ziel „Signal“ auch in der Spalte Führung, **E-247** (Zuordnung zur Führung: Lesart §27.21) — die **Anwendung** braucht weiter eine Änderung von F-B; gemessen wird nicht in P2 (E-216), W-IV liegt im Rückstand des künftigen Systems (E-206/E-216).)*
 *(Nachtrag 16.12.: W-IV ist der Hebel-Kandidat für den Platz Risiko quer (S-5) — **E-271**.)*
 
+*(**E-284** (17.12.): W-IV ist anwendbar, sobald es trägt (Risikoseite folgt der Ereignisroute, nie aus dem Dauerzustand); vor dem Termin → F3.2.)*
+
+*(**E-285** (17.12.): W-XV Punkt 4 (vor CPI/FOMC senken) ist als Teil von W-IV anwendbar, sobald es trägt.)*
+
 # E-197 · Scheideweg P7: W-V entfällt, Haltepunkt im Grundsatzentscheid; neuer Punkt P8 „eigene Strategien“; Dashboard mit Mail als Mindestziel (28.11.2026)
 
 Nutzer 28.11.: *„einen guten haltepunkt zu finden ist ebenfalls sehr schwer - ja eher 2. und ich glaube unsere Möglichkeiten was Strategien betrifft sind noch nicht ausgereizt. Wir haben derzeit auf existierende Strategien und literatur aufgebaut ohne dein potential vollständig auszuschöpfen. 1. prüfen welche Möglichkeiten hast du „eigene Strategien“ zu erfinden. 2. Das Dashboard als Funktionalität und mit eMail Information und mit/ohne LLM Bewertung wäre das Minimum das wir schaffen sollten.“* · Anlass: Scheideweg-Voranalyse §18 (P7 W-V im Detail, gegengeprüft: sechs Sachfehler des
@@ -2888,6 +2904,8 @@ die Grundsatz-Vorlage (Gesamtübersicht der Wege, Haltepunkt, Wiedervorlage REGE
 *(**E-264** (15.12.): REGEL0 bleibt bei R; ein Durchstich mit REGEL0 als Anfang von P3 (ZL2) wurde nicht gewählt.)*
 *(**E-266** (16.12.), Nutzerhaltung für R: *„… das liefert Regel0 aktuell nicht“* — REGEL0 gilt dem Nutzer derzeit nicht als valider Einstieg; bleibt bei R.)*
 *(Nutzerbegründung 16.12. zu **E-266**, für R: *„Meine Meinung hat einen grund, da diese ansclägt wenn der breite markt kurz anestiegen ist, bisher waren diese Einstiege meines erachtens nur blinde Einstiege nach dieser Regel und hätten kaum etwas gebracht.“* — Einordnung: deckt sich mit dem Fakt oben, dass marktweite Signaltage auf breite Rückgänge folgen und REGEL0 nur dort brutto im Plus liegt; ob das mehr ist als die Drift dieser Tage, ist die offene, messbare Spur K-b. Messung erst nach E-216, nicht in P2.)*
+
+*(**E-283** (16.12.): Ast a — eine Anwendungsbedingung aus **Lage-Ereignissen** ist zulässig, nur über Öffnung E-156 und Reproduktion inkl. E-133 → R; aus dem Dauerzustand nicht.)*
 
 # E-200 · Versiegelte Prüfzeit ab 01.12.2026 für alle Stränge; Inventur sofort; Entwicklung verblindet (A); Bewährung im Betrieb statt Wartefrist (B) (28.11.2026)
 
@@ -3556,6 +3574,7 @@ Marktlage tragen den Vermerk **„hängt an F“**; N legt Muss/Soll/Kann je Str
 §20.1 (Recherche 28.11.) auf.
 
 Nicht gewählt: E-218 unverändert (F direkt nach N). **Betrieb unverändert.**
+*(**E-283** (16.12., Nutzer „Weiter mit F“): F kommt nun doch vor O und E — M ist abgeschlossen (E-282), damit gilt wieder die Reihenfolge aus E-218.)*
 *(Nachtrag 15.12.: M war bis dahin nicht begonnen; Beginn mit **E-263**. Reihenfolge unverändert.)*
 
 # E-220 · N Frage 1: „Phase“ = Handlungsphase UND Marktphase; Marktphase = Kryptophase + Makrolage (05.12.2026)
@@ -3590,6 +3609,9 @@ Makrolage (Kryptozyklus fiele heraus). Berichtigt dabei: E-206 P3-Kriterium (Lan
 *(Nachtrag 16.12.: Die Standzeile „Bärenmarkt ≈ −53 %“ ist überholt — Tief 05.–08.12. rund −68 %, am 16.12. rund −65 % vom ATH 06.10.2025; Lage je Region in M §4.)*
 *(Nachtrag 16.12.: Übergang definiert — **E-278** (Bärenmarkt ab −50 % vom Rekord; Übergang in zwei Stufen „Erholung“ +50 % und „gefestigt“ +100 % vom Tief; bestätigt am neuen Rekord; Vorgaben, widersprechbar).)*
 *(Nachtrag 16.12.: Geldpolitik je Notenbank und Risikoappetit je Region definiert — **E-280** (Zinsrichtung der jüngsten Bewegung + Bilanz, gemischt bei Gegenlauf; Risk-on/off = 200-T-Linie und Schwankungsdrittel); Zustand je Region am Datenende: Fed, EZB, BoJ, BoE straffen.)*
+*(Nachtrag 16.12.: Vor- und Nachläufer der Makrolage je Region und global eingeordnet, drei Arten Nachlauf, jeder Fakt mit „bekannt am“ — **E-281**.)*
+
+*(**E-283** (16.12.): „hängt an F“ beantwortet — Regelwahl nur über Ereignisse der Lage, Dauerzustand Information + Bewertung.)*
 
 # E-221 · N Frage 2: Strategie-Achse — Hebel Long · Spot Kern · Spot Alt; Short und Multiasset sichtbar; Ereignis und Risiko quer (06.12.2026)
 
@@ -3690,6 +3712,8 @@ Schritt: **N, Frage 5.**
 *(Nachtrag 16.12.: Ausnahme bei der Heute-Stufe für die laufenden Spot-Alt-Regeln — „Signal (Altbefund)“ mit Vorbehalt, Nachprüfung P3: **E-267**.)*
 *(Nachtrag 16.12.: weitere gekennzeichnete Stufen für Spot Alt: „Signal (lang, in Bewährung)“ und „Signal (lang)“ — **E-269**.)*
 *(Nachtrag 16.12.: Erweiterung der Ausnahme E-235 (Zeile Spot Kern): „einsetzen (weitere Kapitulation)“ als eigene Mail — **E-276**.)*
+
+*(**E-286** (17.12.): Inhalt für alle Lage-Ereignisse festgelegt (Information + Bewertung, auch ohne Regel); der Ausgabeort bleibt wie hier, eine eigene Mail ist Frage F8 → **E-286**.)*
 
 # E-224 · N Frage 5: „Meiden“ ist eigene Handlungsphase vor dem Einstieg (M1) (06.12.2026)
 
@@ -4816,6 +4840,8 @@ Rückstand; Meiden als Folgerung gekennzeichnet. Rückverweise in E-196, E-199, 
 *(Nach **E-258**: SOL steht in der Stunden-Messbasis erst ab 2023-09 — für die Wahl 2023 auf dem Kern ist Deckung nötig (Nachladen), sonst fehlt der Zeitraum ausdrücklich; berührt die Blockzahl.)*
 *(Teil (b) entschieden: **E-262** (NF1) — eine Zelle wird Signal, wenn die Regel trägt **und** das Niveau brutto freigibt.)*
 
+*(**E-284** (17.12.): die Änderung von F-B für W-IV ist erfolgt — anwendbar, sobald es trägt; vor Terminen nur Senken/Schließen (E-285, E-287).)*
+
 # E-248 · N Zellen füllen, Frage 21 b: H15-Hebelführung bleibt eigene Mail (Ausnahme vom Ausgabeort), die 72-h-Erinnerung geht mit der 24-h-Erinnerung zu R (AG5) (13.12.2026)
 
 Nutzer 13.12.: *„AG5 H15 jetzt, 72 h zu R“* · Anlass: Scheideweg-Voranalyse §27.21, 21 b (zweimal gegengeprüft).
@@ -5324,6 +5350,8 @@ sieht“, Aufwand, Blockzählung, Short-Sperre, seltene Regeln, Kern rechenbar, 
 *(Nachtrag 16.12.: Ereignis-Stufe für den Hebel — „Signal (Ereignis)“ nach dem Muster E-242, Vorgabe V37 — **E-277**.)*
 
 
+*(**E-283** (16.12.): F gibt **keinen** Regime-Schutz im Urteil, MA5b bleibt nicht beschlossen; eine Notbremse je Regime wäre eine eigene Vorlage (Änderung E-257). Kryptophase nur Auskunft im Messbericht, das Register bleibt.)*
+
 # E-258 · Gemeinsame Frage Hebel Long + Short, Teil (a2): der Datenbeginn wird durch Bauregel, Deckungsprüfung und Invarianzprobe abgesichert (MB6) (15.12.2026)
 
 Nutzer 15.12.: *„ja MB6 - mit erneuter Prüfung ob dies die beste Wahl ist oder optimiert werden kann .“* · Anlass: Scheideweg-Voranalyse
@@ -5669,6 +5697,8 @@ samt §27.20 Teil B · Ort der fertigen Liste.
 *(**E-264**: §27.29 ordnet die Fehlerarten „kein Geld“ und „Bauform zerstört den Vorteil“ dieser Freigabe zu.)*
 *(**E-266** (16.12.): keine feste Folge aus den Kosten (KB0), der Nutzer entscheidet je Regel; Lesart: die Kostenzeile zeigt netto je Handel ohne Hebel als Auskunft.)*
 
+*(**E-283** (16.12.): „Niveau je Regime gehört zu F“ — beantwortet: Information (Muster E-107); eine Freigabe je Regime wäre ein Geltungsbereich (F1-c, nicht gewählt).)*
+
 # E-263 · P2 Arbeitsweise: der Rest von N kommt gebündelt, M (W-XIX) beginnt jetzt parallel, die Ausgestaltung der Messung geht in den Messplan P3 (A) (15.12.2026)
 
 Nutzer 15.12.: *„ja können wir gerne nach deinem Vorschlag machen - also bündeln, mir geht es nicht um die Einzelfragen oder den
@@ -5804,6 +5834,8 @@ E-200, E-216, E-257, E-262, E-263.
 *(29 b entschieden als **E-265** (MZ3b): Machbarkeitszeile vor jeder Messung, zwei Stopps, Ideen fallen nicht.)*
 *(29 c entschieden als **E-266** (KB0): Kosten je Regel bei der Freischaltung; zuerst ein valider Einstieg.)*
 *(Nachtrag 16.12., Lesart: Spot Alt Führung und Ausstieg zählen im Zielbild mit Vorbehalt (Altbefund), bleiben aber Ziel-Lücken, bis P3 sie bestätigt; Einstieg und Meiden ebenso — **E-267**.)*
+
+*(**E-283** (16.12.): Marktlage-Ideen M-a bis M-d, K29/K40/K42 eingeordnet (Ereignis-Kandidat, Risiko-Kandidat oder Information), Reihung weiter in K.)*
 
 # E-265 · Tragende Komponenten: Machbarkeitszeile als Inhalt der Vorprüfung, kein Messen bei zu wenig Blöcken oder klar zu grober Auflösung (MZ3b) (16.12.2026)
 
@@ -6104,7 +6136,9 @@ KS2 (automatisch defensiv — fachlich ausgeschlossen: keine Handels-API; dazu u
 **Kein Code geändert. Betrieb unverändert.**
 
 *Gegenprüfung 16.12.:* treu, nichts Unvorgelegtes, Nachträge richtig platziert; eingearbeitet: Maßstab-Register E-257 statt nur E-268, „Spannung“ statt „Ausnahme“ (E-210), KS2-Gründe vollständig, Zusage S-1 bis S-4 eingelöst (Fund: config `strategien` S-5 `aktiv: true` geht an die alte KI-Analyse).
-*(Nachtrag 16.12.: Z-3 Information, Handlung „Bestand und offene Hebel prüfen“ — Spannung aufgelöst, V31 — **E-277**.)*
+*(Nachtrag 16.12.: Z-3 Information, Handlung „Bestand und offene Hebel prüfen“ — Spannung gemildert, nicht aufgelöst, V31 — **E-277**.)*
+
+*(**E-284** (17.12.): der Platz „Risiko quer“ darf im Hebel von W-IV gefüllt werden, sobald es trägt (F-B für die Risikoseite geändert).)*
 
 # E-272 · Paket Spot Kern, 31 a: die Pause des bedingten Sparplans hängt an q und bleibt still bis zur Freigabe (AN3s) (16.12.2026)
 
@@ -6248,6 +6282,10 @@ ersten) · D-m (zwei Fassungen messen).
 *(Nachtrag 16.12.: 31 e entschieden — Mail an weiterer Kapitulation, **E-276**.)*
 *(Nachtrag 16.12.: „ob die Lage es zulässt“ je Strategie regional und global; Schock/Krise und Liquiditätsflut als Zustände — **E-277**.)*
 *(Nachtrag 16.12.: Die Nutzerfrage „wann und wo verlassen wir den Bärenmarkt, wie bestätigt“ ist als Definition beantwortet — **E-278**; die Makro-Bestätigung bleibt bei F.)*
+
+*(**E-283** (16.12.): „ob die Lage es zulässt“ wird über **Ereignisse** der Lage beantwortet; der Dauerzustand bleibt Information plus Bewertung.)*
+
+*(Klarstellung zu **E-283**: Spot Kern — Zone/Kapitulation (E-229) und Pause an q (E-272) bleiben wie entschieden; q ist die Lage des Assets selbst (E-64), kein Dauerzustand im Sinn von F-B (eigener Maßstab E-242).)*
 
 # E-276 · Paket Spot Kern, 31 e: „einsetzen“ an einer weiteren Kapitulation als eigene Mail mit Vorbehalt + Statusseite (E1) — Paket Spot Kern geschlossen (16.12.2026)
 
@@ -6437,6 +6475,8 @@ Den Verlauf ab 01.12. kennen wir (M §4.5); er ist nicht Grundlage.
 
 ---
 
+*(**E-283/E-286** (16./17.12.): Regelwahl nur über Ereignisse (z. B. Phasenwechsel); Makro-Bestätigung (F5) als Folge erledigt; eigene Mail → F8.)*
+
 # E-279 · M Schritt 4: Schock/Krise und Liquiditätsflut je Region und global — Vorgaben (16.12.2026)
 
 Nutzer 16.12.: *„commit + push, dann weiter mit Schock/Krise und Liquiditätsflut“* · Anlass: E-277 Teil A (*„Schock/Krise (Corona
@@ -6521,6 +6561,8 @@ Schwelle 3,5 %).
 
 ---
 
+*(**E-283/E-286** (16./17.12.): Schock/Krise und Flut als Ereignisse zulässig, wenn gemessen; Information + Bewertung immer; eigene Mail → F8.)*
+
 # E-280 · M Schritt 5: Geldpolitik (Straffung · neutral · Lockerung) je Notenbank, Risikoappetit (Risk-on · Risk-off) je Region, Zustand je Region — Vorgaben (16.12.2026)
 
 Nutzer 16.12.: *„commit + push, dann weiter mit Straffung/neutral/Lockerung und Risk-on/off“* · Anlass: E-220 (Makrolage: Geldpolitik,
@@ -6592,3 +6634,894 @@ Risikoappetit), E-277 Teil A (je Notenbank/Region und global) · Ausarbeitung: V
   - Termine je Region, Yahoo-ROT Desktop-Historie.
 
 **Kein Code im Betrieb geändert. Betrieb unverändert.**
+*(Nachtrag 16.12.: Geldpolitik je Notenbank mit der Konjunkturphase der Region verbunden — **E-281** (Gegenlauf = Straffung während Abschwächung/Abschwung nach OECD-CLI); Stand 30.11. im Echtzeitstand: nur die BoJ im Gegenlauf (knapp), Fed, EZB und BoE straffen im Aufschwung.)*
+
+*(**E-283/E-286** (16./17.12.): Zustandswechsel als Ereignisse zulässig, wenn gemessen; Dauerzustand Information + Bewertung; eigene Mail → F8.)*
+
+# E-281 · M Schritt 6: Vor- und Nachläufer je Region und global, Abhängigkeit Geldpolitik × Konjunkturphase („Gegenlauf“) — Vorgaben (16.12.2026)
+
+Nutzer 16.12.: *„vergiss auch nicht dass einige Parameter nachlaufen also z. B. M2 oder die FED meist zu spät reagiert … Welche das sind
+und wie diese anzuwenden sind musst du erheben und analysieren. Diese sind in Abhängigkeit zu bringen um eine Aussage für die Zukunft
+bzw. Marktentwicklung zu geben.“* · Verallgemeinert nach E-277 (je Region und global, jede Größe der Makrolage) · Ausarbeitung:
+Voranalyse M §8, Werkzeuge `Rechenkern_02_10/vorlauf_nachlauf_beschreibung.py` und `hole_m8_fred.py` (beschreibend, E-216; hart
+geschnitten 30.11.2026; Regeln A–D vor dem ersten Lauf, danach unverändert — Ergänzungen und Fehlerbehebungen offen in M §8).
+
+**Gesetzt als Vorgaben (fachlich finalisiert, widersprechbar):**
+- **Drei Arten Nachlauf, getrennt geführt:** Veröffentlichungsverzug (wann bekannt), Wirkungsverzug (wann folgt eine andere Größe),
+  Reaktionsverzug (wann reagiert die Notenbank). **Jeder Lage-Fakt trägt sein „bekannt am“, und gilt im Echtzeitstand** (so, wie an
+  dem Tag veröffentlicht — nie der später revidierte Wert).
+- **Taxative Einordnung** je Größe × Ziel (Konjunktur, Inflation, Aktien, Krypto) × Region als Vorläufer / Gleichläufer / Nachläufer,
+  mit Spanne, Quelle und Lücke (M §8.2). Eine Größe kann je Ziel verschieden laufen (M2: Vorläufer der Inflation nur bei extremem
+  Wachstum, Nachläufer der Notenbank).
+- **Konjunkturphase je Region** = Vier-Phasen-Schema der OECD für den CLI (über/unter 100 × steigend/fallend: Aufschwung,
+  Abschwächung, Abschwung, Erholung). Eigene Festlegungen: Eurozone = ungewichtetes Mittel DEU/FRA/ITA, Schwellenländer = die sieben bei
+  FRED laufenden, global = G7; bekannt ab Folgemonat + 15 Tage.
+- **Abhängigkeit:** Geldpolitik (E-280) × Konjunkturphase, alle acht Felder benannt (M §8.4). **Gegenlauf** = Straffungszustand bei
+  fallendem Frühindikator (Abschwächung oder Abschwung); **Nachzügler** = Lockerung im Aufschwung.
+- **Anwendung je Zeile:** Hebel Long/Short (24 h bis 5 T, E-225) nur mit **täglich** bekannten Größen (Kurve, Renditen, Dollar, BAA,
+  Inflationserwartung, Termine), Wöchentliches/Monatliches nur als Information (F-B); Spot Kern/Alt mit Konjunkturphase, Gegenlauf,
+  Inversion, China-Kredit; Multiasset dazu Zinsüberraschung, Ölschock, Dollar; M2/Nettoliquidität nur Begleitfakt.
+- **Stand 30.11.2026 (Echtzeitstand):**
+  - USA, Eurozone, GB, G7 im **Aufschwung**; Japan **Abschwächung** (knapp, −0,02); China Abschwung (11 Monate).
+  - **Gegenlauf nur bei der BoJ (seit 16.10.2026).** Fed, EZB, BoE straffen im Aufschwung. Zinskurven je Region alle positiv; flacher
+    werden USA und Japan.
+  - USA: Finanz-Größen in drei Monaten straffer (10J–3M +0,83 → +0,61, 2 J +0,49 Pp, Stress −0,83 → −0,07, Nasdaq −2,8 % unter 200 T);
+    Real-Vorläufer fest; **Inflation 3,7 %** (09/2026, Kern 2,6 %; 3-Monats-Rate 5,7 %; Öl +39 %), Inflationserwartung sinkend
+    (2,31 → 2,15). Deine Lageangabe deckt sich für die Finanzseite und die Fed-Reaktion auf einen Nachläufer, nicht für die Realseite.
+- **Stellung:** Fakten der Makrolage (E-220 V1), keine Begründung (Regel 4); Rolle (gewichten/sperren) entscheidet **F** (F-B,
+  E-275). **Vermerk Parameter** wie E-278–E-280; das OECD-Schema wird nicht angepasst.
+
+**Die Aussage für die Zukunft — Grenze, offen:**
+- **Eigene Rückschau** (vor 01.12., Aufzählung): nach 7 Fed-Gegenläufen lag der Nasdaq 12 Monate später einmal deutlich tiefer (2000),
+  nach 9 Inversionen zweimal (1989, 2000); sonst gleich oder höher. Fed-Gegenlauf → Rezession binnen 24 Monaten: **2 Treffer,
+  4 Fehlschläge, 1 nicht zuordenbar (Corona)**; echte Erhöhungsserien im Gegenlauf (2004/05, 2022/23) blieben ohne Rezession.
+- **Lesart der Literatur** je Region (nicht gemessen): Zinsschritte wirken auf die Aktivität nach 12–24 Monaten, auf die
+  Finanzbedingungen sofort; Schwellenländer Tiefpunkt rund 18 Monate nach US-Straffung.
+- **Eine Rezessionsprognose ist nicht belegbar:** Block = 3 × Horizont → bei 24 Monaten rund 9 Blöcke seit 1970 → **auf Dauer kein
+  Befund**. Inversion, Gegenlauf, Sahm-Regel und M2 haben je einen großen Fehlschlag nach 2020.
+- **Messbar wäre die Wirkung der Zustände auf die Kurse je Asset und Horizont** — Weg über **K** (E-264) mit Machbarkeitszeile (E-265);
+  Spot-BTC voraussichtlich kein Befund (rund 12 Blöcke); Spannung zu E-220 („je Ereignis, nicht je Zyklus“) vor einer Messung klären.
+  „Finanz-Vorläufer kippen“ als Zustand ist **nicht** gesetzt (wäre nach dem Blick).
+
+**Gegenprüfung 16.12. (zweimal):**
+- **Nachrechnung mit eigenem Code:** Teil A (72 Zellen), Inversionen, Teil B, Gegenlauf-Anteile und -Strecken bestätigt. **Fehler
+  gefunden und behoben:**
+  - **Inflation 4,1 % war falsch** — zeilenweise Jahresrate über eine Datenlücke (US-Oktoberwert 2025 nie veröffentlicht); richtig
+    3,7 % (09/2026). Jahresraten jetzt nach Datum. Der Betrieb (`makro_analog`) rechnet nach Datum, E-279/E-280 sind nicht betroffen.
+  - Leitzinshoch auf Plateaus ein Rauschwert → Spalte „letzte Erhöhung“; Satz zu 2008 berichtigt.
+  - Randfehler 1999, Bilanzverzug, Nenner Nachzügler, Randwerte gekennzeichnet, Spannen ohne Überlappung (9–23 statt 9–35).
+- **Regelprüfung eingearbeitet:**
+  - **Echtzeitstand** statt heutigem Stand (Dezember-Revisionen flossen ein) — **GB ist danach nicht im Gegenlauf**;
+  - „Bestätigt“ durch „deckt sich / deckt sich nicht“ ersetzt, Nachträge nach dem Blick offen ausgewiesen;
+  - Verallgemeinerung: Zinskurve je Region, Schweiz-Lücke, Zukunft je Region, Ziel Aktien (Zinsüberraschung), Kreditumfrage,
+    Inflationserwartung, Nettoliquidität, Yen, Öl;
+  - Rückschau Teil F und das „Warum“ zu 2022–24;
+  - Messbarkeit über Blöcke, Weg über K, Hebel-Horizont nach E-225, Anwendung je Strategie;
+  - Sahm-Fehlsignale 1976/2024, M2-Fehlschlag 2023 belegt, Fed 2021 als Beispiel;
+  - Gegenlauf = Straffungszustand (Erhöhungen je Strecke gezählt), Matrix mit acht Feldern;
+  - Widerspruch zu §4.2/§4.6 als Nachtrag, Fed-Datum 09.12. in §7.3;
+  - Quellenliste §8.8, Begriffskasten, Rechte Dritter angeglichen, Drittdaten nur lokal.
+
+**Offen mit Ort:**
+- **Bau:** FRED-Reihen am NB samt Verzug und Echtzeitstand; CLI Eurozone/Schweiz beim OECD; KOF; EZB-Datenportal (reales M1, BLS, CISS);
+  China-Kreditimpuls, PBoC, Immobilien; Fiskal; robots.txt/Bedingungen vor Abruf. Nicht frei: LEI, ISM, PMI, EMBI.
+- **Altwerkzeuge** `p73`/`p74`/`p81` auf zeilenweise Jahresraten prüfen (Lücke 10/2025).
+- **F:** Rolle in der Regelwahl, Mail. **K:** „Finanz-Vorläufer“ als neue Idee.
+- **M Rest:** unverändert §7.4 Punkte 1–6.
+
+**Nachtrag 16.12. — Nutzerhinweis:** *„ja auf die messbaren bzw. relevanten Punkte beziehen – auch wenn keine Rezession kommt drückt es
+auf den Markt und wirkt sich aus. Wenn einzelne Länder ohne hoher Relevanz keine Daten haben kann man u.U. über Regionen gehen.“*
+- **Zielgröße der Zukunftsaussage = Wirkung auf die Kurse je Asset und Horizont, nicht die Rezession** (Vorgabe). Damit wird messbar,
+  was vorher „kein Befund“ war — kurz (1 T bis 1 M) auf Aktien, Öl, Dollar; BTC ab 3 M und alles über 12 M bleibt kein Befund.
+- **Kursverlauf nach Fed-Erhöhung und Straffung** (M §8.6, Teil G; Rückblick-Bewertung nach E-277, ungeprüft, kein Befund): Bei
+  Straffung in einen schwachen Markt und im Gegenlauf lagen Aktien in den ersten Tagen bis Wochen unter der Basis und fielen über 3 M
+  tiefer — **auch ohne Rezession**; nach 12 M lagen sie meist über der Basis. Öl lag 3–12 M deutlich darunter. Eine Erhöhung in einen
+  **starken** Markt ging mit schwächeren Aktien nach 1 und 12 M einher. 1–13 unabhängige Episoden je Feld ab 3 M; BTC-Bild = Kryptozyklus.
+- **Kandidaten für K** (alle „gesehen 16.12.“): M-a Notenbank-Termin/Zinsüberraschung gepoolt (1 T–5 T, Hebel), M-b Straffung/Gegenlauf
+  (5 T–1 M), M-c Kurve (1–3 M), M-d Öl nach Straffung/Inversion (3 M). Spannung zu E-220 bei den Zuständen offen.
+- **Regel R — Region statt Land:** eigene Zeile nur für USD, EUR, JPY, GBP, CNY, CHF (fehlen dort Daten = Lücke); alle übrigen über die
+  Region **je Kennzeichnung** (Konjunktur/Geldpolitik getrennt, Tabelle M §8.4); Schwellenländer-Mehrheit = mindestens 4 von 7, sonst
+  „uneinheitlich“ (30.11.: uneinheitlich — Schwelle nach dem Blick gesetzt, offen).
+- **Gegenprüfung zweimal:** Nachrechnung mit eigenem Code (alle 245 Felder bestätigt) und Regelprüfung. Behoben: Fed-Zielsatz ab 03/2017
+  bei FRED auf den Wirksamkeitstag datiert → einheitlich Ankündigungstag; Erhöhungen vor 02/1994 nicht angekündigt → ab 04.02.1994;
+  Basis = Zeitraum des Falls; Horizonte 1 T/5 T (E-225); Episoden und Anteil des größten Jahres je Feld; Datumsliste entfernt;
+  Teil H ist Datenauskunft für K, keine Machbarkeitszeile. Offen ausgewiesen: „schwach“ = 200-T-Linie als dritte Definition neben E-280
+  (nach dem Blick); Z3 mit revidiertem CLI; Z1 auf E-280 Fassung 2.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+*(**E-283** (16.12.): die Spannung zu E-220 („je Ereignis, nicht je Zyklus“) ist beantwortet: gemessen wird je Ereignis (F12).)*
+
+# E-282 · M Schritt 7 „M-Rest“: Wirkungsbild nachgeprüft, Gleichlauf je Asset, Lückenregel, Stablecoins, Termine, Yahoo-ROT — M abgeschlossen (16.12.2026)
+
+**Nutzerauftrag 16.12.:** *„M-Rest abschließen“* — die sechs Punkte aus M §7.4. Ausgearbeitet in `Voranalyse_M_Marktlage_15_12.md` §9,
+Werkzeug `Rechenkern_02_10/m_rest_beschreibung.py` (Fassung 2). Es ist eine Beschreibung nach E-216, kein Befund und keine Freischaltung.
+Alle Kurse liegen vor dem 01.12.2026 (E-200).
+
+**Festgelegt (Vorgaben, widersprechbar):**
+1. **Wirkungsbild nachgeprüft (§4.6 berichtigt):**
+   - 27 Zeilen decken sich.
+   - **Berichtigt:** BTC am 12.03.2020 fiel −39,5 % (Binance) bzw. −37,4 % (Coinbase), nicht −25 bis −27 %.
+   - **Nicht prüfbar (11 Zeilen):**
+     - Intraday-Angaben: VIX 65, EUR/CHF −30 %, GBP 1,035;
+     - andere Größen: DXY statt breiter Dollar, Anleihen weltweit;
+     - nicht im Projekt: BTC-Dominanz, CSI 300, Euro Stoxx 50;
+     - BoJ 12/2025 und 09/2026: nur der Monat ist nachgerechnet, nicht der Termintag.
+   - **Präzisiert:**
+     - Fed-Bilanz-Hoch nach dem BTC-Top;
+     - S&P 2022 −18 % = Gesamtrendite;
+     - Rohstoffe 2022 = Index;
+     - USDC gegen USDT.
+   - **Neu:** Brexit, ETF (IBIT) und Altcoins je Episode, nur Werte mit Kurs an beiden Enden; 182 von 516 sind eingestellt.
+   - Kein Übertragungsweg ist dadurch geprüft.
+2. **Gleichlauf je Asset (K29, K40, K42):** wöchentlich r und Beta je Jahr, gepoolt ab 2023, Band ±0,27 je Jahr.
+   - BTC–Nasdaq gepoolt +0,27, Beta 0,67. ETH 1,05, SOL 1,14.
+   - Altcoin-Beta (Median) liegt meist über dem von BTC.
+   - Netto-Liq wechselt das Vorzeichen.
+   - An Termintagen bewegt sich Krypto am Tagesschluss kaum stärker (BTC FOMC 1,12x, CPI 0,91x). Aktien bewegen sich stärker (SPY FOMC 1,55x). Die Wirkung liegt in Stunden (p59).
+   - **E-135 T4 erhält einen Nachtrag:** Niveau, nicht Wochentakt.
+   - Verbotene Lesarten stehen in M §9.2.
+   - K29, K40 und K42 sind **„gesehen 16.12.“** markiert.
+3. **Lückenregel:** Jede Lücke ist je Kennzeichnung × Region genau einer Art zugeordnet: (i) Bau mit freier Quelle, (ii) Lücke mit Ersatzgröße oder (iii) Regel R.
+   - Im Phasenbild steht immer sichtbar „Lücke“.
+   - Die Zuordnung je Lücke steht in M §9.3.
+   - Die Konjunktur für Japan und die Schwellenländer ist über den OECD-CLI geschlossen.
+   - Yen-Positionierung: CFTC-Finanzterminbericht, ein anderer Datensatz als `api/cftc_cot.py`.
+4. **Stablecoins:**
+   - Depeg = Unterart von Schock/Krise: Tagesschluss gegen USD ≤ 0,98.
+   - Mengenflut und -schwund werden über DefiLlama gemessen, wie die Flut in E-279.
+   - MiCA gilt als Fakt der Eurozone.
+   - Orte: M (Definition), Bau (Speichern), F (Rolle), K (Regel).
+5. **Termine je Region:**
+   - Jahreskalender von Hand im Code, aus den Primärquellen, mit Uhrzeit UTC und „bekannt am“.
+   - FRED-Datentermine nur gefiltert.
+   - **„Datenlücke als P3-Vorbedingung“ gilt je Kandidat über E-265 Punkt 5, nicht pauschal.** Pauschal gelten nur die Anzeige „Lücke“ und vor dem Betrieb (V27) die Abdeckung der Regionen, die F nutzt.
+6. **Yahoo-ROT:**
+   - **Fakt:** Die Wertpapierreihen der Messbasis stammen aus yfinance (`lade_messreihen.py`). Sie tragen fälschlich `quelle = 'binance_mess'`.
+   - **Vorgabe:** kein neuer Abruf; der Bestand bleibt lokal als „ROT-Herkunft“.
+   - Er dient nur als Beschreibung und Gegenprobe. Er ist nie alleinige Grundlage einer Freischaltung, nie im Betrieb, nie veröffentlicht.
+   - Wer Wertpapierkurse braucht, nennt eine freie Quelle (FRED, Bitpanda, Emittent).
+7. **Rechte Dritter (M §9.7):** Rohreihen bleiben lokal; in Dokumenten stehen nur abgeleitete Kennzahlen.
+
+**Damit ist M abgeschlossen und bereit für F.** Offen an F: F-B. Offen an K: M-a–M-d sowie K29, K40, K42.
+
+**Gegenprüfung zweimal:**
+- **Nachrechnung mit eigenem Code:** Teil W und S2 bestätigt.
+- **Gefunden und behoben:**
+  - Einheitenfehler RRP (Mrd. statt Mio.); die Netto-Liq-Werte des ersten Laufs sind ungültig;
+  - sieben Kürzel als Aktie und Krypto vermischt;
+  - Fiat-Paare und verpackte Werte als Altcoins gezählt;
+  - Flut-Fenster am Intraday- statt am Schlusstief;
+  - S2 mit Krypto-Wochenenden im Nenner (BTC FOMC 1,36x → 1,12x, CPI 1,11x → 0,91x);
+  - zwei CPI-Revisionstage.
+- **Regelprüfung:**
+  - Urteilsformen „deckt sich / deckt sich NICHT / nicht prüfbar“;
+  - Grenzangaben werden als Grenzen gelesen;
+  - Intraday-Angaben und andere Größen gelten als nicht prüfbar;
+  - Auswahlzeilen sind gestrichen („stärkster Treiber je Jahr“, Beta-Quotient);
+  - Band und gepoolter Zeitraum ergänzt;
+  - BTC und IBIT im selben Fenster;
+  - Vorgaben 3–6 je Kandidat statt pauschal.
+- **Selbst nachgerechnet:** T4 (Niveau und Wochentakt).
+- **Fakten gelesen:** Herkunft der Wertpapierreihen und CFTC-Datensatz.
+
+**Offen mit Ort:**
+- **Bau:**
+  - Quellen aus M §9.3 (CISS/BLS, Tankan, fiscaldata, HOUST/PERMIT, SOFR/WRESBAL, CFTC-Finanzterminbericht JPY);
+  - Stablecoin-Depeg gegen USD mit Datum;
+  - Terminkalender je Region;
+  - Kennung `quelle` der Wertpapierreihen richtigstellen (Rücksprache).
+- **Von Hand:** Yahoo-Bedingungen zur Weiternutzung gespeicherter Daten nachlesen; BoJ-Termintage aus der Primärquelle.
+- **K:** K29, K40, K42 mit historischer Klasse (E-222, `umlaufmenge_cg.db`), vollständigen Größen nach E-277 und dem 13-Wochen-Horizont.
+- **Altwerkzeuge:** `p73`, `p74`, `p81` (Lücke CPI 10/2025) weiterhin nicht geprüft.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+*(**E-283/E-286** (16./17.12.): „Offen an F: F-B“ beantwortet (Ereignisroute); Stablecoins: Depeg als Ereignis, Mengen wöchentlich → beim Hebel Information; eigene Mail → F8.)*
+
+# E-283 · F1: Ereignisroute — Ereignisse der Lage gelten als neue Information, der Dauerzustand bleibt Information und Bewertung; F vor O und E (16.12.2026)
+
+**Nutzer 16.12.:** *„F1-b Ereignisroute“*. Vorlage: `Voranalyse_F_Regelwahl_16_12.md` §5, Fassung 2, nach Regelprüfung. Fassung 1
+hatte „Geltungsbereich im Dauerzustand“ empfohlen; die Regelprüfung hat das widerlegt, weil E-133 genau diese Form geprüft hat.
+Optionen: a F-B bleibt · **b Ereignisroute** · c Geltungsbereich im Dauerzustand · d nur Bewertung · e zurückstellen.
+
+**Entschieden (b von 5):** F-B (E-170) wird **erweitert**. Die übrigen Teile von F-B bleiben unverändert: Sichten/G7, A1/S7, „Erweitert
+E-165: die Schichten wählen auch ob und welche Regel“, Begründung E-133/E-151.
+
+> **F-B, Fassung 2:**
+> - **Regelwahl:** mehrere Regeln, gewählt nach **neuer Information**. Dazu gehören:
+>   - der Tageszustand des Markts;
+>   - Ereignisse je Asset;
+>   - **Ereignisse der Lage aus M** (E-278 bis E-282), jeweils mit „bekannt am“ samt Uhrzeit UTC: Zustandswechsel der Kryptophase und
+>     der Makrolage je Region und global, Termine aller Regionen (V38), Schock/Krise, Depeg, Kapitulation (E-229).
+> - **Wirkung:** Eine Regel darf an einem solchen Ereignis **auslösen** oder für ein **vorab festes Fenster sperren**. Gilt erst, wenn sie
+>   nach ihrem Maßstab trägt: beim Hebel Messnorm gepoolt über die Ereignisse (V37) und Niveau-Freigabe (E-262); im Spot nach dem Maßstab
+>   der Zeile (E-242, E-268).
+> - **Dauerzustand:** Die langsame Lage (Regime, Trend, Makro) bleibt **Information** plus **Bewertung** (Rückblick je Ereignis mit
+>   Fallzahl, E-223/E-277). **Du gewichtest.** Kein Deckel aus dem Dauerzustand auf Auslösung und Einstieg.
+> - **Schutz:** bleibt die eigene ATR des Assets (2.681). Die **Risikoseite** (Lage → Hebelstufe, Verkleinern, Schließen) entscheidet
+>   **F3** — auch, ob sie aus dem Dauerzustand wirken darf.
+> - **Alarme** ohne Messung (wie Z-3) sind Information: → F3/F8.
+
+**Termin und Takt (Regel 1, E-132 bleibt):**
+- Ein Termin ist ein datiertes Ereignis. Auslöser ist die **neue Information am Termin**: Entscheid, Überraschung, veröffentlichter Wert,
+  bekannt am mit Uhrzeit. Das Datum ist nur die Ausführungszeit (Belege E-220, E-221, V38; Scheideweg K5/R1).
+- Eine Regel „an jedem Termin“ ohne Inhaltsbedingung bleibt nahe am Takt.
+- Ob **rein periodische** Termine (Funding-Abrechnung, Optionsverfall) Ereignis oder Takt sind, bleibt deine Entscheidung (Scheideweg E1)
+  → K, sobald ein solcher Kandidat ansteht.
+
+**Deine Haltungen:**
+- Die Haltung vom **01.10.** (kein Deckel und keine Signalregel aus Makro) **bleibt für den Dauerzustand**. Für **Lage-Ereignisse ist sie
+  mit F1-b bewusst geöffnet** — nur gemessen.
+- Die Kernaussage vom 06.11. wird über Ereignisse erfüllt.
+- E-220 „je Ereignis gemessen, nicht je Zyklus“ ist eingehalten. Damit ist die Spannung aus E-281 beantwortet (F12).
+
+**Riegel (Vorgaben, folgen aus stehenden Regeln):**
+1. **Parameter:** Die Schwellen der Lage werden als Bedingung zu Parametern mit Auswahlregel vorab (E-278 bis E-282). Nachbesserungen nach
+   dem Blick zählen nicht als Bestätigung (E-279, E-280; E-281 EM-Mehrheit 4 von 7 und „schwach“ = 200 T).
+2. **Selbsttest:** mit Nullwelt in der Zeit **samt Ballung** vor dem ersten Blick (E-257), dazu die Formenprobe.
+3. **Informationszeitpunkt:**
+   - „bekannt am“ mit Uhrzeit UTC, im Echtzeitstand (E-281);
+   - Ertrag erst **nach** dem Informationszeitpunkt (Prüfregel 26.10.);
+   - kein Tageswert am Stundenanker desselben Tages;
+   - beim Hebel nur **täglich** bekannte Größen. Wöchentliches und Monatliches (Bilanz, Flut, CLI, Gegenlauf) ist dort Information.
+4. **Alte Kandidaten** „an Ereignis Y“ (REGEL0, Kern-Short, schon gemessene Termine O52/G7-S8/p59; dazu der nur vorgemerkte Arm E-178): nur über die Öffnung von
+   E-156 durch dich, mit Reproduktion (R-R11, bei REGEL0 einschließlich E-133).
+5. **Verblindung:** Lage- und Termin-Ideen sind nicht verblindbar (E-200 A). Die Wege sind andere Assetklassen, Ereignisse und die
+   Prüfzeit. Für die Kryptophase gelten die Schutzmaßnahmen aus E-278. „Gesehen 16.12.“ (E-281, E-282) wird mitgeführt.
+6. **Mehrfachtest:** Die Zahl der geprüften Ereignistypen wird je Messplan ausgewiesen; auf der Prüfzeit gilt Holm über alle Tests (E-200).
+7. **Regel 3:** Die Lage ist marktweit. Beim Hebel ordnet sie **nie je Asset** (Beta, Gleichlauf, Reaktion je Asset).
+8. **Gepaarter Vergleich** (2.556, E-165): „Regel B statt A nach Ereignis“ und „Sperre im Fenster“ werden im Fenster gegen außerhalb
+   gemessen. Eine Sperre lohnt nur bei Umkehr.
+9. **Fenstergrenze:** Gezählt werden **unabhängige Ereignisse**, nicht Tage im Fenster. Ein Fenster, das den Zustand im Wesentlichen
+   abdeckt, ist ein Geltungsbereich (F1-c, **nicht gewählt**). So bleibt die Ereignisroute keine Hintertür.
+10. **Machbarkeitszeile E-265:** Gezählt werden Blöcke **mit Fällen**. Ereignisse mehrerer Regionen im selben Block zählen einmal. Dazu
+    kommt der zweite Stopp (Auflösung).
+
+**Folgen für die übrigen F-Fragen (Vorgaben, widersprechbar):**
+- **F2 Hebel Long/Short:**
+  - Regelwahl aus Lage-Ereignissen ist zulässig; der Dauerzustand bleibt Information.
+  - Short an Lage-Ereignissen ist zulässig. „Short nur im Bärenmarkt“ als Dauerzustand nicht (§27.22). Kern-Short ist ein alter Kandidat
+    (Riegel 4, E-253).
+  - Niveau je Regime ist Information (E-262 „gehört zu F“, Muster E-107); eine Freigabe je Regime wäre F1-c.
+  - **Regime-Schutz im Urteil:** E-257 bleibt (MA5b nicht beschlossen). F gibt damit **keinen** Regime-Schutz. Eine Notbremse je Regime
+    wäre eine Änderung von E-257 und braucht eine eigene Vorlage. Eine Sperre ab einem Ereignis (z. B. Eintritt Bärenmarkt) ginge über K.
+  - Die Kryptophase steht als **Auskunft im Messbericht und in der Mail**. Das Maßstab-Register ändert sich nicht.
+- **F4 Spot Alt:**
+  - Ein Wechsel der Kryptophase ist als Ereignis zulässig, aber **praktisch leer**: Im Messfokus kommt er 1–2 Mal vor, nicht regional
+    poolbar → Stopp E-265.
+  - Kein Regimeschalter im Dauerzustand (V10 bleibt).
+  - V36 „Gewichtung nach der Lage“ = Einstieg/Meiden als Ereignis-Kandidat in K oder Bewertung. Die Größe ist F3. Vorbehalt G20/E.
+- **F5 Makro-Bestätigung der Schritte (alle Strategien):** Eine Bestätigung aus dem **Dauerzustand** wäre ein Deckel und ist nach F1-b
+  **nicht zulässig**. Ein Makro-**Ereignis** als Zusatzbedingung eines Schritts ist ein Kandidat in K. Der Makrostand steht als Information
+  daneben (E-220 V1). **F5 ist damit erledigt, keine eigene Frage mehr.**
+- **F6 Phasenbild und Wirkungsbild:** Information plus Bewertung. Ihre Ereignisse dürfen Regel-Kandidaten werden (→ K).
+- **F7 Ideen aus M** (alle „gesehen 16.12.“, gereiht in K nach Ziel-Lücken E-264):
+  - **M-a** (Notenbank-Termin/Zinsüberraschung): Ereignis-Kandidat. Termine sind schon gemessen (O52, G7-S8 kein Befund) → Riegel 4, Arm E-178.
+  - **K42** (Reaktion an Termintagen): **Risiko-Kandidat mit W-IV** (F3), nicht je Asset ordnend (Regel 3).
+  - **M-b:** nur der **Zinsschritt am Ankündigungstag** (Fed, EZB amtlich täglich; BoE über SONIA; BoJ erst mit amtlicher Reihe = Bau). Die
+    Bilanzseite und der Gegenlauf (monatlich) sind beim Hebel Information, im Spot zulässig (E-281).
+  - **M-c** (Kurve kehrt sich um bzw. entinvertiert) und **M-d** (Öl nach Straffung/Inversion): beide ereignisbasiert. M-c hat Horizont 1–3 M,
+    gilt also nur im Spot und hat rund 9 Inversionen (Stopp E-265 wahrscheinlich). M-d zielt auf Öl → Multiasset/E.
+  - **K29/K40** (Gleichlauf) und „Finanz-Vorläufer“: Information bzw. Bewertung.
+- **F9 Regionen:**
+  - Ereignisse aller Regionen nach Regel R (E-281): eigene Zeile für USD/EUR/JPY/GBP/CNY/CHF, übrige über die Region. Die Kryptophase ist
+    nicht regional.
+  - Vor dem Betrieb (Ort „vor Betrieb“, Leistungsliste §8; Inhalt E-282 Punkt 5): Abdeckung je **genutzter** Region nachweisen.
+- **F10 REGEL0:**
+  - Eine Anwendungsbedingung aus Lage-Ereignissen ist **nur über Riegel 4** zulässig (Öffnung E-156, Reproduktion inkl. E-133; REGEL0-nahe
+    Regeln sind auf der Prüfzeit nicht blind, E-200) → Wiedervorlage in **R** (E-199 Ast a).
+  - Aus dem Dauerzustand nicht.
+  - REGEL0 als Spot-Kaufzeitpunkt bleibt verworfen (E-132).
+- **F11 Sperren aus Tageszuständen** (`oi_aenderung`, funding, E-224): → **K**. „Neue Information“ nach F-B ist nicht dasselbe wie nach
+  E-156: K prüft E-156/F-C und die Regel-3-Frage „Querschnitts-Fünftel als Sperre“ (E-264).
+- **F12:** erledigt (siehe oben).
+
+**Noch offen in F:** **F3** Risikoseite (W-IV, K42, Schock/Depeg/Flut als Regel oder Alarm) und **F8** Mail und Statusseite je Kennzeichnung.
+F13 Multiasset → E.
+
+**Nicht in F entschieden, offen mit Ort:**
+- Regime-Schutz im Hebel-Urteil → eigene Vorlage nur auf Wunsch (E-257).
+- Periodische Termine Ereignis oder Takt → K (Scheideweg E1).
+- Öffnungen von E-156 für REGEL0 und Kern-Short → R bzw. K.
+
+**Reihenfolge (ändert E-219):** F kommt **vor O und E** (Nutzer 16.12.: *„Weiter mit F“*). Das kehrt zu E-218 zurück: E-219 hatte F nur
+wegen M nach hinten geschoben, und M ist abgeschlossen (E-282). O übernimmt die Darstellung (V13), E die Zeile Multiasset (G21) und den
+Vorbehalt G20.
+
+*Gegenprüfung 16.12.* (Regelprüfung, nur lesend), eingearbeitet:
+- Haltung 01.10. nur für den Dauerzustand.
+- Risikoseite samt Dauerzustand an F3; F5 als Folge erledigt; Alarm → F3/F8.
+- Übrige F-B-Teile unverändert.
+- Regime-Schutz und Pflichtauskunft nicht durch F geändert.
+- U-B → E-262/E-107; V27 → „vor Betrieb“; Termin/Takt neu belegt.
+- K42 → Risiko; M-b nur Zinsschritt; M-c/M-d gleich behandelt.
+- F4 praktisch leer; F10 nur über Riegel 4; F11 mit Vorbehalt E-156.
+- Riegel 7–10 ergänzt; Riegel 3, 5, 6 erweitert.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+*(**E-284** (17.12.): F3 entschieden → **E-284** (Risikoseite wie Ereignisroute).)*
+
+*(**E-285** (17.12.): der Satz „Termin und Takt“ ist präzisiert: für Senken/Schließen laufender Hebel-Positionen darf der angekündigte Termin schon vor dem Inhalt wirken, nur gemessen → **E-285**.)*
+
+*(**E-286** (17.12.): Information + Bewertung liegen zu **jedem** Ereignis vor, nicht nur im Dauerzustand → **E-286** (Vorgabe aus Nutzer-Hinweis).)*
+
+*(**E-287** (17.12.): periodische Krypto-Termine eingeordnet: Monats-/Quartalsverfall wie E-285, Tägliches/Wöchentliches/Abrechnung = Takt → **E-287**.)*
+
+*(Klarstellung (Gegenprüfung 17.12.): Spot Kern — Zone/Kapitulation (E-229) und Pause an q (E-272) bleiben; q ist die Lage des Assets (E-64), kein Regime/Trend/Makro, also kein „Dauerzustand“ im Sinn von F-B Fassung 2.)*
+
+# E-284 · F3: Die Risikoseite laufender Trades folgt der Ereignisroute — Senken oder Schließen an Ereignissen nur, wenn gemessen; nie aus dem Dauerzustand (17.12.2026)
+
+**Nutzer 17.12.:** *„F3-b Ereignisroute“*. Vorlage: `Voranalyse_F_Regelwahl_16_12.md` §7, Fassung 2 nach Regelprüfung. Optionen: a gesperrt ·
+**b wie Ereignisroute** · c auch aus dem Dauerzustand · d nur Bewertung · e zurückstellen.
+
+**Entschieden (b von 5):** F-B Fassung 2 (E-283) gilt auch auf der **Risikoseite**:
+- **Was erlaubt ist:** An einem **Lage-Ereignis** oder einem **schnellen Tageszustand** darf eine Regel empfehlen, eine **laufende** Position zu
+  senken oder zu schließen bzw. die Hebelstufe zu senken. Das gilt für Hebel Long und Short, im Spot für die Größe (V36).
+- **Wann es gilt:** erst, wenn die Regel **trägt**:
+  - **Gepaarter Handlungsvergleich** (E-165): Risiko gesenkt **gegen** verlorene Chance, brutto. Kosten für Schließen und Wiedereröffnen
+    kommen nachgelagert (Regel 2).
+  - **Nach Abzug der ATR-Fortschreibung** (O53, E-196).
+  - Riegel 1–10 aus E-283 gelten.
+- **Nie aus dem Dauerzustand** (Bärenmarkt, Straffung, Risk-off als Zustand).
+- **Entscheidung und Handlung bleiben bei dir** (E-44, H15/E-248; keine Handels-API, E-271 KS2). Das System **empfiehlt** nur.
+- **Deine Haltung vom 01.10.** („in den laufenden Trades selbst bewerten“) ist damit **für laufende Trades an Ereignissen geöffnet**, nur
+  gemessen. Für den Dauerzustand bleibt sie.
+- **W-IV** (E-196, mit W-XV Punkt 4) wird **anwendbar, sobald es trägt**, und füllt dann den Platz „Risiko quer“ (E-271) in der Spalte Führung
+  (E-247). Bis dahin ändert sich **nichts**.
+
+**Vorgaben (folgen aus stehenden Regeln):**
+- **Termine:** sind schon gemessen (O52, G7-S8, p59; Arm E-178 nur vorgemerkt) und damit alte Kandidaten. Nur über die Öffnung von E-156 durch dich, mit
+  Reproduktion (Riegel 4).
+- **Schnelle Tageszustände** (Funding/Carry): Kandidaten über K (F11).
+- **Wöchentliches** (Flut, Stablecoin-Mengen, Bilanzsprung): beim Hebel nur Information (Riegel 3).
+- **Spot:** Eine Schutz- oder Größenregel ist ein Kandidat in K, gemessen gegen Halten mit Entnahme bzw. die Bodenlogik (E-270, E-271).
+- **Ein Fenster „ab Wechsel in Risk-off“** wird schnell zum Dauerzustand (Episode ≈ 22 Handelstage) → Riegel 9.
+- **Aussicht ehrlich gemischt:** 2.681 fand über die ATR hinaus nichts; p59 F2 hat den Termin als Gewicht nicht belegt; seltene Regeln
+  erreichen die Messnorm vielleicht nicht (E-247).
+
+**Nicht entschieden:**
+- **F3.2** — darf eine Risikoregel **vor** einem angekündigten Termin wirken, ohne dessen Inhalt zu kennen? Eigene Frage.
+- Welche Ereignisse Risiko-Kandidaten werden → K.
+- Der Messplan W-IV samt eigenem Ja → P3.
+- Ausgabeort (Mail, H15, Statusseite) → F8/O.
+- W-IV ↔ O13 (E-247) → K.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+*(**E-285** (17.12.): F3.2 entschieden → **E-285** (vor dem Termin nur Senken/Schließen laufender Hebel-Positionen).)*
+
+# E-285 · F3.2: Ein angekündigter Termin darf schon vor seinem Inhalt zum Senken oder Schließen laufender Hebel-Positionen raten — nur gemessen, kein Meiden, kein Auslöser, nicht Spot (17.12.2026)
+
+**Nutzer 17.12.:** *„T-b vorher nur senken“*. Vorlage: `Voranalyse_F_Regelwahl_16_12.md` §8, Fassung 2 nach Regelprüfung. Optionen: a erst nach dem
+Inhalt · **b vorher nur Senken/Schließen** · b weit (zusätzlich Meiden) · c vorher auch Auslöser · d je Terminart in K · e zurückstellen.
+
+**Entschieden (b von 6):**
+- Ein **angekündigter Makro-Termin** darf in einem **vorab festen Fenster** vor seinem Inhalt eine **Risikoregel** tragen: Er darf zum
+  **Senken oder Schließen laufender Hebel-Positionen** raten, Long und Short.
+- Das gilt erst, wenn die Regel **trägt** (Maßstab E-284: gepaarter Handlungsvergleich brutto, Abzug ATR-Fortschreibung, Riegel E-283).
+- **Nicht erlaubt:**
+  - **Meiden** (keine neue Position vor dem Termin): bleibt Einstiegsseite nach E-283/E-224 und braucht eine Inhaltsbedingung. Gemessen ist es
+    schon (p59 F2, nicht belegt).
+  - **Auslöser** vor dem Inhalt: Die Richtung ist unbekannt. Die Drift vor FOMC ist in den USA seit 2015 verschwunden (Kalender-K5, Recherche 22.10.).
+  - **Spot**: Ein 2-h-Ausschlag ist dort unerheblich; E-148/E-132.
+- **Präzisiert E-283 „Termin und Takt“:**
+  - Für Senken/Schließen laufender Hebel-Positionen darf der **angekündigte** Termin ohne Inhalt wirken, denn vorab bekannt ist die
+    **Schwankung** (p59 F1).
+  - Für alles andere bleibt die neue Information am Termin der Auslöser.
+- **Lesart bestätigt:** Dein Satz vom 15.10. (*„Terminangabe relativ sinnfrei ohne Werte“*) betrifft die **Richtung**, nicht die Schwankung.
+- **W-XV Punkt 4** (in W-IV) ist damit anwendbar, **sobald es trägt**. O52 bleibt unverändert.
+
+**Riegel (Vorgaben, zusätzlich zu E-283/E-284):**
+- **Fenster:** Obergrenze ≤ 1 T, widersprechbar. Fenster und Geometrie → P3.
+- **Messung:** stündlich; Zielgröße Liquidationsnähe/MAE wie W-IV, nicht die Tagesrendite. Ausführung von Hand mit realistischer Vorlaufzeit
+  (H15, keine Handels-API).
+- **Nullwelt:** dieselbe Uhrzeit an Werktagen ohne Termin; Selbsttest mit Ballung (Riegel 2); Holm über Terminarten × Handlungen × Fenster
+  (Riegel 6).
+- **Abdeckung:** Der Anteil der Werktage im Fenster wird ausgewiesen und begrenzt (Riegel 9). Termine mehrerer Regionen im selben Block zählen
+  einmal (Riegel 10). Marktweit, kein Senken nach Beta (Regel 3).
+- **Kalender:**
+  - der damals geltende Kalender; Uhrzeit UTC je Region samt Sommer-/Winterzeit;
+  - außerplanmäßige Sitzungen haben kein Vorfenster und laufen über Schock/Ereignis (E-279);
+  - die FOMC-Liste (`agent/cycles.py`, bis 12/2027 vorläufig) braucht **jährliche Pflege**.
+- **Datenlage:** Zielbild alle Regionen (V38). **Erhoben ist heute nur die USA**; die übrigen Kalender sind Bau. Abdeckung je genutzter Region
+  vor dem Betrieb (F9).
+- **Alte Kandidaten:** Termine sind gesehen und gemessen → Riegel 4/5. Eine Bestätigung auf der Prüfzeit braucht grob ein Jahr.
+- **Aussicht nüchtern:** 2.681 und p59 F2 sprechen dagegen, die Auflösung ist gering (~100 Termine).
+
+**Nicht entschieden:**
+- **F3.3** — periodische Krypto-Termine (Optionsverfall, Funding-Abrechnung), Scheideweg E1.
+- Ob W-IV trägt → P3 mit eigenem Ja.
+- Einzelne Termine → K.
+- Ausgabeort → F8/O.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+*(**E-287** (17.12.): gilt auch für den Monats- und Quartalsverfall der Optionen → **E-287**.)*
+
+# E-286 · Vorgabe aus Nutzer-Hinweis: Zu jedem Ereignis liegen Information und Bewertung vor — die Handlung entscheidet der Nutzer (17.12.2026)
+
+**Nutzer 17.12.:** *„wichtig ist das die Information und die Bewertung vorliegen - was zu tun ist kann ich dann entscheiden.“* Hinweis, als
+**Vorgabe** finalisiert (widersprechbar), Fassung nach Regelprüfung. Wortlaut: `Voranalyse_F_Regelwahl_16_12.md` §9.1.
+
+**Vorgabe:**
+- **Zu jedem Ereignis** der Lage, Termine eingeschlossen, liegen **Information** (was, wann mit Uhrzeit, Größe) und **Bewertung** (Rückblick mit
+  Fallzahl, E-223/E-277, „ungeprüft“) vor.
+  - Das gilt **auch ohne tragende Regel**.
+  - Reine Takt-Zeitpunkte bekommen keine eigene Bewertung.
+  - Damit wird E-283 erweitert, das Information und Bewertung nur für den Dauerzustand verlangt hatte.
+- **Wie bewertet wird:**
+  - je Assetklasse (E-277); je Asset nur als Information (E-282); beim Hebel nie je Asset ordnend (Regel 3);
+  - Fallzahl immer genannt; unter einer in P3 vorab gesetzten Grenze heißt es „zu wenige Fälle, keine Bewertung“; fehlt eine Quelle, gilt
+    die Lückenregel (M §9.3).
+- **Lücken ehrlich ausweisen:** Termine außerhalb der USA, Kryptophasen-Wechsel, Schock/Depeg, BoJ-Zinsschritt, Wöchentliches, Verfallsgröße,
+  Funding je Abrechnung, Altcoin-Stunden vor 2023.
+- **Entstehung:** am Desktop als feste Werte mit „gemessen bis“ (Muster O52). Bau in P3; in P2 wird nichts gerechnet (E-216).
+- **Rolle einer Regel:**
+  - Eine Regel ist **Empfehlung**, die Handlung ist deine (wie E-283 bis E-285).
+  - Eine Sperre bleibt sichtbar („unterdrückt wegen …“).
+  - **Das Ziel bleibt Signal** (E-223, E-247, E-251; Nutzer 24.11.). F3-b und T-b gelten unverändert.
+- **Ausgabeort** bleibt E-223: Zusatz in einer Handlungsmail oder Statusseite. Eine **eigene** Mail wäre eine Ausnahme und bleibt die Frage in
+  **F8**.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+*(**E-288** (17.12.): erweitert um die **Auswirkung** je Strategie, Horizont und Kombination, Gesamtmenge der Ereignisse L1–L12 taxativ.)*
+
+# E-287 · F3.3: Monats- und Quartalsverfall der Optionen zählen wie ein Makro-Termin (E-285); tägliche/wöchentliche Verfälle und Funding-Abrechnungen sind Takt (17.12.2026)
+
+**Nutzer 17.12.:** *„ja eher wie K-b“* (gemeint ist K-b′, die einzige K-b-Fassung der Vorlage). Vorlage: `Voranalyse_F_Regelwahl_16_12.md` §9.2,
+Fassung 2 nach Regelprüfung. Optionen: K-a nur Information + Bewertung · **K-b′ wie E-285** · K-d je Kandidat in K · (K-c nicht zulässig).
+
+**Dazu der Nutzer:** *„bin mir hier z.B. nicht sicher ob es eine Entscheidung ist oder fachlich eine eindeutige Einordnung des Themas geben
+sollte.“*
+
+**Was davon Einordnung und was Entscheidung war (nachträglich sauber getrennt):**
+- **Fachliche Einordnung, eindeutig (Vorgabe):**
+  - Ob ein periodischer Termin Ereignis oder Takt ist, hängt an **Häufigkeit** (Riegel 9) und **vorab gemessener Schwankung**, nicht an
+    „Inhalt oder Uhrzeit“.
+  - Tägliche und wöchentliche Verfälle sowie Funding-Abrechnungen alle 8 h sind **Takt** (Regel 1, Riegel 9).
+  - Funding-Höhe und Größe der offenen Kontrakte sind **Tageszustände** → K (F11).
+  - Ein Monats- oder Quartalsverfall gleicht in Häufigkeit und Ankündigung einem CPI-Termin. Nach E-285 folgt die **Gleichbehandlung**.
+- **Echte Entscheidung war nur der Rest:** ob für den Monatsverfall die Tür zu einer Messung offen steht (K-b′), obwohl dort **keine Schwankung
+  gemessen** ist (bei Makro-Terminen: p59 F1). Oder ob er nur Information + Bewertung bleibt (K-a). Beide Seiten hatten gleich viel für sich.
+
+**Entschieden (K-b′):**
+- Der **Monats- und Quartalsverfall** (Deribit, nach Kalender, ohne Größenbedingung) zählt wie ein angekündigter Makro-Termin nach E-285. Vor ihm
+  darf eine **gemessene** Regel zum **Senken oder Schließen laufender Hebel-Positionen** raten. Kein Meiden, kein Auslöser, nicht Spot.
+- **Information + Bewertung** immer (E-286).
+- **Messbar ohne neue Daten:** Die Verfallstage sind bekannt; Stundenkurse ab 2023 geben rund 47 Monatsverfälle, also über 20 Blöcke. Kein alter
+  Kandidat (nie gemessen, Riegel 4 greift nicht).
+- **Riegel:**
+  - **K15 klären vor jeder Messung um 08:00 UTC**: Verfall und Funding-Abrechnung fallen dort zusammen, und Tagesmerkmale kleben an Stunden
+    (2.666).
+  - Nullwelt 08:00 UTC an Tagen ohne Monatsverfall.
+  - Offen für P3: nur BTC/ETH-Positionen oder alle (marktweit).
+  - Die Riegel aus E-283 bis E-285 gelten.
+- **Ehrlich:** Es ist nichts gemessen, die Literatur hält Kalendereffekte für abgeschöpft (Recherche 26.10., Scheideweg E1). Vor einer Messung
+  ändert sich nichts.
+- **Bestand berichtigt:** `agent/anlass_kalender.py` zeigte den Verfall nur bis zum Halt der Spot-Kette (05.10.). **Heute steht er in keiner Mail**,
+  und aufgezeichnet wird nichts. Für Information + Bewertung nach E-286 ist das ein Bau in P3.
+
+**Arbeitsweise ab jetzt** (Nutzer 17.12.: *„diese immer sauber fachlich aufbereiten“*): Jede Vorlage weist je Punkt aus, ob er **fachliche
+Einordnung** (folgt aus Regeln und Befunden → Vorgabe, widersprechbar) oder **echte Entscheidung** ist (mehrere fachlich vertretbare Wege → Frage).
+Gefragt wird nur das Zweite.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+# E-288 · Vorgabe aus Nutzer-Hinweis: Jede Lageänderung wird auf ihre Auswirkung eingeordnet — je Strategie, Horizont und Kombination, beide Seiten, Gesamtmenge taxativ (17.12.2026)
+
+**Nutzer 17.12.** (zu F8): *„… jede lageänderung oder Alarm kann eine potentielle Änderung der Strategie bedeuten. Wichtig wäre hier die korrekte
+Bewertung von Ereignis zur Auswirkung. … je nach Zeithorizont und Kombination. z.B. Schock Krise ist auch eine Chance, Spot kauf oder Enthebeln,
+kurzfiristige, mittelfristige bzw. längerfristige Liquiditätsaussichten, etc. die Gesamtmenge musst du kennen.“*
+
+Hinweis, als **Vorgabe** finalisiert (widersprechbar), Fassung nach Regelprüfung. Wortlaut und Tabellen: `Voranalyse_F_Regelwahl_16_12.md` §11.1–§11.5.
+Erweitert **E-286** (Information + Bewertung je Ereignis) um die **Auswirkung**.
+
+**Vorgabe:**
+- **Gesamtmenge der Ereignisse** L1–L12 (§11.1):
+  - Kryptophase · Krypto-Sturz · Zone/Kapitulation · Schock/Krise/Energieschock · Liquiditätsflut;
+  - Geldpolitik (Zustand, Zinsschritt, Bilanz) · Risikoappetit · Konjunktur/Gegenlauf/Nachzügler · Zinskurve;
+  - Stablecoin (USD-Depeg, EURCV-Depeg, Mengen) · Termine · Season-Ampel.
+  - **Alle übrigen Kennzeichnungen** aus M sind mit Grund und Ort zugeordnet (kein Ereignis bis M-Nachtrag/K): Fiskal/Politik/Zölle/Geopolitik
+    nur als Herkunft eines Schocks; Inflation/Arbeitsmarkt/Wachstum als Wechsel K; Kanal-Richtungen, Kredit außerhalb USA, ETF-Flüsse, Hacks,
+    MiCA → M-Nachtrag/K; Halving = Takt.
+- **Horizonte** (§11.2), Informationszeitpunkt und Wirkung getrennt:
+  - kurz: Hebel, nur Ereignisse, nur täglich Bekanntes;
+  - mittel: Spot Alt, Multiasset;
+  - lang: Spot Kern, Spot Alt B1/B4.
+- **Liquiditätsaussicht** kurz/mittel/lang: kurz und mittel Information + Bewertung, lang nur Information (E-281: ab 3 M kein Befund).
+- **Handlungsarten je Strategie** taxativ (§11.3). Short heute nicht ausführbar, also keine Mail. Multiasset → E.
+- **Beide Seiten:** Jedes Ereignis wird auf Risiko **und** Chance je Strategie und Horizont eingeordnet (z. B. Schock: kurz enthebeln, lang Spot-Chance,
+  **wenn** die eigene Regel auslöst).
+- **Kombinationen** (§11.4):
+  - stufenweise, Regel vorab: alle Achsen bzw. eine feste Achse, nie die auffälligste;
+  - gezählt werden unabhängige Episoden bzw. Blöcke;
+  - Nullpunkt ist die Drift;
+  - benannte Kombinationen sind „gesehen 17.12.“ (E-200 A), nur Bewertung.
+- **In der Ausgabe** steht je Strategie der **Stand der Regel**, kein „kaufen“ aus einem Fakt (Regel 4). Signal nur, wo getragen. Die Handlung liegt bei dir.
+- **Quellen:** Yahoo-Reihen (ROT) nie im Betrieb und nie als Bewertung; für Schock/Krise und Risikoappetit wird eine freie Quelle gebaut (P3).
+- **Ausgabe, fachlich vorgegeben** (§11.6):
+  - Phasenbild immer;
+  - sofortiger Alarm bei Z-3 und bei kurz wirkenden Ereignissen mit offener Hebel-Position; EURCV-Depeg nach Muster Z-3 (Lesart, Definition fehlt);
+  - keine Mail aus Meiden-Zeilen und für Short;
+  - die Fallzahl entscheidet nie über die Mail;
+  - kein Doppelversand.
+  - §10.2 Punkte 2 und 3 sind ersetzt.
+
+**Offen als Nutzerfrage F8 (§11.6):** welche Lageänderungen eine eigene Lage-Mail bekommen (A-c keine · A-a seltene große · A-b auch häufige Wechsel).
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+*(**E-289** (17.12.): F8 entschieden A-a, Kumulation als L13/Ausgabeanlass, F abgeschlossen.)*
+
+# E-289 · F8 entschieden: eigene Lage-Mail bei seltenen großen Ereignissen (A-a); Kumulation als Lesart; F abgeschlossen; Leitlinie „einordnen statt Regel abbilden“ (17.12.2026)
+
+**Nutzer 17.12.:** *„ok  A-a eher selten und groß, bei Kumulation von kleineren Ereignissen welche zu einer neubewertung führen sollten oder
+fachlich als wichtige Auswirkung einzustufen sind wäre meiner Meinung nach auch eine relevante Information.“* — und als Hinweis *„damit es nicht
+vergessen wird“*: das System soll *„eine intelligente Komponente (Ziel) mitbringen … keine stumpfe abbildung von Regeln und Parametern … (siehe Trichter,
+regel0)“*. Fassung nach Regelprüfung; Volltext: `Voranalyse_F_Regelwahl_16_12.md` §11.7, §11.8.
+
+**Teil A — Entscheidung (Nutzer): A-a.** Eine eigene, gebündelte Lage-Mail (Ausnahme von E-223) kommt bei:
+- Schock, Krise und Energieschock;
+- Krypto-Sturz;
+- Wechsel der Kryptophase;
+- Flut Beginn/Ende;
+- marktweitem Depeg großer USD-Stablecoins;
+- Zustandswechsel der Geldpolitik (nicht jeder Zinsschritt);
+- Gegenlauf Beginn/Ende;
+- Kurvenumkehr.
+
+Je Strategie zeigt sie Auswirkung und Stand der Regel. Der EURCV-Depeg und Z-3 bleiben sofortiger Alarm (E-288). Die Menge (~10–20 Maildays) ist
+geschätzt und wird beim Bau gezählt. Die Spannung zu „jede Mail eine Handlung“ ist gemildert, nicht aufgelöst; mit A-a angenommen (wie V31).
+
+**Teil B — Lesart (widersprechbar): Kumulation ist ebenfalls Anlass.**
+- **K-1 Breite = L13:**
+  - Ereignis ist der Übertritt eines Anteils gleichgerichteter kleiner Wechsel über eine Grenze, mit Hysterese, Mindestfrist und begrenztem Anteil der
+    Tage über der Grenze.
+  - Baut auf den Zählungen aus E-279/E-280 auf; „bekannt am“ = spätestes „bekannt am“ im Echtzeitstand.
+  - Beim Hebel nur Information.
+  - Grund ist die Nutzervorgabe; die Wende-These ist ungeprüft, das Beispiel 2022 „gesehen“.
+  - Parameter vorab in P3, Holm; ein Signal nur über K.
+  - Ausdrücklich eine **Hilfsgröße**: Breite ist nicht Größe der Auswirkung.
+- **K-2 Neubewertung:**
+  - Nur Ausgabeanlass, ohne Bewertung und ohne Weg zum Regelkandidaten.
+  - Anlass ist ein Wechsel der überwiegenden Seite je Strategie × Horizont, bei mindestens 2 beteiligten kleinen Ereignissen, außerhalb des Bands, mit
+    Hysterese. Stufenwechsel lösen nichts aus.
+  - **Nicht baubar**, bis die Zusammenführung definiert ist (P3).
+- **Menge:** Kumulationsanlässe zusammen höchstens in der Größenordnung von A-a, gezählt ohne Blick auf Kurse; sonst wird der Nutzer gefragt.
+
+**Teil C — Leitlinie für P3 (Hinweis, keine Entscheidung):**
+- Das System soll **einordnen** statt Regeln abzubilden. Das ist verwandt mit 28.10. und 06.11. und geht darüber hinaus.
+- **Spannung offen:**
+  - G7 (abgeschlossen 02.12.): Sicht-Gutachten und finales LLM tragen auf diesen Fragen nicht; U4/U7 sind offen.
+  - Gesamtplan §3: LLM-Urteile über dieselben Zahlen trennen nicht.
+  - E-187: Das LLM urteilt nicht über die Zukunft.
+- **Bis P3:** LLM-Urteile sind Information, bis eine Messung trägt. Ob eine intelligente Komponente einordnet oder auslöst, entscheidet P3 mit eigener
+  Messung. **Vorgemerkte Nutzerfrage für P3:** Öffnung von E-187.
+- **Prüffrage an jede Vorlage:** *bildet das nur eine Regel ab, oder ordnet es ein?*
+- Das Urteil zu Trichter/REGEL0 geht als Eingang an **R** (E-199, F10).
+
+**F ist abgeschlossen** (E-283–E-289). **Nächste Punkte:** O, E; R (Wiedervorlage REGEL0 nach F10); K/H zuletzt (E-218/E-219/E-283). Die M-Nachträge
+aus F stehen gesammelt in der Leistungsliste §8.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+# E-290 · Vorgabe aus Nutzer-Hinweis: eigener P2-Block **IK — wie und wann eine intelligente Komponente (LLM u. a.) eingesetzt wird**, mit Literaturstand; ergänzt E-216 (17.12.2026)
+
+**Nutzer 17.12.:** *„ok - weiter mit O - zu deiner Anmerkung intelligente Komponente - hier ist für mich nicht nur das Thema einem LLM Fragen zu
+stellen, auch der Ansatz sollte geprüft werden wie und wann ein LLM eingesetzt werden kann. Das sollte u.U. ein eigener Block sein - z.B. Dashboard -
+Makro Bewertung, Signale, Risiko, Abhängigkeiten bewerten, Warscheinlichkeiten, etc. Hier sollte es auch bereits Literatur und weitere Erkenntnisse
+geben.“*
+
+Hinweis, als **Vorgabe** finalisiert (widersprechbar), Fassung nach Regelprüfung.
+
+- **Neuer Block IK in P2.**
+  - **Ergänzt E-216** (P2-Liste vor Beginn); die Frist E-217 (08.01.2027) bleibt. Was dann unfertig ist, geht mit Stand in den Grundsatz.
+  - Name „IK“, weil „I“ mit Gesamtplan §4.0 „Stufe I“ und I1–I3 vom 28.10. kollidiert.
+- **Frage:** Wo bringt eine intelligente Komponente einen **belegbaren** Beitrag, in welcher Einsatzart, unter welchen Bedingungen? Das ist mehr als „einem
+  LLM Fragen stellen“; das ist nur **eine** Einsatzart.
+- **Startliste, taxativ erst nach Abgleich** mit der Recherche und dem Schema vom 28.10. (`Voranalyse_Dashboard_LLM_28_10.md`: I1–I3, A1–A6, P1–P9).
+  Abgeleitet wird sie aus: Leistungsliste (Zeilen × Spalten + Quer) + Forschungsseite + Ausgabe (Dashboard, Mail, Dialog) + Betrieb.
+  - **Bereiche:**
+    - Dashboard/Aufbereitung
+    - Makro-Bewertung regional/global
+    - Lage-Ereignisse und Auswirkung (E-288)
+    - Kumulation/Zusammenführung (E-289 K-2)
+    - Abhängigkeiten/Wirkungsketten (E-277)
+    - **Potential je Asset im Querschnitt** (übergeordnetes Ziel)
+    - Signale je Strategie (Einstieg, Führung, Ausstieg)
+    - Risiko
+    - Wahrscheinlichkeiten
+    - Gewichtung/Allokation (V36, E-240)
+    - Kandidaten und Forschung (K, Messplan P3)
+    - Rückschau/Bewährung
+    - Plausibilität der Daten
+    - Mail
+  - **Einsatzarten:**
+    - aufbereiten
+    - Text → Struktur (Ereigniserkennung; A1 Ereignis-Leser schon gebaut, G7-S7 gemessen)
+    - Befund-Gedächtnis (A3)
+    - einordnen
+    - begründen/erklären
+    - Dialog/Antwort auf deine Frage
+    - Ideen und Kandidaten erzeugen (W-XVIII)
+    - Gegenstimme
+    - Wahrscheinlichkeit schätzen
+    - Prognose mit anderen Modellen (Zeitreihen)
+    - auslösen
+- **Spannung, offen vorgelegt:** „Wahrscheinlichkeit schätzen“ widerspricht dem Prinzip P3 vom 28.10. (*das LLM nennt keine eigene Wahrscheinlichkeit*)
+  und E-187. Die Spannung wird in IK aufgelöst, nicht hier.
+- **Eigene Befunde als Eingang:**
+  - G7 (abgeschlossen 02.12.; Sichten und finales LLM tragen auf diesen Fragen nicht, U4/U7 offen)
+  - Kontamination/Wissenshorizont
+  - Kontingent je Modell
+  - nur kostenfreie Modelle
+  - E-187
+  - W-I
+  - **E-202** (Prüfblock still „bis zu einem Ersatz der LLM-Nutzung“; IK ist dieser Ort)
+  - Inventar der LLM-Rollen im heutigen Betrieb
+- **Literaturstand** (`Recherche_LLM_Einsatz_17_12.md`, 41 Quellen, Angaben zum Teil nur aus Abstracts, vor Verwendung an der Quelle prüfen):
+  - Die Literatur **stützt G7**: Ein LLM-Urteil über dieselben Zahlen bzw. LLM-Handelsagenten tragen auf breiter Basis nicht.
+  - **Kontamination** ist schärfer als angenommen: Ein Hinweis zum Stichtag im Prompt reicht nicht.
+  - Belegt ist **Text → Struktur mit anschließender Messung**: Notenbank-Tonmaß, EZB-Ereignisindex (Wahrscheinlichkeit × Schwere).
+  - **Ensemble-Wahrscheinlichkeiten** für Ereignisfragen sind nahe an Profi-Niveau, für Kursrichtungen nicht belegt.
+  - Belegte Grenzen: Nichtdeterminismus, Prompt-Abhängigkeit, Übervertrauen in Erklärungen.
+- **Was IK entscheidet:** je Bereich × Einsatzart, **ob und mit welchem Prüfweg** etwas in den Messplan P3 kommt, und was **ohne Messung** als „ungeprüft“
+  zulässig ist (Stufe C nach E-187).
+  - Ob eine Komponente **einordnet oder auslöst** (Öffnung E-187), bleibt eine Grundsatzfrage an dich **unter Messvorbehalt** (E-289 C, Gesamtplan
+    §4.0, E-216).
+- **Form:** Recherche + Voranalyse + Abstimmung, keine Messung.
+- **Stellung:**
+  - **nach O** (O lässt Plätze je Bereich, OB6);
+  - **vor R, K und H**, weil IK Eingang ist für R (Urteil Trichter/REGEL0, E-289 C), für K (Text → Struktur als neue Information, E-264) und für H (Rolle
+    in der Architektur);
+  - **zu E unabhängig**.
+- **Reihenfolge P2:** N ✔ → M ✔ → F ✔ → O → IK → E · R · K/H zuletzt.
+- **Ändert die Antwort „Umbau oder Neubau, mit welchem Ziel“ (E-206)?** Ja.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+# E-291 · O: Das Dashboard wird eine native Android-App (Flutter); Verbindung über Tailscale, Tunnel später in der App; Bau in P3 (17.12.2026)
+
+**Nutzer 17.12.:** *„Native App (Flutter)“*. Vorlage: `Voranalyse_O_Oberflaeche_17_12.md` §3.5–§3.7. Vorher der Eingang:
+*„komfortable Android App wo die unterschiedlichen Bereiche und Dateils ersichtlich sind … Statusseite … überladen … all in One Lösung … eigener
+Tunnel ohne zusatzsoftware“*, und *„gmail nur nebenbei“*.
+
+**Entschieden (OB1):** Das Dashboard wird eine **native Android-App mit Flutter**. Die Web-App bleibt Rückfall, falls der Bau in P3 hakt.
+
+**Fachlich vorgegeben dazu** (§3.6, widersprechbar):
+- Kein selbst gebauter Tunnel und kein eigener VpnService, weil Android eine VPN-App je Profil zulässt und ein eigenes Protokoll ein Sicherheitsrisiko ist.
+- Die Verbindung läuft über **Tailscale**:
+  - **Stufe 1:** über die vorhandene Tailscale-App;
+  - **Stufe 2 (Kann):** Tailscale **in die App eingebettet**, erst wenn das Paket stabil bzw. offiziell ist und ein eigener Dauertest am Handy hält.
+- **Gliederung** Übersicht → Bereich → Detail, abgestimmt als Entwurf in O (OB10).
+- **Mail** bleibt Archiv und Rückfall (Z-3 RG-6); Hauptkanal der Benachrichtigung wird die App (OB2).
+- **Bau in P3** (E-206, E-216); Installation per ADB vom Desktop; Werkzeuge kostenfrei (Android Studio, Flutter).
+- Der Aufwand von **~8–14 Sitzungen** ist geschätzt, nicht belegt.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+# E-292 · O: Benachrichtigungen der App über Google FCM, Inhalt nur Art + Kurztitel (17.12.2026)
+
+**Nutzer 17.12.:** *„Google FCM“*. Vorlage: `Voranalyse_O_Oberflaeche_17_12.md` §3.8.
+
+**Entschieden (OB2):** Die App wird über **Google Firebase Cloud Messaging** benachrichtigt (kostenloses Firebase-Projekt mit Google-Konto, kein
+Gmail-Postfach, Play-Dienste am Handy). Damit kommt ein Alarm auch an, wenn der Tunnel gerade nicht steht.
+
+**Fachlich vorgegeben dazu** (§3.8, widersprechbar):
+- Eine Benachrichtigung enthält nur **Art und Kurztitel**, keine Bestände und keine Beträge; die Details lädt die App über den Tunnel.
+- Benachrichtigt wird genau, was eine Mail bekommt (E-223/E-288/E-289), nie mehr. Je Art gibt es eine Kennung für Ton und Wichtigkeit am Handy.
+- Die Mail läuft parallel als Archiv und Rückfall.
+- Bau in P3. **Schlüssel** (berichtigt 17.12. nach Gegenprüfung):
+  - Am NB liegt das **Dienstkonto-JSON** (privater Schlüssel, FCM v1) außerhalb des Repos bzw. in `.gitignore`. In `.env` steht nur der Pfad dazu.
+  - Das Dienstkonto hat nur das Senderecht für FCM.
+  - Die Datei wird wie `.env` nie zwischen den Geräten übertragen und erscheint nie in Export oder Log.
+  - `google-services.json` am Handy ist kein Geheimnis; ihr API-Key wird auf die App beschränkt (Paketname + SHA-1).
+  - Das Geräte-Token wird über den Tunnel ans NB gemeldet und nur dort gespeichert, nicht in Exporten.
+  - Die Kennung je Art wird als **Android-Benachrichtigungskanal** umgesetzt; Alarme mit hoher Priorität.
+
+**Nachtrag 17.12. (Nutzerfrage „sofort sichtbar, Asset-Daten, Einstellungen — über FCM?“, Voranalyse O §3.9):** FCM ist **nur die Klingel**. Dashboard-Inhalte, Asset-Daten und Einstellungen laufen über die **direkte Verbindung App ↔ NB im Tunnel**: Live-Verbindung bei offener App (Änderungen in Sekunden), letzter Stand mit „keine Verbindung“-Hinweis ohne Tunnel. Jede Einstellungsänderung braucht Anmeldung, Rückfrage alt → neu, Prüfung am NB, Protokoll und Rücknahme; kein Handel. Welche Einstellungen die App bekommt, wird je Einstellung nach dem Inventar OB11 entschieden.
+
+**Kein Code im Betrieb geändert. Betrieb unverändert.**
+
+---
+
+# E-293 · O: Das Lage-Dashboard wird ein eigener Reiter „Lage“ — die App hat vier Reiter (17.12.2026)
+
+**Nutzer 17.12.:** *„Eigener Reiter Lage“*. Vorlage: `Voranalyse_O_Oberflaeche_17_12.md` §4.6 (Fassung 2 nach Gegenprüfung).
+
+**Entschieden (OB14):** Die App hat unten **vier Reiter**: Übersicht · **Lage** · Assets · Einstellungen. Die Lage-Kopfzeile und die Kachel 4 bleiben als Einstieg und führen in den Reiter.
+
+**Inhalt des Reiters** — das ist keine Entscheidung, sondern fachlich vorgegeben in §4.6:
+1. **Kryptophase** nach E-278: Weg bis „Aufwärts“, „Tief hält seit n Tagen“ und Rückfall-Abstand.
+2. **Wechsel je Lage-Größe** L1–L13 (F §11.1):
+   - je Zeile alle Nachbarzustände, symmetrisch;
+   - nur die Bedingungen, die sich ändern müssen;
+   - „bekannt am“ und Lücke an Ort und Stelle.
+3. **Wirkungsbild je Assetklasse** (E-277, E-288): Median, Drift, Band und n; Befund nur nach Messnorm. Anleihen und Dollar erscheinen als Kanal.
+4. **Episoden seit 2013** aus M §5.3, einzeln und ohne Quote.
+
+**Grund:** Die Lage ist die Eingangsgröße aller Strategien (Regime vor Lage des Assets). Das vollständige Dashboard ist zu groß für das Detail einer Kachel.
+
+**Nicht entschieden:**
+- **OB15**, die Bedeutung der Farben (F-a oder F-b);
+- der Bau, der in P3 kommt.
+
+Am Betrieb ändert sich nichts.
+
+---
+
+# E-294 · O: Farbe heißt Bewertung je Strategie — Grün Chance, Rot Risiko, Grau kein Befund (17.12.2026)
+
+**Nutzer 17.12.:** *„F-a Bewertung“*. Vorlage: `Voranalyse_O_Oberflaeche_17_12.md` §4.6, OB15.
+
+**Entschieden (OB15 = F-a):** Rot und Grün tragen in der App eine **Bewertung je Strategie**:
+- **Grün = Chance**, **Rot = Risiko** für die jeweilige Strategie und den Horizont (E-288);
+- beides **nur**, wenn die Messnorm einen Befund zulässt (mindestens 20 Blöcke) und das Band die Drift ausschließt;
+- **Grau = kein Befund**. Das ist heute der Regelfall, weil die Fallzahlen klein sind.
+
+**Fachlich folgt daraus — das ist keine weitere Entscheidung:**
+1. Der **Wechselfortschritt** einer Lage-Größe (L1–L13) ist ein Fakt. Er erscheint als **neutraler blauer Balken** mit Abstandstext, nie in Wertungsfarbe.
+2. **Gelb ist keine Wertungsstufe.** Die Season-Ampel behält ihre eigenen Stufennamen (kalt · Vorlauf · ungewohnt · Season-Klima · Überhitzung · Ende) mit Muster statt Ampelfarbe.
+3. Die **Kachelfarbe** zeigt weiter nur den Zustand der Kachel: neue Meldung · veraltet · Fehler (§4.1).
+4. Neben jeder Farbe steht der Text mit Median, Drift, Band und n. Die Farbe allein trägt nie eine Aussage.
+5. Grün ist **keine Handlungsanweisung**. Was zu tun ist, entscheidest du (E-286).
+6. **Kursrichtung ist ein Fakt.** Kerzen im Chart und die Tagesänderung in der Liste bekommen kein Rot/Grün, sondern eine neutrale Form (gefüllt/hohl, ▲/▼).
+7. **Beim Hebel** kommt die Farbe nur aus der gemessenen Bewertung des Trades und aus täglich Bekanntem (E-283 Riegel 3), **nie aus einem Asset-Rang** (Regel 3).
+8. Die Farbe kommt **nur aus Code und Messung**, nie aus der „Einordnung (ungeprüft)“ des LLM (E-187).
+9. Das gilt für Lage **und** Potential gleich: beide sind Bewertungen, beide färben sich nur mit Band.
+
+**Grund:** Eine Fortschrittsfarbe (F-b) liest sich als „gut“ oder „schlecht“, obwohl sie nur die Nähe zu einem Wechsel zeigt. Das wäre ein verstecktes Urteil, das Regel 4 verletzt (ein Fakt ist keine Begründung). Ob derselbe Wechsel Chance oder Risiko ist, hängt von der Strategie ab.
+
+**Probeansicht:** Fassung 3 zeigte F-a schon im Lage-Reiter, färbte aber die Kursrichtung (Kerzen, 24h-Änderung) noch rot/grün. Fassung 4 macht sie neutral (Punkt 6) und streicht „Vorschlag“ in der Farblegende (Befund der Gegenprüfung 17.12.).
+
+**Nicht entschieden:** der Bau, der in P3 kommt.
+
+Am Betrieb ändert sich nichts.
+
+---
+
+# E-295 · O: Mail-Gestaltung (OB7) — Kennung vor dem heutigen Betreff; Systemmeldungen immer als Mail, Klingel nur bei Aufgabe (S-c) (18.12.2026)
+
+**Nutzer 18.12.:** *„S-c Klingel bei Aufgabe“*. Vorlage: `Voranalyse_O_Oberflaeche_17_12.md` §5 (Fassung 2, zweimal gegengeprüft).
+
+**Entschieden (OB7-S = S-c):** Jede Systemstörung geht weiter als **[SYSTEM]-Mail** (Archiv). **Klingeln** tut sie nur, wenn
+- du etwas tun musst (Schlüssel, Bestand passt nicht, Zuordnung fehlt, Kontingent, zurückgehaltenes REGEL0-Signal), **oder**
+- die Störung den **nächsten regulären Lauf überdauert**.
+
+Sonst liegt sie still in der App (Systemzustand, OB13) und im Postfach. Keine Information verlässt die Mail.
+- **Folge, ehrlich:** Bei Tagesjobs (z. B. Datenfrische) heißt „überdauert den nächsten Lauf“: bis zu 24 Stunden bis zur Klingel.
+- **Lesarten, auf denen S-c ruht (widersprechbar):** *„jede Mail eine Handlung“* greift seit der App als Hauptkanal bei der **Klingel**, die Mail ist Archiv; und „benachrichtigt wird **genau**, was eine Mail bekommt“ (E-292) heißt **Obergrenze** — ohne diese Lesart wäre S-c nicht zulässig.
+
+**Mit übernommen — fachlich vorgegeben in §5.2, nicht widersprochen:**
+1. **Kennungen** vorn im Betreff, der heutige Betreff bleibt dahinter (E-56): **[ALARM]** · **[HANDLUNG]** · **[LAGE]** · **[SYSTEM]** · **[ENTWARNUNG]** (leise). Die Kennung sagt die Dringlichkeit, nicht die Stufe; kein „[SIGNAL]“ (Regel 4, OB5).
+2. **„Schutz blind“:** jede Störung, die bei **offener Hebel-Position** den Schutz blind macht, ist [ALARM]; ohne offene Position [SYSTEM].
+3. **Aufbau nach E-56** für alle Mails mit Handlung (Lesart): Handlung → Chart → Einschätzung (= Einordnung aus IK, bis IK den Platz ändert) → Begründung → Technik.
+4. **[LAGE]-Mail** höchstens einmal je Tag, nur an Tagen mit Ereignis, nach dem Datenlauf am Morgen; Uhrzeit = Einstellung (OB11). Zugestellt gilt ein Ereignis nur mit vollständiger Auswirkung je Strategie.
+5. **Kein Doppelversand** (§5.2 Nr. 5): ein Ereignis eine Mail; die Ursache nennt ihre Folgen; Sperren dauerhaft; Wiederholung nur bei neuer Information; H15 und REGEL0-Erinnerungen bleiben getrennt (E-248).
+6. **Reihenfolge** [ALARM] → [HANDLUNG] → [LAGE] → [SYSTEM]; in Hebel-Sammelmails nie nach Rang (Regel 3).
+7. **Klingel ≤ Mail** (Lesart von E-292: „genau“ = Obergrenze); Mails eines Laufs klingeln einmal; [ALARM] immer einzeln. Prozentwerte des Portfolios nicht im Klingeltext.
+8. **Farbe** in der Mail nach E-294; **Z-3** bleibt geschützt (RG-6) und fällt nie unter S-c oder „Ursache vor Folge“.
+9. Zuordnung der 30 heute erreichbaren Mailarten und der Stop-Nachzieh-Mail (#31, Altbestand; *berichtigt 18.12.: wegen S-2 nicht erreichbar*): §5.4.
+
+**Nicht entschieden:**
+- die Zählung der Systemmails je Monat (kommt gebündelt mit der nächsten NB-Diagnose; nur Information, S-c ist umkehrbar);
+- der Verbleib der 13 stillgelegten Mailarten und der Stop-Nachzieh-Mail → **OB12** (Rücksprache);
+- der Bau, der in P3 kommt.
+
+Am Betrieb ändert sich nichts.
+
+---
+
+# E-296 · O: Deine Betriebswahlen sind in der App änderbar (OB11-W = W-a); Einstellungen in fünf Klassen, eine Quelle am NB (18.12.2026)
+
+**Nutzer 18.12.:** *„W-a Alle“*. Vorlage: `Voranalyse_O_Oberflaeche_17_12.md` §6 (Fassung 2, zweimal gegengeprüft).
+
+**Entschieden (OB11-W = W-a):** In der App änderbar ist alles aus **K3 „deine Betriebswahl“**:
+1. Schalter je Asset je Strategie (heute Hebel Long; künftig Short je Asset und Richtungsschalter, E-222/E-256);
+2. Watchlist: aufnehmen (nur mit Stammsatz am NB), bearbeiten samt Zuordnung je Asset, entfernen (gesperrt bei Bestand oder offener Hebel-Position);
+3. Werte der Positionsgröße (E-44) — Maske erst nach **R** (E-249); die Werte bleiben deine Sache, kein neuer Deckel;
+4. Strategie **ausschalten** (Betriebsschalter `spot_*_aktiv`, `season_ampel_aktiv`) — *berichtigt 18.12. (Inventar OB12): die Einschränkung „B1 erst nach Entkopplung des A6-Filters“ entfällt — der Filter liegt hinter der Stilllegung S-2 (E-166) und wird nie erreicht; die Stop-Nachzieh-Mail kann nicht gehen. Die Kopplung zählt nur, falls S-2 je zurückgenommen würde → OB12.* Die Rücknahme eines Ausschaltens stellt nur den geprüften Zustand her und ist erlaubt; ein **neues Einschalten** bleibt K4. Stummschalten (K2, nur Klingel) ≠ Ausschalten (K3) ≠ Einschalten (K4);
+5. künftige Eingaben, sobald gebaut: Bänder im Kern (E-240/E-241), Spot-Rolle je Bestand (E-89/E-90).
+
+**Mit übernommen — fachlich vorgegeben in §6.2, nicht widersprochen:**
+- **Fünf Klassen:** K1 Anzeige (frei) · K2 Benachrichtigung (Ton/stumm je Kennung, je Strategie innerhalb [HANDLUNG] als Lesart aus §5.2 Nr. 1; stumm nie Mail, nie [ALARM], die App warnt, wenn Android den ALARM-Kanal abschaltet; Uhrzeit der [LAGE]-Mail am NB, nach dem Datenlauf, mit dem Schutz unten) · K3 deine Betriebswahl (oben) ·
+  K4 Regelwerk und Schutz **nur lesend** (Z-3-Schwelle, kein Abschalten, RG-6; Mail an/aus gesamt; Liquidationswarnung E-88 und H15 E-249; Hebelstufe; Strategie einschalten; Messnorm) ·
+  K5 Zugang und Technik **nicht in der App** (Schlüssel, Mail-Empfänger, Quellen, LLM-Rollen, Listen Symbolzuordnung/Kategorien, alte Kette).
+- **Eine Quelle am NB** (Änderung am Ort aus E-44, Nachtrag dort): Einstellungs-Ablage am NB hat Vorrang, die Datei liefert den Startwert, eine spätere Dateiänderung meldet die Prüfung; Prüfung je Wert wie gebaut (`agent/regel0_groesse.lade`); Werte und Protokoll in der NB-Diagnose; `pruefe_pakete.py --paket Regel0Betrieb` wird umgebaut. Auch die Desktop-GUI schreibt künftig über diese Schnittstelle. *(Nachtrag 18.12., E-298: bis zum Abbau der tkinter-GUI.)*
+- **Bestand nur aus Bitpanda** (frei + gestakt, Fiat aus dem Abgleich), keine Handeingabe in der App.
+- **„Umgesetzt?“ wird zugeordnet**, wo die Regel ein Fenster hat (E-120 für Hebel Long); ob bei mehreren Kandidaten gefragt wird statt „jüngstes Signal“ (Änderung an E-120) → R.
+- **Schutz je Änderung:** Tunnel mit Anmeldung, Rückfrage alt → neu, Prüfung am NB, Protokoll, Rücknahme mit einem Tipp, kein Handel (V33), Kernwert-Rückfrage; **geschrieben wird erst nach §3.3 Nr. 4** (Port lokal, POST-Schutz, neues Token) und K-O-1.
+
+**Nicht entschieden:** OB11-A (Aktion „Bitpanda-Abgleich jetzt“); Faktfrage, ob alle Bestände bei Bitpanda liegen; Zuordnungsfenster für B4/Sparplan (wäre ein neuer Parameter, beim Bau bzw. in R/K); Faktfrage Sparplan-Höhen (E-274) beim Bau, sonst Eingabe in K3 (5); der Bau in P3.
+
+Am Betrieb ändert sich nichts.
+
+---
+
+# E-297 · O: Aktion „Bitpanda-Abgleich jetzt“ in der App (OB11-A = A-ja) — OB11 abgeschlossen (18.12.2026)
+
+**Nutzer 18.12.:** *„A-ja“*. Vorlage: `Voranalyse_O_Oberflaeche_17_12.md` §6.4.
+
+**Entschieden:** Die App bekommt die Aktion **„Bitpanda-Abgleich jetzt“**. Sie stößt den Abgleich an, der heute im Takt läuft (Bestand und Fiat alle
+30 min, Hebel-Positionen und H15 alle 15 min).
+
+**Fachlich vorgegeben — mit übernommen:**
+1. Gleiche Art wie die bestehende Aktion „Kurse abrufen“: löst nur den vorhandenen Lauf aus, **ändert keinen Wert**, keine Eingabe.
+2. Sperrfrist gegen Mehrfachtipp (technisch, kein Regelparameter); läuft gerade ein Abgleich, sagt die App das statt einen zweiten zu starten.
+3. Rückgänge wie im Takt: der Bestand folgt Bitpanda; ein Rückgang ohne Verkaufsbuchung wird gemeldet und nicht als Umsetzung eines Signals verbucht (E10, `importer/bitpanda_bestand.py`).
+4. Schutz wie jede Aktion aus der App: Tunnel mit Anmeldung, Protokoll; **erst nach §3.3 Nr. 4** (Port lokal, POST-Schutz, neues Token) und K-O-1; kein Handel (V33).
+5. Die Aktionen der App: die drei wirksamen von heute (Kurse abrufen, Job-Sperre lösen, App neu starten) + diese; „Marktscan“ → OB12.
+
+*(Nr. 3 berichtigt bei der Gegenprüfung 18.12.: „nie still übernommen“ stimmte nur für den alten Bestandsweg.)*
+
+**Damit ist OB11 abgeschlossen** (E-296 + E-297). Faktfrage, ob alle Bestände bei Bitpanda liegen: **✔ beantwortet 18.12.** (*„aktuell liegt der Bestand
+bei Bitpanda“*) — keine Eingabe für Bestände außerhalb; ändert sich das, kommt sie als Eingabe in K3. Bau in P3. Am Betrieb ändert sich nichts.
+
+---
+
+# E-298 · O: Am Desktop dieselbe App als Web-App (PWA) in Edge mit FCM-Web-Push — „wenn gut aufgebaut“; Betrieb am NB künftig ohne Fenster (OB12-D = D-a) (18.12.2026)
+
+**Nutzer 18.12.:** *„ja WEB App wenn diese gut aufgebaut ist. Prüfe erneut ob dies die optimale Lösung ist.“* Dazu die Faktfrage aus OB11: *„aktuell
+liegt der Bestand bei Bitpanda“* (in E-297 nachgetragen). Vorlage: `Voranalyse_O_Oberflaeche_17_12.md` §7 (Fassung 2, zweimal gegengeprüft); die
+erbetene Nachprüfung steht in §7.4 und **bestätigt D-a** (Stand Dezember 2026, Herstellerdoku).
+
+**Entschieden (OB12-D = D-a):** Am Desktop ist die Oberfläche **dieselbe Flutter-App als Web-App**, installiert als **PWA in Edge**. Die
+Desktop-Benachrichtigung kommt über **denselben FCM-Weg** wie am Handy (Web-Push; E-292/E-295 gelten: Kennung, Klingel ≤ Mail, [ALARM] einzeln, keine
+Beträge). Damit ist die CLAUDE.md-Anforderung „Desktop-Benachrichtigungen“ laut Herstellerdoku umsetzbar (belegt erst mit Abnahme 6). Handy und Desktop klingeln dann beide; stumm je Gerät in K2; sperrt der Browser oder Windows die Meldungen, warnt die Oberfläche (wie E-296 K2). Mehraufwand ~1–2 Sitzungen (geschätzt). Die Web-App ist zugleich der Rückfall aus E-291.
+
+**Deine Bedingung „gut aufgebaut“ wird so eingelöst (§7.4, fachlich vorgegeben — widersprechbar, vorgelegt mit der Eintragung 18.12.):**
+1. Edge-PWA mit WebAssembly-Build; Edge-Hintergrundmodus (Edge läuft dauerhaft im Hintergrund). Ob das Fenster beim Anmelden selbst aufgeht, ist deine Edge-Einstellung.
+2. Ein eigener Service Worker für FCM und den Zwischenspeicher der App-Hülle, dazu der letzte Datenstand lokal mit Zeitstempel (Nachtrag E-292); Ressourcen und Schriften lokal ausliefern.
+3. Plattformneutraler Code — der Rückfall Windows-Programm bleibt eine Bauvariante.
+4. Charts mit `fl_chart` (MIT, ohne Registrierung); nicht Syncfusion (Gratis-Lizenz prüft über LinkedIn-/Xing-Profil — unnötige Datenweitergabe).
+5. Zugang wie §3.3 Nr. 4: NB-Port nur lokal, Tailscale Serve mit HTTPS, neutrale Namen vor dem Einschalten (Geräte- und Tailnet-Name stehen im öffentlichen
+   Zertifikatsprotokoll; kein Zugriff von außen); Schreibaktionen zusätzlich über `Tailscale-User-Login` (verschärft gegenüber §3.3 Nr. 4, dort Alternative; Token bleibt).
+- **Abnahme in P3** nach den neun Prüfungen in §7.4 (Laden, Chart/Liste, Layout, Bedienung, Adressen, Push, NB weg, Schreiben, Update). Die Schwellen
+  legen fest, was „gut“ heißt — **deine Entscheidung OB12-G (§7.5), offen**; fachlich gesetzt nur 16 ms.
+- **Rückfall:** einzelner Punkt scheitert → gezielt beheben. Scheitern Push (6) oder NB weg (7) grundsätzlich → **Rücksprache**; Empfehlung dann
+  Windows-Programm aus demselben Code (D-b); scheitert Flutter insgesamt → Empfehlung schlanke Weboberfläche — ebenfalls nach Rücksprache.
+
+**Mit übernommen — fachlich vorgegeben in §7.2:**
+- **Betrieb am NB künftig ohne Fenster:** Scheduler und Statusseite als Hintergrundprozess **unter dem bestehenden Watchdog** (kein Windows-Dienst, kein
+  Auto-Restart, Tray bleibt — Nutzerentscheidung 13.07.); Watchdog misst den Herzschlag des Schedulers. Gebaut **zusammen mit dem Abbau der
+  tkinter-GUI** (nach Bewährung der neuen Oberfläche **und Rücksprache**); bis dahin bleibt die Prozessstruktur unverändert.
+- **Nichts vor P3** (E-206); bei Umbau je Posten Rücksprache, bei Neubau nur Gewähltes übernehmen; zuerst Abhängigkeiten lösen.
+- **Alte Bewertungen** (Marktscan, Regime, Thesen, alte Signale, alter Akkumulations-Schalter, Multi-Asset-Batch, Screener) kommen nicht ins Zielbild,
+  solange kein Befund trägt; Fakt-Teile haben Ersatz. Multiasset im Zielbild → E (E-221).
+- **Falls S-2 je zurückgenommen wird:** vorher A6 von B1 entkoppeln.
+- **Fund F2** („Jetzt scannen“ umgeht `marktscan.aktiv` und schreibt in die DB): Behebung im **nächsten NB-Bündel** samt Paket GuiKette; bis dahin am
+  NB-Fenster nicht klicken.
+- **Fund F1** (Stop-Nachzieh-Mail wegen S-2 nicht erreichbar): E-295 Nr. 9 und E-296 Nr. 4 berichtigt.
+
+**Nachträge:** E-296 („auch die Desktop-GUI schreibt künftig über diese Schnittstelle“) gilt nur bis zum Abbau der tkinter-GUI. `CLAUDE.md`
+(tkinter, Desktop-Benachrichtigung) mit Hinweis auf das Zielbild ergänzt.
+
+**Nicht entschieden:** ~~OB12-G~~ (→ E-299: G-a); ob der Import von `Assets.xlsx` noch gebraucht wird (Rücksprache vor dem Entfernen); der Bau in P3. Am Betrieb ändert sich nichts.
+
+---
+
+# E-299 · O: Abnahme-Schwellen der Web-App wie vorgeschlagen (OB12-G = G-a) — OB12 abgeschlossen (18.12.2026)
+
+**Nutzer 18.12.:** *„G-a wie vorgeschlagen“*. Vorlage: `Voranalyse_O_Oberflaeche_17_12.md` §7.4/§7.5.
+
+**Entschieden:** „Gut aufgebaut“ (Bedingung zu E-298) heißt: die Web-App besteht in P3 die neun Prüfungen aus §7.4 mit diesen Schwellen:
+
+| # | Prüfung | Schwelle |
+|---|---|---|
+| 1 | Laden über den Tunnel | erster Aufruf bedienbar ≤ 3 s, folgende ≤ 1 s; WebAssembly aktiv |
+| 2 | Chart und Liste | 1.000 Kerzen + 3 Indikatoren verschieben/zoomen flüssig (95 % der Bilder ≤ 16 ms); 100 Assets ruckelfrei, Sortieren/Filtern < 0,1 s |
+| 3 | Layout | Liste und Detail nebeneinander bei 1280 und 1920 px Breite, Windows-Skalierung 125 % und 150 %, nichts abgeschnitten |
+| 4 | Bedienung | Tastatur (Tab, Enter/Esc, Pfeile), Suche in der App (Strg+F des Browsers findet nichts), Mausrad, Tooltip im Chart, Begründungen markier- und kopierbar |
+| 5 | Adressen | jede Ansicht eigene Adresse; F5, Zurück/Vor; Klick auf die Benachrichtigung öffnet die richtige Ansicht |
+| 6 | Push | Fenster zu: 10 von 10 Meldungen ≤ 60 s; nach Windows-Neustart ohne Öffnen ebenso; Verhalten bei „Nicht stören“ beschrieben |
+| 7 | NB weg | Hülle und letzter Datenstand laden aus dem Speicher, „Stand vor x min, keine Verbindung“, Schreiben gesperrt, nach Rückkehr nichts doppelt ausgeführt |
+| 8 | Schreiben | Prüfung über `Tailscale-User-Login`, Rückfrage alt → neu, Quittung (E-296) |
+| 9 | Update | nach einem Update am NB beim nächsten Start die neue Fassung, kein Mischstand |
+
+**Fachlich dazu (aus E-298):** einzelner Punkt scheitert → gezielt beheben; scheitern 6 oder 7 grundsätzlich → **Rücksprache** (Empfehlung dann
+Windows-Programm aus demselben Code). Die Abnahme ist eine **technische** Prüfung im Bau, keine Messung nach Messnorm (E-216 bleibt unberührt).
+
+**Damit ist OB12 abgeschlossen** (E-298 + E-299). Offen in O: OB13 (offline, NB-Ausfall), K-O-1 (WLAN-Fakt). Am Betrieb ändert sich nichts.

@@ -1,0 +1,284 @@
+TEIL A - Zeitfolge je US-Rezession (Monate relativ zum Rezessionsbeginn; negativ = davor). Anschauung, kein Beleg.
+Spalten: Kurve 10J-2J invertiert/entinvertiert | 10J-3M invertiert/entinvertiert | Leitzinshoch (FEDFUNDS) | letzte Erhoehung
+         (Zielsatz, ab 1985) | erste Senkung | Aktienhoch | Arbeitslosigkeit Tief | Sahm | CLI-USA Hoch | Inflation | Kerninflation
+         R = Wert am Fensterrand (-36), also abgeschnitten: der wahre Abstand ist mindestens so gross.
+Rezession  2Yinv 2Yent 3Minv 3Ment ZHoch  lErh  Senk AktieALtief  Sahm   CLI  Infl  Kern
+1970-01       -    -    -    -  -5     -  -2     - -16   -3  -13   +1  +10 
+1973-12       -    -    -    -  -3     -  -2  -11   -2   +3  -12  +11  +12 
+1980-02    -17   +1     -    -  +0     -  +3   +0   -9   +2  -19   +1   +4 
+1981-08    -35   +1     -    -  -2     -  +0   -3  -27  -12  -36R -17  -14 
+1990-08    -19   -4  -14   -7  -17  -15  -14  -10  -17   +3  -36R  +2   +6 
+2001-04    -34   -3   -9   -2   -9  -11   -3  -13  -12   +2  -16  -13   -2 
+2008-01    -23   -7  -17   -7  -11  -19   -4   -3  -15   +3   -7   +6  -16 
+2020-03       -    - -10   +0  -11  -15   -7   -1   -6   +1  -23  -20   -1 
+  (lErh nur ab 1988, weil die Zielsatzreihe 1985 beginnt und das Fenster 36 Monate zurueckreicht)
+  1970-01: Leitzinshoch 9.19 %, Inflationshoch 6.4 %
+  1973-12: Leitzinshoch 10.78 %, Inflationshoch 12.2 %
+  1980-02: Leitzinshoch 14.13 %, Inflationshoch 14.6 %
+  1981-08: Leitzinshoch 19.10 %, Inflationshoch 14.6 %
+  1990-08: Leitzinshoch 9.85 %, Inflationshoch 6.4 %
+  2001-04: Leitzinshoch 6.54 %, Inflationshoch 3.8 %
+  2008-01: Leitzinshoch 5.26 %, Inflationshoch 5.5 %
+  2020-03: Leitzinshoch 2.42 %, Inflationshoch 2.9 %
+
+Inversionen 10J-3M (Monatsmittel < 0) und ob binnen 24 Monaten nach Beginn eine Rezession begann:
+  1989-06 bis 1989-08 (tiefstes Monatsmittel -0.16) -> Rezession 1990-08 (nach 14 Monaten)
+  1989-11 bis 1989-12 (tiefstes Monatsmittel -0.07) -> Rezession 1990-08 (nach 9 Monaten)
+  2000-07 bis 2001-01 (tiefstes Monatsmittel -0.70) -> Rezession 2001-04 (nach 9 Monaten)
+  2006-08 bis 2007-05 (tiefstes Monatsmittel -0.52) -> Rezession 2008-01 (nach 17 Monaten)
+  2019-05 bis 2019-09 (tiefstes Monatsmittel -0.36) -> Rezession 2020-03 (nach 10 Monaten)
+  2020-02 bis 2020-02 (tiefstes Monatsmittel -0.04) -> Rezession 2020-03 (nach 1 Monaten)
+  2022-11 bis 2024-11 (tiefstes Monatsmittel -1.73) -> keine binnen 24 Monaten
+  2025-03 bis 2025-04 (tiefstes Monatsmittel -0.06) -> Frist laeuft noch
+  2025-06 bis 2025-08 (tiefstes Monatsmittel -0.04) -> Frist laeuft noch
+
+Sahm-Ausloeser (erster Monat >= 0,5 nach einem Monat < 0,5) und ob binnen 12 Monaten davor/danach eine Rezession begann:
+  1960-08 (0.53) -> Rezession 1960-05
+  1969-10 (0.50) -> Rezession 1970-01
+  1970-02 (0.53) -> Rezession 1970-01
+  1974-03 (0.50) -> Rezession 1973-12
+  1974-07 (0.57) -> Rezession 1973-12
+  1976-11 (0.50) -> KEINE Rezession binnen 12 Monaten
+  1980-04 (0.67) -> Rezession 1980-02
+  1981-11 (0.80) -> Rezession 1981-08
+  1990-11 (0.50) -> Rezession 1990-08
+  2001-06 (0.53) -> Rezession 2001-04
+  2008-04 (0.50) -> Rezession 2008-01
+  2020-04 (4.00) -> Rezession 2020-03
+  2024-07 (0.53) -> KEINE Rezession binnen 12 Monaten
+
+TEIL B - Geldmenge -> Inflation: Inflationshoch (CPI-Jahresrate >= 5 %, hoechster Wert in +-24 Monaten) und das hoechste M2-Wachstum
+         in den 36 Monaten davor (R = am Fensterrand). Anschauung, kein Beleg.
+  Inflationshoch 1970-02  6.4 %  <-  M2-Hoch 1968-01  9.5 %  (Abstand 25 Monate)
+  Inflationshoch 1974-11 12.2 %  <-  M2-Hoch 1971-11 13.4 %  (Abstand 36 Monate R)
+  Inflationshoch 1980-03 14.6 %  <-  M2-Hoch 1977-03 13.2 %  (Abstand 36 Monate R)
+  Inflationshoch 1990-10  6.4 %  <-  M2-Hoch 1990-04  6.5 %  (Abstand 6 Monate)
+  Inflationshoch 2008-07  5.5 %  <-  M2-Hoch 2008-03  7.0 %  (Abstand 4 Monate)
+  Inflationshoch 2022-06  9.0 %  <-  M2-Hoch 2021-02 26.8 %  (Abstand 16 Monate)
+  M2 2022-24: tiefste Jahresrate -4.7 % (2023-04); CPI-Jahresrate in dieser Zeit min 2.4 %
+
+TEIL C - Konjunkturphase je Region (OECD-CLI, Vier-Phasen-Schema; Monatswert bekannt ab Folgemonat + 15 Tage).
+  Achtung: Historie mit dem HEUTIGEN Stand der Reihe - der CLI wird rueckwirkend ueberarbeitet; frueher bekannte Werte wichen ab.
+  USA       ab 1999: Aufschwung 26 %, Abschwaechung 21 %, Abschwung 25 %, Erholung 28 %; Phasenwechsel 43
+  Eurozone  ab 1999: Aufschwung 27 %, Abschwaechung 18 %, Abschwung 25 %, Erholung 29 %; Phasenwechsel 44
+  Japan     ab 1999: Aufschwung 24 %, Abschwaechung 22 %, Abschwung 27 %, Erholung 26 %; Phasenwechsel 44
+  China     ab 1999: Aufschwung 30 %, Abschwaechung 24 %, Abschwung 27 %, Erholung 19 %; Phasenwechsel 44
+  GB        ab 1999: Aufschwung 32 %, Abschwaechung 32 %, Abschwung 16 %, Erholung 19 %; Phasenwechsel 51
+  G7        ab 1999: Aufschwung 27 %, Abschwaechung 24 %, Abschwung 22 %, Erholung 27 %; Phasenwechsel 41
+
+TEIL D - Geldpolitik (E-280, Fassung 2) x Konjunkturphase der Region, taeglich ab 1999 (CLI ab Bekanntwerden).
+  Fed x USA: Anteil der Tage in % (Zeilen Geldpolitik, Spalten Phase), 10105 Tage ab 1999-04-02
+                  Aufschwung Abschwaechung     Abschwung      Erholung
+    Straffung           11.6           9.8           7.2           8.8
+    neutral              0.5           1.6           2.7           1.6
+    gemischt             0.0           1.2           2.8           3.1
+    Lockerung           12.9           9.1          12.2          14.9
+    Gegenlauf 17.1 % der Tage; Strecken >= 60 Tage (Straffung waehrend Abschwaechung/Abschwung):
+      2000-02-16 bis 2001-01-02 (322 T; davon Abschwung 15 %; Zinserhoehungen darin 2) -> US-Rezession 2001-04
+      2004-06-30 bis 2005-07-15 (381 T; davon Abschwung 0 %; Zinserhoehungen darin 9) -> keine US-Rezession binnen 24 Monaten
+      2006-05-16 bis 2006-09-15 (123 T; davon Abschwung 0 %; Zinserhoehungen darin 1) -> US-Rezession 2008-01
+      2015-12-16 bis 2016-05-15 (152 T; davon Abschwung 100 %; Zinserhoehungen darin 1) -> keine US-Rezession binnen 24 Monaten
+      2018-06-16 bis 2019-07-31 (411 T; davon Abschwung 48 %; Zinserhoehungen darin 2; Bilanzabbau) -> US-Rezession 2020-03 (Corona, aeusserer Schock)
+      2022-09-15 bis 2023-06-15 (274 T; davon Abschwung 100 %; Zinserhoehungen darin 6; Bilanzabbau) -> keine US-Rezession binnen 24 Monaten
+      2024-06-16 bis 2024-08-15 (61 T; davon Abschwung 100 %; Zinserhoehungen darin 0; Bilanzabbau) -> keine US-Rezession binnen 24 Monaten
+    Nachzuegler (Lockerung im Aufschwung): 1299 Tage = 12.9 % der Tage
+  EZB x Eurozone: Anteil der Tage in % (Zeilen Geldpolitik, Spalten Phase), 10105 Tage ab 1999-04-02
+                  Aufschwung Abschwaechung     Abschwung      Erholung
+    Straffung           10.6           8.1           3.1           5.7
+    neutral              1.9           0.5           5.0           2.5
+    gemischt             0.2           0.8           3.7           5.3
+    Lockerung           14.5           8.9          13.1          16.0
+    Gegenlauf 11.2 % der Tage; Strecken >= 60 Tage (Straffung waehrend Abschwaechung/Abschwung):
+      2000-09-16 bis 2001-05-10 (237 T; davon Abschwung 0 %; Zinserhoehungen darin 1)
+      2007-07-16 bis 2008-06-12 (333 T; davon Abschwung 0 %; Zinserhoehungen darin 0)
+      2008-07-09 bis 2008-10-07 (91 T; davon Abschwung 58 %; Zinserhoehungen darin 1)
+      2011-04-16 bis 2011-08-15 (122 T; davon Abschwung 0 %; Zinserhoehungen darin 1; Bilanzabbau)
+      2023-05-16 bis 2023-11-15 (184 T; davon Abschwung 100 %; Zinserhoehungen darin 3; Bilanzabbau)
+      2026-06-17 bis 2026-08-15 (60 T; davon Abschwung 0 %; Zinserhoehungen darin 1)
+    Nachzuegler (Lockerung im Aufschwung): 1466 Tage = 14.5 % der Tage
+  BoJ x Japan: Anteil der Tage in % (Zeilen Geldpolitik, Spalten Phase), 10105 Tage ab 1999-04-02
+                  Aufschwung Abschwaechung     Abschwung      Erholung
+    Straffung            4.4           6.2           3.0           2.7
+    neutral              9.2           8.0           9.7           7.8
+    Lockerung           11.1           8.0          14.8          15.2
+    Gegenlauf 9.2 % der Tage; Strecken >= 60 Tage (Straffung waehrend Abschwaechung/Abschwung):
+      2000-10-01 bis 2001-04-30 (212 T; davon Abschwung 22 %; Zinserhoehungen darin 2)
+      2006-09-01 bis 2006-11-15 (76 T; davon Abschwung 0 %; Zinserhoehungen darin 2)
+      2007-03-16 bis 2007-12-15 (275 T; davon Abschwung 0 %; Zinserhoehungen darin 2)
+      2024-10-01 bis 2025-06-15 (258 T; davon Abschwung 100 %; Zinserhoehungen darin 3)
+      2026-09-16 bis 2026-11-30 (76 T; davon Abschwung 0 %; Zinserhoehungen darin 1; Bilanzabbau)
+    Nachzuegler (Lockerung im Aufschwung): 1126 Tage = 11.1 % der Tage
+  BoE x GB: Anteil der Tage in % (Zeilen Geldpolitik, Spalten Phase), 10105 Tage ab 1999-04-02
+                  Aufschwung Abschwaechung     Abschwung      Erholung
+    Straffung           11.9          13.8           8.9           7.8
+    neutral              4.4           4.8           0.0           3.2
+    Lockerung           16.2          13.2           7.7           8.2
+    Gegenlauf 22.6 % der Tage; Strecken >= 60 Tage (Straffung waehrend Abschwaechung/Abschwung):
+      2004-06-10 bis 2004-09-15 (98 T; davon Abschwung 0 %; Zinserhoehungen darin 11)
+      2007-07-16 bis 2007-09-26 (73 T; davon Abschwung 0 %; Zinserhoehungen darin 4)
+      2011-06-30 bis 2011-09-28 (91 T; davon Abschwung 82 %; Zinserhoehungen darin 1)
+      2011-09-30 bis 2011-12-29 (91 T; davon Abschwung 100 %; Zinserhoehungen darin 0)
+      2014-06-16 bis 2015-04-15 (304 T; davon Abschwung 0 %; Zinserhoehungen darin 0)
+      2015-05-16 bis 2015-09-29 (137 T; davon Abschwung 0 %; Zinserhoehungen darin 0)
+      2016-04-01 bis 2016-07-15 (106 T; davon Abschwung 100 %; Zinserhoehungen darin 0)
+      2017-11-02 bis 2019-05-15 (560 T; davon Abschwung 54 %; Zinserhoehungen darin 2)
+      2021-12-16 bis 2022-11-15 (335 T; davon Abschwung 73 %; Zinserhoehungen darin 7)
+    Nachzuegler (Lockerung im Aufschwung): 1642 Tage = 16.2 % der Tage
+  (Zinserhoehungen: Tage mit Anstieg >= 0,05 Pp; BoE/SONIA >= 0,15 Pp wegen Tagesrauschen; BoJ ueber Monatswert, grob)
+
+TEIL E - Stand am 30.11.2026 im ECHTZEITSTAND (ALFRED: so, wie am 30.11. veroeffentlicht; keine spaeteren Revisionen):
+  USA       CLI 100.957 (Stand 2026-10; Vormonat 100.931, Abstand +0.026) Phase Aufschwung seit 10 Monaten; letzte 6: Aufschwung > Aufschwung > Aufschwung > Aufschwung > Aufschwung > Aufschwung
+  Eurozone  CLI 100.645 (Stand 2026-10; Vormonat 100.577, Abstand +0.068) Phase Aufschwung seit 5 Monaten; letzte 6: Abschwaechung > Aufschwung > Aufschwung > Aufschwung > Aufschwung > Aufschwung
+  Japan     CLI 100.210 (Stand 2026-10; Vormonat 100.229, Abstand -0.020) Phase Abschwaechung seit 2 Monaten; letzte 6: Aufschwung > Aufschwung > Aufschwung > Aufschwung > Abschwaechung > Abschwaechung
+  China     CLI 97.131 (Stand 2026-10; Vormonat 97.384, Abstand -0.253) Phase Abschwung seit 11 Monaten; letzte 6: Abschwung > Abschwung > Abschwung > Abschwung > Abschwung > Abschwung
+  GB        CLI 101.426 (Stand 2026-10; Vormonat 101.357, Abstand +0.070) Phase Aufschwung seit 7 Monaten; letzte 6: Aufschwung > Aufschwung > Aufschwung > Aufschwung > Aufschwung > Aufschwung
+  G7        CLI 100.902 (Stand 2026-10; Vormonat 100.865, Abstand +0.037) Phase Aufschwung seit 12 Monaten; letzte 6: Aufschwung > Aufschwung > Aufschwung > Aufschwung > Aufschwung > Aufschwung
+  Schwellenlaender je Phase: Aufschwung: IND/BRA/TUR, Abschwaechung: KOR/MEX/ZAF, Abschwung: IDN
+  UEBER REGION (Regel R, je Kennzeichnung): Schweiz KONJUNKTUR -> Eurozone (Hauptabnehmer): Aufschwung (SNB-Geldpolitik nie ueber Region: Luecke). Schwellenlaender gesamt: UNEINHEITLICH (Aufschwung 3, Abschwaechung 3, Abschwung 1 von 7; Mehrheit = mind. 4)
+  Fed: Geldpolitik Straffung, Phase USA Aufschwung -> kein Gegenlauf
+  EZB: Geldpolitik Straffung, Phase Eurozone Aufschwung -> kein Gegenlauf
+  BoJ: Geldpolitik Straffung, Phase Japan Abschwaechung -> GEGENLAUF seit 2026-10-16
+  BoE: Geldpolitik Straffung, Phase GB Aufschwung -> kein Gegenlauf
+
+  Zinskurve je Region = 10-J-Rendite (Monatsmittel, OECD; bekannt ab Folgemonat + 20 T) minus Leitzins am Monatsende:
+    Eurozone (DE 10 J - EZB-Einlagensatz)    +0.92 Pp (Stand 2026-10; 3 Mon. davor +0.82)
+    GB (10 J - SONIA)                        +1.60 Pp (Stand 2026-10; 3 Mon. davor +1.20)
+    Japan (10 J - Tagesgeld)                 +1.78 Pp (Stand 2026-10; 3 Mon. davor +2.06)
+    Schweiz: keine taugliche Reihe (CLI bei FRED seit 11/2022 still, SNB-Leitzins untauglich, E-280) - Luecke
+
+  USA-Begleitfakten im Echtzeitstand 30.11. (Spalte 'Stand' = Beobachtungsdatum; 'vor 3 M' / 'vor 1 J' kalendergenau):
+    Zinskurve 10J-3M (Pp)                                   +0.61 (vor 3 M +0.83)   Stand 2026-11-30
+    Zinskurve 10J-2J (Pp)                                   +0.19 (vor 3 M +0.39)   Stand 2026-11-30
+    Rendite 2 J (%)                                           4.69 (vor 3 M 4.20)   Stand 2026-11-27
+    Rendite 10 J (%)                                          4.94 (vor 3 M 4.67)   Stand 2026-11-27
+    Inflationserwartung 10 J (Breakeven %)                    2.15 (vor 3 M 2.31)   Stand 2026-11-30
+    Finanzbedingungen NFCI (>0 = straffer)                  -0.44 (vor 3 M -0.54)   Stand 2026-11-20
+    Finanzstress STLFSI4 (>0 = Stress)                      -0.07 (vor 3 M -0.83)   Stand 2026-11-20
+    Kreditumfrage: Banken mit strengeren Standards %            +1.7 (vor 1 J +6.5)   Stand 2026-10-01
+    Erstantraege 4-W-Mittel                           196,000 (52-W-Tief 195,250)   Stand 2026-11-21
+    Baugenehmigungen, Jahresrate %                                           -8.5   Stand 2026-10-01
+    Neuauftraege Kapitalgueter, Jahresrate %                                +14.7   Stand 2026-10-01
+    Wochenstunden Industrie                                   41.8 (vor 1 J 41.1)   Stand 2026-10-01
+    Sahm-Regel (>= 0,5 = Ausloeser)                                          0.00   Stand 2026-10-01
+    Arbeitslosenquote %                                       4.1 (Tief 36 M 3.7)   Stand 2026-10-01
+    Beschaeftigung, Zuwachs 3-M-Mittel (Tsd.)                                +137   Stand 2026-10-01
+    Industrieproduktion, Jahresrate %                                        +1.7   Stand 2026-10-01
+    Inflation CPI, Jahresrate % (letzte berechenbare)                  3.7 (2026-09)   Stand 2026-10-01
+    Kerninflation CPI, Jahresrate % (letzte ber.)                   2.6 (2026-09)   Stand 2026-10-01
+    Inflation CPI, 3-Monats-Rate annualisiert %                               5.7   Stand 2026-10-01
+    Kern-PCE, Jahresrate %                                                    3.3   Stand 2026-10-01
+    Geldmenge M2, Jahresrate %                                               +5.9   Stand 2026-10-01
+    Unternehmenskredite, Jahresrate %                                       +11.3   Stand 2026-10-01
+    Fed-Bilanz, Rate zum Vorjahr %                                           +2.7   Stand 2026-11-25
+    Nettoliquiditaet (Bilanz - TGA - RRP), Mrd. USD          5,830 (vor 1 J 5,612)   Stand 2026-11-25
+    Dollar breit, zum Vorjahr %                                              +2.3   Stand 2026-11-27
+    Yen je Dollar                                           159.3 (vor 3 M 158.9)   Stand 2026-11-23
+    Oel WTI, zum Vorjahr %                                                  +39.1   Stand 2026-11-24
+    Kupfer, Jahresrate %                                                    +35.1   Stand 2026-10-01
+    Nasdaq, Abstand zum 200-T-Schnitt %                                      -2.8   Stand 2026-11-30
+
+TEIL F - Was die Maerkte 3/6/12 Monate NACH dem Beginn taten (nur Daten bis 30.11.; Aktien/Gold/BTC aus messdaten.db bis 09/2026).
+         Aufzaehlung ohne Folgerung; Anleihen = TLT (lange US-Staatsanleihen), Rendite = Veraenderung der 10-J-Rendite in Pp.
+  Fed-Gegenlauf, Beginn (Strecken >= 60 T):
+    2000-02-16: Nasdaq -16.0/-12.8/-45.2 | SPY +5.5/+6.9/-6.2 | TLT -/-/- | GLD -/-/- | BTC -/-/- | Dollar -/-/- | Oel -0.8/+4.7/-2.6 | Rendite10J -0.13/-0.73/-1.45
+    2004-06-30: Nasdaq -7.7/+6.0/+0.1 | SPY -2.4/+5.8/+4.1 | TLT +5.5/+5.6/+15.6 | GLD -/-/- | BTC -/-/- | Dollar -/-/- | Oel +34.2/+17.4/+53.4 | Rendite10J -0.48/-0.35/-0.68
+    2006-05-16: Nasdaq -3.6/+9.9/+14.3 | SPY +0.3/+8.6/+17.2 | TLT +3.5/+7.0/+5.1 | GLD -8.9/-10.6/-4.4 | BTC -/-/- | Dollar +0.2/+0.6/-2.5 | Oel +3.2/-19.0/-9.8 | Rendite10J -0.23/-0.44/-0.39
+    2015-12-16: Nasdaq -6.1/-4.5/+7.2 | SPY -2.3/+0.2/+8.2 | TLT +5.8/+12.6/-3.3 | GLD +17.4/+19.1/+5.2 | BTC -/-/- | Dollar -0.2/-0.7/+4.8 | Oel +8.1/+29.8/+46.1 | Rendite10J -0.36/-0.73/+0.30
+    2018-06-16: Nasdaq +3.4/-10.8/+0.6 | SPY +5.0/-6.0/+4.4 | TLT -1.5/-1.6/+9.2 | GLD -6.9/-3.5/+4.3 | BTC +0.3/-50.2/+38.1 | Dollar +0.6/+3.0/+2.3 | Oel +6.1/-21.2/-19.3 | Rendite10J +0.06/-0.04/-0.84
+    2022-09-15: Nasdaq -6.4/-1.0/+18.7 | SPY -0.1/-0.2/+13.6 | TLT +0.3/-1.7/-13.9 | GLD +6.7/+15.0/+15.1 | BTC -11.9/+23.3/+35.0 | Dollar -1.9/-2.2/-3.0 | Oel -11.5/-21.4/+6.0 | Rendite10J -0.01/+0.06/+0.88
+    2024-06-16: Nasdaq -0.5/+14.0/+11.4 | SPY +3.7/+11.8/+11.0 | TLT +7.0/-4.5/-9.7 | GLD +10.6/+13.5/+44.5 | BTC -12.7/+59.1/+60.2 | Dollar -2.2/+2.5/-3.2 | Oel -10.5/-10.6/-8.7 | Rendite10J -0.57/+0.19/+0.26
+  Inversion 10J-3M, Beginn (Monatsanfang):
+    1989-06-01: Nasdaq +5.1/+2.0/+3.1 | SPY -/-/- | TLT -/-/- | GLD -/-/- | BTC -/-/- | Dollar -/-/- | Oel -4.8/+2.2/-11.7 | Rendite10J -0.42/-0.80/-0.17
+    1989-11-01: Nasdaq -8.5/-7.6/-27.6 | SPY -/-/- | TLT -/-/- | GLD -/-/- | BTC -/-/- | Dollar -/-/- | Oel +13.0/-6.6/+75.7 | Rendite10J +0.51/+1.17/+0.66
+    2000-07-01: Nasdaq -7.4/-37.7/-45.5 | SPY -1.1/-9.7/-15.6 | TLT -/-/- | GLD -/-/- | BTC -/-/- | Dollar -/-/- | Oel -4.8/-17.6/-18.7 | Rendite10J -0.23/-0.91/-0.61
+    2006-08-01: Nasdaq +13.2/+19.7/+23.9 | SPY +7.6/+13.7/+15.1 | TLT +5.3/+1.9/+2.0 | GLD -4.6/+1.4/+2.5 | BTC -/-/- | Dollar -0.7/-0.5/-4.9 | Oel -21.7/-23.5/+2.1 | Rendite10J -0.42/-0.15/-0.23
+    2019-05-01: Nasdaq +0.8/+4.2/+6.9 | SPY +1.0/+4.9/-3.1 | TLT +9.2/+13.4/+35.6 | GLD +13.3/+18.4/+32.7 | BTC +92.7/+71.5/+64.0 | Dollar +0.9/+0.6/+7.1 | Oel -15.6/-11.8/-69.0 | Rendite10J -0.62/-0.79/-1.88
+    2020-02-01: Nasdaq -6.0/+17.4/+46.5 | SPY -12.1/+1.5/+16.9 | TLT +15.1/+17.2/+4.2 | GLD +7.0/+24.2/+16.7 | BTC -5.9/+25.8/+257.2 | Dollar +6.4/+1.3/-2.9 | Oel -61.8/-22.3/+3.8 | Rendite10J -0.87/-0.96/-0.42
+    2022-11-01: Nasdaq +8.5/+12.1/+19.9 | SPY +6.8/+8.1/+9.9 | TLT +11.8/+6.6/-12.1 | GLD +18.4/+19.9/+19.6 | BTC +15.9/+37.0/+72.9 | Dollar -6.9/-6.2/-2.8 | Oel -13.6/-14.4/-8.3 | Rendite10J -0.68/-0.48/+0.70
+    2025-03-01: Nasdaq +1.4/+13.8/+20.3 | SPY -0.8/+8.6/+15.5 | TLT -6.7/-6.3/-1.7 | GLD +15.3/+20.8/+83.7 | BTC +22.7/+26.9/-23.6 | Dollar -5.1/-6.3/-8.2 | Oel -12.2/-8.0/-4.3 | Rendite10J +0.17/-0.01/-0.27
+    2025-06-01: Nasdaq +12.3/+21.8/+41.7 | SPY +9.4/+15.4/+28.7 | TLT +0.4/+2.9/-0.9 | GLD +4.8/+28.4/+35.5 | BTC +3.4/-18.3/-32.4 | Dollar -1.3/-0.6/-2.1 | Oel +4.7/-3.2/+56.1 | Rendite10J -0.18/-0.32/+0.06
+
+TEIL H - DATENAUSKUNFT FUER K (keine Machbarkeitszeile nach E-265): Bloecke der GANZEN Kursgeschichte je Asset und Horizont,
+         Block = max(15 T, 3 x H), abgeschnitten wie messnorm. Das ist nur eine OBERGRENZE - E-265 zaehlt Bloecke MIT FALL (Teil G, 'ep').
+    Asset            von         bis  Jahre      1T      5T      1M      3M      6M     12M
+    Nasdaq    1971-02-05  2026-11-30   55.8   1359     970     223      74      37      18!
+    SPY       1993-01-29  2026-09-03   33.6    818     584     134      44      22      11!
+    TLT       2002-07-30  2026-09-03   24.1    586     419      96      32      16!      8!
+    GLD       2004-11-18  2026-09-03   21.8    530     379      87      29      14!      7!
+    BTC       2017-08-17  2026-09-20    9.1    221     158      36      12!      6!      3!
+    Dollar    2006-01-02  2026-11-30   20.9    509     363      83      27      13!      6!
+    Oel       1986-01-02  2026-11-30   40.9    996     711     163      54      27      13!
+    (! = unter 20 Bloecken schon in der ganzen Geschichte. 1T/5T = Handelstage des Assets, BTC = Kalendertage.)
+
+TEIL G - KURSVERLAUF NACH EREIGNIS/ZUSTAND. Rueckblick-Bewertung nach E-277 (Stufe Bewertung), UNGEPRUEFT: keine Messung nach
+         Messnorm, keine Nullwelt, kein Band. Kein Befund, keine Begruendung (Regel 4), keine Aussage fuer die Zukunft.
+         Der Vergleich Fall/Basis PRUEFT NICHTS - kein Feld ist als 'drueckt' oder 'drueckt nicht' zu lesen.
+         Je Feld: n Stichtage/ep unabhaengige Episoden (Abstand > H) | Median Rendite Fall/Basis | Anteil < 0 Fall/Basis |
+         Median tiefster Schluss Fall/Basis (min 0). [J] Kalenderjahre, [g] Anteil des groessten Jahres an n (1M).
+  E1 Erhoehung, Markt schwach: 15 Stichtage in 6 Kalenderjahren (1994-04 bis 2022-12)
+    Nasdaq [ 6 J, g  47 %] 1T 15/15ep -1.4/+0.1 67/46 -1.4/0.0 | 5T 15/15ep -0.7/+0.5 53/44 -2.1/-0.7 | 1M 15/14ep +1.7/+1.6 33/40 -3.1/-2.2 | 3M 15/6ep +4.1/+3.6 27/35 -4.1/-4.4 | 6M 15/6ep +7.6/+8.0 27/29 -6.7/-5.9 | 12M 15/5ep +19.3/+16.0 13/24 -6.7/-7.9
+    SPY    [ 6 J, g  47 %] 1T 15/15ep -0.2/+0.1 60/44 -0.2/0.0 | 5T 15/15ep -0.2/+0.4 53/41 -1.0/-0.6 | 1M 15/14ep +1.1/+1.3 27/39 -1.3/-1.9 | 3M 15/6ep +2.9/+3.3 27/31 -3.1/-3.5 | 6M 15/6ep +4.9/+5.3 13/28 -3.8/-4.2 | 12M 15/5ep +14.3/+11.8 13/23 -3.8/-5.4
+    TLT    [ 5 J, g  58 %] 1T 12/12ep -0.1/+0.1 50/47 -0.2/0.0 | 5T 12/12ep -0.6/-0.4 58/58 -1.2/-1.0 | 1M 12/12ep -0.2/+0.3 50/47 -2.7/-1.9 | 3M 12/5ep +0.2/+0.7 42/46 -3.1/-3.3 | 6M 12/5ep -2.5/+1.4 67/46 -6.2/-4.7 | 12M 12/4ep -9.0/+1.3 67/44 -15.1/-6.8
+    GLD    [ 4 J, g  70 %] 1T 10/10ep +0.4/+0.1 40/47 0.0/0.0 | 5T 10/10ep +0.7/+0.3 40/45 -0.4/-0.6 | 1M 10/10ep +1.1/+0.4 40/47 -1.1/-2.1 | 3M 10/4ep +0.9/+1.5 50/40 -3.6/-3.5 | 6M 10/4ep +7.5/+4.9 30/34 -4.1/-4.4 | 12M 10/4ep +11.9/+6.8 10/34 -4.1/-6.8
+    BTC    [ 2 J, g  88 %] 1T 8/8ep -0.1/-0.1 50/52 -0.2/-0.1 | 5T 8/8ep +0.6/+1.2 50/42 -0.2/-1.6 | 1M 8/8ep -4.8/-2.2 62/55 -10.2/-10.8 | 3M 8/2ep -10.2/-0.3 62/52 -18.2/-19.4 | 6M 8/2ep +20.8/+0.2 38/50 -25.9/-31.6 | 12M 8/2ep +35.6/+28.1 25/39 -25.9/-42.7
+    Dollar [ 3 J, g  78 %] 1T 9/9ep -0.0/-0.0 56/52 -0.0/-0.0 | 5T 9/9ep -0.3/+0.0 67/50 -0.7/-0.3 | 1M 9/9ep -1.1/-0.0 67/51 -1.5/-0.7 | 3M 9/3ep -0.7/-0.1 56/51 -1.9/-1.4 | 6M 9/3ep -2.2/+0.3 67/48 -2.9/-1.8 | 12M 9/3ep -2.5/+1.2 89/40 -3.9/-2.5
+    Oel    [ 6 J, g  47 %] 1T 15/15ep +0.8/+0.3 27/44 0.0/0.0 | 5T 15/15ep +0.0/+0.2 47/48 -3.8/-1.6 | 1M 15/14ep +3.6/+1.5 33/43 -5.3/-4.3 | 3M 15/6ep -1.5/+2.3 60/42 -7.7/-8.3 | 6M 15/6ep -9.8/+5.3 53/42 -13.0/-11.2 | 12M 15/5ep -0.3/+6.6 53/42 -13.7/-15.9
+    Nasdaq nur Stichtage OHNE US-Rezession binnen 24 M (13 von 15; NACHTRAEGLICHE Einteilung, als Bedingung nicht verwendbar): 1T 13/13ep -1.4/+0.1 62/46 -1.4/0.0 | 5T 13/13ep +1.2/+0.5 46/44 -2.1/-0.7 | 1M 13/12ep +1.7/+1.6 31/40 -2.1/-2.2 | 3M 13/4ep +4.1/+3.6 31/35 -3.7/-4.4 | 6M 13/4ep +6.2/+8.0 31/29 -3.7/-5.9 | 12M 13/3ep +19.2/+16.0 15/24 -3.7/-7.9
+  E2 Erhoehung, Markt stark: 37 Stichtage in 14 Kalenderjahren (1994-02 bis 2026-09)
+    Nasdaq [14 J, g  19 %] 1T 37/37ep +0.1/+0.1 38/46 0.0/0.0 | 5T 37/37ep +0.5/+0.6 46/43 -0.8/-0.7 | 1M 37/37ep -0.4/+1.7 51/40 -2.5/-2.2 | 3M 36/13ep +3.4/+3.7 33/34 -5.1/-4.3 | 6M 36/8ep +7.1/+8.1 36/27 -6.5/-5.9 | 12M 36/6ep +7.3/+17.2 17/22 -7.8/-7.8
+    SPY    [13 J, g  19 %] 1T 36/36ep +0.3/+0.1 39/43 0.0/0.0 | 5T 36/36ep -0.2/+0.4 58/41 -0.7/-0.6 | 1M 36/36ep -0.9/+1.3 56/38 -2.7/-1.8 | 3M 36/13ep +1.7/+3.4 36/30 -4.2/-3.5 | 6M 36/8ep +4.3/+6.0 25/26 -5.0/-4.2 | 12M 36/6ep +8.4/+12.7 14/21 -5.5/-5.3
+    TLT    [ 8 J, g  28 %] 1T 25/25ep -0.1/+0.1 52/47 -0.1/0.0 | 5T 25/25ep +0.0/-0.4 48/57 -0.5/-0.9 | 1M 25/25ep +0.2/+0.1 48/49 -1.3/-1.9 | 3M 25/9ep -0.1/+0.1 52/49 -2.8/-3.4 | 6M 25/4ep -1.0/+0.0 52/49 -4.7/-4.9 | 12M 25/3ep +0.3/+0.5 48/48 -6.1/-7.0
+    GLD    [ 8 J, g  30 %] 1T 23/23ep -0.2/+0.1 52/47 -0.2/0.0 | 5T 23/23ep -0.5/+0.3 65/46 -0.9/-0.6 | 1M 23/23ep +0.4/+0.7 43/44 -2.1/-2.1 | 3M 23/8ep +2.6/+2.6 22/37 -3.1/-3.4 | 6M 23/4ep +6.7/+5.6 35/31 -3.6/-4.1 | 12M 23/3ep +14.3/+10.6 13/29 -3.8/-5.4
+    BTC    [ 3 J, g  50 %] 1T 9/9ep +0.3/-0.1 44/51 0.0/-0.1 | 5T 8/8ep -0.4/+1.0 62/43 -0.5/-1.5 | 1M 8/8ep -0.8/+1.0 62/49 -9.1/-8.3 | 3M 8/4ep +1.8/+1.5 38/48 -14.7/-15.1 | 6M 8/2ep -13.2/+12.7 62/43 -24.6/-19.6 | 12M 8/2ep +56.1/+43.6 25/36 -32.0/-22.5
+    Dollar [ 7 J, g  25 %] 1T 16/16ep +0.1/-0.0 44/53 0.0/-0.0 | 5T 16/16ep +0.6/-0.0 38/51 -0.1/-0.3 | 1M 16/16ep +0.7/-0.1 38/52 -0.2/-0.8 | 3M 15/7ep -0.1/+0.0 53/49 -1.3/-1.4 | 6M 15/4ep +0.8/+0.3 47/48 -2.9/-1.9 | 12M 15/3ep +1.4/+1.1 33/41 -3.0/-2.6
+    Oel    [14 J, g  19 %] 1T 37/37ep -0.2/+0.3 59/45 -0.2/0.0 | 5T 37/37ep +0.3/+0.2 49/48 -2.4/-1.7 | 1M 37/37ep +3.9/+1.4 35/44 -3.9/-4.3 | 3M 36/13ep +5.7/+2.1 28/43 -5.5/-8.2 | 6M 36/8ep +12.4/+4.7 28/43 -8.6/-11.3 | 12M 36/6ep +9.5/+6.0 44/43 -12.4/-16.0
+    Nasdaq nur Stichtage OHNE US-Rezession binnen 24 M (24 von 37; NACHTRAEGLICHE Einteilung, als Bedingung nicht verwendbar): 1T 24/24ep +0.0/+0.1 42/46 0.0/0.0 | 5T 24/24ep +0.1/+0.6 50/43 -0.9/-0.7 | 1M 24/24ep -0.2/+1.7 50/40 -2.3/-2.2 | 3M 24/10ep +3.6/+3.7 29/34 -4.0/-4.3 | 6M 24/7ep +8.8/+8.1 25/27 -5.1/-5.9 | 12M 24/5ep +10.2/+17.2 8/22 -5.5/-7.8
+  E3 Erhoehung, Kurve invertiert: 6 Stichtage in 2 Kalenderjahren (2022-11 bis 2023-07)
+    Nasdaq [ 2 J, g  67 %] 1T 6/6ep -0.5/+0.3 67/50 -0.5/-0.1 | 5T 6/6ep -0.1/+0.6 50/38 -0.8/-1.0 | 1M 6/6ep +1.3/+3.1 50/38 -2.7/-2.1 | 3M 6/1ep +9.6/+10.2 17/25 -4.3/-2.7 | 6M 6/1ep +14.0/+11.6 0/0 -4.3/-3.5 | 12M 6/1ep +31.1/+30.8 0/0 -4.3/-3.5
+    SPY    [ 2 J, g  67 %] 1T 6/6ep -0.7/+0.3 67/50 -0.7/-0.1 | 5T 6/6ep -0.1/-0.2 67/62 -0.9/-0.6 | 1M 6/6ep +2.3/+1.3 50/38 -2.5/-2.0 | 3M 6/1ep +5.6/+6.9 33/25 -3.4/-2.4 | 6M 6/1ep +9.5/+7.2 0/0 -3.4/-2.6 | 12M 6/1ep +19.3/+23.7 0/0 -3.4/-2.6
+    TLT    [ 2 J, g  67 %] 1T 6/6ep -0.3/+0.3 50/38 -0.3/0.0 | 5T 6/6ep -2.3/+0.3 100/38 -3.1/-0.5 | 1M 6/6ep -3.0/-0.2 83/75 -6.4/-3.0 | 3M 6/1ep -4.3/-4.8 83/75 -8.0/-5.9 | 6M 6/1ep -8.3/-7.4 83/88 -12.0/-14.1 | 12M 6/1ep -9.4/-11.1 100/100 -22.2/-19.7
+    GLD    [ 2 J, g  67 %] 1T 6/6ep -1.0/-0.2 67/62 -1.0/-0.2 | 5T 6/6ep -0.3/-0.1 67/50 -1.3/-1.0 | 1M 6/6ep -1.3/+0.8 50/38 -3.0/-1.7 | 3M 6/1ep +0.8/-0.3 33/50 -4.7/-3.9 | 6M 6/1ep +0.7/+4.4 50/38 -5.9/-6.4 | 12M 6/1ep +12.4/+14.8 0/0 -7.6/-6.4
+    BTC    [ 2 J, g  67 %] 1T 6/6ep -0.5/+0.9 67/38 -0.5/0.0 | 5T 6/6ep -2.3/+0.6 83/38 -2.3/-2.3 | 1M 6/6ep -3.6/+2.0 67/50 -9.1/-6.2 | 3M 6/1ep +16.5/+12.8 0/25 -13.9/-10.0 | 6M 6/1ep +33.2/+31.9 17/12 -13.9/-10.0 | 12M 6/1ep +124.0/+132.6 0/0 -13.9/-10.0
+    Dollar [ 2 J, g  67 %] 1T 6/6ep +0.0/-0.0 50/50 -0.0/-0.0 | 5T 6/6ep -0.0/-0.0 50/50 -0.4/-0.3 | 1M 6/6ep -0.2/-0.3 50/62 -1.2/-0.9 | 3M 6/1ep -0.2/-0.3 50/62 -1.8/-1.9 | 6M 6/1ep +0.4/+0.0 50/50 -2.3/-2.3 | 12M 6/1ep +1.0/+1.4 33/25 -2.4/-2.3
+    Oel    [ 2 J, g  67 %] 1T 6/6ep -1.0/-0.1 83/50 -1.0/-0.3 | 5T 6/6ep +2.1/+0.1 17/50 -3.0/-2.6 | 1M 6/6ep +2.6/-1.8 17/62 -3.0/-7.6 | 3M 6/1ep -1.5/+1.8 67/50 -6.4/-12.5 | 6M 6/1ep +2.9/+5.9 50/25 -13.2/-13.0 | 12M 6/1ep -1.6/+5.5 67/38 -13.2/-13.0
+  Z1 Fed-Straffung: 125 Stichtage in 15 Kalenderjahren (1999-07 bis 2026-11)
+    Nasdaq [15 J, g  10 %] 1T 125/125ep +0.1/+0.1 50/46 0.0/0.0 | 5T 125/125ep +0.6/+0.6 43/44 -0.8/-0.6 | 1M 124/63ep +1.1/+1.5 39/42 -2.0/-2.4 | 3M 123/4ep +3.7/+3.6 31/35 -3.5/-4.4 | 6M 123/4ep +8.4/+7.6 23/31 -4.8/-6.2 | 12M 123/4ep +14.5/+14.2 21/26 -6.8/-8.4
+    SPY    [14 J, g  10 %] 1T 123/123ep +0.1/+0.1 45/45 0.0/0.0 | 5T 123/123ep +0.3/+0.4 41/41 -0.6/-0.6 | 1M 123/62ep +1.1/+1.0 41/40 -1.4/-2.0 | 3M 123/4ep +3.3/+3.1 26/32 -3.1/-3.6 | 6M 123/4ep +5.7/+4.9 15/29 -3.7/-4.6 | 12M 123/4ep +10.8/+11.1 19/25 -4.5/-6.2
+    TLT    [11 J, g  12 %] 1T 104/104ep +0.1/+0.1 43/47 0.0/0.0 | 5T 104/104ep +0.0/-0.4 49/57 -0.6/-0.9 | 1M 104/52ep +0.3/+0.1 44/49 -1.6/-1.9 | 3M 104/3ep +0.7/+0.1 44/49 -2.6/-3.4 | 6M 104/3ep +1.3/+0.0 45/49 -4.2/-4.9 | 12M 104/3ep -0.4/+0.5 52/48 -7.1/-7.0
+    GLD    [11 J, g  12 %] 1T 99/99ep +0.0/+0.1 46/47 0.0/0.0 | 5T 99/99ep +0.2/+0.3 46/46 -0.5/-0.6 | 1M 99/50ep +0.7/+0.7 42/44 -1.9/-2.1 | 3M 99/3ep +3.7/+2.6 28/37 -2.8/-3.4 | 6M 99/3ep +7.1/+5.6 20/31 -3.4/-4.1 | 12M 99/3ep +18.5/+10.6 15/29 -3.7/-5.4
+    BTC    [ 6 J, g  25 %] 1T 48/48ep +0.3/-0.1 46/51 0.0/-0.1 | 5T 48/48ep +0.6/+1.0 46/43 -1.6/-1.5 | 1M 48/24ep +3.4/+1.0 48/49 -6.4/-8.3 | 3M 48/2ep +10.3/+1.5 42/48 -14.5/-15.1 | 6M 48/2ep +37.3/+12.7 38/43 -15.0/-19.6 | 12M 48/2ep +64.6/+43.6 17/36 -15.2/-22.5
+    Dollar [10 J, g  14 %] 1T 88/88ep -0.0/-0.0 51/53 -0.0/-0.0 | 5T 88/88ep +0.1/-0.0 47/51 -0.2/-0.3 | 1M 87/44ep -0.1/-0.1 52/52 -0.7/-0.8 | 3M 86/3ep -0.2/+0.0 55/49 -1.5/-1.4 | 6M 86/3ep -0.1/+0.3 53/48 -2.0/-1.9 | 12M 86/3ep +0.4/+1.1 47/41 -3.0/-2.6
+    Oel    [15 J, g  10 %] 1T 125/125ep -0.3/+0.3 51/45 -0.3/0.0 | 5T 125/125ep -0.2/+0.2 54/48 -2.3/-1.7 | 1M 124/63ep +2.8/+1.4 40/44 -4.3/-4.2 | 3M 123/4ep +3.8/+2.5 43/43 -8.0/-8.7 | 6M 123/4ep +5.4/+5.2 37/41 -11.3/-11.8 | 12M 123/4ep +4.5/+6.5 47/43 -16.0/-16.5
+    Nasdaq nur Stichtage OHNE US-Rezession binnen 24 M (68 von 125; NACHTRAEGLICHE Einteilung, als Bedingung nicht verwendbar): 1T 68/68ep -0.0/+0.1 51/46 -0.0/0.0 | 5T 68/68ep +0.3/+0.6 46/44 -0.9/-0.6 | 1M 68/34ep +1.6/+1.5 34/42 -2.0/-2.4 | 3M 68/3ep +4.9/+3.6 21/35 -2.7/-4.4 | 6M 68/3ep +9.4/+7.6 7/31 -3.4/-6.2 | 12M 68/3ep +20.6/+14.2 4/26 -4.0/-8.4
+  Z2 Straffung + Markt schwach: 26 Stichtage in 10 Kalenderjahren (2000-06 bis 2023-01)
+    Nasdaq [10 J, g  19 %] 1T 26/26ep +0.1/+0.1 50/47 -0.0/0.0 | 5T 26/26ep -0.9/+0.4 58/46 -1.6/-0.8 | 1M 26/16ep +3.1/+1.1 38/42 -2.6/-2.4 | 3M 26/8ep +5.2/+3.4 35/37 -5.9/-4.4 | 6M 26/7ep +10.1/+6.7 27/34 -6.8/-6.3 | 12M 26/6ep +19.1/+11.7 23/28 -6.9/-8.4
+    SPY    [10 J, g  19 %] 1T 26/26ep +0.2/+0.1 38/44 0.0/0.0 | 5T 26/26ep -0.1/+0.4 50/41 -1.0/-0.6 | 1M 26/16ep +1.5/+0.9 31/41 -2.6/-2.0 | 3M 26/8ep +4.6/+2.8 27/35 -3.5/-3.6 | 6M 26/7ep +7.1/+4.3 27/32 -3.7/-4.5 | 12M 26/6ep +12.5/+10.4 23/27 -3.9/-6.4
+    TLT    [ 8 J, g  20 %] 1T 20/20ep +0.3/+0.1 40/47 0.0/0.0 | 5T 20/20ep +0.9/-0.4 40/57 -0.6/-1.0 | 1M 20/12ep +1.7/+0.3 25/47 -0.8/-1.9 | 3M 20/7ep +3.3/+0.7 15/46 -1.2/-3.3 | 6M 20/6ep +6.4/+1.4 10/46 -1.4/-4.6 | 12M 20/5ep +1.6/+1.3 40/44 -3.2/-6.8
+    GLD    [ 7 J, g  24 %] 1T 17/17ep +0.5/+0.1 29/46 0.0/0.0 | 5T 17/17ep -0.2/+0.3 53/45 -0.7/-0.6 | 1M 17/11ep -0.7/+0.4 53/47 -2.1/-2.1 | 3M 17/6ep +3.2/+1.6 29/40 -2.5/-3.5 | 6M 17/5ep +7.5/+4.9 0/34 -2.5/-4.3 | 12M 17/5ep +10.6/+6.9 6/33 -3.1/-6.8
+    BTC    [ 4 J, g  33 %] 1T 9/9ep +0.7/-0.0 33/51 0.0/-0.0 | 5T 9/9ep +0.7/+1.2 44/42 -1.6/-1.5 | 1M 9/5ep -2.1/-2.1 56/54 -6.0/-10.6 | 3M 9/3ep +25.9/-0.1 33/51 -11.9/-19.2 | 6M 9/2ep +58.0/+2.0 22/49 -14.9/-31.1 | 12M 9/2ep +80.5/+28.2 0/38 -17.3/-42.1
+    Dollar [ 6 J, g  25 %] 1T 16/16ep -0.1/-0.0 69/52 -0.1/-0.0 | 5T 16/16ep -0.1/+0.0 56/50 -0.6/-0.3 | 1M 16/10ep -0.4/-0.0 56/51 -0.6/-0.7 | 3M 16/5ep -1.1/-0.1 75/51 -2.0/-1.4 | 6M 16/4ep -0.9/+0.3 75/48 -2.0/-1.9 | 12M 16/4ep -1.2/+1.1 62/40 -4.1/-2.6
+    Oel    [10 J, g  19 %] 1T 26/26ep +0.5/+0.3 38/44 0.0/0.0 | 5T 26/26ep +0.2/+0.2 42/48 -1.6/-1.6 | 1M 26/16ep +2.5/+1.4 35/43 -3.3/-4.2 | 3M 26/8ep -2.3/+3.2 54/42 -12.8/-8.8 | 6M 26/7ep -1.6/+5.4 54/40 -16.2/-11.9 | 12M 26/6ep -3.5/+7.2 54/42 -17.8/-17.1
+    Nasdaq nur Stichtage OHNE US-Rezession binnen 24 M (11 von 26; NACHTRAEGLICHE Einteilung, als Bedingung nicht verwendbar): 1T 11/11ep +0.2/+0.1 45/47 0.0/0.0 | 5T 11/11ep -1.4/+0.4 73/46 -2.1/-0.8 | 1M 11/6ep +3.2/+1.1 27/42 -2.2/-2.4 | 3M 11/4ep +6.6/+3.4 18/37 -4.6/-4.4 | 6M 11/4ep +11.9/+6.7 0/34 -4.6/-6.3 | 12M 11/3ep +20.7/+11.7 0/28 -4.6/-8.4
+  Z3 Fed-Gegenlauf: 58 Stichtage in 11 Kalenderjahren (2000-03 bis 2024-08)
+    Nasdaq [11 J, g  17 %] 1T 58/58ep -0.2/+0.1 55/48 -0.2/0.0 | 5T 58/58ep -0.9/+0.5 55/46 -1.4/-0.8 | 1M 58/32ep -0.5/+1.1 50/43 -3.1/-2.4 | 3M 58/7ep +2.2/+3.4 43/36 -6.3/-4.5 | 6M 58/7ep +7.2/+7.6 34/32 -7.5/-6.2 | 12M 58/6ep +12.9/+12.9 24/27 -8.5/-8.2
+    SPY    [11 J, g  17 %] 1T 58/58ep +0.1/+0.1 47/46 0.0/0.0 | 5T 58/58ep -0.3/+0.4 55/42 -0.9/-0.6 | 1M 58/32ep +1.0/+1.0 47/40 -2.4/-1.9 | 3M 58/7ep +2.4/+2.9 33/33 -3.6/-3.5 | 6M 58/7ep +4.5/+4.5 28/31 -4.2/-4.3 | 12M 58/6ep +10.0/+10.8 22/26 -5.5/-6.2
+    TLT    [ 9 J, g  17 %] 1T 47/47ep +0.2/+0.1 38/47 0.0/0.0 | 5T 47/47ep +0.4/-0.4 36/57 -0.4/-1.0 | 1M 47/25ep +1.3/+0.2 40/48 -1.1/-1.9 | 3M 47/6ep +3.1/+0.6 28/47 -1.6/-3.4 | 6M 47/6ep +3.2/+1.2 26/47 -1.9/-4.9 | 12M 47/5ep +1.0/+0.9 45/46 -3.8/-7.1
+    GLD    [ 9 J, g  19 %] 1T 42/42ep +0.0/+0.0 45/49 0.0/0.0 | 5T 42/42ep +0.2/+0.2 45/46 -0.5/-0.6 | 1M 42/23ep +1.0/+0.4 45/46 -1.5/-2.1 | 3M 42/6ep +3.4/+1.7 29/38 -2.0/-3.5 | 6M 42/6ep +7.6/+5.2 12/32 -2.0/-4.2 | 12M 42/5ep +19.1/+8.9 2/31 -2.4/-6.3
+    BTC    [ 5 J, g  32 %] 1T 25/25ep +0.4/-0.1 48/52 0.0/-0.1 | 5T 25/25ep +0.7/+1.0 44/44 -1.6/-1.6 | 1M 25/13ep -0.4/-0.9 52/51 -6.3/-9.0 | 3M 25/3ep +6.3/+6.1 44/45 -14.2/-15.2 | 6M 25/3ep +37.0/+19.9 36/42 -14.9/-18.5 | 12M 25/3ep +72.9/+49.0 4/30 -15.1/-21.8
+    Dollar [ 7 J, g  24 %] 1T 34/34ep -0.0/-0.0 53/52 -0.0/-0.0 | 5T 34/34ep +0.2/+0.0 47/50 -0.2/-0.3 | 1M 34/19ep -0.2/-0.0 53/51 -0.6/-0.7 | 3M 34/5ep -0.3/-0.0 59/50 -1.4/-1.4 | 6M 34/5ep -0.0/+0.3 53/46 -1.9/-1.8 | 12M 34/5ep +1.2/+1.3 35/39 -2.0/-2.2
+    Oel    [11 J, g  17 %] 1T 58/58ep +0.3/+0.3 48/45 0.0/0.0 | 5T 58/58ep -0.0/+0.2 50/48 -2.4/-1.6 | 1M 58/32ep +1.0/+1.3 43/44 -4.9/-4.3 | 3M 58/7ep -1.5/+2.3 53/43 -12.1/-8.9 | 6M 58/7ep +1.6/+5.2 47/41 -14.1/-12.2 | 12M 58/6ep -1.3/+6.0 52/44 -17.8/-16.9
+    Nasdaq nur Stichtage OHNE US-Rezession binnen 24 M (29 von 58; NACHTRAEGLICHE Einteilung, als Bedingung nicht verwendbar): 1T 29/29ep +0.2/+0.1 45/48 0.0/0.0 | 5T 29/29ep -0.9/+0.5 55/46 -1.1/-0.8 | 1M 29/15ep +1.5/+1.1 45/43 -2.8/-2.4 | 3M 29/4ep +4.5/+3.4 28/36 -5.6/-4.5 | 6M 29/4ep +8.4/+7.6 14/32 -5.6/-6.2 | 12M 29/4ep +19.8/+12.9 0/27 -5.6/-8.2
+  Z4 Kurve invertiert: 60 Stichtage in 11 Kalenderjahren (1989-06 bis 2025-08)
+    Nasdaq [11 J, g  20 %] 1T 60/60ep +0.2/+0.2 45/43 0.0/0.0 | 5T 60/60ep +1.0/+0.6 38/43 -0.5/-0.6 | 1M 60/35ep +2.0/+1.7 33/39 -1.7/-2.1 | 3M 60/9ep +6.6/+3.6 25/33 -3.3/-4.0 | 6M 60/5ep +9.2/+8.1 23/29 -4.6/-5.7 | 12M 60/5ep +22.7/+16.1 22/22 -9.1/-7.6
+    SPY    [10 J, g  21 %] 1T 56/56ep +0.2/+0.1 43/43 0.0/0.0 | 5T 56/56ep +0.3/+0.4 39/41 -0.3/-0.6 | 1M 56/32ep +1.3/+1.3 36/38 -1.2/-1.8 | 3M 56/7ep +4.5/+3.3 27/30 -2.7/-3.3 | 6M 56/4ep +8.2/+5.6 20/27 -3.6/-4.0 | 12M 56/4ep +15.0/+12.3 20/22 -7.5/-5.2
+    TLT    [ 8 J, g  24 %] 1T 50/50ep +0.0/+0.0 50/48 -0.0/0.0 | 5T 50/50ep -0.5/-0.4 58/57 -0.9/-1.0 | 1M 50/28ep -0.2/+0.2 54/48 -2.5/-2.0 | 3M 50/6ep -1.7/+0.6 60/48 -5.0/-3.4 | 6M 50/3ep -0.9/+0.2 54/48 -6.2/-5.0 | 12M 50/3ep -1.6/+0.6 58/48 -8.3/-7.1
+    GLD    [ 8 J, g  24 %] 1T 50/50ep -0.0/+0.0 50/47 -0.0/0.0 | 5T 50/50ep -0.3/+0.2 56/47 -1.0/-0.6 | 1M 50/28ep +1.6/+0.6 28/45 -2.0/-2.1 | 3M 50/6ep +5.8/+2.6 18/37 -3.2/-3.4 | 6M 50/3ep +11.7/+5.6 6/31 -3.2/-4.1 | 12M 50/3ep +27.9/+10.6 0/29 -3.2/-5.5
+    BTC    [ 6 J, g  32 %] 1T 38/38ep -0.2/-0.1 53/52 -0.2/-0.1 | 5T 38/38ep +0.4/+0.8 42/44 -1.4/-1.6 | 1M 38/21ep +4.2/+2.0 45/48 -6.2/-8.3 | 3M 38/3ep +12.9/+6.5 32/44 -10.4/-14.1 | 6M 38/2ep +33.3/+19.0 26/40 -13.8/-18.5 | 12M 38/2ep +77.4/+43.8 21/35 -15.2/-22.2
+    Dollar [ 8 J, g  24 %] 1T 50/50ep -0.0/-0.0 56/53 -0.0/-0.0 | 5T 50/50ep +0.1/-0.0 46/50 -0.2/-0.3 | 1M 50/28ep -0.2/-0.1 54/52 -0.8/-0.8 | 3M 50/6ep -0.2/-0.0 52/50 -1.6/-1.4 | 6M 50/3ep -0.2/+0.3 58/47 -2.1/-1.9 | 12M 50/3ep -1.8/+1.1 62/42 -3.7/-2.6
+    Oel    [11 J, g  20 %] 1T 60/60ep +0.4/+0.3 48/46 0.0/0.0 | 5T 60/60ep -0.4/+0.2 53/49 -2.2/-1.6 | 1M 60/35ep -1.4/+0.8 53/46 -4.6/-4.3 | 3M 60/9ep -1.8/+1.7 57/45 -9.4/-8.2 | 6M 60/5ep -3.8/+3.3 55/46 -14.1/-12.3 | 12M 60/5ep -4.1/+3.7 57/46 -18.2/-17.1
+    Nasdaq nur Stichtage OHNE US-Rezession binnen 24 M (26 von 60; NACHTRAEGLICHE Einteilung, als Bedingung nicht verwendbar): 1T 26/26ep -0.2/+0.2 62/43 -0.2/0.0 | 5T 26/26ep +0.7/+0.6 42/43 -1.4/-0.6 | 1M 26/14ep +3.8/+1.7 35/39 -2.1/-2.1 | 3M 26/2ep +7.7/+3.6 12/33 -3.5/-4.0 | 6M 26/2ep +13.1/+8.1 8/29 -4.6/-5.7 | 12M 26/2ep +27.8/+16.1 0/22 -6.2/-7.6
+  Basis = alle Monatsersten im Zeitraum des Falls (erster bis letzter Stichtag); sie enthaelt die Fall-Tage selbst (verwaessert).
+  Erhoehungen ab 04.02.1994 (vorher nicht angekuendigt), Bezug = Schluss am ANKUENDIGUNGSTAG (die Reaktion am Tag ist nicht
+  enthalten), 'schwach' = Nasdaq am Vortag unter seinem 200-T-Schnitt. Z3 nutzt den heutigen (revidierten) CLI - Vorgriff durch
+  Revision moeglich; Z1 ruht auf E-280 Fassung 2 (nach dem ersten Blick gesetzt). Stichtage ueberlappen: 'Anteil < 0' ist keine
+  Wahrscheinlichkeit. Die Stichtage werden nicht mit Datum ausgegeben (Muster E-258/E-265).

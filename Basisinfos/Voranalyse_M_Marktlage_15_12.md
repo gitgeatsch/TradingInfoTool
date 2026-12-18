@@ -5,7 +5,7 @@
 **Rahmen:** P2-Punkt M (E-216: Recherche und Voranalyse, beschreibende Statistik, keine Hypothesenprüfung, Szenarien nur auf Daten vor
 01.12. nach E-200, Datenlage je Quelle zuerst; nur kostenfreie Quellen; robots.txt und Bedingungen vor jedem automatischen Abruf).
 Beginn nachgeholt mit **E-263** (E-219: *„sofort parallel“* zu N, bis 15.12. nicht begonnen). Auftrag des Nutzers: Voranalyse
-Scheideweg §22 (28.11.). F (F-B-Frage) kommt nach einem M-Zwischenstand (E-219).
+Scheideweg §22 (28.11.). F (F-B-Frage) kommt nach einem M-Zwischenstand (E-219). *(Nachtrag 17.12.: F entschieden E-283–E-289 (F abgeschlossen) — Spannung F-B über die Ereignisroute beantwortet, F5 Makro-Bestätigung erledigt, Mail → F8; `Voranalyse_F_Regelwahl_16_12.md`.)*
 
 ## 1. Schritt 1 — Bestandsaufnahme: was das Projekt schon hat (15.12.2026)
 
@@ -228,7 +228,7 @@ Die Fallzahl der Episoden ist klein (je Mechanismus 1–4): das sind **Anschauun
   - Shutdown am 11.12. abgewendet, Übergangshaushalt bis 19.03.2027.
   - Zölle: IEEPA-Zölle im Februar gekippt, Ersatzzölle nach Section 122/301, ⚠ teils gerichtlich angegriffen.
 - **Aktien:** S&P 500 Rekord am 06.10. bei 7.819; tiefster Schluss am 20.11. bei −11,6 %; am 14.12. rund −10,7 %. Nasdaq-100 am 20.11.
-  bei −19,8 %. VIX am 20.11. 35,9, am 10.12. rund 26. Ursache: Zweifel an KI-Investitionen und Straffung in die Abschwächung hinein.
+  bei −19,8 %. VIX am 20.11. 35,9, am 10.12. rund 26. Ursache: Zweifel an KI-Investitionen und Straffung in die Abschwächung hinein. *(Nachtrag 16.12.: „Abschwächung“ hier umgangssprachlich; nach dem OECD-Frühindikator stand die USA am 30.11. im Aufschwung — M §8.5, E-281.)*
   ⚠ Kreditspreads und Bankenstress im Dezember sind nicht belegt.
 - **Deine Lageangabe geprüft:**
   - *„Zinsen Fed wurden erhöht und weitere sind möglich“*: **stimmt**.
@@ -315,7 +315,7 @@ Die Fallzahl der Episoden ist klein (je Mechanismus 1–4): das sind **Anschauun
 ### 4.6 Wirkungsbild je Markt — Richtung → Übertragungsweg → Auswirkung je Assetklasse
 
 **Heute, je Region** (Richtung):
-- **USA:** Straffung in die Abschwächung, starker Dollar, rund 5 % Rendite, flache Kurve, KI-Zweifel.
+- **USA:** Straffung in die Abschwächung (umgangssprachlich; CLI-Phase nach E-281: Aufschwung, M §8.5), starker Dollar, rund 5 % Rendite, flache Kurve, KI-Zweifel.
 - **Eurozone/UK:** energiegetriebene Erhöhungen in der Stagnation; Haushaltsrisiko Frankreich.
 - **Japan:** Straffung bei schwachem Yen; ein großer Zinsabstand hält den Carry-Trade offen.
 - **China:** vorsichtige Lockerung bei schwachem Kredit; Fiskal 2027 expansiver.
@@ -325,40 +325,55 @@ Die Fallzahl der Episoden ist klein (je Mechanismus 1–4): das sind **Anschauun
 
 **Übertragungswege** (gängige Lesarten aus den Sekundärquellen, **nicht geprüft**; n = Zahl der Episoden unten):
 - **(a) Realzins und Dollar** entziehen weltweit Liquidität; nach dieser Lesart trifft das langlaufende Wachstumswerte (Tech, Krypto)
-  zuerst. ⚠ Für BTC widerspricht E-135 T4: 2026 hat sich BTC vom Nasdaq gelöst; und T1: kein Makrokanal läuft den Wenden voraus.
-- **(b) Yen-Carry:** In den Fällen wirkte ein **plötzlicher, starker Yen-Anstieg** (08/2024), angekündigte BoJ-Erhöhungen nicht
-  (12/2025, 09/2026) — n = 1 gegen 2, kein Muster.
+  zuerst. ⚠ E-135 T1: kein Makrokanal läuft den Wenden voraus. E-135 T4 (BTC löst sich 2026 vom Nasdaq) betrifft das **Niveau**
+  über 12 Monate, **nicht den Wochentakt**: Wöchentlich lief BTC 2026 weiter mit dem Nasdaq (r +0,42, wie 2025). Der Übertragungsweg wird
+  von T4 also nicht widerlegt (berichtigt 16.12., M §9.2).
+- **(b) Yen-Carry:** In den Fällen wirkte ein **plötzlicher, starker Yen-Anstieg** (08/2024). Ob angekündigte BoJ-Erhöhungen (12/2025,
+  09/2026) nicht wirkten, ist **nicht geprüft**: Nachgerechnet wurde nur der ganze Monat, nicht der Termintag (M §9.1). Die Lesart
+  „n = 1 gegen 2“ gilt erst nach Prüfung der Termintage aus der BoJ-Quelle.
 - **(c) Energie → Inflation → Zinsen** (Europa am stärksten).
 - **(d) Risikoappetit:** KI-Bewertungen bewegen USA und Asien gemeinsam.
 - **(e) China-Kredit und Stimulus** → Rohstoffe und asiatische Aktien; Krypto reagierte im einen Fall (09/2024) kaum, n = 1.
 - **(f) Haushalt und Renditeabstände** (Frankreich, Italien) → Banken.
 
-**Episoden** (je Assetklasse; Krypto Kern / Altcoins · Aktien · Anleihen · Gold · Rohstoffe · Dollar; alle **vor** dem 01.12.2026). ⚠ ETF
-als eigene Klasse (E-222) ist nicht gesondert erhoben; Altcoins nur 2018 und 2021, beides ⚠:
-- **Straffung 2018** (Erhöhungen + QT): BTC rund −73 %, Altcoins stärker (ETH rund −80 % ⚠). Anleihen, Gold und Öl im Minus.
-- **Straffung 2022 + Energieschock:** BTC −65 %, Nasdaq −33 %, S&P −18 %, Anleihen weltweit −17 %, Gold ±0, Rohstoffe +16–22 %, Dollar
-  +8,5 % (im 4. Quartal −10 %).
-- **Lockerung 2019** (drei Senkungen, Ende der QT): S&P +29 %, Gold +16–18 %, BTC stark im Plus, aber −45 % ab Juni.
-- **Schock Corona 12.03.2020:** BTC −25 bis −27 % an einem Tag (über −50 % seit Februar), S&P −9,5 %, Gold −3 %. **Alles fiel gemeinsam, es
+**Episoden** (je Assetklasse; Krypto Kern / Altcoins · Aktien · Anleihen · Gold · Rohstoffe · Dollar; alle **vor** dem 01.12.2026).
+✔ **Nachgeprüft 16.12.** mit eigenen Reihen (M §9.1, `m_rest_beschreibung.py`, zwei Gegenprüfungen); Berichtigungen sind markiert.
+Altcoins (Median, nur Werte mit Kurs an beiden Enden, ETH/SOL eingeschlossen) und ETF stehen jetzt in §9.1:
+- **Straffung 2018** (Erhöhungen + QT): BTC −73 % ✔, ETH −82 % ✔. Altcoins: vor 2019 hat die Messbasis nur 4 Werte → keine
+  Klassenaussage. Anleihen, Gold und Öl im Minus ✔.
+- **Straffung 2022 + Energieschock:** BTC −64 % ✔, Nasdaq −33 % ✔, S&P −19,5 % im Kurs (−18 % ist die Gesamtrendite), Gold ±0 ✔
+  (GLD −0,8 %). **Rohstoffe +16–22 % gilt für einen breiten Index** (DBC +18,6 %); die Einzelwerte gingen weit auseinander (WTI +6,4 %,
+  Kupfer −14,6 %). **Dollar +8,5 % (4. Quartal −10 %) ist der DXY** (laut Gegenprüfung +8,2 %, vom Hoch Ende September −9,3 %); der breite
+  Dollar stieg nur +5,3 %. **„Anleihen weltweit −17 %“ ist nicht prüfbar** (Global Aggregate fehlt; Nachbarreihen laut Gegenprüfung
+  −14 bis −17 %, lange US-Anleihen TLT −32,8 %). Altcoins Median −83 % (n 276).
+- **Lockerung 2019** (drei Senkungen, Ende der QT): S&P +29 % ✔, Gold +18 % ✔, BTC +94 %, aber −45 % vom Jahreshoch (26.06.) ✔.
+- **Schock Corona 12.03.2020:** ⚠ **berichtigt: BTC fiel an dem Tag −39,5 % (Binance) bzw. −37,4 % (Coinbase), nicht −25 bis −27 %**;
+  vom Februar-Hoch −54 % ✔ (Angabe „über −50 %“). S&P −9,6 % ✔, Gold −4 % ✔, Altcoins Median −48 % (n 90). **Alles fiel gemeinsam, es
   gab keinen sicheren Hafen.**
-- **Liquiditätsflut 2020–21:** Fed-Bilanz von rund 4,2 auf 8,9 Bio. USD. BTC-Top bei rund 69 Tsd. USD im November 2021, Altseason mit
-  BTC-Dominanz rund 70 → 40 % ⚠ (Zahlen aus dem Gedächtnis der Durchgänge, nicht nachgeprüft). Das fällt mit deiner Sicht *„QE als
-  Auslöser“* zeitlich zusammen; die Zahlen sind nachzuprüfen.
-- **Yen-Carry-Abbau 05.08.2024:** Nikkei −12,4 %, VIX intraday 65, S&P −3,0 %, BTC Tief 49 Tsd. (−8 % in 24 h), Gold −0,8 %. Bei den
-  BoJ-Erhöhungen 12/2025 und 09/2026 wurde der Yen **schwächer**, BTC stieg.
-- **China-Stimulus 24.09.2024:** CSI 300 +14,5 % in einer Woche, Kupfer +6,7 %; **BTC reagierte kaum**.
-- **Yuan-Abwertung 11.08.2015:** Rohstoffe, Schwellenländer und Aktien weltweit fielen; ⚠ BTC mit eigenen Ursachen.
-- **Bankenstress März 2023:** USDC verlor die Bindung (Tief rund 0,90), danach BTC +18 % in 24 h.
-- **Europa** (⚠ aus dem Gedächtnis der Durchgänge, nicht per Quelle nachgeprüft):
-  - Euro-Schuldenkrise 2011/12: Rendite Italien zeitweise über 7 %, Bund unter 1,5 %, Euro Stoxx 50 rund −35 % (Mitte bis September
-    2011), Gold mit Rekord im September 2011; Krypto zu klein.
-  - SNB-Aufhebung des Mindestkurses 15.01.2015: EUR/CHF im Handelsverlauf rund −30 %.
-  - Gilt-Krise 09/2022: GBP/USD rund 1,035 (Rekordtief), Notkäufe der BoE; zugleich Fed-Straffung (Ursachen vermischt).
-  - Brexit-Votum 06/2016: nicht recherchiert.
+- **Liquiditätsflut 2020–21:** Fed-Bilanz von 4,24 auf 8,97 Bio. USD ✔ — ⚠ das Hoch lag aber am 13.04.2022, **nach** dem BTC-Top; in
+  2020–21 waren es höchstens 8,79 (22.12.2021). BTC-Top 69 Tsd. USD im November 2021 ✔. Vom tiefsten Schluss (12.03.2020) zum höchsten
+  Schluss (08.11.2021): BTC +1.307 %, Altcoins Median +1.648 % (n 87) — die Altseason ist in den Kursen sichtbar. **BTC-Dominanz 70 → 40 %
+  ist nicht prüfbar** (keine freie Historie der Marktkapitalisierung im Projekt). Das fällt mit deiner Sicht *„QE als Auslöser“* zeitlich
+  zusammen.
+- **Yen-Carry-Abbau 05.08.2024:** Nikkei −12,4 % ✔, S&P −2,9 % ✔, BTC Tief 49 Tsd. ✔ (−7 % am Tag), Gold −1,3 % ✔. VIX 65 war ein
+  Intraday-Wert, **nicht prüfbar** (Schluss 38,6). Im selben Fenster ab 02.08.: BTC −12,2 %, Krypto-ETF IBIT −14,4 %, Altcoins −8 %.
+  ⚠ Die BoJ-Erhöhungen 12/2025 und 09/2026 sind **nicht geprüft** (nur der ganze Monat: 09/2026 wurde der Yen sogar stärker, −1,6 %).
+- **China-Stimulus 24.09.2024:** Kupfer +4,8 % in einer Woche ✔ (Angabe +6,7 %), CSI 300 nicht prüfbar; **BTC ±0 %, IBIT +0,2 %, Altcoins
+  −1 %**.
+- **Yuan-Abwertung 11.08.2015** (10.08.→25.08.): Yuan −3,0 % in drei Tagen, S&P −11 %, Schwellenländer (EEM) −14 %, Kupfer −3,5 %, Öl −13 %,
+  BTC −16 % — alles fiel; ⚠ BTC mit eigenen Ursachen.
+- **Bankenstress März 2023:** USDC-Tief 0,88 ✔ (Binance-Paar gegen USDT, nicht USD). BTC **+18 % über zwei Tagesschlüsse** (11.→13.03.:
+  +17,9 %) ✔; „in 24 h“ ist nur stündlich prüfbar.
+- **Europa:**
+  - Euro-Schuldenkrise 2011/12: Italien 10 J bis 7,06 % ✔, Bund bis 1,24 % ✔ (Monatsmittel), Gold-Rekord am 06.09.2011 im Tageshoch von
+    GLD ✔; Euro Stoxx 50 nicht prüfbar; Krypto zu klein.
+  - SNB-Aufhebung des Mindestkurses 15.01.2015: EUR/CHF −30 % im Handelsverlauf **nicht prüfbar** (Mittagskurs H.10: −13,8 %).
+  - Gilt-Krise 09/2022: GBP/USD 1,035 im Handelsverlauf **nicht prüfbar** (tiefster Mittagskurs 1,07); zugleich Fed-Straffung.
+  - **Brexit-Votum 23.06.2016 (neu):** GBP −7,8 % am Tag, S&P −5,3 % bis 27.06., Nikkei −7,9 %, Gold +4,9 %, BTC +6,2 % am Tag.
 
 **Gegenbelege, ehrlich:**
 - **2026 selbst** widerspricht einer einfachen Liquiditätsregel: Die QT der Fed endete zum 01.12.2025, danach kaufte die Fed Reserven
-  (bis 14.08.2026) — und trotzdem lief der Bärenmarkt (begonnen am ATH 06.10.2025) weiter.
+  (Bilanz 03.12.2025 → 12.08.2026 +3,4 %) — und trotzdem lief der Bärenmarkt (ATH 06.10.2025 → 30.11.2026: BTC −51 %) weiter.
 - Die rollierende Korrelation BTC–M2 schwankte seit 2021 zwischen +0,95 und −0,90 (CryptoSlate, Fenster dort; **keine eigene Messung**).
 - Das passt zu **E-135**:
   - T1 *„kein Makrokanal läuft den BTC-Wenden voraus“*;
@@ -377,9 +392,12 @@ als eigene Klasse (E-222) ist nicht gesondert erhoben; Altcoins nur 2018 und 202
 | Eurozone | ✔ | ⚠ Bestand Ende 2025 | ✔ DE/FR | ✔ | ✔ | ⚠ Banken −2,5 %, Ursache offen | ✔ | — (VSTOXX) |
 | Großbritannien | ✔ | ⚠ Bestand, Tempo offen | — | teilw. (Inflation; Arbeit veraltet) | ⚠ GBP offen | — | ✔ FTSE | — |
 | Schweiz | ✔ | — | — | teilw. (Inflation, BIP-Prognose) | ⚠ CHF-Kurs offen | — | — (SMI) | — |
-| Japan | ✔ | — | teilw. (Paket ⚠) | teilw. (Inflation/Löhne ⚠; Konjunktur, Arbeit —) | ✔ | — | ✔ | — |
+| Japan | ✔ | — | teilw. (Paket ⚠) | teilw. (Inflation/Löhne ⚠; Konjunktur ✔ OECD-CLI E-281; Arbeit —) | ✔ | — | ✔ | — |
 | China | ✔ | — | ✔ | ✔ | ✔ | ✔ (TSF) | ✔ | — |
-| Schwellenländer | teilw. (IN, BR, TR) | — | — | — | teilw. (KRW) | — | teilw. | — |
+| Schwellenländer | teilw. (IN, BR, TR) | — | — | teilw. (Konjunktur ✔ OECD-CLI je Land, E-281) | teilw. (KRW) | — | teilw. | — |
+
+*Nachgezogen 16.12.: Konjunktur Japan/Schwellenländer über den OECD-CLI (E-281); wie jede übrige Lücke geschlossen oder geführt wird,
+steht in §9.3.*
 
 **Global:** Weltliquidität ⚠ (nur Prognose) · Dollar ✔ · Welthandel teilw. (nur US-Zölle) · Geopolitik teilw. (Nahost, Ukraine) · Energie ✔
 (⚠ widersprüchlich) · Edelmetalle ✔ · Industriemetalle — · Stablecoins ✔.
@@ -398,8 +416,8 @@ ohne sie nicht sagen.
   - Jeder Kandidat ist ein **Fakt im Phasenbild**. Als Bedingung wäre er eine neue Regel → K, gemessen in P3 (Muster V35).
 - **Schock/Krise und Liquiditätsflut** (E-277): Vorbilder für die Definition in M sind Corona 03/2020 und Bankenstress 03/2023
   (Schock/Krise) sowie 2020–21 (Liquiditätsflut).
-- **Datenlücke je Region** (§4.1, §4.7): **Vorschlag zur Abstimmung** — als Vorbedingung vor P3 aufnehmen. Ob es eine Vorbedingung wird,
-  ist eine Vorgabe und noch nicht entschieden.
+- **Datenlücke je Region** (§4.1, §4.7): ~~Vorschlag zur Abstimmung — als Vorbedingung vor P3 aufnehmen.~~ **Festgelegt in §9.5
+  (E-282): je Kandidat über die Machbarkeitszeile (E-265 Punkt 5), nicht pauschal.**
 - **F:** Offen bleibt die Spannung zu F-B: Sperrt die Lage oder gewichtet sie nur (E-275, E-277)? §4 ist der **M-Zwischenstand**, auf den
   F aufsetzt (E-219). Entschieden wird das in F, nicht hier.
 - **Termine diese Woche** (V38): EZB und BoE (17.12.), BoJ (17./18.12.); EZ-Inflation endgültig 17.12. ⚠ Die Daten-Termine der Regionen
@@ -856,7 +874,7 @@ jedem Jahr (E-279) wäre jeder Zusammenhang Zufall (Regel 4, E-216).
 
 | Region | Geldpolitik (30.11.) | Bilanz (Stand Okt.) | Schock/Krise (E-279) | Flut (E-279) | Risikoappetit (03.09.) |
 |---|---|---|---|---|---|
-| **USA** | **Straffung** (Erhöhung 17.09. auf 4,00 %; am 10.12. auf 4,25 %, nach dem Schnitt) | +2,5 %, flach | keiner | nein | Risk-on (+8,7 % zum 200-T-Schnitt, Schwankung 7. Perzentil) · **VIX am 30.11. im 76. Perzentil, oberes Drittel** |
+| **USA** | **Straffung** (Erhöhung 17.09. auf 4,00 %; am 09.12. auf 4,25 %, nach dem Schnitt) | +2,5 %, flach | keiner | nein | Risk-on (+8,7 % zum 200-T-Schnitt, Schwankung 7. Perzentil) · **VIX am 30.11. im 76. Perzentil, oberes Drittel** |
 | **Eurozone** | **Straffung** (06 und 09/2026, Einlagensatz 2,50 %) | −4 %, flach | keiner (Schock 03/2026 abgelaufen) | nein | Risk-on |
 | **Japan** | **Straffung** (seit 10/2024; Tagesgeld 1,04 %, bekannt am 30.11.; Oktoberwert 1,23 % erst ab 01.12.) | −10 %, **Abbau** | keiner | nein | neutral |
 | **Großbritannien** | **Straffung** (05.11.2026) | Lücke → Bau | Lücke | Lücke | Lücke |
@@ -871,7 +889,7 @@ jedem Jahr (E-279) wäre jeder Zusammenhang Zufall (Regel 4, E-216).
   im oberen Drittel und M §4 (KI-Ausverkauf, S&P −19,8 % bis 20.11.) weisen auf Unruhe hin. Belegt ist der Zustand erst mit Kursdaten
   über September hinaus (Bau, §6.5).
 - Zu deiner Lageangabe (*„Zinsen Fed wurden erhöht und weitere sind möglich, der Aktienmarkt bricht gerade ein“*):
-  - Der **Geldpolitik-Teil deckt sich** (Fed Straffung, am 10.12. die nächste Erhöhung).
+  - Der **Geldpolitik-Teil deckt sich** (Fed Straffung, am 09.12. die nächste Erhöhung).
   - Der **Aktien-Teil** ist mit den vorhandenen Kursdaten nicht abbildbar (Stand 03.09.: Risk-on).
 
 ### 7.4 Stellung und offen (mit Ort)
@@ -903,3 +921,698 @@ jedem Jahr (E-279) wäre jeder Zusammenhang Zufall (Regel 4, E-216).
   5. **Termine je Region** und der Vorschlag *„Datenlücke als P3-Vorbedingung“* (§4.8).
   6. **Yahoo-ROT für die Desktop-Historie** klären (§4.1, §6.5).
   - Punkte 1–2 sind inhaltlich, 3–6 sind Daten bzw. Bau. Danach ist M bereit für **F**.
+  - ✔ **Alle sechs erledigt am 16.12. in §9 (E-282).**
+
+## 8. Schritt 6 — Vor- und Nachläufer: welche Größen laufen vor, welche nach, und wie hängen sie zusammen? 16.12.2026 → E-281
+
+**Auftrag:** Nutzer 16.12. *„vergiss auch nicht dass einige Parameter nachlaufen also z. B. M2 oder die FED meist zu spät reagiert
+siehe aktuell Anleihenmarkt Zinskurve und schwacher Markt und die FED erhöht Zinsen somit wird der Markt noch schwächer. Welche das
+sind und wie diese anzuwenden sind musst du erheben und analysieren. Diese sind in Abhängigkeit zu bringen um eine Aussage für die
+Zukunft bzw. Marktentwicklung zu geben.“*
+- **Verallgemeinert** (Vorgabe 16.12., E-277): M2 und Fed sind Beispiele. Erhoben wird **jede** Größe der Makrolage, **je Region und
+  global**, und je **Ziel** (Konjunktur, Inflation, Aktien, Krypto). Eine Größe kann für ein Ziel vorlaufen und für ein anderes
+  nachlaufen.
+
+**Begriffe, kurz:**
+
+| Begriff | Bedeutung |
+|---|---|
+| Vorläufer / Gleichläufer / Nachläufer | dreht **vor** / **mit** / **nach** der Konjunktur (oder dem jeweiligen Ziel) |
+| Zinskurve, invertiert | Rendite 10 J minus Rendite 3 Monate (oder 2 J); **invertiert** = negativ, kurz höher als lang |
+| „bear flattening“ | die Kurve wird flacher, weil die **kurzen** Zinsen schneller steigen (der Markt preist Erhöhungen ein) |
+| Pp | Prozentpunkte |
+| CLI | Frühindikator der OECD je Land; 100 = Trend. Er zielt auf die **Abweichung vom Trend**, nicht auf das BIP-Niveau |
+| Sahm-Regel | Alarm, wenn der 3-Monats-Schnitt der Arbeitslosenquote 0,5 Pp über dem Tief der letzten 12 Monate liegt |
+| NFCI, STLFSI4, CISS | Indizes für Finanzbedingungen bzw. Finanzstress (Chicago Fed, St. Louis Fed, EZB); 0 = normal |
+| Kreditaufschlag, Excess Bond Premium | Mehrzins von Firmenanleihen über Staatsanleihen; der Teil davon, der nicht durch Ausfallrisiko erklärt ist |
+| SLOOS / BLS | Kreditumfrage bei Banken (USA: Fed / Eurozone: EZB): Anteil der Banken, die Kredite strenger vergeben |
+| Kreditimpuls China, TSF | Veränderung des Neukredits (Total Social Financing = gesamte Finanzierung der Wirtschaft) |
+| LEI / CEI / LAG | Vor-, Gleich- und Nachlauf-Index des Conference Board (USA; nicht frei) |
+| Echtzeitstand (Vintage, ALFRED) | eine Reihe so, wie sie **an einem Tag** veröffentlicht war — vor späteren Revisionen |
+
+**Rahmen wie §5–§7:**
+- Beschreibung, keine Messung (E-216). Hart geschnitten am 30.11.2026; Commit vor der Anwendung ab 01.12.
+- **Literatur:** zwei getrennte Recherchen am 16.12. (USA/global · übrige Regionen), Primärquellen bevorzugt. Zeichen: ✔ = an der
+  Primärquelle geprüft, ◐ = Sekundärquelle, **(u)** = unbelegt. Quellen mit Titel und Adresse in §8.8. Die Seiten wurden einmalig von
+  Hand gelesen, kein automatischer Abruf.
+- **Eigene Daten:** `Rechenkern_02_10/vorlauf_nachlauf_beschreibung.py` (nur lesend), Ausgabe `vorlauf_nachlauf_beschreibung.txt`.
+  - Einmalig über die FRED-API des Projekts geholt (Schreiber `hole_m8_fred.py`), zwei Ablagen in `data/_ra/`:
+    - `m8_fred.csv` — **heutiger Stand** (für die Historie; rückwirkend revidiert);
+    - `m8_fred_stand3011.csv` — **Echtzeitstand 30.11.** (für den Stand am 30.11., ohne spätere Revisionen).
+  - Beide **nur lokal**, nie committet (Drittdaten). Kurse für Teil F aus `messdaten.db` (nur lesend; Yahoo-ROT für die
+    Desktop-Historie ist offen, §7.4 Nr. 6).
+  - **Rechte Dritter** vor jedem Betriebseinsatz: OECD (CLI, Langfristzinsen), IMF (Kupfer), Chicago Fed (NFCI), St. Louis Fed
+    (STLFSI4), Nasdaq, NBER (Rezessionsdaten), EIA (Öl); übrige amtlich (Fed, US-Finanzministerium, US-Arbeitsstatistik, BEA, Census).
+- **Bestand zuerst gesucht:** `agent/makro_lage.py` (K1–K9, nur USA) führt Kurve, Kredit, VIX und Nettoliquidität als Zustand, ohne
+  Einordnung vor/nach und ohne Veröffentlichungsverzug. Der Betrieb rechnet die CPI-Jahresrate nach Datum (`makro_analog`) — die
+  Lücke Oktober 2025 (unten) trifft ihn nicht. E-135 T1 (*„kein Makrokanal läuft den BTC-Wenden voraus“*) gilt weiter.
+
+**Offen ausgewiesen — was nach dem ersten Lauf geändert oder ergänzt wurde (Fassung 2, mit Ursache):**
+- **Vor dem ersten Lauf** festgelegt und **unverändert**: die Regeln der Teile A bis D (Docstring „REGELN“).
+- **Rechenfehler behoben** (aus der Nachrechnung):
+  - **Jahresraten nach Datum statt nach Zeilen.** Der US-Oktoberwert 2025 von CPI, Kern-CPI, Arbeitslosenquote und Sahm fehlt (nicht
+    veröffentlicht). Zeilenweise wurde Oktober 2026 gegen September 2025 gestellt — 13 Monate. Folge: **Inflation 4,1 % war falsch**;
+    richtig ist die letzte berechenbare Jahresrate **3,7 % (September)**, Kern 2,6 %.
+  - Zinsrichtung ab 1997 gerechnet (die Senkungen 1998 fehlten im Frühjahr 1999); Bilanzen mit Veröffentlichungsverzug; Nenner der
+    Nachzügler-Anteile.
+- **Stand 30.11. auf den Echtzeitstand umgestellt** (aus der Regelprüfung): Vorher flossen Dezember-Revisionen ein. **Folge: GB ist
+  am 30.11. nicht im Gegenlauf** (vorher behauptet), Japan erst seit 16.10. (vorher 16.09.).
+- **Nach dem Blick ergänzt** (Darstellung, keine Regel; Anlass: Verallgemeinerung unvollständig): Spalte „letzte Erhöhung“ und
+  Randkennzeichen in Teil A, Sahm-Fehlsignale, Erhöhungen je Gegenlauf-Strecke, Zinskurve je Region, Kreditumfrage,
+  Inflationserwartung, Nettoliquidität, Yen, Öl, Teil F (Märkte danach) und die Gruppierung der US-Größen in §8.5.
+- **Nicht nachprüfbar:** Skript und Regeln waren vor dem Lauf nicht committet. Künftig die Regeln vor dem ersten Lauf committen.
+
+### 8.1 Drei Arten von Nachlauf — sie werden getrennt geführt
+
+| Art | Frage | Beispiel |
+|---|---|---|
+| **Veröffentlichungsverzug** | Wann ist die Zahl **bekannt**? | M2 rund 4 Wochen nach Monatsende ✔; CPI rund 2 Wochen; NBER-Rezessionsdatierung 4–12 Monate später ✔; der US-Oktoberwert 2025 erschien nie |
+| **Wirkungsverzug** | Wie lange, bis eine andere Größe folgt? | Zinsschritt → **Höhepunkt** der Wirkung auf die Inflation nach rund 12, auf die Aktivität nach 16–18 Monaten (BoE 2026 ✔); Friedman 4–29 Monate ✔; Metaanalyse über 67 Studien: **Tiefpunkt** der Preise im Schnitt nach 29 Monaten, in Industrieländern 25–50 ✔ (Havránek/Rusnák). Die Zahlen widersprechen sich nicht ganz: sie messen verschiedene Punkte (Höhepunkt der Wirkung gegen Tiefpunkt des Preisniveaus) mit verschiedenen Methoden |
+| **Reaktionsverzug** | Wann reagiert die Notenbank auf das, was sie sieht? | Sie sieht vor allem **Nachläufer** (Inflation, Arbeitslosigkeit), deren Echtzeitwerte stark revidiert werden ✔ (Orphanides) |
+
+**Daraus folgt die Kette, die du beschreibst** (Lesart der Literatur): Die Notenbank steht **am Ende** — sie reagiert auf Nachläufer,
+und ihre Reaktion wirkt erst nach 1–2 Jahren. **Bekanntestes Beispiel:** Die US-Inflation lag ab 06/2021 über 5 % (eigene Daten), die
+erste Fed-Erhöhung kam am 17.03.2022 — neun Monate später (die Fed nannte die Inflation bis Ende 2021 „vorübergehend“).
+**Aber nicht überall:** Die Schwellenländer-Notenbanken erhöhten 2021 **vor** der Fed ✔ (Banque de France, IIF), die SNB 06/2022 auf
+ihre bedingte Prognose hin ✔.
+
+### 8.2 Taxativ: was läuft wofür vor, gleich oder nach?
+
+**V** = Vorläufer · **G** = Gleichläufer · **N** = Nachläufer. Spanne laut Quelle. „frei“ = kostenfrei als Zeitreihe nutzbar.
+
+**USA**
+
+| Größe | Ziel → Einordnung, Spanne | Verlässlichkeit, Fehlsignale | Verzug | frei? |
+|---|---|---|---|---|
+| Zinskurve 10J–3M / 10J–2J | Konjunktur **V**, Ø 10 Mon., 5–16 ✔ (Kliesen) | Fehlsignal 1966 ✔; **2022–24 längste Inversion ohne Rezession** (bis 11/2026); Vorhersagekraft zeitlich instabil ✔; ein niedriger Laufzeitaufschlag verzerrt das Signal ✔ (NY Fed) | 1 Tag | ✔ FRED |
+| Wieder-Versteilung („bull steepening“) | Konjunktur **V kurz**: 1990/2001/2008 vor dem Rezessionsbeginn ◐ | auch ohne Rezession (2024/25) | 1 Tag | ✔ |
+| Kreditaufschlag BAA, Excess Bond Premium | Konjunktur **V** binnen 12 Mon. ✔ (Fed 2016) | fast nur von den Autoren bestätigt; HY-Aufschlag bei FRED nur noch 3 Jahre ✔ | 1 Tag / Monat | BAA ✔, Prämie bei der Fed |
+| Finanzbedingungen NFCI, Stress STLFSI4 | Konjunktur **V 1–2 Mon.** ✔ (Chicago Fed) | in Echtzeit deutlich schwächer als rückblickend ✔ | 5–6 Tage | ✔ |
+| Kreditumfrage SLOOS | Kredit, Konjunktur **V** (u) — Gegenstück zur EZB-Umfrage, dort 3–6 Quartale ✔ | — | vierteljährlich | ✔ |
+| Erstanträge, Baugenehmigungen, Neuaufträge, Wochenstunden, Konsumentenerwartungen | Konjunktur **V** (LEI-Bausteine ✔) | Spannen je Baustein (u); LEI-Rezessionssignal 2022/23 ohne Rezession ✔ | Woche bis 5 Wochen | ✔ (Erwartungen (u)) |
+| Aktienmarkt | Konjunktur **V** ✔ (NBER) | „rund 6 Monate“ (u); Instabilität ist die Regel ✔ (Stock/Watson) | 1 Tag | ✔ |
+| **Zinsüberraschung → Aktien** | Aktien: Wirkung **am selben Tag** — eine unerwartete Senkung um 0,25 Pp ging mit rund +1 % bei breiten Aktienindizes einher (Bernanke/Kuttner 2005, Zahl nicht am Volltext nachgeprüft (u)); bei Erhöhung umgekehrt | erwartete Schritte wirken kaum — es zählt die **Überraschung** | 0 | — |
+| Beschäftigung, Einkommen, Produktion, Umsätze | Konjunktur **G** (CEI ✔) | — | 1–4 Wochen | ✔ |
+| Sahm-Regel | Konjunktur **G**, löst um den Rezessionsbeginn aus | **Fehlsignale 1976 und 07/2024** (0,53, eigene Daten) | 1 Woche | ✔ |
+| Arbeitslosenquote | **Tief = V** (Ø 9 Mon., 1–16 ✔), **Anstieg = N** | — | 1 Woche | ✔ |
+| Inflation CPI/PCE | Konjunktur **N** (u, Lehrbuch); Eingang der Notenbank | — | 2–4 Wochen | ✔ |
+| Inflationserwartung (Breakeven 10 J) | Inflation **V** (u); zeigt, was der Markt der Notenbank zutraut | — | 1 Tag | ✔ |
+| Prime Rate, Kredite C&I, Lager/Umsatz, Dauer der Arbeitslosigkeit | **N** (LAG-Bausteine, teils ✔) | — | Monat | ✔ |
+| Geldmenge M2 | Inflation **V nur bei extremem Wachstum**: 2020–22 rund 18 Mon. ✔ (St. Louis Fed); vor 2020 nahezu nutzlos ✔ (Dallas Fed); selbst **N zur Notenbank** | 2022–24 Fehlschlag: M2 schrumpfte (−4,7 % im April 2023), die Inflation blieb ≥ 2,4 % (eigene Daten) | rund 4 Wochen ✔ | ✔ |
+| Nettoliquidität (Fed-Bilanz minus Staatskonto minus Reverse Repo) | Aktien/Krypto **V?** nur Branchenthese ◐ | wie „globale Liquidität“ unten | 1 Tag | ✔ |
+| Leitzins der Notenbank | **N** zu Inflation/Arbeitsmarkt (Reaktion); **V** für die Konjunktur mit 12–24 Mon. ✔ (Waller) | — | 0 | ✔ |
+| Fiskal, Treasury-Finanzierung | (u) — nicht erhoben | — | — | Lücke (§7.4 Nr. 3) |
+| Ölpreisschock | Konjunktur **V** rund ¾ Jahr ✔ (Hamilton) | keine Ursache belegt ✔; seit Schieferöl schwächer ◐ | 1 Tag | ✔ |
+| Lieferketten GSCPI | Inflation **V** (Spanne (u)) ✔ | — | 4. Arbeitstag | ✔ NY Fed |
+
+**Eurozone · GB · Schweiz · Japan · China · Schwellenländer · global · Krypto**
+
+| Region | Vorläufer (Spanne) | Gleich / Nach | Notenbank — Reaktion |
+|---|---|---|---|
+| **Eurozone** | reales M1 3–4 Quartale ✔ · Kreditstandards (BLS) 5–6 Quartale, Nachfrage rund 3 ✔ · Zinskurve rund 6 Quartale ✔ (EZB) · Stressindex CISS (u) · CLI 6–9 Mon. ✔ · ifo/ZEW/sentix/PMI (u) (Spannen unbelegt; PMI und sentix nicht frei) · Renditeabstände Italien/Frankreich (u) | HVPI, Arbeitslosigkeit **N** (u) | Erhöhungen 07/2008 und 04+07/2011 bei fallendem Frühindikator ✔ (die Kritik kommt vor allem von Ökonomen, die die Geldmenge in den Mittelpunkt stellen); 2022 lag die Prognose um rund 8 Pp daneben ✔ (EZB-Direktor Lane: ein Fehler der Prognose, nicht der Reaktion; niederländische Notenbank: „später Start“) |
+| **GB** | Gilt-Kurve (mit Fehlsignalen ✔) · CLI ✔ | VPI, Arbeitsmarkt **N** (u) | Bernanke-Review 2024: große Prognosefehler, zu kleine Schritte („exzessiver Inkrementalismus“) ✔ |
+| **Schweiz** | KOF-Barometer rund 3 Mon. ◐ (frei; die Historie wird jeden Herbst neu gerechnet ✔) · Franken für die Inflation (u) | — | SNB 06/2022 früh und überraschend ✔ |
+| **Japan** | CLI ✔ · Inflationserwartungen der Firmen (Tankan) für die Preise ✔ · JGB-Kurve **schwach**, unter der Zinskurvenkontrolle bis 03/2024 kein Signal ✔ · Yen (u) | Tankan-Lage **G** ✔ | erste Erhöhung 03/2024, als die Inflation schon über ein Jahr über 2 % lag ✔ |
+| **China** | Kreditimpuls/TSF → Welt, Rohstoffe, Risikoneigung: Kanal ✔ (Fed IFDP 1360), Spanne 9–12 Mon. nur ◐ · CLI (Bezugsreihe dort nicht das BIP) · Immobilien (u, nicht erhoben) | PMI **V/G** (u) | PBoC-Reaktion (u); Daten je nach Studie über- oder unterzeichnet ✔ |
+| **Schwellenländer** | Fed-Straffung und Dollar: Finanzbedingungen **sofort**, Produktion/Inflation Tiefpunkt nach rund 18 Mon. ✔ (EZB 2023); Dollarschock wirkt bis rund 10 Quartale (u) · China-Wachstum: stärkste Wirkung nach rund 2 Jahren ✔ (IMF) | Anleihe-Aufschlag EMBI **G** (nicht frei) | EM-Notenbanken 2021 **vor** der Fed ✔ |
+| **Global** | Dollar breit (Risikoappetit, Dollar-Kredit ✔ BIS) · globaler Finanzzyklus läuft mit dem VIX ✔ (Rey) · G7-CLI · BIS-Liquidität (vierteljährlich) · Kupfer **umstritten** (vor oder gleich) ◐ · Edelmetalle (u) · globaler PMI nicht frei | Welthandel (CPB) **G** | — |
+| **Krypto** | „globale Liquidität → BTC 8–13 Wochen“ nur Branchenquellen ◐, **keine begutachtete Studie**, Vorlauf je Autor 2 bis 8 Monate · Zinsschocks wirken anhaltend auf BTC ✔, mit Vorzeichen je Notenbank verschieden (Bundesbank DP 41/2021: EZB-Straffung senkt, Fed-Straffung hebt BTC; BIS WP 1219: Straffung senkt) · Stablecoins → §6.3/Bau | — | E-135 T1 bleibt: kein Makrokanal läuft den BTC-Wenden voraus |
+
+### 8.3 Eigene Daten, Teil A — die Zeitfolge in den US-Zyklen (Anschauung, kein Beleg)
+
+Monate relativ zum Rezessionsbeginn (NBER), negativ = davor. Fenster je Rezession fest: 36 Monate davor bis 12 danach.
+**R** = am Fensterrand, also abgeschnitten (der wahre Abstand ist mindestens so groß).
+
+| Rezession | Kurve 10J–2J invertiert | 10J–3M invertiert | Leitzinshoch ³ | letzte Erhöhung | erste Senkung | Aktienhoch (Nasdaq) | Arbeitslosigkeit Tief | Sahm | CLI-Hoch | Inflationshoch |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 01/1970 | – | – | −5 | – | −2 | – | −16 | −3 | −13 | +1 |
+| 12/1973 | – | – | −3 | – | −2 | −11 | −2 | +3 | −12 | +11 |
+| 02/1980 | −17 | – | 0 | – | +3 | 0 | −9 | +2 | −19 | +1 |
+| 08/1981 | −35 ¹ | – | −2 | – | 0 | −3 | −27 ¹ | −12 ¹ | −36 R | −17 |
+| 08/1990 | −19 | −14 | −17 | −15 | −14 | −10 | −17 | +3 | −36 R | +2 |
+| 04/2001 | −34 ² | −9 | −9 | −11 | −3 | −13 | −12 | +2 | −16 | −13 |
+| 01/2008 | −23 | −17 | −11 | −19 | −4 | −3 | −15 | +3 | −7 | +6 |
+| 03/2020 | – | −10 | −11 | −15 | −7 | −1 | −6 | +1 | −23 | −20 |
+
+¹ Das Fenster 1981 überlappt mit der Rezession 1980 (Inversion ab 1978, Sahm-Auslöser von 1980). ² Kurze, flache Inversion 1998
+(Monatsmittel −0,02); die Inversion von 2000 begann bei −14. ³ Höchstes FEDFUNDS-Monatsmittel; auf einem Zinsplateau ist das ein
+zufälliger Monat (2008: 5,26 statt 5,25 %) — darum daneben die **letzte Erhöhung** des Zielsatzes (Reihe ab 1985, Spalte ab 1988).
+Kurve 10J–2J erst ab 1976, 10J–3M erst ab 1982, Nasdaq ab 1971.
+
+**Was die Tabelle zeigt (beschreibend):**
+- **Die Kurve invertierte vor jeder Rezession, für die es Daten gibt** — 6 Rezessionen, aber nur **5 unterscheidbare Inversionen**
+  (1980 und 1981 teilen sich eine). Abstand **9–23 Monate**, ohne die Überlappung 1981 und die flache Inversion 1998.
+- **Aber:** Von den 9 Inversionen 10J–3M seit 1982 folgte in 6 binnen 24 Monaten eine Rezession — darunter zwei vor derselben
+  Rezession 1990 und eine flache einen Monat vor Corona. **Die längste und tiefste (11/2022–11/2024, bis −1,73) blieb ohne
+  Rezession.** Zwei flache von 2025 sind noch in der Frist.
+- **Die letzte Erhöhung der Fed** lag 11–19 Monate vor der Rezession (ab 1990, Zielsatz). Sie lag jedes Mal **nach** dem Beginn der
+  10J–2J-Inversion (1990, 2001, 2008; 2000 erhöhte die Fed noch drei Monate in die invertierte Kurve hinein: 02.02., 21.03., 16.05.)
+  und **vor** dem Beginn der 10J–3M-Inversion (alle vier Fälle).
+- **Die erste Senkung** kam in 6 von 8 Fällen 2–14 Monate **vor** dem Rezessionsbeginn. Klar **nach** dem Beginn der Inversion lag
+  sie 2001, 2008 und 2020 (1990: im selben Monat wie die 10J–3M-Inversion, nach der 10J–2J-Inversion).
+- **Arbeitslosigkeit:** Ihr Tief lag 2–27 Monate **vor** der Rezession; die Sahm-Regel löste in 6 von 8 Fällen 1–3 Monate **nach** dem
+  Beginn aus (1970 drei Monate davor; 1981 Überlappung). Das Tief ist ein Vor-, der Anstieg ein Nachläufer. Die Regel löste auch
+  **ohne** Rezession aus: 11/1976 und 07/2024.
+- **Inflation:** Das Hoch lag in 5 von 8 Fällen **am oder nach** dem Rezessionsbeginn (+1 bis +11), in 3 davor (−13, −17, −20) —
+  überwiegend **Nachläufer**. Lesart: Genau darauf schaut die Notenbank.
+- **Aktien:** Hoch 0–13 Monate vor der Rezession; zur ersten Senkung uneinheitlich.
+
+**Teil B — Geldmenge → Inflation:** Die Inflationshochs ≥ 5 % (1970, 1974, 1980, 1990, 2008, 2022) folgten dem M2-Hoch nach 25,
+mindestens 36 (R), mindestens 36 (R), 6, 4 und 16 Monaten. Nur 2022 (M2 +26,8 % → CPI 9,0 %) ist ein klarer Fall. Danach schrumpfte M2
+(−4,7 % im April 2023), ohne dass die Inflation unter 2,4 % fiel. **M2 ist kein verlässlicher Vorläufer mit fester Spanne.**
+
+### 8.4 Die Abhängigkeit — Geldpolitik × Konjunkturphase je Region (Vorgaben, widersprechbar)
+
+**Konjunkturphase je Region = Vier-Phasen-Schema der OECD für den Frühindikator (CLI):**
+
+| CLI | steigend | fallend |
+|---|---|---|
+| **über 100** (über Trend) | Aufschwung | Abschwächung |
+| **unter 100** | Erholung | Abschwung |
+
+- Das Schema ist das der OECD. **Eigene Festlegungen:** Richtung gegen den Vormonat ohne Glättung (Gleichstand zählt als steigend);
+  Eurozone = **ungewichtetes** Mittel DEU/FRA/ITA (die Eurozonen- und Schweiz-Reihen stehen bei FRED seit 11/2022 still);
+  Schwellenländer = die sieben, deren CLI bei FRED läuft (IND, BRA, KOR, MEX, ZAF, IDN, TUR) — eine Auswahl nach Verfügbarkeit, keine
+  begründete Grundgesamtheit; global = G7.
+- Bekannt ab Folgemonat + 15 Tage (im Echtzeitstand 30.11. bestätigt: der Oktoberwert war veröffentlicht).
+- **Einschränkungen:** Der CLI wird rückwirkend revidiert — die Historie unten ist mit dem heutigen Stand gerechnet und sieht besser aus,
+  als sie in Echtzeit war. Covid 2020 erfasste er nicht (die OECD setzte aus ✔).
+- **Der CLI ist nicht das BIP:** §4.3 nennt für Deutschland „Stagnation“ (BIP +0,1 %), der CLI zeigt Aufschwung — er misst die
+  Richtung der Abweichung vom Trend. Die Wahl des CLI trägt damit das Urteil „Aufschwung“.
+
+**Die Verbindung zur Geldpolitik (E-280) — alle acht Felder:**
+
+| Geldpolitik | Aufschwung | Abschwächung | Abschwung | Erholung |
+|---|---|---|---|---|
+| **Straffung** | lehrbuchgemäß | **GEGENLAUF** | **GEGENLAUF** | früh (strafft, solange die Lage noch unter Trend ist) |
+| **Lockerung** | **NACHZÜGLER** | früh | lehrbuchgemäß | lehrbuchgemäß |
+| neutral, gemischt | — | — | — | — |
+
+- **Gegenlauf = Straffungszustand bei fallendem Frühindikator.** Straffung heißt nach E-280: jüngste Bewegung aufwärts (bis 365 Tage
+  alt) **oder** Bilanzabbau — nicht zwingend eine Erhöhung **in** der Strecke (unten je Strecke gezählt).
+- **Warum die Felder ungleich sind** (Begründung nachgereicht, die Regel stand vor dem Lauf): Für die **Straffung** zählt die
+  **Richtung** — das ist dein Fall (straffen, während der Vorläufer schon fällt). Für die **Lockerung** zählt der **Stand** — in der
+  Erholung liegt die Lage noch unter Trend, Lockern ist dort lehrbuchgemäß. Die gespiegelte Fassung (Nachzügler = Lockerung bei
+  steigendem Frühindikator, also Aufschwung **und** Erholung) wäre eine Fassung 2 und gehört nach P3.
+
+**Was die Daten seit 1999 zeigen (Teil D, Anschauung, kein Beleg):**
+- Anteil der Tage im **Gegenlauf**: Fed 17,1 %, EZB 11,2 %, BoJ 9,2 %, BoE 22,6 %. **Nachzügler**: Fed 12,9 %, EZB 14,5 %, BoJ 11,1 %,
+  BoE 16,2 %.
+- **Fed-Gegenlauf-Strecken ≥ 60 Tage: 7.**
+
+  | Beginn | Tage | Erhöhungen darin | Bilanzabbau | binnen 24 Monaten |
+  |---|---|---|---|---|
+  | 16.02.2000 | 322 | 2 | – | Rezession 04/2001 |
+  | 30.06.2004 | 381 | 9 | – | keine |
+  | 16.05.2006 | 123 | 1 | – | Rezession 01/2008 |
+  | 16.12.2015 | 152 | 1 | – | keine |
+  | 16.06.2018 | 411 | 2 | ja | Rezession 03/2020 — Corona, äußerer Schock: **nicht zuordenbar** |
+  | 15.09.2022 | 274 | 6 | ja | keine |
+  | 16.06.2024 | 61 | 0 | ja | keine |
+
+  **Bilanz: 2 Treffer, 4 Fehlschläge, 1 nicht zuordenbar.** Die Dauer trennt Treffer und Fehlschläge nicht (123–322 Tage gegen
+  61–381). **Ein Gegenlauf allein sagt die Rezession nicht voraus.** Echte Erhöhungsserien im Gegenlauf gab es nur 2004/05 (9) und
+  2022/23 (6) — beide **ohne** Rezession.
+- EZB: 2000/01, 2007/08, 07–10/2008, 04–08/2011, 05–11/2023, 06–08/2026. BoJ: 2000/01, 2006, 2007, 10/2024–06/2025, 09–11/2026
+  (Historie im heutigen Stand). BoE: neun Strecken, die längste 11/2017–05/2019; 2011 zerfällt an einem einzelnen Tag in zwei Strecken
+  (Eigenschaft der Regel).
+
+**Regel R — Region statt Land** (Nutzerhinweis 16.12.: *„Wenn einzelne Länder ohne hoher Relevanz keine Daten haben kann man u.U.
+über Regionen gehen“*; Vorgabe, widersprechbar):
+- **Eigene Zeile (hohe Relevanz)** = Notenbank einer Währung, die Weltliquidität oder Finanzierung trägt: die fünf SDR-Währungen USD,
+  EUR, JPY, GBP, CNY, dazu CHF als Fluchtwährung. Diese Länder brauchen **eigene** Daten; fehlen sie, ist das eine **Lücke**, kein
+  Ersatz (Schweiz-Geldpolitik → Bau: SARON).
+- **Alle übrigen über ihre Region — je Kennzeichnung getrennt** (Konjunkturphase / Geldpolitik), nie pauschal:
+
+  | Land | Konjunktur über | Geldpolitik über |
+  |---|---|---|
+  | Schweiz | Eurozone (Hauptabnehmer) | — eigene Zeile, Lücke |
+  | Kanada, Mexiko | USA | eigene, sonst USA (nur Information) |
+  | Hongkong | China | Fed (Kursbindung) |
+  | Golfstaaten | Öl (Teil E) | Fed (Kursbindung) |
+  | Australien, Neuseeland, ASEAN, Taiwan | China | eigene, sonst global |
+  | Skandinavien, Osteuropa | Eurozone | eigene, sonst Eurozone (nur Information) |
+  | IND, BRA, KOR, MEX, ZAF, IDN, TUR | eigener CLI; Gruppe „Schwellenländer“ | eigene (nicht erhoben) |
+
+- **Gruppe Schwellenländer:** Phase = **Mehrheit (mindestens 4 von 7)**, sonst „**uneinheitlich**“ mit Verteilung. Am 30.11.:
+  uneinheitlich (3 Aufschwung, 3 Abschwächung, 1 Abschwung). ⚠ Die Mehrheitsschwelle wurde gesetzt, **nachdem** der Gleichstand
+  gesehen war (vorher wählte das Skript bei Gleichstand zufällig „Aufschwung“).
+- **Krypto-Bezug** (Korea, Hongkong, Singapur, VAE, Türkei, Argentinien): nur Information (E-135 T1).
+- E-277 führt „GB/Schweiz“ als **Berichtsgruppe**; der **Ersatz** fehlender Daten folgt der Kennzeichnung (oben). GB hat eigene Daten
+  und bleibt eigene Zeile. Ob die CLI für Kanada und Australien bei FRED laufend vorliegen, ist ungeprüft (Bau).
+
+### 8.5 Stand am 30.11.2026 — im Echtzeitstand (so, wie am 30.11. veröffentlicht)
+
+| Region | Konjunkturphase (CLI, Stand 10/2026) | Geldpolitik (E-280) | Abhängigkeit |
+|---|---|---|---|
+| **USA** | Aufschwung seit 10 Monaten (100,96; +0,03 zum Vormonat) | Straffung | Straffung im Aufschwung — **kein Gegenlauf** |
+| **Eurozone** | Aufschwung seit 5 Monaten (100,65) | Straffung | Straffung im Aufschwung (Gegenlauf 06–08/2026 vorbei) |
+| **Japan** | Abschwächung seit 2 Monaten (100,21; **−0,02** zum Vormonat — knapp, revisionsanfällig) | Straffung | **GEGENLAUF seit 16.10.2026** |
+| **GB** | Aufschwung seit 7 Monaten (101,43) | Straffung | kein Gegenlauf. ⚠ Mit den Dezember-Revisionen kippt GB auf Abschwächung (−0,01) — knapp |
+| **Schweiz** | Lücke (CLI bei FRED still) | Lücke (SNB, E-280) | — |
+| **China** | Abschwung seit 11 Monaten (97,13) | Lücke (PBoC) | — |
+| **Schwellenländer** | Aufschwung IND/BRA/TUR · Abschwächung KOR/MEX/ZAF · Abschwung IDN | Lücke | — |
+| **Global (G7)** | Aufschwung seit 12 Monaten (100,90) | 4 von 4 rechenbaren straffen | — |
+
+**Zinskurve je Region** (10-J-Rendite minus Leitzins, Monatswert 10/2026; in Klammern 3 Monate davor): Eurozone **+0,92** (+0,82) ·
+GB **+1,60** (+1,20) · Japan **+1,78** (+2,06) · USA 10J–3M **+0,61** (+0,83, Tageswert 30.11.). Keine ist invertiert; flacher werden
+die USA und Japan. Schweiz: Lücke.
+
+**USA — die Größen im Einzelnen** (Echtzeitstand 30.11.; Gruppierung nach §8.2, nach dem Lauf gesetzt):
+
+| Gruppe | Größe | Stand | vorher |
+|---|---|---|---|
+| **Finanz-Vorläufer** | Zinskurve 10J–3M / 10J–2J | +0,61 / +0,19 Pp | vor 3 Mon. +0,83 / +0,39 |
+| | Rendite 2 J / 10 J | 4,69 / 4,94 % | 4,20 / 4,67 — die 2 J steigt schneller („bear flattening“) |
+| | Finanzstress STLFSI4 | −0,07 | −0,83 |
+| | Finanzbedingungen NFCI | −0,44 | −0,54 |
+| | Kreditumfrage: Banken mit strengeren Standards | +1,7 % | vor 1 J +6,5 % |
+| | Nasdaq zum 200-T-Schnitt | −2,8 % | — |
+| **Real-Vorläufer** | Baugenehmigungen | −8,5 % zum Vorjahr | — |
+| | Erstanträge (4 W) | 196.000 | 52-W-Tief 195.250 |
+| | Neuaufträge Kapitalgüter | +14,7 % zum Vorjahr | — |
+| | Wochenstunden Industrie | 41,8 | vor 1 J 41,1 |
+| **Gleichläufer** | Beschäftigung (3-M-Zuwachs) / Produktion | +137 Tsd. / +1,7 % | — |
+| | Sahm-Regel | 0,00 | — |
+| **Nachläufer** | Inflation CPI / Kern (letzte Jahresrate, 09/2026) | **3,7 / 2,6 %** | Oktober nicht berechenbar (Lücke 10/2025) |
+| | CPI, 3-Monats-Rate auf das Jahr gerechnet | **5,7 %** | — |
+| | Kern-PCE | 3,3 % | — |
+| | Arbeitslosenquote | 4,1 % | Tief 36 Mon. 3,7 |
+| | Unternehmenskredite | +11,3 % | — |
+| **Erwartung** | Inflationserwartung 10 J | 2,15 % | vor 3 Mon. 2,31 |
+| **Geld/Liquidität** | M2 / Fed-Bilanz | +5,9 % / +2,7 % | — |
+| | Nettoliquidität | 5.830 Mrd. USD | vor 1 J 5.612 |
+| **Global** | Dollar breit / Öl WTI / Kupfer | +2,3 % / **+39,1 %** / +35,1 % zum Vorjahr | — |
+| | Yen je Dollar | 159,3 | vor 3 Mon. 158,9 |
+
+**Was sich mit deiner Lageangabe deckt und was nicht — Fakten, keine Bestätigung einer Regel:**
+- **Deckt sich:** Die Finanz-Größen haben sich in drei Monaten in Richtung „straffer“ bewegt — Kurve flacher (10J–3M −0,22 Pp),
+  2-J-Rendite +0,49 Pp, Stressindex von −0,83 auf −0,07, Nasdaq unter der 200-T-Linie. Die Fed erhöht, während die Inflation (ein
+  Nachläufer) mit 3,7 % hoch und auf drei Monate gerechnet 5,7 % ist. Ein Treiber liegt beim Öl (+39 %): Die Gesamtrate liegt deutlich
+  über dem Kern (2,6 %).
+- **Deckt sich nicht:** Die realen Vorläufer und der CLI zeigen für die USA **Aufschwung** (Erstanträge nahe dem Tief, Aufträge,
+  Stunden); die Inflationserwartung **sinkt** (2,31 → 2,15), die Banken vergeben Kredite **weniger** streng als vor einem Jahr. Nach der
+  Regel ist das **kein Gegenlauf**. Gegenlauf herrscht nur in **Japan** (knapp).
+- **Gegen die einfache These „Fed erhöht → Markt schwächer“ spricht 2022/23:** 274 Tage Gegenlauf mit 6 Erhöhungen in eine tief
+  invertierte Kurve — keine Rezession, Nasdaq 12 Monate später +19 %.
+- Die Fed erhöhte am 09.12. erneut (§4.2, nach dem Schnitt — fließt in keine Rechnung ein).
+- „Finanz-Vorläufer kippen“ ist **kein definierter Zustand** — er wäre nach dem Blick gesetzt (§8.7).
+- Der Risikoappetit USA ist nach E-280 für Ende November weiter **nicht feststellbar** (Leitreihe SPY nur bis 03.09.); die
+  Nasdaq-Zeile oben ist ein Begleitfakt, nicht die halbe Risk-off-Regel.
+
+### 8.6 Die Aussage für die Zukunft — was belegbar ist und was nicht
+
+**Teil F — was die Märkte nach früheren Fällen taten** (vor dem 01.12.; Aufzählung ohne Folgerung; Prozent zum Kurs am Beginn;
+Aktien, Gold und BTC aus `messdaten.db` bis 09/2026, BTC ab 2017; vollständig in der Ausgabe):
+
+| Beginn | Fall | Nasdaq 3/6/12 Mon. | S&P 500 12 Mon. | lange Anleihen 12 Mon. | Gold 12 Mon. | BTC 12 Mon. | Öl 12 Mon. |
+|---|---|---|---|---|---|---|---|
+| 02/2000 | Fed-Gegenlauf | −16 / −13 / **−45** | −6 | – | – | – | −3 |
+| 06/2004 | Fed-Gegenlauf | −8 / +6 / 0 | +4 | +16 | – | – | +53 |
+| 05/2006 | Fed-Gegenlauf | −4 / +10 / +14 | +17 | +5 | −4 | – | −10 |
+| 12/2015 | Fed-Gegenlauf | −6 / −5 / +7 | +8 | −3 | +5 | – | +46 |
+| 06/2018 | Fed-Gegenlauf | +3 / −11 / +1 | +4 | +9 | +4 | +38 | −19 |
+| 09/2022 | Fed-Gegenlauf | −6 / −1 / +19 | +14 | −14 | +15 | +35 | +6 |
+| 06/2024 | Fed-Gegenlauf | −1 / +14 / +11 | +11 | −10 | +45 | +60 | −9 |
+| 06/1989 | Inversion | +5 / +2 / +3 | – | – | – | – | −12 |
+| 11/1989 | Inversion | −9 / −8 / **−28** | – | – | – | – | +76 |
+| 07/2000 | Inversion | −7 / −38 / **−46** | −16 | – | – | – | −19 |
+| 08/2006 | Inversion | +13 / +20 / +24 | +15 | +2 | +3 | – | +2 |
+| 05/2019 | Inversion | +1 / +4 / +7 | −3 | +36 | +33 | +64 | −69 |
+| 02/2020 | Inversion | −6 / +17 / +47 | +17 | +4 | +17 | +257 | +4 |
+| 11/2022 | Inversion | +9 / +12 / +20 | +10 | −12 | +20 | +73 | −8 |
+| 03/2025 | Inversion | +1 / +14 / +20 | +16 | −2 | +84 | −24 | −4 |
+| 06/2025 | Inversion | +12 / +22 / +42 | +29 | −1 | +36 | −32 | +56 |
+
+- **Gezählt:** Nach den 7 Fed-Gegenläufen lag der Nasdaq 12 Monate später **einmal deutlich tiefer** (2000); nach den 9 Inversionen
+  **zweimal** (11/1989, 07/2000). In den übrigen Fällen lag er gleich oder höher. Das ist **keine** Regel „Fed strafft in die Schwäche →
+  Markt fällt“; es passt zur Literatur (Aktien als Vorläufer instabil, Stock/Watson ✔).
+- **Warum 2022–24 ohne Rezession blieb** — Erklärungen der Literatur, nicht geprüft: knapper Arbeitsmarkt, niedrige langfristige
+  Realzinsen und lange festgeschriebene Kreditzinsen ◐; ein niedriger Laufzeitaufschlag verzerrt das Kurvensignal ✔ (NY Fed);
+  Staatsausgaben und Ersparnisse aus der Pandemie (u).
+
+**Lesart der Literatur je Region** (nicht von uns gemessen, keine Anlageberatung, keine Datierung):
+
+| Region | Lesart |
+|---|---|
+| **USA** | Zinsschritte wirken auf die Aktivität vor allem nach 12–24 Monaten (Waller ✔, Williams ✔: BIP rund 18, Beschäftigung rund 24 Monate), auf die Finanzbedingungen sofort. Der Stressindex stieg zeitgleich mit den Erhöhungen; die Ursache ist nicht geprüft (zugleich KI-Zweifel, BTC-Bärenmarkt, Ölpreis) |
+| **Eurozone** | Straffung im Aufschwung; Kreditumfrage und reales M1 wären die Vorläufer mit 3–6 Quartalen ✔ — nicht erhoben (Bau); Energieschock (§4.3) |
+| **GB** | Straffung, Phase knapp an der Grenze; Wirkung nach BoE-Studie rund 12 (Inflation) bis 16–18 Monate (Aktivität) ✔ |
+| **Japan** | Gegenlauf; BoJ-eigene Verzögerung (u). Für die Welt zählt der Yen-Kanal (§4.6 b): ein **plötzlicher** Yen-Anstieg wirkte, angekündigte Erhöhungen nicht |
+| **Schweiz** | Lücke |
+| **China** | Abschwung seit 11 Monaten; Kreditimpuls → Rohstoffe rund 1 Jahr später ◐ (u als Zahl) — nicht erhoben |
+| **Schwellenländer** | Nach US-Straffung: Finanzbedingungen sofort, Tiefpunkt von Produktion und Inflation rund 18 Monate später ✔ (EZB 2023) |
+| **Global** | Dollar fest (+2,3 %) → Dollar-Kredit enger ✔ (BIS); G7 im Aufschwung |
+| **Krypto** | Kein Makrokanal läuft den BTC-Wenden voraus (E-135 T1); BTC nach den Fällen oben in beide Richtungen (−32 bis +257 %) |
+
+**Was wir NICHT behaupten können:**
+- **Eine Rezessionsprognose ist mit diesen Mitteln nicht belegbar.** Nach dem Messregelwerk ist ein Block mindestens 3 × Horizont lang:
+  bei 24 Monaten Horizont 72 Monate, also rund **9 Blöcke** seit 1970 — unter 20 heißt **kein Befund**, und das gilt für die Zielgröße
+  „Rezession“ auf Dauer.
+- Die Inversion, der Gegenlauf, die Sahm-Regel und M2 haben je einen großen **Fehlschlag nach 2020** (2022–24, 2022/23, 07/2024,
+  2023).
+
+**Kursverlauf nach Fed-Erhöhung und Straffung — auch ohne Rezession (Teil G, Nutzerhinweis 16.12.: *„auch wenn keine Rezession
+kommt drückt es auf den Markt und wirkt sich aus“*):**
+- **Was es ist:** Rückblick-Bewertung nach E-277 (Stufe Bewertung), **ungeprüft** — keine Messung nach Messnorm, keine Nullwelt, kein
+  Band. Kein Befund, keine Begründung (Regel 4), keine Aussage für die Zukunft. Der Vergleich Fall/Basis **prüft nichts**.
+- **Die Fälle** (Herkunft): E1 Erhöhung bei schwachem Markt und Z2 Straffung bei schwachem Markt aus deinem Auftrag („schwacher Markt
+  und die FED erhöht“), E3 Erhöhung bei invertierter Kurve und Z4 Kurve invertiert („Anleihenmarkt Zinskurve“), Z1 Straffung (E-280),
+  Z3 Gegenlauf (E-281); E2 Erhöhung bei starkem Markt als Gegenstück.
+  - „Schwach“ = Nasdaq am Vortag unter seinem 200-Tage-Schnitt — eine **dritte** Definition neben E-280 Risk-off, gesetzt **nachdem**
+    der Stand (Nasdaq −2,8 %) gesehen war.
+  - Erhöhungen erst **ab 04.02.1994** (vorher gab die Fed sie nicht bekannt); Bezug = Schluss am **Ankündigungstag**.
+  - Basis (Nullpunkt = Drift) = alle Monatsersten im Zeitraum des Falls.
+- **Die Zahlen** (Median Fall gegen Basis; „ep“ = unabhängige Episoden; vollständig in `vorlauf_nachlauf_beschreibung.txt`, Teil G):
+
+  | Fall | Nasdaq 5 T | Nasdaq 1 M | Nasdaq 12 M | tiefster Schluss 3 M | Öl 6 M | BTC 1 M |
+  |---|---|---|---|---|---|---|
+  | E1 Erhöhung, Markt schwach (15; 6 J) | −0,7 / +0,5 | +1,7 / +1,6 | +19,3 / +16,0 (5 ep) | −4,1 / −4,4 | −9,8 / +5,3 | −4,8 / −2,2 (2 J) |
+  | E2 Erhöhung, Markt stark (37; 14 J) | +0,5 / +0,6 | **−0,4 / +1,7** | **+7,3 / +17,2** (6 ep) | −5,1 / −4,3 | +12,4 / +4,7 | −0,8 / +1,0 (3 J) |
+  | Z2 Straffung, Markt schwach (26) | **−0,9 / +0,4** | +3,1 / +1,1 | +19,1 / +11,7 (6 ep) | −5,9 / −4,4 | −1,6 / +5,4 | −2,1 / −2,1 |
+  | Z3 Gegenlauf (58) | **−0,9 / +0,5** | **−0,5 / +1,1** | +12,9 / +12,9 (6 ep) | **−6,3 / −4,5** | +1,6 / +5,2 | −0,4 / −0,9 |
+  | Z4 Kurve invertiert (60) | +1,0 / +0,6 | +2,0 / +1,7 | +22,7 / +16,1 (5 ep) | −3,3 / −4,0 | −3,8 / +3,3 | +4,2 / +2,0 |
+  | Z3 nur **ohne** Rezession binnen 24 M (29) | **−0,9 / +0,5** | +1,5 / +1,1 | +19,8 / +12,9 (4 ep) | −5,6 / −4,5 | — | — |
+
+- **Was die Zahlen zeigen — und was nicht:**
+  - **Deckt sich mit deinem Hinweis:** Bei Straffung in einen schwachen Markt (Z2) und im Gegenlauf (Z3) liegen Aktien in den **ersten
+    Tagen bis Wochen** unter der Basis, die Rückgänge über 3 Monate sind tiefer — **auch in den Fällen ohne Rezession** (Z3: 5 T −0,9
+    gegen +0,5). Die Straffung allein (Z1) zeigt das nicht. Öl liegt nach Z2, Z3 und Inversion über 3–12 Monate deutlich unter der Basis. Nach einer Erhöhung in einen **starken** Markt (E2) liegt der
+    Nasdaq nach 1 Monat und nach 12 Monaten unter der Basis.
+  - **Deckt sich nicht:** Nach **12 Monaten** liegen Aktien nach Erhöhungen in einen **schwachen** Markt, nach Straffung bei schwachem
+    Markt und nach Inversionen **über** der Basis — der Druck ist kurz, kein Dauerzustand.
+  - **Grenzen:** Ab 3 Monaten 1–13 unabhängige Episoden je Feld; 2022 stellt 7 von 15 E1-Tagen; BTC hat je Fall 2–6 Jahre, sein Bild ist
+    der **Kryptozyklus** (E1 gegen E2 = 2022 gegen 2018/2023), nicht die Fed. Gold bei Inversion (+27,9 % in 12 M) ist der Goldanstieg
+    2023–25; Anleihen und Dollar nach E1 sind 2022. „Anteil < 0“ ist bei überlappenden Stichtagen keine Wahrscheinlichkeit.
+  - **Vorgriffe, offen:** Z3 nutzt den heutigen, revidierten CLI (Revisionsvorgriff); Z1 ruht auf E-280 Fassung 2 (nach dem ersten Blick).
+    Die Einteilung „ohne Rezession“ ist nachträglich und als Bedingung **nicht verwendbar**.
+  - **Gesehen:** E1–E3 und Z1–Z4 sind seit 16.12. **mit Ergebnis gesehen** — in K als „gesehen“ zu führen (E-200 A, E-264). Die
+    Stichtage stehen ohne Datum in der Ausgabe (Muster E-258/E-265).
+- **Für heute gilt daraus nichts:** „Lage wie am 30.11. → danach historisch X“ wäre genau die Zukunftsaussage, die nicht belegbar ist.
+
+**Was messbar ist — die relevanten Punkte (Nutzerhinweis 16.12.), und wie es anzuwenden ist:**
+- Die Zielgröße ist **die Wirkung auf die Kurse je Asset und Horizont, nicht die Rezession**. Damit wird ein Teil messbar, der vorher
+  „kein Befund“ war. Weg: über **K** (E-264, nach Ziel-Lücken gereiht) mit Machbarkeitszeile (E-265/E-268), Messung in P3.
+- **Datenauskunft für K** (Teil H, nur Obergrenze — E-265 zählt Blöcke **mit Fall**): Block = max(15 T, 3 × H).
+
+  | Horizont | Nasdaq | S&P 500 | Anleihen / Gold / Dollar | Öl | BTC |
+  |---|---|---|---|---|---|
+  | 1 T / 5 T | 1.359 / 970 | 818 / 584 | 509–586 / 363–419 | 996 / 711 | 221 / 158 |
+  | 1 M | 223 | 134 | 83–96 | 163 | 36 |
+  | 3 M | 74 | 44 | 27–32 | 54 | **12 — kein Befund** |
+  | 6 M | 37 | 22 | **13–16 — kein Befund** | 27 | **6** |
+  | 12 M | **18 — kein Befund** | **11** | **6–8** | **13** | **3** |
+
+- **Daraus die relevanten, grundsätzlich messbaren Punkte** (Kandidaten für K, alle „gesehen“):
+
+  | # | Punkt | Horizont | Zeile | warum messbar / Grenze |
+  |---|---|---|---|---|
+  | M-a | **Notenbank-Termin** (Erhöhung/Senkung, besser die **Zinsüberraschung**), gepoolt über Fed, EZB, BoJ, BoE (V37/V38) | 1 T–5 T | Hebel Long/Short, Multiasset | 52 Fed-Erhöhungen seit 1994, mit EZB/BoJ/BoE weit über 20 Termine; erwartete Schritte sind eingepreist — die Überraschung ist die Information |
+  | M-b | **Straffungszustand / Gegenlauf** je Region | 5 T–1 M | Multiasset (Aktien, Öl), Hebel nur Information | Z3 1 M: 32 Episoden; als Zustand täglich bekannt, die Phase erst nach Monat + 15 T |
+  | M-c | **Kurve invertiert / Steilerwerden** | 1 M–3 M | Multiasset (Anleihen, Gold, Öl) | Z4 3 M: 9 Episoden — knapp; 6–12 M kein Befund |
+  | M-d | **Öl nach Straffung/Inversion** | 3 M | Multiasset Rohstoffe | Öl 3 M 54 Blöcke gesamt, mit Fall 7–9 Episoden — knapp |
+
+- **Nicht messbar (auf Dauer kein Befund):** Rezession; Aktien und Gold über 12 Monate; **BTC ab 3 Monaten** (12/6/3 Blöcke in der ganzen
+  Geschichte) — für Spot Kern/Alt bleibt die Makrolage **Information im Phasenbild** (E-220, Rolle über F). E-135 T1 macht einen
+  tragenden Makrobeitrag für Krypto ohnehin unwahrscheinlich.
+- **Spannung zu E-220** („je Ereignis gemessen, nicht je Zyklus“): M-a ist ein Ereignis und passt; M-b bis M-d sind Zustände — vor einer
+  Messung in K zu klären.
+- **Anwendung je Strategie und Horizont** (Vorgabe):
+
+  | Zeile (E-221) | Horizont | was dort zählt |
+  |---|---|---|
+  | **Hebel Long / Short** | 24 h bis 5 T (E-225) | nur **täglich** bekannte Größen: Kurve, Renditen, Dollar, Kreditaufschlag BAA, Inflationserwartung, Notenbank- und Datentermine (FOMC, CPI). Wöchentliche (Stress, Erstanträge) und monatliche Größen nur als Information in der Mail (F-B) |
+  | **Spot Kern / Alt** | Monate bis Zyklus | Konjunkturphase je Region (CLI), Gegenlauf, Inversion, Kreditimpuls China; M2 und Nettoliquidität nur Begleitfakt |
+  | **Multiasset** (Aktien, Anleihen, Gold, Rohstoffe) | Monate | wie Spot; dazu Zinsüberraschung (Aktien am selben Tag), Ölschock (¾ Jahr), Dollar (Schwellenländer, Rohstoffe) |
+
+- **Stellung:** Die Zustände sind Fakten der Makrolage (E-220 V1), keine Begründung (Regel 4). Ob sie Regeln **gewichten** oder
+  **sperren**, entscheidet **F** (F-B, E-275). Jeder Fakt trägt sein **„bekannt am“** — kein Vorgriff, und im Betrieb der
+  **Echtzeitstand**, nie der spätere revidierte Wert.
+
+### 8.7 Stellung und offen (mit Ort)
+
+- **Vermerk Parameter** wie E-278 bis E-280: Als Bedingung einer Regel werden die Fenster (36/12 Monate, 24 Monate, 60 Tage), die
+  Eurozonen-Mittelung, die Ländermenge der Schwellenländer und die Veröffentlichungsverzüge zu Parametern (Auswahlregel vorab, P3).
+  Das Vier-Phasen-Schema der OECD wird nicht angepasst.
+- **Kandidaten M-a bis M-d** (§8.6) gehen als neue Ideen nach **K**, gekennzeichnet „gesehen 16.12.“; „schwach“ dort einheitlich nach
+  E-280 Risk-off oder offen begründet, nicht als dritte Definition.
+- **„Finanz-Vorläufer kippen“ als eigener Zustand** (Kurve, Stress, Kreditaufschlag, Aktien unter 200 T) ist **nicht** definiert — er
+  wäre nach dem Blick auf den Stand gesetzt. Weg: als neue Idee über **K** (E-264), Ziel-Lücke: Hebel-/Spot-Zellen mit Ziel „Signal“.
+- **Bau / Daten:**
+  - FRED-Reihen am NB (Kurve, NFCI, STLFSI4, Erstanträge, Baugenehmigungen, CLI je Region, Kreditumfrage) samt Veröffentlichungsverzug
+    und **Echtzeitstand**.
+  - CLI Eurozone und Schweiz direkt beim OECD Data Explorer; KOF (opendata.swiss, kommerziell mit Quellenangabe frei).
+  - EZB-Datenportal: reales M1, Kreditumfrage (BLS), Stressindex CISS.
+  - China-Kreditimpuls aus TSF (Definitionsbrüche 2018); PBoC-Reaktion; Immobilien China.
+  - Fiskal und Treasury-Finanzierung (§7.4 Nr. 3).
+  - Für P3: Echtzeitstände (ALFRED bzw. Vintages), weil CLI, NFCI und KOF rückwirkend revidiert werden.
+  - Vor jedem automatischen Abruf robots.txt und Bedingungen.
+  - **Nicht frei:** Conference-Board-LEI, ISM (seit 2016 nicht bei FRED), PMI (S&P), EMBI, ICE-Aufschläge über 3 Jahre.
+- **Altwerkzeuge prüfen:** `p73_atlas_t3_lang.py`, `p74_atlas_t2_geld.py`, `p81_lagebild_pruefstand.py` nutzen CPI/Arbeitslosenquote —
+  ob sie die Jahresrate zeilenweise rechnen (Lücke 10/2025), ist nicht geprüft. E-279/E-280 sind nicht betroffen (keine Reihe mit
+  Lücke).
+- **M — was jetzt noch fehlt:** die Liste aus §7.4 (Punkte 1–6) — ✔ erledigt in §9 (E-282). Die neuen Lücken je Region aus §8.2 sind
+  dort in §9.3 einsortiert.
+
+### 8.8 Quellen (Hauptquellen; ✔ = an der Quelle geprüft)
+
+- Conference Board, US Leading Indicators — conference-board.org/topics/us-leading-indicators ✔
+- Kliesen, *The Yield Curve and Recessions*, St. Louis Fed 2018 (Ø 10, 5–16 Monate) ✔
+- Estrella/Trubin, *The Yield Curve as a Leading Indicator*, NY Fed — newyorkfed.org/medialibrary/media/research/capital_markets/ycfaq.pdf ✔
+- Favara/Gilchrist/Lewis/Zakrajšek, *Recession Risk and the Excess Bond Premium*, FEDS Notes 08.04.2016 — federalreserve.gov ✔
+- Chicago Fed Insights 2024, *NFCI and future economic growth* — chicagofed.org ✔
+- Waller, Rede 13.07.2023 — federalreserve.gov/newsevents/speech/waller20230713a.htm ✔
+- Williams, BIS Review 2025 — bis.org/review/r250311b.htm ✔
+- Bank of England Working Paper 2026, *Ran thousands of local projections …* — bankofengland.co.uk ✔
+- St. Louis Fed 2023, *Examining long and variable lags* — stlouisfed.org ✔
+- Havránek/Rusnák, *Transmission Lags of Monetary Policy: A Meta-Analysis*, IJCB 2013 — cnb.cz ✔
+- Orphanides, *Activist Stabilization Policy and Inflation*, FEDS 2000 — federalreserve.gov ✔
+- Hamilton, *Oil Price Shocks*, NBER Reporter 2011 — nber.org/reporter/2011number2/oil-price-shocks ✔
+- Neely, *M2*, St. Louis Fed 2023 ✔ · Dallas Fed 2024 (dallasfed.org/research/economics/2024/0220) ✔
+- Stock/Watson, *Forecasting Output and Inflation: The Role of Asset Prices*, JEL 2003 ✔ · Moore, NBER (nber.org/chapters/c0695.pdf) ✔
+- Bernanke/Kuttner, *What Explains the Stock Market's Reaction to Federal Reserve Policy?*, Journal of Finance 2005 (Zahl (u))
+- NBER, Business Cycle Dating Committee — nber.org/research/business-cycle-dating ✔
+- EZB Economic Bulletin 2019 Box 3/4 (reales M1) und 2023 Box (BLS; Spillover Fed → EM, ecb.ebbox202302_01) ✔
+- BIS Quarterly Review 12/2020 (Dollar, Risikoappetit) ✔ · Rey, NBER w21162 ✔ · BIS WP 1219 (Krypto) ✔
+- Fed IFDP 1360 (2022), *What happens in China does not stay in China* ✔ · IMF F&D 09/2016 (China-Spillover) ✔
+- Bundesbank DP 41/2021 (Geldpolitik und Bitcoin) ✔
+- Bernanke-Review der BoE 2024 ✔ · Lane, Rede 18.11.2024 (ecb.europa.eu) ✔ · DNB-Analyse Geldpolitik und Disinflation ✔
+- OECD, *System of Composite Leading Indicators* und *Interpreting OECD CLIs* (oecd.org, Methodik) ✔
+- Banque de France, *Global tightening of monetary policies* (EM 2021) ✔ · KOF-Barometer, opendata.swiss ✔
+- Sekundärquellen ◐ (Branchenthesen globale Liquidität → BTC, Saxo zum Kreditimpuls, CME zu China/Rohstoffen, NBC zu 2022–24) in den
+  Recherchenotizen des Arbeitsstands 16.12.
+
+## 9. Schritt 7 — M-Rest: Wirkungsbild nachgeprüft, Empfindlichkeit je Asset, Lücken, Stablecoins, Termine, Yahoo-ROT — 16.12.2026 → E-282
+
+**Auftrag:** *„M-Rest abschließen“* — die sechs Punkte aus §7.4. Punkte 1–2 werden beschrieben, Punkte 3–6 als **Vorgaben** (widersprechbar)
+mit Ort festgelegt. **Nichts gemessen im Sinn von E-216:** Beschreibung, kein Befund, keine Freischaltung.
+
+**Werkzeug:** `Basisinfos/Rechenkern_02_10/m_rest_beschreibung.py` → `.txt`. Datenbasis: `messdaten.db` (nur `mode=ro`; Krypto bis 20.09.2026,
+Wertpapiere bis 03.09.2026), FRED (`hole_m8_fred.py`, `hole_m9_fred.py`: Nikkei, VIX, Coinbase BTC/ETH, H.10-Wechselkurse, Italien 10 J,
+S&P 500, CPI-Termine), FOMC-Termine aus `agent/cycles.py`. Alle Kurse **vor** dem 01.12.2026 (E-200). Rohreihen bleiben lokal (§9.7).
+
+**Gegenprüfung (zwei Wege):**
+- **Nachrechnung** mit eigenem Code, ohne das Skript zu benutzen. Teil W und S2 stimmen auf 0,1 Pp bzw. 0,04x.
+- **Fehler, die dabei gefunden wurden:**
+  - Bei der Nettoliquidität stand RRP in Mrd. statt Mio. Die Netto-Liq-Werte des ersten Laufs sind damit **ungültig**.
+  - Sieben Kürzel gibt es zugleich als Aktie und als Kryptowert; beide waren vermischt.
+  - Fiat-Paare und verpackte BTC/ETH/SOL wurden als Altcoins gezählt.
+  - Das Flut-Fenster begann am Tag des Intraday-Tiefs, nicht am tiefsten Schluss.
+  - In S2 waren die Krypto-Wochenenden in der Vergleichsbasis; sie sind ruhig und blähten die Faktoren auf.
+  - Zwei CPI-Termine waren in Wahrheit Revisionstage der Saisonfaktoren.
+- **Regelprüfung**:
+  - Urteile werden nur noch mit „deckt sich / deckt sich NICHT / nicht prüfbar“ gefällt.
+  - Grenzangaben („über“, „unter“) werden als Grenzen gelesen.
+  - Intraday-Werte und andere Größen (DXY, Rohstoffindex, Anleihen weltweit) gelten als „nicht prüfbar“.
+  - Auswahlzeilen im Rauschen sind gestrichen („stärkster Treiber je Jahr“, Quotient der Betas).
+  - Neu sind der gepoolte Zeitraum ab 2023 und das Band.
+- **Alles ist eingearbeitet** (Docstring „FASSUNG 2“, alles nach dem ersten Blick) und neu gerechnet.
+
+### 9.1 Punkt 1 — Wirkungsbild-Zahlen nachgeprüft (§4.6, dort berichtigt)
+
+| Ergebnis | Zeilen in der `.txt` | Angaben |
+|---|---|---|
+| **deckt sich** | 27 | u. a. BTC 2018/2022, Nasdaq, S&P, Gold, Fed-Bilanz, BTC-Hoch 69 Tsd., Nikkei 08/2024, BTC-Tief 49 Tsd., Italien/Bund, Gold-Rekord 09/2011 (Tageshoch), Rohstoffindex 2022, Bankenstress über zwei Schlüsse |
+| **deckt sich NICHT** | 3 (Corona Binance + Coinbase; Bankenstress nur 12.→13.03., über zwei Schlüsse deckt sich) | **Corona: BTC am 12.03.2020 −39,5 % (Binance) / −37,4 % (Coinbase), nicht −25 bis −27 %** |
+| **nicht prüfbar** | 11 (10 Angaben) | VIX 65, EUR/CHF −30 %, GBP 1,035 (Handelsverlauf); Dollar +8,5/−10 % (DXY, nicht der breite Dollar); Anleihen weltweit; BTC-Dominanz; CSI 300; Euro Stoxx 50; BoJ 12/2025 und 09/2026 (nur Monat, nicht Termin) |
+| **präzisiert** | — | Fed-Bilanz-Hoch 8,97 lag **nach** dem BTC-Top (13.04.2022); S&P 2022 −18 % = Gesamtrendite (Kurs −19,5 %); USDC 0,88 gegen USDT |
+
+**Neu erhoben** (je Assetklasse):
+- **Brexit 23.06.2016:** GBP −7,8 % · S&P −5,3 % (bis 27.06.) · Nikkei −7,9 % · Gold +4,9 % · BTC +6,2 %.
+- **ETF als eigene Klasse:** IBIT 02.→05.08.2024 −14,4 % (BTC im selben Fenster −12,2 %); China-Stimulus 09/2024 IBIT +0,2 %.
+- **Altcoins**, je Episode (Median; Werte mit Kurs an beiden Enden, ETH/SOL eingeschlossen):
+
+  | Episode | Median | n |
+  |---|---|---|
+  | 2022 | −83 % | 276 |
+  | Corona | −48 % | 90 |
+  | Flut 2020–21 | +1.648 % (BTC +1.307 %) | 87 |
+  | Yen-Carry 2024 | −8 % | 375 |
+  | China 2024 | −1 % | 374 |
+  | 2019 | −15 % | 16 |
+  | 2018 | **keine Klassenaussage** (nur 4 Werte in der Messbasis) | 4 |
+
+**Grenzen:**
+- **Überlebende:** Gezählt wird nur, wer an beiden Enden einen Kurs hat. Von 516 Altcoins sind 182 vor dem 01.09.2026 eingestellt. Die
+  Mediane der langen Episoden (2022, Flut) sind deshalb eher zu günstig (CLAUDE.md, Grundgesamtheit Nr. 4).
+- **Keine Altcoins:** 15 Stablecoins sowie 6 weitere (Fiat-Paare AUD/EUR/GBP; verpackte WBTC/WBETH/BNSOL). Erkannt per Regel:
+  ISO-Währungscode, oder Korrelation > 0,97 mit BTC/ETH/SOL, oder > 0,90 mit GLD.
+- **Rechte:** Wertpapierkurse sind Yahoo-Herkunft (ROT, §9.6), dienen hier also nur als Beschreibung und Gegenprobe.
+
+**Was das für das Wirkungsbild heißt:** Die Richtungen aus §4.6 halten alle. Berichtigt werden ein Tageswert (Corona) und die Benennung
+mehrerer Größen. Kein Übertragungsweg (a)–(f) wird dadurch belegt oder widerlegt; sie bleiben **nicht geprüft**.
+
+### 9.2 Punkt 2 — Empfindlichkeit je Asset: Gleichlauf und Bewegung an Termintagen (K29, K40, K42; E-135 T4)
+
+**Teil S1 — Gleichlauf** (Wochenrenditen, je Kalenderjahr r und Beta zum Nasdaq; Krypto wird am selben Tag geschnitten wie der Treiber;
+Nettoliquidität: Mittwochsstand +1 Tag, Freitag derselben Woche):
+
+| | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | gepoolt 2023– | 2026 (Coinbase, bis 27.11.) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| BTC r Nasdaq | +0,04 | −0,04 | +0,35 | +0,20 | +0,41 | +0,27 | +0,09 | +0,40 | +0,27 | +0,41 |
+| BTC Beta Nasdaq | +0,15 | −0,21 | +0,82 | +1,04 | +0,89 | +0,85 | +0,26 | +0,67 | +0,67 | +0,85 |
+| BTC r Dollar | −0,11 | −0,18 | −0,39 | −0,16 | −0,30 | −0,09 | −0,07 | −0,35 | −0,16 | −0,29 |
+| BTC r VIX | −0,15 | +0,02 | −0,43 | −0,14 | −0,42 | −0,18 | −0,18 | −0,33 | −0,23 | −0,31 |
+| BTC r Netto-Liq | −0,17 | −0,01 | +0,11 | +0,05 | −0,07 | +0,42 | +0,14 | −0,17 | +0,18 | +0,12 |
+| Altcoin-Beta (Median) | (n 4) | +0,46 | +1,46 | +1,28 | +1,18 | +0,96 | +0,95 | +1,37 | — | — |
+
+- **Beta gepoolt:** ETH +1,05, SOL +1,14.
+- **Median-Korrelation der Altcoins mit dem Nasdaq:** +0,14 bis +0,37 (2020–2025).
+- **Altcoins gegen die Netto-Liquidität, gepoolt:** ±0,00.
+- **Band:** Bei rund 52 Wochen im Jahr ist r erst ab etwa ±0,27 von null zu unterscheiden (gepoolt ab ±0,14). Die Unsicherheit des Betas je Jahr liegt bei etwa ±0,35.
+
+**E-135 T4 ehrlich dargestellt** (selbst nachgerechnet, R-R11):
+- **Im Niveau läuft BTC gegen den Nasdaq:** über 12 Monate (22.10.2025–22.10.2026) BTC −26,2 % gegen Nasdaq +14,4 %. Im Kalenderjahr bis 23.10. sind es nur −7,6 % gegen +11,7 %, denn der Beginn liegt nahe am BTC-Rekord.
+- **Im Wochentakt läuft BTC weiter mit dem Nasdaq:** 2026 r +0,42 (n 49), genauso wie 2025.
+- **Nach Richtung der Nasdaq-Woche** (Aufteilung erst nach dem Blick gewählt): In Minuswochen fiel BTC im Mittel −2,1 % (n 23), in Pluswochen stieg es +0,8 % (n 26). Die Gegenprüfung kam mit anderem Wochenschnitt auf −2,5 % zu +0,8 %.
+- **Lesart:** Die Lücke im Niveau stammt aus dem Eigenanteil von BTC, also dem Kryptozyklus (E-278), **nicht** aus einem Wegfall des Gleichlaufs. → Nachtrag an E-135 T4 (E-282).
+
+**Teil S2 — Bewegung an Termintagen** (2023 bis 20.09.2026; 30 FOMC- und 44 CPI-Termine, ohne die Revisionstage). Gezeigt wird der Median der |Tagesrendite| am Termintag geteilt durch den Median an anderen **Werktagen**:
+
+| | BTC | ETH | SOL | SPY | QQQ | TLT | GLD | Altcoins (Median; Anteil > 1) |
+|---|---|---|---|---|---|---|---|---|
+| FOMC | 1,12 | 0,94 | 1,09 | 1,55 | 1,48 | 1,00 | 1,32 | 0,94 (36 %) |
+| FOMC-Folgetag | 0,91 | 1,24 | 1,01 | 1,37 | 1,33 | 0,99 | 1,11 | — |
+| CPI | 0,91 | 0,94 | 0,84 | 1,06 | 1,28 | 1,19 | 0,76 | 1,01 (51 %) |
+
+**Lesart:**
+- Am Tagesschluss bewegen sich Aktien an FOMC-Tagen deutlich stärker. Krypto bewegt sich dort kaum stärker, an CPI-Tagen nicht.
+- p59 hatte in den **2 Stunden ab Termin** gemessen: CPI 1,83x, FOMC 2,28x. Die Wirkung bei Krypto liegt also in Stunden, nicht in der Tageskerze. Die FOMC-Erklärung kommt um 18/19 UTC; die Tageskerze enthält davon nur 5 bis 6 Stunden.
+
+**Verbotene Lesarten** (Regel 3 und 4, E-135 T1):
+- „Der Nasdaq fällt, also fällt BTC danach“: Der Gleichlauf ist gleichzeitig, kein Vorlauf.
+- „Hohes Beta, also meiden oder kaufen“: Beim Hebel darf das kein Asset-Rang sein (Regel 3). In der Mail ist es als Information erwünscht.
+- „Netto-Liquidität wirkt nicht“: Die Wochenkorrelation ist nicht der K2-Kanal über 90 Tage.
+- „Treiber des Jahres X war …“
+- „Altcoins sind x-mal empfindlicher“
+- „An FOMC-Tagen den Hebel senken“: Das wäre eine Regel, sie gehört nach **K** bzw. W-IV.
+- „Die Hälfte der Altcoins reagiert“: Das ist Zufallsniveau.
+
+**K29, K40 und K42** (Katalog Scheideweg §20.2) werden **„gesehen 16.12. (M §9.2)“** gekennzeichnet, wie M-a bis M-d. Ihre K-Frage ist,
+ob eine **frühere** Empfindlichkeit die **spätere** Bewegung ordnet. Diese Frage ist **nicht** geprüft. Der Vorzeichenwechsel bei
+Netto-Liq (2023 +0,42, 2025 −0,17) ist schon gesehen; eine Prüfung auf derselben Strecke wäre nach dem Blick gesetzt (E-264, E-265).
+
+**Was für eine volle Empfindlichkeit noch fehlt** (Bau/K, nicht M):
+- **Klassen nach E-222:** Hebel-Altcoins gepoolt; Spot Alt H/M/S mit **historischer** Klasse aus `umlaufmenge_cg.db` (Prüfregel 26.10.). Der Typ (K30) liegt nur in der heutigen Fassung vor; rückblickend wäre das eine Auslese.
+- **Größen vollständig nach E-277:**
+  - Zinsen und Kurve: 10-J-Zins, Realzins bzw. Inflationserwartung, Kurve;
+  - Kreditaufschlag BAA10Y;
+  - Währungen: Yen, Euro;
+  - Regionen: Nikkei, Eurozone, Schwellenländer, China;
+  - Stablecoin-Menge.
+- **Ausweis:**
+  - je Jahr die Zahl der Ausgeschlossenen (unter 40 Wochen);
+  - Spearman und eine Rechnung ohne die 3 größten Wochen;
+  - für K40 der 13-Wochen-Horizont, nur gepoolt.
+
+### 9.3 Punkt 3 — Lücken der Abdeckungsmatrix (§4.7, §8.2): Vorgabe
+
+**Regel:** Jede Lücke wird je Kennzeichnung × Region genau einer Art zugeordnet:
+- **(i) schließbar** mit einer freien Quelle → **Bau**, mit Quelle;
+- **(ii) nicht frei** → **Lücke** mit Ersatzgröße;
+- **(iii) geringe Relevanz** → **Regel R** (§8.4): über die Region bzw. global.
+
+Im Phasenbild steht eine Lücke immer **sichtbar als „Lücke“**, nie leer.
+
+| Lücke | Art | Vorgabe |
+|---|---|---|
+| Kredit/Banken Eurozone | (i) | EZB-Datenportal: Stressindex CISS, Kreditumfrage BLS → Bau |
+| Kredit/Banken Japan | (i) | BoJ: Tankan, Kreditumfrage (Senior Loan Officer) → Bau; Bedingungen vorab |
+| Kredit/Banken GB, Schweiz, Schwellenländer | (iii) | Regel R; GB/CH-Währung bleibt eigene Zeile |
+| Fiskal GB | (ii) | Gilt 10 J (OECD bei FRED) als Marktersatz |
+| Fiskal Schweiz, Schwellenländer | (iii)/(ii) | Regel R bzw. Lücke (EMBI nicht frei) |
+| Konjunktur Japan, Schwellenländer | — | ✔ geschlossen über OECD-CLI (E-281), Matrix nachgezogen |
+| Treasury-Finanzierung/QRA | (i) | Termine nach V38; Finanzierung über fiscaldata.treasury.gov (amtlich) → Bau |
+| Immobilien USA | (i) | FRED HOUST, PERMIT → Bau; Case-Shiller nur nach Klärung der S&P-Rechte |
+| Immobilien China | (ii) | Lücke |
+| Repo/SOFR, Reserven, Standing Repo | (i) | FRED SOFR, WRESBAL, RPONTSYD → Bau |
+| Fed-Funds-Futures | (ii) | nicht frei (CME) → Ersatz: 2-J-Rendite minus Zielsatz |
+| Yen-Carry | (i) | DEXJPUS, JGB 10 J; **Positionierung**: CFTC-Bericht *Traders in Financial Futures* für JPY. Gleiches Portal wie `api/cftc_cot.py`, aber ein anderer Datensatz (der vorhandene Code liest nur den Rohstoffbericht) → Bau |
+
+### 9.4 Punkt 4 — Stablecoins: Vorgabe
+
+Stablecoins sind ein **Fakt global (Krypto)**. Es gilt der Vermerk Parameter wie in E-279.
+- **Depeg** als Unterart von Schock/Krise: Ein großer USD-Stablecoin schließt den Tag gegen **USD** (nicht gegen USDT) bei ≤ 0,98.
+  Fallbild: USDC 03/2023, im Projekt nur gegen USDT belegt (0,88).
+- **Mengenflut bzw. -schwund:** DefiLlama `stablecoincharts/all`. Die Quelle wird schon gelesen (`agent/season_ampel.py`, B3, mit
+  Revisionsregel §49.5). Die Form ist dieselbe wie bei der Flut in E-279, für den Schwund gespiegelt. Vor dem Dauerbetrieb sind die
+  Bedingungen zu prüfen (Projektregel).
+- **MiCA** (USDT in der EU nicht zugelassen) als Fakt der Region Eurozone.
+- **Orte:**
+  - Definition: **M**, hier;
+  - Speichern mit Datum und Kursquelle: **Bau**;
+  - Rolle: **F**;
+  - Regel: **K**.
+
+### 9.5 Punkt 5 — Termine je Region und „Datenlücke als P3-Vorbedingung“: Vorgabe
+
+- **Termine je Region** werden als Jahreskalender aus den **Primärquellen** gepflegt: Fed, EZB, BoJ, BoE, SNB, PBoC-LPR, RBI u. a.; CPI und
+  Arbeitsmarkt je Region; QRA.
+  - Die Pflege läuft **von Hand im Code** wie `agent/cycles.py`, mit Quelle, Uhrzeit UTC und „bekannt am“.
+  - Es gibt keinen automatischen Abruf, also auch keine robots.txt-Frage.
+  - Datentermine kommen aus FRED `release/dates` nur **gefiltert**, ohne Revisionstage (§9.2).
+- **„Datenlücke als P3-Vorbedingung“ gilt je Kandidat, nicht pauschal.**
+  - Die Machbarkeitszeile E-265 Punkt 5 (*„Daten … am NB vorhanden oder anbindbar“*) leistet das schon.
+  - Eine pauschale Vorbedingung würde P3 an rund 20 Bauvorhaben binden. Sie würde Kandidaten ohne Regionsdaten bremsen (E-264) und die Frist gefährden (E-217).
+  - **Pauschal gilt nur zweierlei:**
+    - die Anzeige „Lücke“ im Phasenbild (§9.3);
+    - vor dem Betrieb (V27) die Abdeckung der Regionen, die F tatsächlich nutzt.
+
+### 9.6 Punkt 6 — Yahoo-ROT für die Desktop-Historie: Fakt und Vorgabe
+
+- **Fakt (16.12., nur gelesen):** Die Wertpapierzeilen der Messbasis stammen aus **yfinance**, also Yahoo. Das sind 470 Aktien, 293 ETF und 35 Rohstoffe, Beginn bis 1972. Geladen hat sie `lade_messreihen.py` (zweite Quelle seit 31.08.2026, Nutzerauftrag).
+  - Sie tragen aber die Kennung `quelle = 'binance_mess'`: Das ist der Vorgabewert der Spalte.
+  - Die Herkunft war in §1.5 deshalb unklar. **Die Kennung ist falsch.**
+- **Vorgabe:**
+  - kein neuer Abruf (E-204; der Schalter `yahoo_wertpapierkurse` steht auf aus);
+  - der Bestand bleibt lokal und wird als **„ROT-Herkunft“** geführt;
+  - er dient nur als Beschreibung und Anschauung in P2 sowie als Zweitweg bzw. Gegenprobe;
+  - er ist **nie alleinige Grundlage einer Messung, die zu einer Freischaltung führt**, nie im Betrieb und nie veröffentlicht.
+- **Bau:**
+  - Die Kennung wird auf eine eigene Quelle umgestellt (Rücksprache, Desktop-Messbasis).
+  - Kandidaten, die Wertpapierkurse brauchen, nennen eine freie Quelle: FRED (NASDAQCOM, NIKKEI225, DCOILWTICO, DTWEXBGS; SP500 nur rund 10 Jahre), Bitpanda (E-207/E-211, Historie erst ab Listung) oder Emittentenseiten mit geprüften Bedingungen.
+- **Offen, einmal von Hand:** Erlauben die Yahoo-Bedingungen die private Weiternutzung schon gespeicherter Daten? Nachlesen und zitieren.
+
+### 9.7 Rechte Dritter
+
+- **Genannte Quellen:** Binance (Kryptokurse), Yahoo samt Börsenrechten (Wertpapierreihen in `messdaten.db`), Coinbase (CBBTCUSD/CBETHUSD), Nikkei Inc., Cboe (VIX), Nasdaq, S&P Dow Jones (SP500), OECD (CC BY, Quellenangabe), ICE (DXY in `sichten.db`).
+- **Amtlich frei:** Fed H.10, BLS, US-Treasury.
+- **Vorgabe:**
+  - Rohreihen nur lokal, nie committen.
+  - In Dokumenten stehen nur abgeleitete Kennzahlen.
+  - Mail und Statusseite erst nach Prüfung je Reihe.
+
+### 9.8 Stellung — M ist abgeschlossen
+
+*(Nachtrag 17.12.: Alle „entscheidet F“/„Offen an F“ in diesem Dokument sind beantwortet — E-283 Ereignisroute, E-284 Risikoseite, E-285/E-287 Termine, E-286 Information + Bewertung je Ereignis; offen nur F8 eigene Mail.)*
+
+- Mit §9 sind alle sechs Punkte aus §7.4 erledigt: beschrieben oder als Vorgabe mit Ort festgelegt.
+- **M ist bereit für F.**
+- Was M an F übergibt:
+  - die Zustände E-278 bis E-281;
+  - das Wirkungsbild (§4.6, nachgeprüft);
+  - der Gleichlauf je Asset (§9.2, Information);
+  - die Lückenregel (§9.3).
+- **Offen an F:** die Spannung F-B (sperrt die Lage oder gewichtet sie nur, E-275).
+- **Offen an K:** M-a bis M-d sowie K29, K40 und K42, alle „gesehen 16.12.“.
+- **Altwerkzeuge** `p73`, `p74`, `p81`: Ob die Lücke des CPI 10/2025 dort zeilenweise wirkt, ist **weiterhin nicht geprüft** (§8.7).

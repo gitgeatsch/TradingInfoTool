@@ -1,0 +1,146 @@
+M-REST - Wirkungsbild nachpruefen und Empfindlichkeit je Asset (Daten bis 30.11.2026; Krypto messdaten bis 20.09.2026)
+  Kryptowerte 538, davon Stablecoins 15 (AEUR, BFUSD, BUSD, EUR, EURI, FDUSD, GBP, PAX, SUSD, TUSD, USD1, USDC, USDP, USDSOLD, XUSD); keine Altcoins 6 (AUD Fiat, BNSOL an SOL, EUR Fiat, GBP Fiat, WBETH an ETH, WBTC an BTC); Altcoins (ohne BTC/ETH/SOL) 516; davon vor dem 20.09.2026 eingestellt 182
+
+TEIL W - Wirkungsbild §4.6 nachpruefen (Schlusskurse; Intraday-Angaben nur mit Tageshoch/-tief)
+  Straffung 2018 (Kalenderjahr):
+    BTC                                                        Angabe      -73.0 % | eigen      -73.0 % | deckt sich
+    ETH                                                        Angabe      -80.0 % | eigen      -82.1 % | deckt sich
+    Anleihen lang (TLT)                                        Angabe            - | eigen       -4.2 % | (keine Zahl angegeben)
+    Gold (GLD)                                                 Angabe            - | eigen       -1.9 % | (keine Zahl angegeben)
+    Oel WTI                                                    Angabe            - | eigen      -25.3 % | (keine Zahl angegeben)
+    Altcoins inkl. ETH/SOL, nur mit Kurs an beiden Enden (n 4): Median -84.4 %, Quartile -87.5 / -68.7 %  [Angabe: 'staerker als BTC']
+  Straffung 2022 + Energieschock (Kalenderjahr):
+    BTC                                                        Angabe      -65.0 % | eigen      -64.2 % | deckt sich
+    Nasdaq                                                     Angabe      -33.0 % | eigen      -33.1 % | deckt sich
+    S&P 500 (SPY, Kurs)                                        Angabe      -18.0 % | eigen      -19.5 % | deckt sich
+    Anleihen lang USA (TLT) - Angabe 'weltweit'                Angabe      -17.0 % | eigen      -32.8 % | nicht pruefbar (andere Groesse; Global Aggregate fehlt)
+    Gold (GLD)                                                 Angabe       +0.0 % | eigen       -0.8 % | deckt sich
+    Oel WTI (Angabe 'Rohstoffe +16-22' = Index)                Angabe            - | eigen       +6.4 % | (keine Zahl angegeben)
+    Kupfer (HG=F)                                              Angabe            - | eigen      -14.6 % | (keine Zahl angegeben)
+    Rohstoffindex DBC (Kurs)                                   Angabe      +19.0 % | eigen      +18.6 % | deckt sich
+    Dollar breit (DTWEXBGS; Angabe +8,5 = DXY)                 Angabe       +8.5 % | eigen       +5.3 % | nicht pruefbar (andere Groesse: DXY, Yahoo)
+    Dollar breit 4. Quartal (Angabe -10 = DXY)                 Angabe      -10.0 % | eigen       -4.8 % | nicht pruefbar (andere Groesse: DXY, Yahoo)
+    Altcoins inkl. ETH/SOL, nur mit Kurs an beiden Enden (n 276): Median -82.7 %, Quartile -89.4 / -73.9 %
+  Lockerung 2019 (Kalenderjahr):
+    S&P 500 (SPY, Kurs)                                        Angabe      +29.0 % | eigen      +28.8 % | deckt sich
+    Gold (GLD)                                                 Angabe      +17.0 % | eigen      +17.9 % | deckt sich
+    BTC Jahr                                                   Angabe            - | eigen      +94.3 % | (keine Zahl angegeben)
+    BTC vom Jahreshoch (Schluss) bis Jahresende                Angabe      -45.0 % | eigen      -45.0 % | deckt sich
+      (Jahreshoch-Schluss 2019-06-26; tiefster Schluss danach -49.4 %)
+    Altcoins inkl. ETH/SOL, nur mit Kurs an beiden Enden (n 16): Median -14.8 %, Quartile -43.6 / +5.8 %
+  Schock Corona 12.03.2020:
+    BTC am Tag (Schluss 11.03. -> 12.03.)                      Angabe      -26.0 % | eigen      -39.5 % | deckt sich NICHT
+    BTC am Tag, Coinbase (Gegenprobe)                          Angabe      -26.0 % | eigen      -37.4 % | deckt sich NICHT
+    BTC Tagestief 12.03. gegen Schluss 11.03.                  Angabe            - | eigen      -44.4 % | (keine Zahl angegeben)
+    BTC vom Februar-Hoch (Schluss) bis Tief (Schluss bis 13.03.) Angabe      -50.0 % | eigen      -53.6 % | deckt sich (Angabe 'ueber -50 %')
+    S&P 500 (SPY) am Tag                                       Angabe       -9.5 % | eigen       -9.6 % | deckt sich
+    Gold (GLD) am Tag                                          Angabe       -3.0 % | eigen       -4.0 % | deckt sich
+    Altcoins inkl. ETH/SOL, nur mit Kurs an beiden Enden (n 90): Median -47.8 %, Quartile -52.3 / -44.4 %
+  Liquiditaetsflut 2020-21:
+    Fed-Bilanz Anfang 03/2020 (Bio. USD)                       Angabe         4.20 | eigen         4.24 | deckt sich
+    Fed-Bilanz Hoch (Bio. USD)                                 Angabe         8.90 | eigen         8.97 | deckt sich
+      (Hoch am 2022-04-13, also NACH dem BTC-Top; hoechster Stand 2020-21: 8.79 am 2021-12-22)
+    BTC Hoch 11/2021 (Tageshoch, USD)                          Angabe    69,000.00 | eigen    69,000.00 | deckt sich
+    BTC-Dominanz 70 -> 40 %: NICHT PRUEFBAR (keine freie Marktkapitalisierungs-Historie im Projekt)
+    Altcoins inkl. ETH/SOL, nur mit Kurs an beiden Enden (n 87): Median +1648.4 %, Quartile +923.6 / +4280.4 %  (tiefster Schluss Corona 2020-03-12 -> hoechster Schluss 2021-11-08; BTC +1307 %)
+  Yen-Carry-Abbau 05.08.2024 (Schluss 02.08. -> 05.08.):
+    Nikkei 225                                                 Angabe      -12.4 % | eigen      -12.4 % | deckt sich
+    VIX Schluss (Angabe intraday 65)                           Angabe        65.00 | eigen        38.57 | nicht pruefbar (intraday; FRED nur Schluss)
+    S&P 500 (SPY)                                              Angabe       -3.0 % | eigen       -2.9 % | deckt sich
+    BTC Tagestief 05.08. (USD)                                 Angabe    49,000.00 | eigen    49,000.00 | deckt sich
+    BTC Schluss 04.08. -> 05.08.                               Angabe       -8.0 % | eigen       -7.1 % | deckt sich
+    Gold (GLD)                                                 Angabe       -0.8 % | eigen       -1.3 % | deckt sich
+    BTC Schluss 02.08. -> 05.08. (gleiches Fenster wie IBIT)   Angabe            - | eigen      -12.2 % | (keine Zahl angegeben)
+    Krypto-ETF IBIT 02.08. -> 05.08.                           Angabe            - | eigen      -14.4 % | (keine Zahl angegeben)
+    Altcoins inkl. ETH/SOL, nur mit Kurs an beiden Enden (n 375): Median -8.1 %, Quartile -10.6 / -5.8 %
+    BoJ-Erhoehung 12/2025, ganzer Monat: Yen je USD +0.4 % (Yen schwaecher), BTC +0.3 % (Coinbase) - nicht pruefbar (ganzer Monat statt Termin; BoJ-Erklaerungstag nicht erhoben)
+    BoJ-Erhoehung 09/2026, ganzer Monat: Yen je USD -1.6 % (Yen staerker), BTC +6.2 % (Coinbase) - nicht pruefbar (ganzer Monat statt Termin; BoJ-Erklaerungstag nicht erhoben)
+  China-Stimulus 24.09.2024 (Schluss 23.09. -> 30.09.):
+    Kupfer (HG=F)                                              Angabe       +6.7 % | eigen       +4.8 % | deckt sich
+    CSI 300 +14,5 %: NICHT PRUEFBAR (keine China-Aktienreihe im Projekt)
+    BTC                                                        Angabe            - | eigen       -0.0 % | (keine Zahl angegeben)
+    Krypto-ETF IBIT                                            Angabe            - | eigen       +0.2 % | (keine Zahl angegeben)
+    Altcoins inkl. ETH/SOL, nur mit Kurs an beiden Enden (n 374): Median -1.1 %, Quartile -4.2 / +3.2 %
+  Yuan-Abwertung 11.08.2015 (Schluss 10.08. -> 25.08.):
+    Yuan je USD (DEXCHUS) 10.08. -> 13.08.                     Angabe            - | eigen       +3.0 % | (keine Zahl angegeben)
+    S&P 500 (SPY)                                              Angabe            - | eigen      -11.1 % | (keine Zahl angegeben)
+    Schwellenlaender (EEM)                                     Angabe            - | eigen      -14.1 % | (keine Zahl angegeben)
+    Kupfer (HG=F)                                              Angabe            - | eigen       -3.5 % | (keine Zahl angegeben)
+    Oel WTI                                                    Angabe            - | eigen      -12.9 % | (keine Zahl angegeben)
+    BTC (Coinbase)                                             Angabe            - | eigen      -15.6 % | (keine Zahl angegeben)
+  Bankenstress 03/2023:
+    USDC Tagestief 09.-13.03.2023 (Binance-Paar gegen USDT, nicht USD) Angabe         0.90 | eigen         0.88 | deckt sich
+    BTC 12.03. -> 13.03. (Schluss)                             Angabe      +18.0 % | eigen       +9.6 % | deckt sich NICHT
+    BTC 11.03. -> 13.03. (zwei Schluesse; '24 h' nur stuendlich pruefbar) Angabe      +18.0 % | eigen      +17.9 % | deckt sich
+    BTC 10.03. -> 14.03. (Schluss)                             Angabe            - | eigen      +22.4 % | (keine Zahl angegeben)
+  Europa:
+    Italien 10 J, hoechstes Monatsmittel 2011/12 (%)           Angabe         7.00 | eigen         7.06 | deckt sich
+    Bund 10 J, tiefstes Monatsmittel 2012 (%)                  Angabe         1.50 | eigen         1.24 | deckt sich (Angabe 'unter 1,5 %')
+    Euro Stoxx 50 -35 %: NICHT PRUEFBAR (keine Reihe im Projekt)
+    Gold-Rekord 09/2011: hoechstes GLD-Tageshoch 2011 am 2011-09-06 -> deckt sich (hoechster GLD-Schluss am 2011-08-22; Spot nicht im Projekt)
+    EUR/CHF 14.01. -> 15.01.2015 (Mittagskurs H.10; Angabe intraday -30) Angabe      -30.0 % | eigen      -13.8 % | nicht pruefbar (intraday; H.10 nur Mittagskurs)
+    GBP/USD tiefster Mittagskurs 09-10/2022 (Angabe intraday 1,035) Angabe         1.03 | eigen         1.07 | nicht pruefbar (intraday; H.10 nur Mittagskurs)
+  Brexit-Votum 23.06.2016 (Schluss 23.06. -> 24.06., bzw. -> 27.06.) - bisher nicht recherchiert:
+    GBP/USD (H.10) 23.06. -> 24.06.                            Angabe            - | eigen       -7.8 % | (keine Zahl angegeben)
+    S&P 500 (SPY) 23.06. -> 27.06.                             Angabe            - | eigen       -5.3 % | (keine Zahl angegeben)
+    Nikkei 225 23.06. -> 24.06.                                Angabe            - | eigen       -7.9 % | (keine Zahl angegeben)
+    Gold (GLD) 23.06. -> 24.06.                                Angabe            - | eigen       +4.9 % | (keine Zahl angegeben)
+    BTC (Coinbase) 23.06. -> 24.06.                            Angabe            - | eigen       +6.2 % | (keine Zahl angegeben)
+  Gegenbelege:
+    Fed-Bilanz 03.12.2025 -> 12.08.2026 (Mittwochsstaende; Reservekaeufe) Angabe            - | eigen       +3.4 % | (keine Zahl angegeben)
+    BTC (Coinbase) 06.10.2025 -> 30.11.2026                    Angabe            - | eigen      -51.1 % | (keine Zahl angegeben)
+
+TEIL S1 - Gleichlauf je Asset (K29 Groessen, K40 Nettoliquiditaet): Wochenrenditen, je Kalenderjahr Korrelation r und Beta b
+          (univariat), dazu gepoolt 2023 bis Datenende (Messfokus). Beschreibung, kein Befund, keine Ursache; ob eine fruehere
+          Empfindlichkeit die spaetere Bewegung ordnet, ist NICHT geprueft (K29-Frage -> K/P3). Rund 52 Wochen je Jahr: r ist erst
+          ausserhalb rund +-0,27 von null zu unterscheiden (gepoolt rund +-0,14); Beta-Unsicherheit je Jahr rund +-0,35.
+  Korrelation r je Jahr; Zeile 'b Nasdaq' = Beta zum Nasdaq; '23-' = gepoolt 2023 bis Datenende (2026: unter 40 Wochen -> leer):
+    Asset Treiber       2018    2019    2020    2021    2022    2023    2024    2025    2026     23-
+    BTC   Nasdaq       +0.04   -0.04   +0.35   +0.20   +0.41   +0.27   +0.09   +0.40       -   +0.27
+    BTC   SOXX         +0.10   -0.04   +0.30   +0.20   +0.37   +0.08   +0.12   +0.45       -   +0.18
+    BTC   Gold         +0.14   +0.27   +0.48   -0.01   +0.13   +0.18   -0.01   +0.06       -   +0.10
+    BTC   Oel          +0.12   +0.12   +0.24   +0.25   +0.17   -0.27   +0.07   -0.00       -   -0.06
+    BTC   Dollar       -0.11   -0.18   -0.39   -0.16   -0.30   -0.09   -0.07   -0.35       -   -0.16
+    BTC   Zins2J       +0.19   -0.06   +0.12   -0.05   +0.22   -0.31   +0.12   +0.10       -   -0.07
+    BTC   VIX          -0.15   +0.02   -0.43   -0.14   -0.42   -0.18   -0.18   -0.33       -   -0.23
+    BTC   Netto-Liq    -0.17   -0.01   +0.11   +0.05   -0.07   +0.42   +0.14   -0.17       -   +0.18
+    BTC   b Nasdaq     +0.15   -0.21   +0.82   +1.04   +0.89   +0.85   +0.26   +0.67       -   +0.67
+    ETH   Nasdaq       +0.18   -0.06   +0.48   +0.24   +0.49   +0.29   +0.30   +0.37       -   +0.33
+    ETH   SOXX         +0.16   -0.15   +0.46   +0.13   +0.44   +0.14   +0.30   +0.37       -   +0.24
+    ETH   Gold         +0.23   +0.06   +0.48   +0.04   +0.13   +0.07   -0.05   -0.11       -   +0.02
+    ETH   Oel          +0.18   +0.17   +0.27   +0.19   +0.10   -0.27   -0.09   +0.07       -   -0.06
+    ETH   Dollar       -0.13   -0.03   -0.50   -0.19   -0.36   -0.10   -0.19   -0.07       -   -0.14
+    ETH   Zins2J       +0.17   -0.00   +0.21   -0.13   +0.12   -0.24   -0.05   +0.03       -   -0.07
+    ETH   VIX          -0.16   -0.10   -0.50   -0.18   -0.52   -0.25   -0.31   -0.34       -   -0.31
+    ETH   Netto-Liq    -0.01   -0.08   +0.00   -0.02   -0.07   +0.36   +0.09   -0.17       -   +0.10
+    ETH   b Nasdaq     +0.95   -0.37   +1.42   +1.64   +1.55   +0.87   +1.02   +1.14       -   +1.05
+    SOL   Nasdaq           -       -       -   +0.18   +0.24   +0.26   +0.14   +0.38       -   +0.27
+    SOL   SOXX             -       -       -   +0.14   +0.14   +0.13   +0.15   +0.33       -   +0.18
+    SOL   Gold             -       -       -   -0.16   -0.06   +0.06   +0.05   +0.06       -   +0.03
+    SOL   Oel              -       -       -   -0.02   -0.01   -0.18   +0.11   +0.05       -   -0.06
+    SOL   Dollar           -       -       -   -0.01   -0.10   -0.29   -0.14   -0.31       -   -0.22
+    SOL   Zins2J           -       -       -   -0.16   +0.29   -0.19   +0.14   +0.04       -   -0.04
+    SOL   VIX              -       -       -   +0.05   -0.29   -0.24   -0.25   -0.40       -   -0.28
+    SOL   Netto-Liq        -       -       -   +0.03   -0.15   +0.16   +0.02   -0.29       -   +0.02
+    SOL   b Nasdaq         -       -       -   +1.71   +1.06   +1.51   +0.56   +1.22       -   +1.14
+  NACHTRAG BTC 2026 aus Coinbase (bis 27.11.; messdaten endet 20.09.) - r: Nasdaq +0.41, Oel +0.05, Dollar -0.29, Zins2J +0.07, VIX -0.31, Netto-Liq +0.12; b Nasdaq +0.85; Gegenprobe 2025 Coinbase r Nasdaq +0.43 (SOXX, Gold: Reihe endet 03.09. -> unter 40 Wochen, fehlen)
+  Uebrige Kryptowerte (Altcoins ohne ETH/SOL; eingestellte enthalten, sofern >= 40 Wochen im Jahr) - Median r [Quartile] (n):
+    Nasdaq    2018: +0.04 [+0.00/+0.08] (4) | 2019: +0.06 [+0.03/+0.14] (27) | 2020: +0.37 [+0.30/+0.42] (88) | 2021: +0.14 [+0.06/+0.21] (197) | 2022: +0.31 [+0.22/+0.36] (304) | 2023: +0.22 [+0.14/+0.29] (326) | 2024: +0.17 [+0.12/+0.23] (347) | 2025: +0.32 [+0.25/+0.38] (358) | 2026: - | 23-: +0.24 [+0.17/+0.29] (488)
+    Dollar    2018: -0.06 [-0.11/-0.04] (4) | 2019: -0.06 [-0.12/-0.01] (27) | 2020: -0.32 [-0.37/-0.27] (88) | 2021: -0.04 [-0.11/+0.03] (197) | 2022: -0.26 [-0.31/-0.21] (304) | 2023: -0.10 [-0.16/-0.03] (326) | 2024: -0.28 [-0.33/-0.20] (347) | 2025: -0.09 [-0.15/-0.03] (358) | 2026: - | 23-: -0.12 [-0.16/-0.07] (488)
+    Gold      2018: +0.18 [+0.12/+0.22] (4) | 2019: -0.01 [-0.07/+0.06] (27) | 2020: +0.33 [+0.28/+0.38] (88) | 2021: -0.01 [-0.07/+0.05] (197) | 2022: +0.15 [+0.09/+0.21] (304) | 2023: +0.02 [-0.04/+0.08] (326) | 2024: -0.05 [-0.10/+0.04] (347) | 2025: -0.03 [-0.08/+0.02] (358) | 2026: - | 23-: +0.00 [-0.04/+0.05] (488)
+    Netto-Liq 2018: +0.01 [-0.03/+0.02] (4) | 2019: +0.03 [-0.01/+0.10] (27) | 2020: +0.07 [+0.03/+0.11] (88) | 2021: +0.14 [+0.08/+0.21] (197) | 2022: -0.02 [-0.07/+0.03] (304) | 2023: +0.15 [+0.09/+0.21] (326) | 2024: -0.02 [-0.07/+0.04] (347) | 2025: -0.19 [-0.24/-0.11] (358) | 2026: - | 23-: +0.00 [-0.05/+0.05] (488)
+  Altcoin-Beta zum Nasdaq, Median je Jahr (BTC-Beta siehe oben): 2018 +0.19 (n 4), 2019 +0.46 (n 27), 2020 +1.46 (n 88), 2021 +1.28 (n 197), 2022 +1.18 (n 304), 2023 +0.96 (n 326), 2024 +0.95 (n 347), 2025 +1.37 (n 358)
+
+TEIL S2 - Bewegung je Asset an Termintagen (K42): Median |Tagesrendite| am Termintag / an anderen WERKTAGEN, 2023 bis 20.09.2026.
+          Tageskerze UTC: FOMC-Erklaerung 18/19 UTC -> nur 5-6 Stunden im Tag, darum der Folgetag als Auskunft. Zum Vergleich
+          p59/termin_fakt (2 Stunden ab Termin): CPI 1,83x, FOMC 2,28x.
+  Termine: FOMC 30, CPI 44
+    BTC   FOMC 1.12x (30)  FOMC-Folgetag 0.91x  CPI 0.91x (44)
+    ETH   FOMC 0.94x (30)  FOMC-Folgetag 1.24x  CPI 0.94x (44)
+    SOL   FOMC 1.09x (30)  FOMC-Folgetag 1.01x  CPI 0.84x (44)
+    SPY   FOMC 1.55x (29)  FOMC-Folgetag 1.37x  CPI 1.06x (43)
+    QQQ   FOMC 1.48x (29)  FOMC-Folgetag 1.33x  CPI 1.28x (43)
+    TLT   FOMC 1.00x (29)  FOMC-Folgetag 0.99x  CPI 1.19x (43)
+    GLD   FOMC 1.32x (29)  FOMC-Folgetag 1.11x  CPI 0.76x (43)
+    uebrige Kryptowerte FOMC: Median 0.94x [Quartile 0.83/1.06], Anteil > 1: 36 % (n 380)
+    uebrige Kryptowerte CPI: Median 1.01x [Quartile 0.89/1.15], Anteil > 1: 51 % (n 463)

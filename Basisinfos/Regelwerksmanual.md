@@ -155,6 +155,8 @@ unabhängig davon, was die KI selbst vorschlägt.
 
 ## 3. Regime-Steuerung — wie sich die Regeln je nach Marktlage anpassen (RG-1 bis RG-11)
 
+> ⚠️ **Stand 17.12.2026 — Zielregelwerk für Lage und Regelwahl (F, E-283 bis E-287):** siehe §13 „Stand 17.12.2026 — Lage und Regelwahl“. Die Tabelle unten beschreibt den **Altbestand**; im neuen Regelwerk wählt die langsame Lage (Regime) **keine** Regel und setzt **keinen** Deckel — sie ist Information + Bewertung. Entschieden in P2, gebaut in P3; am laufenden Betrieb ist nichts geändert.
+
 Grundidee: Die *Struktur* der Bewertung bleibt gleich, aber vier Stellschrauben ändern
 sich automatisch je nach Marktphase (**Krise-extrem → Bär → Seitwärts → Bulle →
 Euphorie-extrem**):
@@ -2192,6 +2194,41 @@ Näherung dokumentiert, kein exakter Marktstandard-Wert).
 - ⚠️ **Seit 18.10.2026 (E-124):** geprüft an **zwei** Zyklen (2017/18 außerhalb der Kalibrierung, 2020/21). Sie trennt Season-Phase und Bärenmarkt, den **Beginn** erkennt sie nicht genau vorab. Die **Mail beim Stufenwechsel ist an** (Handlung: *Vorlauf* → erste kleine Tranche möglich; *Season-Klima* → L aufbauen; *Überhitzung/Ende* → kein Neuaufbau). Sie kommt einmal je Wechsel der geltenden Stufe; *kalt* und *ungewohnt* lösen keine Mail aus. Für den Hebel gilt sie nicht (dort nicht messbar).
 - **Quelle:** `agent/season_ampel.py`, Job `season_ampel` (07:30 und beim Start); Diagnose-Schlüssel `season_ampel`, Teilexport *SEASON-AMPEL (C1)*.
 - **Marktscan (O43):** ruht seit P19 (`marktscan.aktiv: false`).
+
+### Stand 17.12.2026 — Lage und Regelwahl (F, E-283 bis E-287) — Zielregelwerk, entschieden in P2, gebaut in P3
+
+**Am laufenden Betrieb ist nichts geändert.** Das ist die entschiedene Grundlage für den Umbau.
+
+| Was | Gilt | Entscheidung |
+|---|---|---|
+| **Langsame Lage** (Kryptophase, Geldpolitik, Risikoappetit, Konjunktur je Region und global) | nur **Information + Bewertung** (Rückblick mit Fallzahl); **kein Deckel**, keine Regelwahl; du gewichtest. **Spot Kern unberührt:** Zone/Kapitulation und Pause an q bleiben (q ist die Lage des Assets selbst, kein Regime; E-229, E-272) | E-283 |
+| **Ereignisse der Lage** (Zustandswechsel, Termine aller Regionen, Schock/Krise, Depeg, Kapitulation; mit „bekannt am“ samt Uhrzeit) | neue Information: eine Regel darf daran **auslösen** oder für ein festes Fenster **sperren**, erst wenn sie nach ihrem Maßstab **trägt** | E-283 |
+| **Laufende Trades** | an Ereignissen darf eine gemessene Regel **Senken/Schließen** empfehlen (gepaarter Vergleich Risiko gegen Chance, nach Abzug der ATR); nie aus dem Dauerzustand | E-284 |
+| **Vor einem angekündigten Termin** (Makro aller Regionen; Monats-/Quartalsverfall der Optionen) | nur **Senken/Schließen laufender Hebel-Positionen**, gemessen; kein Meiden, kein Auslöser, nicht Spot | E-285, E-287 |
+| **Takt** (tägliche/wöchentliche Verfälle, Funding-Abrechnung alle 8 h, Kalender) | **kein Ereignis**: weder Auslöser noch Sperre noch Vorfenster (Regel 1, Riegel 9); Funding-Höhe und offene Kontrakte sind Tageszustände → K | E-287, E-132 |
+| **Ausgabe** | zu **jedem Ereignis** Information + Bewertung **und Auswirkung je Strategie, Horizont und Kombination** (Risiko und Chance; Gesamtmenge L1–L13, E-288/E-289); **eigene Lage-Mail** nur bei seltenen großen Ereignissen und Kumulation (E-289, A-a), auch ohne tragende Regel; eine Regel ist **Empfehlung**, die Handlung entscheidest du; Sperren bleiben sichtbar; Ort: Zusatz in Handlungsmail oder Statusseite (eigene Mail → F8) | E-286, E-288, E-223 |
+
+**Riegel für jede solche Regel (E-283):** Parameter vorab · Selbsttest mit Ballung · Informationszeitpunkt mit Uhrzeit, Ertrag erst danach · beim
+Hebel nur täglich bekannte Größen · alte Kandidaten nur über E-156 · Verblindung (E-200 A) · Holm · beim Hebel nie je Asset ordnen (Regel 3) ·
+gepaarter Vergleich · Fenster darf nicht zum Dauerzustand werden · Fallzählung nach E-265.
+
+**Darstellung der Ausgabe in der App (O, E-293/E-294, 17.12.2026):** Die Lage hat einen eigenen Reiter. **Wertungsfarbe** trägt nur eine
+**Bewertung je Strategie**: Grün = Chance, Rot = Risiko, nur mit Befund nach Messnorm und Band ohne die Drift; sonst Grau = kein Befund.
+Der Wechselfortschritt einer Lage-Größe ist ein Fakt (neutraler Balken), nie Wertungsfarbe; Gelb ist keine Wertungsstufe.
+Die Kachelfarbe zeigt nur den Zustand der Kachel (neu · veraltet · Fehler); Kursrichtung (Kerzen, Tagesänderung) ist neutral.
+Grün ist keine Handlungsanweisung (E-286); beim Hebel nie aus einem Asset-Rang (Regel 3), nie aus der Einordnung des LLM (E-187).
+**Mails (O, E-295, 18.12.2026):** Kennung vor dem heutigen Betreff — [ALARM] · [HANDLUNG] · [LAGE] · [SYSTEM] · [ENTWARNUNG]; jede Störung, die bei offener
+Hebel-Position einen Schutz blind macht, ist [ALARM]; [LAGE]-Mail höchstens einmal je Tag; kein Doppelversand (ein Ereignis, eine Mail; Ursache nennt Folgen);
+Systemstörungen immer als Mail, Klingel nur bei Aufgabe (S-c). Z-3 bleibt unberührt (RG-6). Bau in P3.
+**Einstellungen in der App (O, E-296, 18.12.2026):** von den Betriebswerten änderbar nur deine Betriebswahl (Schalter je Asset je Strategie, Watchlist,
+Positionsgröße nach R, Strategie ausschalten); dazu Anzeige, Ton/stumm und Uhrzeit der [LAGE]-Mail; **Regelwerk und Schutz nur lesend** (Z-3, Mail gesamt, Liquidationswarnung/H15, Hebelstufe, Strategie einschalten, Messnorm); Schlüssel,
+Empfänger, Quellen nie. Werte liegen am NB (Nachtrag E-44). Jede Änderung mit Rückfrage, Protokoll, Rücknahme; kein Handel. Aktion „Bitpanda-Abgleich jetzt“ (E-297) löst nur den
+vorhandenen Lauf aus und ändert keinen Wert. Bau in P3.
+**Desktop (O, E-298, 18.12.2026):** am Desktop dieselbe App als Web-App/PWA in Edge, Benachrichtigung über denselben FCM-Weg (E-292/E-295 gelten).
+Der Betrieb am NB läuft künftig ohne Fenster unter dem bestehenden Watchdog (kein Windows-Dienst, kein Auto-Restart), gebaut mit dem Abbau der tkinter-GUI. Abnahme der Web-App in P3 nach neun Prüfungen mit festen Schwellen (E-299).
+
+Die Tabelle „Flughöhe“ vom 16.10. darunter bleibt der **heutige Betrieb**. Ebene 3 „Termin“ ist dort Fakt mit Messwert (O52) — daran ändert sich
+nichts, bis eine Regel nach dem neuen Maßstab trägt.
 
 ### Stand 16.10.2026 — Flughöhe: was welche Ebene darf
 
