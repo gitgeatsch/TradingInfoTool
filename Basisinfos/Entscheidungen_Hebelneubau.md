@@ -8171,3 +8171,43 @@ Nutzer 19.12.: *„ja hebelmails mit Regel0 können vorerst beendet werden. … 
 **Mein Fehler:** Die sechs Positionen standen seit 16.12. im NB-Log als „ohne Watchlist-Eintrag“; ich hatte nur Watchlist gegen Watchlist verglichen.
 
 **Vorschlag (widersprechbar):** Gruppe D („kein messbarer Nutzen“) bekommt keine Kaufhinweise; Prüfung je Quartal, kein Dauerurteil (Regel 3).
+
+---
+
+# E-329 · Indikatorenliste für das Gerüst, Wale, Welt-ETF-Sparplan läuft schon (19.12.2026)
+
+Nutzer 19.12.: *„bitte auch die Wal-käufe, Verkäufe berücksichtigen diese starten gerade wieder. … Hier brauchen wir eine nahezu taxative Liste sonst kannst du die Historie nicht vergleichen. Wie gehst du hier vor? Hinweis zu MSCI World - ja ist bereits ein Sparplan.“*
+
+**Vorgelegt:** [Indikatorenliste](Indikatorenliste_Geruest_19_12.md) mit 12 Bereichen und 102 Zeilen (Historie, abgedeckte Bitcoin-Zyklen, Quelle, bisheriges Ergebnis, Rolle), 32 Leitwerte, Vergleichsverfahren in sieben Punkten.
+
+**Nutzertatsache:** Der Welt-ETF (EUNL) läuft bereits als Sparplan. E-322 ist damit umgesetzt, offen nur die Anzeige im System.
+
+**Gemessen, unabhängig nachgerechnet** ([Nachtrag 8](Vorabfestlegung_Geldfluss_Geruest_19_12.md), `g7_wale_monat.py`, `g7_kaufdruck.py`, `g8_abdeckung.py`):
+- Wale auf 30 Tage: Börsenabfluss, Großkäufe, Coinbase-Aufschlag bei Bitcoin und Ethereum **nicht belegt** (kleinstes p 0,10; nur sehr große Wirkungen wären sichtbar).
+- Der Rekordabfluss vom 10. und 11.12. (393.000 Bitcoin) ist überwiegend ein Börsenumzug wegen des Quantenrisikos, kein Kaufbeweis. Ethereum fließt seit Mitte November auf die Börsen.
+- An allen vier Bitcoin-Hochs anders als an allen vier Tiefs: 12 von 72 Reihen (drei bis vier unabhängige; gleichzeitig, kein Vorlauf). Ende November war das Umfeld gemischt.
+
+**Folge:** Wal-Daten sind Auskunft mit Umzugshinweis, kein Auslöser. Fonds-Positionen (CFTC) sind der neue Kandidat. Kein Code im Betrieb geändert.
+
+**Offen beim Nutzer:** Download der fehlenden freien Reihen (Liste §6) → erledigt mit E-330.
+
+---
+
+# E-330 · Freie Indikatorreihen geladen und gemessen, Maßstab für Datenquellen (19.12.2026)
+
+Nutzer 19.12.: *„ja herunterladen - prüfen gegenprüfen und doku, sowie Recherche dort wo notwendig, z.B. welche Indikatoren gibt es, welche benötigen wir und wo erhalten wir diese kostenfrei und rechtlich unproblematisch (unklare Regelungen zählen hier nicht dazu, das ist ein Versäumnis des Anbieters bzw. kannst du diese auslegen).“*
+
+**Entschieden (Nutzer):** Fehlende oder unklare Nutzungsregeln sperren eine Quelle nicht, ich lege sie aus. Ausdrückliche Verbote und technische Sperren gelten weiter.
+
+**Getan (nur Desktop, `data/_ind/`):** 106 Reihen aus rund 20 freien Quellen geladen und auf die Bekanntgabe datiert. Quellenkarte mit Regel und Auslegung: [Indikatorenliste](Indikatorenliste_Geruest_19_12.md) §8. Skripte `g9_laden.py` bis `g13_halter.py`.
+
+**Gemessen** ([Nachtrag 9](Vorabfestlegung_Geldfluss_Geruest_19_12.md)):
+- Vorhersage der nächsten 30 Tage (Bitcoin, Nasdaq, Gold): 610 Tests, keiner belegt.
+- Positionen der großen Vermögensverwalter in Bitcoin-Terminkontrakten: kein Beleg (p 0,81 und 0,95).
+- Bitcoin-Wenden: sieben von 81 Reihen ohne Kurs trennen alle Hochs von allen Tiefs, alle messen Risikobereitschaft (p 0,07, Hinweis).
+- Bitcoin-Halter (neu, frei, ab 2010): Es liegen so viele Coins im Verlust wie an früheren Tiefs; der Kurs liegt erst knapp unter den Einstandspreisen. Von sechs geprüften Zeichen lagen nur zwei nach einem Jahr in allen vier Zyklen im Plus, vier kamen 2014 zu früh (−27 bis −45 % nach einem Jahr). Hinweis für Kaufen in Schritten.
+- **Unabhängig nachgerechnet:** alle Messungen bestätigt, zehn Muss-Punkte im Text behoben.
+
+**Berichtigt gegenüber E-329:** Langzeithalter, Coins im Verlust und große Adressen sind doch frei. CFTC-Bitcoin beginnt 04/2018.
+
+**Folge:** Kein neuer Auslöser. Stressindex OFR ersetzt den VIX, der Kreditaufschlag der Fed den bisherigen. Kein Code im Betrieb geändert; der tägliche Betrieb mit Alterswarnung gehört in P3.

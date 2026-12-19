@@ -200,7 +200,7 @@ Gleicher Betrag jeden Monat in breite Aktien, jeder mögliche Startmonat, **mit*
 - **Kein Signal:** Der Takt ist nie Signalgeber (Regel 1). Der Sparplan läuft bei Bitpanda durch, das System pausiert ihn nicht und schickt keine Raten-Mail. Bei Krypto gilt E-227/E-272: die Pause wird still mitgeführt, bis sie freigegeben ist.
 - **Prüfung eines Signals** (Stufe 2 und 3): besser als Halten **derselben Klasse**. Der Vergleich mit dem Welt-ETF ist nur Auskunft, keine Prüfung (nie über Klassen hinweg, 2.172). Belegt ist Ertrag aus dem Halten, nicht aus dem Handeln (E-129).
 
-**Die Lücke:** In der Watchlist steht **kein breiter Aktien-ETF**. Alle sechs ETF sind Branchen oder Themen. Im Wertpapierbereich von Bitpanda gibt es breite ETF vielfach (FTSE All-World, MSCI ACWI, MSCI World; Katalog 19.12.).
+**Die Lücke:** In der Watchlist stand bis zum 19.12. **kein breiter Aktien-ETF** (seit E-328: EUNL). Alle sechs ETF sind Branchen oder Themen. Im Wertpapierbereich von Bitpanda gibt es breite ETF vielfach (FTSE All-World, MSCI ACWI, MSCI World; Katalog 19.12.).
 
 ## §7 Deine Entscheidung — bekommt das System eine stabile Grundlage?
 
@@ -215,6 +215,8 @@ Was sinnvoll ist, steht oben; ob dafür Geld in eine neue Anlage fließt, entsch
 **Empfehlung G-a, weil** du bei den sicheren Werten Ertrag willst und ein ruhiger Teil später jederzeit dazukommen kann. **Dagegen spricht** der Rückgang: wer ihn nicht aushält und im Tief verkauft, ist mit G-b besser bedient.
 
 ✔ **Entschieden (E-322, 19.12.): G-a Welt-ETF.**
+
+✔ **Läuft schon (E-329, 19.12.):** Nutzer: *„Hinweis zu MSCI World - ja ist bereits ein Sparplan.“* Der Welt-ETF ist EUNL (MSCI World), seit E-328 in der Watchlist. Damit ist die Grundlage da; offen ist nur noch die Anzeige im System (P3). Das System meldet dafür keine Raten und keine Signale.
 
 Produkt, Rate und Anteil legst du selbst fest. Ein Sparplan braucht kein Signal, du könntest ihn also bei Bitpanda unabhängig vom System führen; im System erscheint der Wert erst mit dem gebündelten Notebook-Paket. **Keine Anlageberatung.**
 

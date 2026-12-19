@@ -132,17 +132,18 @@ Einnahmen: DefiLlama, 12 Monate. Gebührenwachstum: letzte 90 Tage gegen dieselb
 **Eigener Einbruch (gemessen):** Fällt ein großer Coin aus eigener Ursache um mindestens 15 % in fünf Tagen, schlugen ihn danach meist die anderen (nur 28 von 97 besser als der typische Coin nach 20 Tagen). Folge: kein Nachkauf in den ersten Wochen, zuerst die Ursache klären.
 
 ## §4 Grundfaktoren und Daten
+**Vollständige Liste (E-329):** [Indikatorenliste](Indikatorenliste_Geruest_19_12.md), 12 Bereiche, je Zeile Historie, Zyklen, Quelle, Ergebnis und Rolle. Die Tabelle hier ist die Kurzfassung. Wale: Auskunft, kein Auslöser. **Nachgeladen und gemessen (E-330):** 106 neue Reihen, keine sagt die nächsten 30 Tage voraus; Stress, Kreditaufschlag, Risikoaufschlag der Aktien und die Halterzahlen von Bitcoin ordnen die Lage ein (§5a, §5b dort).
 
 | Gruppe | Frage | Vorhanden | Lücke |
 |---|---|---|---|
 | 1 Geldpolitik | Wird Geld billiger oder teurer? | Zinsen USA, Eurozone, Japan, GB, Schweiz, China | Erstveröffentlichungen |
-| 2 Liquidität | Kommt Geld in die Märkte? | Geldmenge, Notenbankbilanzen, Stablecoins | China |
-| 3 Stress und Kredit | Bricht etwas? | VIX, Zinsschwankung, Risikoaufschläge | Quelle für den laufenden Betrieb am Notebook klären |
-| 4 Konjunktur, Inflation | Wo stehen wir im Zyklus? | Frühindikatoren (9 Länder und Räume), Arbeitsmarkt, Inflation | wie 1; Verzug der Frühindikatoren war zu kurz angesetzt |
+| 2 Liquidität | Kommt Geld in die Märkte? | Geldmenge, Notenbankbilanzen, Stablecoins, Kreditimpuls China, Dollar-Kredite weltweit | Geldmenge China |
+| 3 Stress und Kredit | Bricht etwas? | Stressindex OFR (statt VIX), EZB-Stressindex, Kreditaufschlag der Fed, Risikoaufschlag Aktien | Quellen geklärt (E-330), Betrieb am Notebook in P3 |
+| 4 Konjunktur, Inflation | Wo stehen wir im Zyklus? | Frühindikatoren (9 Länder und Räume), Arbeitsmarkt, Inflation in 10 Ländern und Räumen, Industrieumfrage | wie 1; Verzug der Frühindikatoren war zu kurz angesetzt |
 | 5 Rohstoffe, Währungen | Was treibt die Kosten? | Öl, Kupfer, Gold, Dollar, Euro, Yen, Yuan | handelbare Ölkurse |
 | 6 Märkte untereinander | Wer führt, wer fällt zurück? | 17 Märkte | Ausschüttungen; ETF-Kurse enden im September 2026 |
-| 7 Krypto intern | Überhitzt oder ausgewaschen? | Funding, offene Kontrakte, Käuferanteil, Bewertung auf der Blockchain | Altcoins erst ab 2017/18 |
-| 8 Politik, Ereignisse | Was kommt von außen? | Nachrichtenton ab 2020, Termine | Indizes für geopolitisches Risiko und wirtschaftspolitische Unsicherheit (frei, CC BY 4.0), noch nicht geladen |
+| 7 Krypto intern | Überhitzt oder ausgewaschen? | Funding, offene Kontrakte, Käuferanteil, Bewertung auf der Blockchain, Verhalten der Bitcoin-Halter ab 2010 | Altcoins erst ab 2017/18; Halterzahlen nur Bitcoin |
+| 8 Politik, Ereignisse | Was kommt von außen? | Nachrichtenton, Termine, geopolitisches Risiko, politische Unsicherheit, Zölle (ab 1985) | – |
 | 9 Der Kurs selbst | Trend, Rücksetzer, Ausbruch, Schwankung, Umsatz | vollständig | – |
 
 ## §5 Das Grundkonzept: fünf Stufen, davor die Auswahl

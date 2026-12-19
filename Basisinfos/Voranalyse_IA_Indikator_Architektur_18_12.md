@@ -140,6 +140,8 @@ Block = max(15 T, 3 × Horizont), unter 20 Blöcken kein Befund (Messnorm). Vorz
 
 ## §6 Rechtsprüfung je Quelle (18.12., Bedingungen und robots.txt gelesen; Einordnung, keine Rechtsberatung)
 
+**Ergänzt durch E-330 (19.12.):** neue Quellen und der Maßstab „unklare Regel = auslegen, ausdrückliches Verbot = draußen“ stehen in der [Quellenkarte](Indikatorenliste_Geruest_19_12.md) §8.
+
 Rahmen: privat, nicht kommerziell, ein Nutzer in Österreich, automatischer Abruf, **lokale Speicherung**, keine Weitergabe. Wer eine API nutzt,
 akzeptiert ihre Bedingungen als Vertrag — sie wiegen hier schwerer als das Urheberrecht (Zahlen als Fakten sind meist nicht geschützt,
 Datenbanken über §§ 76c ff. UrhG; Text- und Data-Mining nach § 42h UrhG nur ohne maschinenlesbaren Vorbehalt wie robots.txt).
