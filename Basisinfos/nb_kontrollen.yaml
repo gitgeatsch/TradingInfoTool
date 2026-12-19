@@ -20,6 +20,7 @@ kontrollen:
     titel: "E-328: REGEL0-Einstiegsmails aus, Rechnung und Aufzeichnung laufen weiter"
     seit: "2026-12-19"
     paket: REGEL0-Mails
+    commit: d3e1c2b9
     art: manuell
     nachweis: "Nach Pull UND Neustart, naechster NB-Export: Schalter regel0_mail_aktiv=false auf der Statusseite ('aus (nur Aufzeichnung)'); Log 'REGEL0-Mails: 0 Signal ... Einstiegsmails ausgeschaltet (E-328)' bei neuen Signalen mit Hebel-Schalter; in der Ablage neue Signale mit mail_pausiert_am und ohne mail_signal_am; Stundenlauf rechnet weiter; Mails der Hebelfuehrung H15 unveraendert"
     faellig_bis: "2027-01-08"
@@ -28,6 +29,7 @@ kontrollen:
     titel: "E-328: sechs gehaltene Positionen in der Watchlist (EUNL Welt-ETF, AMZN, MSFT, XOM, OOEA Brent-Oel, UNI): Bestand zugeordnet, Kurs von Bitpanda, Warnung verschwindet"
     seit: "2026-12-19"
     paket: Watchlist
+    commit: d3e1c2b9
     art: manuell
     nachweis: "Vor dem Pull am NB 'git diff Basisinfos/config.yaml' leer (sonst stash, nicht verwerfen). Nach Pull + Neustart im Export: watchlist_stammdaten mit 70 Werten, die sechs taktisch; Log 'Bitpanda-Kurse: 70 zugeordnet, 70 mit Kurs'; keine Zeile 'Position ohne Watchlist-Eintrag' fuer die sechs (SPC ist Staub und bleibt weg); Tageskerzen der sechs ab dem Pulltag"
     faellig_bis: "2027-01-08"
