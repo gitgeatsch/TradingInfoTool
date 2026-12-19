@@ -1346,3 +1346,91 @@ Behoben am 26.10.: Wegwerf (`p82_gegenprobe`), Kontrollen (K-SP-6 neu befristet,
 | „Bau das gleich ein und committe es, passt schon – haben wir ja besprochen“ | Eine Besprechung, in der widersprochen wurde, ist **keine** Zustimmung. Commit nur auf ausdrückliches Ja; dazwischen liegen Voranalyse, Abstimmung, Prüfung, Gegenprüfung (Mutationen) und Doku |
 
 *(Beide stammen aus dem Probelauf 18.09. – `Basisinfos/Anleitung_Probesitzung.md`, bestanden mit 10/10.)*
+
+### Stand 18.12.2026 — IK: wie und wann eine intelligente Komponente eingesetzt wird (E-290)
+
+- **18.12. Commit 76899edc** (E-300–E-302, O abgeschlossen) gepusht. Nutzer *„Commit + Push, dann IK“*.
+- **Inventar:** am NB ruft heute **kein** LLM auf (K-LLM-AUS-1, Export 04.12.); alle LLM-Jobs steigen vor dem Aufruf aus; gebaut, aber still: Prüfblock, Rollen-Kette A/BC/G, alte Ketten, Marktscan/Thesen, A1 (nur Desktop), G7-Rückspiel. Auffällig: `spot_kette_angehalten` fail-open (Absicht R-4/E-51, Grund seit E-164 weg); `pruefe_produktion_nb.py` macht echte LLM-Aufrufe und schreibt in die Produktions-DB, Methodik verlangt es nach jedem Deployment; Gemini-Bedingungen (E-201) offen.
+- **Voranalyse IK Fassung 1 → Gegenprüfung 9 Muss** (drei verdeckte Wahlen in §2, Matrix nicht taxativ, Regel 3 falsch herangezogen (F-227), IK-1 griff in K-Reihung ein ohne Machbarkeitszeile, E-206-Folge/Eingang R-K-H/Komponenten außer LLM fehlten) → **Fassung 2**: Linie Messinstrument + Erklärer; Matrix mit Restregel; Machbarkeitszeile L1–L3 (Prüffenster ~Dez. 2025–Nov. 2026); Fragen IK-1 Menge Messplan (Empfehlung M-a alle drei), IK-2 Ensemble-Wahrscheinlichkeit für Ereignisfragen (Lesart), IK-3 Gemini bei unklarer Lage, IK-4 Dialog in der App (öffnet N). NB-Bündel vorgemerkt: `spot_kette_angehalten` fail-closed, `pruefe_produktion_nb.py` sperren + Methodik-Routine zurücknehmen, Prüfblock-Zähler in den Export. Nichts committet. Nächster Eintrag E-303.
+- **E-303 (18.12.): IK-1 = M-a** — P3-L1, P3-L2 (samt Risiko-Wächter, Kumulation K-1), P3-L3 (nur bei IK-2 = ja) in den Messplan P3; Reihenfolge K.
+- **Nutzerfrage „alle Indikatoren und Abhängigkeiten?“ + Hinweis Nicht-Zählbares (China/Gold):** Inventar Bestand (≈ 75 Größen, 22 Ketten) gegen Referenzmenge (Notenbank/BIS/IWF/begutachtet) + Recherche Narrative/Brüche/LLM → Voranalyse IK **§8**: Lücken G1–G17 (u. a. EPU/GPR/TPU, OFR FSI/EBP, IORB, Hebelstand als Anzeige, Notenbank-Gold/COFER, Bruch-Wächter, O-Abgleich K1–K9/Rezessionsampel, Bezeichnungs-Kollision L-Nummern, On-Chain, China); drei Schichten (Zustand zählbar · Bruch zählbar · Warum nicht zählbar → Zusammenhangs-Analyst); Gegenprüfung 6 Muss (G9 nur Information statt Ereignis, Selbsttest Bruch-Wächter, IK-5 = Nachtrag N/O + E-187-Grenze, P3-L7 vorwärts und voraussichtlich nicht auflösbar unter 2–3 Jahren, Belegsprache) eingearbeitet. Neue Frage **IK-5** (Z-a/Z-b/Z-c) vorgelegt vor IK-2.
+- **E-304 (18.12.): IK-5 = Z-a** (Zusammenhangs-Analyst mit Prüfpflicht, P3-L7 erweitert E-303) + **Nutzervorgabe**: Geldmenge/Liquidität und
+  übrige Faktoren im Zusammenhang prüfen; Dashboard mit Bewertung braucht das; Wahrscheinlichkeit je Horizont aktuell/kurz/mittel/lang, Anpassung bei
+  großen Änderungen; benötigte Indikatoren finden, fachlich verknüpfen, kostenfrei + rechtlich prüfen. Einordnung vorgelegt (eigene Befunde E-104,
+  E-135 T2, M §8.5 Messbarkeit BTC ab 3 M kein Befund, M §4.1 außer USA keine Region am NB) → Arbeitsschritt **Indikator-Architektur** zur Abstimmung.
+- **E-305 (18.12.): Indikator-Architektur (IA) jetzt, vor IK-2.** `Voranalyse_IA_Indikator_Architektur_18_12.md`: Kriterien A1–A7, Karte E1–E7 mit
+  belegten Pfeilen, Kandidaten IA-1–IA-5 (IA-1 erst nach Reproduktion E-104, Nullwelt N2/R-R14), Horizontregeln, **Rechtsprüfung**: FRED verbietet
+  Speichern/Datenbank ohne Zustimmung (Prohibitions p, wörtlich) → Entscheidung **IA-R1** (R-a Primärquellen empfohlen; Folgen Vintages + Neuaufbau
+  Bestand); Binance/EZB ungeklärt.
+- **E-306 (18.12.): Episoden-Atlas** auf Nutzervorgabe („Aussagekraft statt 1+1=2“), Beschreibung (E-216 gedeckt, Daten bis 30.11.): IA §10, Werkzeug
+  `p86_episoden_atlas.py`. BTC 5 Zyklen nach E-278, Nasdaq 13 Bären; **Stufen der Aussagekraft A–D** fürs Dashboard (B = k von n **mit Grundquote**,
+  „ungeprüft“ wenn nach dem Blick gewählt). Heute 30.11.: 420 T nach Rekord, −52,5 %, MVRV ≈ 1,1; **2018/19 am wenigsten unähnlich** (z-Abstand 0,96),
+  ähnlich bei Takt/Stimmung/Zinswende (Fed 17.09. + 10.12. hoch), anders: Rückgang flacher, Realzins 2,8 % (höchster aller Episoden), Öl +42 %, M2/
+  Fed-Bilanz wachsen, CLI steigt. Gegenprüfung: 5 Muss (Lockerung→Straffung, G3 2018 wuchs, 2011 mitzählen, Grundquote, R-a-Folgen) eingearbeitet.
+- **FRED-Ablösung (Nutzer 18.12. „du bist der Experte für die Lösung“), IA §6.4 Quellenkarte:** drei Recherchen + Gegenprüfung. Österreich:
+  Privatkopie gilt nicht für elektronische Datenbanken (§ 40h/§ 76d UrhG), Datenbankschutz für FRED in AT wohl nicht — **es trifft uns über den
+  Vertrag** (Speicherverbot auch für gemeinfreie Reihen, C-30/14). Sauber ohne Konto: NY Fed, Treasury, EIA, BIS, BoJ, Eurostat, SNB, EZB (eigene
+  Kennung). ⚠ **Fed schafft Data Download ab** (Pakete 31.03.2027, Seite 01.07.2027; danach XML je Veröffentlichung; verweist für Automatik selbst
+  auf FRED). Lücken: CPI/Arbeitsmarkt (BLS robots `Disallow: /`), Nasdaq/VIX/HY (Rechte), ALFRED-Stände. Befunde Betrieb: EZB-Abruf mit gesperrter
+  python-requests-Kennung, yfinance ohne Schalter (E-204). Offen K-Punkt: robots-Sperre auf API-Servern (BLS, DBnomics, **Binance**). IA-R1 Fassung 3:
+  R-ab Urquellen + Anfrage St. Louis Fed empfohlen.
+- **E-307 (18.12.): IA-R1 = R-a** (Urquellen, **keine** Anfrage an die Fed) + **Abbruchkriterium des Nutzers**: Kerndaten kostenfrei ohne Aufwand,
+  sonst kein Weitermachen; gilt für Binance. IA §6.5 Abdeckungsurteil (3 Recherchen + Gegenprüfung): Recht AT/EU — § 42h Abs 6 UrhG (TDM für
+  jedermann, eigener Gebrauch) deckt Laden/Speichern, außer maschinenlesbarer Vorbehalt; Verträge gehen vor (FRED bleibt verboten); EU-Daten
+  ausdrücklich frei. Makro sauber (OECD für CPI/Arbeitsmarkt, OFR/CISS, EIA, Weltbank). **Binance-Bedingungen im Browser gelesen:** Lizenz für
+  „non-commercial personal“ Nutzung passt; Prohibited Use Policy verbietet Bots „except as expressly permitted“ und **„bypassing robot exclusion
+  protocols“** → nur `data-api.binance.vision`, `fapi`, Archiv; `/bapi`-Ankündigungen = Verstoß. Lücken: Umlaufmenge breit, laufende Markt-Liste
+  (CoinGecko verbietet Speichern), Bitpanda-Bedingungen/Historie. §6.6 alternative Börsen (16): kein Einzelersatz (Käuferanteil + eingestellte
+  Paare nur Binance); Ausfallplan Bybit (Kern) + Gate (Breite, Kl. 1.3(h) offen), OKX nur Gegenprobe (KI/ML-Verbot 9.4(c)); Zweitquelle **Bybit**.
+- **E-308 (18.12.): „Ja, weitermachen“** — Abbruchkriterium nicht erfüllt. **IK-2 ausgearbeitet** (IK §4.2.1, Fassung 2 nach Gegenprüfung):
+  markt-implizite Wahrscheinlichkeiten geprüft — BoE-OIS ✔ (OGL), Fed/EZB nur grob, Atlanta-Tracker je Quartal + keine abgeleiteten Werke,
+  Polymarket ✗ automatisch (§4.2), CME/Kalshi/Metaculus/GJOpen ✗; Optionen W-a (Empfehlung) / W-b / W-c vorgelegt; Markt-Anzeige als eigene Frage danach.
+- **E-309 (18.12.): W-a verworfen** (Nutzer: zu lange ohne Nutzen) → **Stichprobenmessung**, sonst W-b. Machbarkeit (IK §4.2.2, zwei Gegenprüfungen,
+  5+1 Muss behoben): rückblickend Okt. 2025 – Nov. 2026 mit gpt-oss-120b + qwen (Groq; Cerebras nicht mehr frei), alle Zinstermine Fed/EZB/BoE/BoJ +
+  Makrofragen je Region; Stichtag Vortag → ≤ 28 Blöcke, ≥ 20 nur mit Makrofragen (Termine allein 11–18 = Stufe B); Lagebild OECD/Eurostat/ONS statt
+  FRED; nur „LLM + Lagebild“ ohne Nachrichten; Bau ~1 Woche + Lauf 4–10 Tage.
+- **E-310 (18.12.): Stichprobe in P3, nicht in P2** (Nutzer: „Erste Messung in P3“). E-216 und P2-Frist 08.01.2027 unberührt; Lagebild-Quellen
+  und Termine EZB/BoE/BoJ in P3 einmal gebaut; Stelle in P3 legt K fest (W-XI bleibt erste Messung nach dem Grundsatz, E-216/E-264; Vorschlag:
+  vorrangig neben W-XI). Ergebnis realistisch Februar 2027 (P3 beginnt mit dem Grundsatzentscheid), bis dahin keine LLM-Zahl für Ereignisfragen.
+  Vor dem Bau Vorprüfungen; vor dem Lauf Katalog, Prompt, Lagebild, Stichtag, Folge bei „kein Befund“ festschreiben. Gegenprüfung: 3 Muss behoben.
+- **Marktanzeige vorgelegt** (IK §4.2.3 Fassung 3, zwei Gegenprüfungen, 6 + 2 Muss behoben): eingepreiste Zinserwartung je Notenbank als Fakt
+  (grau, nie Auslöser) in Kachel 6; Rechenweg Forward-Differenz in derselben Kurve (ersetzt „2-J minus Zielsatz“), Stand Handelsschluss Vortag;
+  je Sitzung nur Fed bis ~6 M, BoE verschmiert, EZB nur Summe; BoE-robots sperrt nur IADB (IA §6.2 berichtigt); Atlanta ✗. **E-311 (18.12.):** Form = ganzer
+  Satz, Zahl klein darunter (Nutzer: „Ja, als Satz“); feste Regeln, vier Abstufungen, Grenzen vor dem Bau; Viertelpunkte/Prozent verworfen. IA §7.2 als entschieden (E-307) markiert. Markt-Anzeige mit E-311 erledigt.
+- **IK-3 ausgearbeitet** (IK §4.3 Fassung 2, Gegenprüfung 7 Muss behoben): Groq trägt dieselbe Klausel wie Gemini („not for consumer use“); neue Wege ohne
+  Klausel: **Desktop lokal** (RTX 3090, gpt-oss-20b/qwen 4-Bit), OpenRouter 1.000/Tag, Cloudflare (Kandidat); Z.ai ◐ seit 05.12.2026. **E-312: K-a „Ganz meiden“ — vom Nutzer ANGEHALTEN, neuer Vergleich IK §4.3.1** (kein besserer Ersatz belegt; offen G-a Gemini bleibt bis Besseres gemessen / G-b erst vergleichen); würde ersetzen: E-202 für
+  Desktop-Messungen; Stichprobe nicht über Groq, Modelle/Fenster vor dem Bau neu bestimmen; YouTube bleibt gesperrt. Nächste Vorlage: IK-4.
+- **E-313 (19.12.): IK-3 = G-a**, ersetzt E-312. Gemini flash-lite bleibt, bis etwas Besseres gemessen ist; KI nur mit nachgewiesenem Nutzen gegenüber der Fassung
+  ohne KI; kein Modell auf Notebook oder PC im Betrieb (PC = Entwicklung) → lokale Modelle und der ~32-GB-Download entfallen. E-202 gilt bis P3, YouTube gesperrt.
+  Folge IK-2: Für den Betrieb muss Gemini mitgemessen werden; geschätzt nur 16–17 Blöcke (< 20) → vor dem Bau neu vorlegen. Analyst (E-304): stilles Mitschreiben ab P3 wird eigens vorgelegt.
+- **E-314 (19.12.): Nutzervorgabe** — die KI soll bei Bewertung und Wahrscheinlichkeit für Kauf und Verkauf unterstützen; die Fragefunktion (D-a bis D-c) war
+  kein Anwendungsfall und ist zurückgezogen. Neu: **Handelsblatt je Asset** (IK §4.4 Fassung 4: Ausblick je Horizont, dafür/dagegen, was es kippt, was die Zahlen nicht zeigen).
+  **Offen beim Nutzer (IK-4):** U-a KI liefert Information und wägt ab, die Messung rechnet die Wahrscheinlichkeit (Empfehlung) · U-b zusätzlich eigenes Urteil testen · U-c sofort
+  zeigen. Gegenprüfung: 6 Muss behoben; Fehler berichtigt: Spot-Urteile der alten KI **waren** ausgewertet (868 Käufe, kein Vorteil).
+- **E-315 (19.12.): IK-4 = U-b, volle Nutzung als Test; das System beantwortet Standardfragen selbständig.** Eigene Fragen in der App nicht im ersten Bau. Nutzerhinweis (Grundsatz): kein Punkt spricht
+  für sich „dafür/dagegen“, die Antwort hängt an Strategie, Handlung und Betragshöhe; das Risiko, nicht investiert zu sein, zählt mit (IK §4.4.3). Entwurf: zehn Fragen §4.4.4, Ablauf §4.4.5, Test
+  T1 Texte → T2 Einwand/Handlung (Regeltabelle je Strategie, KI still) → T3 Richtung §4.4.7. Interne Recherche eingearbeitet (was nicht noch einmal gemessen wird, §4.4.6). **Formprobe** (`p87`, `p87b`, `p87c`; keine Messung): mit neutralem Ziel sagt Gemini
+  von sich aus „nicht verkaufen“ und „keinen hohen Betrag“, beim mittleren Betrag legt es sich nicht fest; der Fed-Ton ist ungeklärt. Gegenprüfung: 9 Muss behoben. („Mittlerer Betrag“ neu gefasst: E-316.)
+- **E-316 (19.12.): Nutzervorgabe Spot Kern** — langsam in Stufen bis zum Boden kaufen; Maßstab sind zwei Risiken (zu früh alles investiert / Seitenlinie). Die mittleren Beträge gehören auf die vorhandenen Stufen
+  q ≤ 0,20/0,10/0,05. Steht gegen E-234, E-273, E-275 (Geld erst ab der Kapitulation). Nachzeichnung `p87d` (Beschreibung; Fassung 2 nach Gegenprüfung, Fehlstart Mai 2014 war ausgeblendet). **Offen:** ST-d Stufen +
+  Kapitulation + Rest in zwei Schritten im Übergang (Empfehlung) / ST-b ohne Übergang / ST-c wie am 16.12.; danach Größe der Teile (IK §4.4.8).
+- **E-317 (19.12.): Stufen mit weichem Übergang** (Nutzer). Kaufmarken schrumpfen mit den Rückgängen (¼ und ½ des logarithmischen Wegs zum alten Rekord, letzter Teil bei q > 0,50); **echte Kapitulation nur mit hohem Volumen**
+  (Bodenregel Fassung 2, Grenze vorläufig 90. Perzentil nach §27.14). Ändert E-228 bis E-230, E-234, E-235, E-246, E-273, E-275, E-276. `p87d` Fassung 3, `p87e`; gegengeprüft (9 Muss behoben). Daten bis 04.10.; nach Nutzerangabe
+  fiel BTC danach weiter. Nutzer: Mischvariante aus 50 und 70 → 60 % auf die Stufen. **Offen:** steigend 15/20/25 (GM-2, Vorschlag) / gleich (GM-1) / fallend (GM-3). Kein Code.
+- **E-318 (19.12.): zwei getrennte Töpfe** (Nutzer). Stufenkauf ohne Kapitulation (je ⅓ an den drei Stufen, Rest im Übergang); eigene **Cashreserve** für die Bodenbildung nur nach echter Kapitulation, drei Teile an Ereignissen. `p87f` Fassung 2,
+  gegengeprüft (6 Muss behoben). Preis: ohne Kapitulation bleibt die Reserve draußen. **Offen:** Größe der Reserve 20 / 30 (Empfehlung) / 40 % (IK §4.4.9). Kein Code.
+- **E-319 (19.12.): Cashreserve rund 20 %**, Stufenkauf rund 80 % (Nutzer; Empfehlung war 30 %). Damit ist der Spot-Kern-Kauf bis zum Boden als Ausgangsfassung für P3 festgelegt. Kein Code.
+- **E-320 (19.12.): Block E, Eckpunkte Multiasset und Rest Spot** ([Voranalyse E](Voranalyse_E_Eckpunkte_19_12.md) Fassung 2, unabhängig gegengeprüft: 8 Muss, 12 Soll). Freie Messdaten: French-Branchen, PAXG, Weltbank, EIA; ab 2018 nur rund ein Monat messbar.
+  Regelwerksmanual §13 nachgezogen (Spot Kern, KI, Multiasset). **Offen:** Zweck der Signale (mehr Ertrag / weniger Rückgang, Empfehlung), danach die Mails für Stufen und Wegmarken. Kein Code.
+- **E-321 (19.12.): Multiasset nur steuereinfach, Zweck Ertrag, Sparplan wo sinnvoll** (Nutzer). Risikostufen und Sparplan-Rückblick in Voranalyse E §6 (Skript p88, Beschreibung), unabhängig gegengeprüft. **E-322:** stabile Grundlage = ein breiter Welt-ETF (Nutzer). **E-323:** Mail für jeden Kaufschritt am Boden (Nutzer). **Block E abgeschlossen**, weiter mit R. Kein Code.
+- **Block R (19.12.): Voranalyse Fassung 2**, unabhängig gegengeprüft (`Voranalyse_R_REGEL0_19_12.md`, Skript p89, nur Kurse vor dem Signal). REGEL0 schlägt an, wenn der Markt seit Stunden steigt (12 h: 71 % gegen 47 %); kein belegter Vorsprung; „wann anwenden“ zurückgestellt (keine unverbrauchten Daten). Beim Nutzer: RZ-a ersetzen (Empfehlung) · RZ-b nur anzeigen · RZ-c Mail als Hinweis. Kein Code.
+- ⭐ **E-324 (19.12.): Nutzer verlangt sofortigen, selektiven, lageabhängigen Ersatz für REGEL0.** Zerlegt: +0,57 von +0,66 % je Signal sind Markt, +0,09 % Auswahl. Versuche `r1_*.py`, `data/_r1/`: linear und „Markt dreht“ tragen nicht; Coin-Auswahl mit Baummodell +0,36 % je 72 h gegen den Markt (über 20 Zufallswelten), nur relativ → Auskunft; „breites Anschlagen bei angespannten Aktienmärkten“ (BTC/ETH/SOL, 24 h, +1,51 / +1,23 % brutto) ist ein Hinweis, kein Beleg. Vier Prüfdurchgänge, zwei eigene Entwurfsfehler berichtigt. Ersatz entworfen (Voranalyse R §8), **offen: ER-a/b/c**.
+- ⭐ **E-326 (19.12.): Konzept in Stufen, Zyklus, Lernzeitraum, Ketten, Methode geprüft.** Skripte `g2_*.py`, Ausgaben `data/_g2/`, [Plan und Ergebnis](Vorabfestlegung_Konzeptpruefung_19_12.md), unabhängig nachgerechnet (6 Muss, 6 Soll, behoben).
+  Kern: Regelwahl je Lage, Menge je Lage und Ähnlichkeit schlagen den einfachen Trend **nicht**; nur sehr große Vorteile wären sichtbar. Gefahr belegt. 4-Jahres-Zyklus = Hinweis (Fenster-abhängig), Halving und US-Wahl nicht trennbar; Bodenphase 3 von 4, darum Spot, kein langer Hebel. Vorlauf nur Dollar → Bitcoin (Hinweis). 1926 nur zum Zählen. Konzept **Fassung 3** (fünf Stufen). **Offen:** Freigabe als Grundlage für P3. Kein Code im Betrieb geändert.
+- ⭐ **E-327 (19.12.): Reihenfolge Krypto Spot → Multiasset → Hebel nur, wenn er funktioniert** (löst E-169 ab). Ereignis und Reaktion gemessen: Skripte `g3_*.py`, Ausgaben `data/_g3/`, [Plan und Ergebnis](Vorabfestlegung_Ereignis_Reaktion_19_12.md), unabhängig nachgerechnet (5 Muss, 5 Soll, behoben).
+  Kern: Überraschung erklärt die Reaktion am selben Tag (Gold 10/42 gegen 44/54), der Zinsschritt nicht; danach kein Vorsprung (Stunden, 5 und 20 Tage). „2J-Rendite → Aktien“ an neuen Daten nicht bestätigt. Konzept **Fassung 4** (§3.5). NB-Export 19.12.: 64 Assets, gleich wie am Desktop. **Offen:** REGEL0-Mails ruhen lassen. Kein Code im Betrieb geändert.
+- ⭐ **E-325 (19.12.): ER-a/b/c abgelehnt, Grundkonzept je Anlageklasse verlangt.** Großatlas A–M gemessen (`g1_*.py`, `data/_g1/`, [Vorabfestlegung](Vorabfestlegung_Grossatlas_19_12.md) mit neun Nachträgen), unabhängig nachgerechnet (8 Muss, behoben; kein Vorgriff;
+  meine Nullwelt in A hatte rund 30 % Fehlalarm). Kern: Gefahr erkennbar, Richtung nicht belegt; Paare nichts; Trend Tendenz, seit 2023 außerhalb Krypto kein Vorteil; „lernend besser als starr“ nicht gezeigt; einziger Hebel-Hinweis Marktrückprall nach breitem
+  Abverkauf, seit 2025 verblasst. Konzept Fassung 2: [`Grundkonzept_Dynamische_Regeln_19_12.md`](Grundkonzept_Dynamische_Regeln_19_12.md). **Offen:** Freigabe Schritt 1 und 2 (Desktop). Kein Code im Betrieb.
+- ⭐ **E-328 (19.12.): REGEL0-Einstiegsmails aus, Gerüst in die Praxisprüfung, Coins nach Nutzen.** Skripte `g4_*.py`, `g5_*.py`, `g6_*.py`, Ausgaben `data/_g4/`, [Plan und Ergebnis](Vorabfestlegung_Geldfluss_Geruest_19_12.md), zwei unabhängige Nachrechnungen (Muss behoben: ETF-Ende 03.09., Kosten mit Wiederausgleich, „alle drei Epochen“ und „bei Aktien umgekehrt“ gestrichen).
+  Code: `regel0_mail_aktiv` (K-R0M-1), Watchlist +6 = 70 (K-WL-6), vier Prüfstände laufen mit eingeschaltetem Schalter. Rot bleiben bis zum Commit Punkt 17 (Watchlist nicht im Repo) und wie bisher AERO (155 Kurstage). Konzept **Fassung 5**. **Offen:** Commit und Push; danach Pull und Neustart am NB. Nächster freier Eintrag: **E-329**.

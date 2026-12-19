@@ -34,7 +34,7 @@ Prüffrage vor jedem Vorschlag: **Bewertung oder Fakt?** Wortlaut: [`CLAUDE.md`]
 
 | Teil | Stand | Schalter / Quelle |
 |---|---|---|
-| **REGEL0** (Hebel-Einstieg, stündlich, 24 h) | läuft seit 03.10., Mails seit 10.10. ⚠️ **Vorwärtsprotokoll mit Vorbehalt**: E-36 hält der Prüfung nicht stand, das Ergebnis hängt an der Datenlänge (E-136, `Bilanz_Gesamt_25_10.md`) | `regel0_betrieb.yaml` |
+| **REGEL0** (Hebel-Einstieg, stündlich, 24 h) | läuft seit 03.10. als stilles Protokoll; **Einstiegsmails aus** (E-328, am NB ab nächstem Pull + Neustart). Ergebnis hängt an der Datenlänge (E-136, `Bilanz_Gesamt_25_10.md`) | `regel0_betrieb.yaml` |
 | **LLM-Prüfblock** in der REGEL0-Mail | **stillgelegt 28.11. (E-202)**, am NB seit 29.11. (K-LLM-AUS-1 ✔ 04.12.), bis zu einem Ersatz der LLM-Nutzung; gemessen „trennt nicht“ (N5), Gemini-Klausel unklar ([Rechtslage](Rechtslage_KI_Dienste_YouTube_28_11.docx)) | `regel0_llm.yaml` |
 | **Hebelführung H15** + 24-h-/72-h-Erinnerung | läuft · H15 eigene Mail als Ausnahme vom Ausgabeort (E-248); die Erinnerungen und die Korrekturmail ordnet **R** ein | `hebelfuehrung_aktiv` |
 | **Spot B1** Mitnahme ×3 · **B3** Upbit-Listing · **B4** Abbau-Fünftel (Monatsstichtag) | laufen seit 12.–14.10. | `spot_*_aktiv` |
@@ -84,9 +84,9 @@ Offene **Kontrollen am NB** stehen nur in [`nb_kontrollen.yaml`](nb_kontrollen.y
 
 | Strang | Umfang | Wann |
 |---|---|---|
-| **1 Krypto · REGEL0 · Hebel · alle Assets** | **im Detail planen**, inkl. Dashboard | **jetzt** (G18, G19) |
-| **2 Krypto · Spot** | Eckpunkte: Unterschiede zu Hebel, Daten, Zeitraum, Berechnung, Bewertung (G20) | **umgesetzt erst, wenn Hebel trägt** (Nutzer: Spot hat nichts direkt mit der Hebel-Aufgabe zu tun) |
-| **3 Multiasset** | dieselben Eckpunkte (G21) | **offen, erst wenn der Krypto-Ansatz trägt** — im System gänzlich anders zu handhaben |
+| **1 Krypto · Spot** | Kern in Kaufstufen mit Lage und Gefahr (G20, E-317–E-319, E-326) | **zuerst** (E-327, löst die Reihenfolge aus E-169 ab) |
+| **2 Multiasset** | Welt-ETF mit Sparplan, steuereinfache ETF/Aktien/Rohstoffe (G21, E-320–E-322) | **danach** |
+| **3 Krypto · Hebel** | REGEL0 und Auslöser im stillen Wettbewerb (G18) | **nur, wenn er funktioniert**; Hebel auf andere Assets derzeit kein Thema |
 
 ### 4.1 Aufbau
 
@@ -123,8 +123,8 @@ Offene **Kontrollen am NB** stehen nur in [`nb_kontrollen.yaml`](nb_kontrollen.y
 | | |
 |---|---|
 | Notebook | i5-4300U, 8 GB → **kein lokales LLM**; alles über freie Dienste |
-| Betrieb | Gemini **Schlüssel 1** (NB), 500 Aufrufe/Tag **je Modell**; das Vorhaben bekommt einen **eigenen** Modelltopf (3.1, Nachweis vor dem Einschalten) |
-| Tests/Messungen | Desktop: Gemini **Schlüssel 2** (eigenes Projekt), Groq gpt-oss-120b/-20b (**je Modell** 1.000 Anfragen, 8.000 Token/min, 200.000 Token/Tag) |
+| Betrieb | **heute keine Aufrufe** (E-202). Geplant für P3: Gemini 3.5-flash-lite über **Schlüssel 1** (NB), nur Rollen mit nachgewiesenem Nutzen (E-313); Kontingent je Modell vor dem Einschalten nachweisen |
+| Tests/Messungen | Desktop: Gemini **Schlüssel 2** (eigenes Projekt), Groq gpt-oss-120b/-20b (**je Modell** 1.000 Anfragen am 28.10. gemessen, Seite 18.12.: 100; 8.000 Token/min, 200.000 Token/Tag; E-313: Gemini bleibt, bis Besseres gemessen; keine lokalen Modelle) |
 | Prompt | Stufung ist Pflicht (Rohmeldungen direkt ≈ 11.500 Token, über A1 1.100–2.000); finales LLM ≈ 3.000 Token; bei Groq **jede Anfrage ≤ 8.000 Token** |
 | Kontamination | alle verfügbaren Gemini-Modelle kennen 2025 (3.5 bis ~Okt. 2025; 2.5 für neue Konten gesperrt, 28.10.) → Rückspiel 2025 nur mit gpt-oss; ab Dez. 2025 Gemini, **Wissensstand je Modell vorher prüfen** |
 
@@ -134,16 +134,16 @@ Offene **Kontrollen am NB** stehen nur in [`nb_kontrollen.yaml`](nb_kontrollen.y
 
 > **Jede Zeile nennt nur den heutigen Zustand, das Nächste und den Verweis.** Der Weg dorthin steht im [`Arbeitsstand_Schritt59.md`](Arbeitsstand_Schritt59.md) (alte Fassung dieser Tabelle: Block *Stand 29.10.–06.11.2026*), die Begründungen in der Voranalyse. Eine Zeile wird **ersetzt, nicht verlängert** (≤ 1.500 Zeichen, Paket `Gesamtplan`).
 
-**Stand 18.12.: P1 ✔ bis auf K-G14-1 (Nutzerblick); P2 läuft bis 08.01.2027 (E-216–E-302).** **Reihenfolge ab 29.11.2026 — drei Phasen (E-206):** **P1 Abschließen** — stilllegen statt ersetzen (Ersatz nur bei laufendem Leser), kein Altcode-Aufräumen vor P3 · **P2 Grundlagen für den Grundsatz** — Liste und Frist stehen vor Beginn fest; was bis zur Frist nicht trägt, gilt als „trägt nicht“ · **P3 Umbau oder Neubau** — Kriterien am Ende von P2 fest.
+**Stand 19.12.: P1 ✔ bis auf K-G14-1 (Nutzerblick); P2 läuft bis 08.01.2027 (E-216–E-328).** **Reihenfolge ab 29.11.2026 — drei Phasen (E-206):** **P1 Abschließen** — stilllegen statt ersetzen (Ersatz nur bei laufendem Leser), kein Altcode-Aufräumen vor P3 · **P2 Grundlagen für den Grundsatz** — Liste und Frist stehen vor Beginn fest; was bis zur Frist nicht trägt, gilt als „trägt nicht“ · **P3 Umbau oder Neubau** — Kriterien am Ende von P2 fest.
 
 ### 5.1 Offen
 
 | # | Punkt | Stand heute | Nächstes / Bedingung |
 |---|---|---|---|
-| **G18** | ⭐ **Gesamtkonzept Strang 1** (Krypto · REGEL0 · Hebel · alle Assets): was sollen die Signale **deterministisch und über das LLM** besser liefern — woran gemessen? Zielbild (E-169): **mehrere Regeln je Lage** für Einstieg, Führung, Ausstieg | **der wichtigste offene Punkt** · [Voranalyse](Voranalyse_G18_Gesamtkonzept_06_11.md) E-170 · M1 E-173: 0/9 trägt · [Scheideweg](Vorabfestlegung_Scheideweg_Ende_November_08_11.md) · [Ursachen](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md): [Tor 1](Vorabfestlegung_Charttechnik_Tor1_17_11.md), W-VIII, [W-II](Vorabfestlegung_W2_Neue_Quelle_22_11.md) tragen nicht; E-176–E-205 | **P2:** Liste/Frist vorgelegt 04.12. ([Vorlage §27](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md)): Nutzung, F-B-Frage, Oberfläche, Eckpunkte G20/G21, W-XIX (Recherche), REGEL0-Wiedervorlage (E-199), Katalog §20, Kriterien P3 + Halt; W-XI Q5 ungemessen in den Grundsatz — **Zuschnitt 1 E-216**, keine Messung in P2; **Frist 08.01.2027 (E-217)**, Reihenfolge N → M → F → O → E, R nach N, K/H zuletzt (E-218/219/283) — **N ✔** (E-220–E-277, [Leistungsliste](Leistungsliste.md)) · **M ✔** (E-278–E-282) · **F ✔** ([Voranalyse F](Voranalyse_F_Regelwahl_16_12.md)): E-283–E-289 (Ereignisroute, Lage-Mail A-a + Kumulation; Leitlinie P3 „einordnen statt Regel abbilden“) · ✔ **O abgeschlossen** bis auf 2 Fakten ([Voranalyse O](Voranalyse_O_Oberflaeche_17_12.md); App E-291–E-302) → **IK** (E-290) → E · R · K/H zuletzt · **P3:** Umbau oder Neubau (Altcode §25) |
+| **G18** | ⭐ **Gesamtkonzept Strang 1** (Krypto · REGEL0 · Hebel · alle Assets): was sollen die Signale **deterministisch und über das LLM** besser liefern — woran gemessen? Zielbild (E-169): **mehrere Regeln je Lage** für Einstieg, Führung, Ausstieg | **wichtigster offener Punkt** · [Voranalyse](Voranalyse_G18_Gesamtkonzept_06_11.md) E-170 · M1 E-173: 0/9 trägt · [Scheideweg](Vorabfestlegung_Scheideweg_Ende_November_08_11.md) · [Ursachen](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md): [Tor 1](Vorabfestlegung_Charttechnik_Tor1_17_11.md), W-VIII, [W-II](Vorabfestlegung_W2_Neue_Quelle_22_11.md) tragen nicht; E-176–E-205 | **P2** ([Vorlage §27](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md)): Nutzung, Oberfläche, Eckpunkte G20/G21, REGEL0-Wiedervorlage (E-199), Katalog §20, Kriterien P3 + Halt; W-XI Q5 ungemessen in den Grundsatz — **Zuschnitt 1 E-216**, keine Messung in P2; **Frist 08.01.2027 (E-217)**, Reihenfolge N → M → F → O → E, R nach N, K/H zuletzt (E-218/219/283) — **N ✔** (E-220–E-277, [Leistungsliste](Leistungsliste.md)) · **M ✔** (E-278–E-282) · **F ✔** ([Voranalyse F](Voranalyse_F_Regelwahl_16_12.md)): E-283–E-289 (Leitlinie P3 „einordnen statt Regel abbilden“) · **O ✔** bis auf 2 Fakten ([Voranalyse O](Voranalyse_O_Oberflaeche_17_12.md); App E-291–E-302) → **IK ✔** (E-290; IA, Atlas, Quellen, IK-2–4 E-305–E-319) → E ✔ (E-320–E-323) → **R läuft** (E-328: [Grundkonzept](Grundkonzept_Dynamische_Regeln_19_12.md)) · K/H · **P3:** Umbau oder Neubau (Altcode §25) |
 | **G19** | **Dashboard: Unterbau** (Fakt-Sammler B2, Job mit Protokoll B4) | **E-171**: nur Unterbau jetzt; **Mindestziel** (E-197): Dashboard mit Mail, mit/ohne LLM-Bewertung (= W-I) | ✔ gebaut 07.11. ([Voranalyse G19](Voranalyse_G19_Dashboard_Bau_07_11.md) §11): Paket `AssetLage` 28/28, Schalter aus; Ablage E-172 · NB: K-AL-1 Teilbeleg · B1/B3/B5 → **P3** |
-| **G20** | **Strang 2 Krypto · Spot** — Eckpunkte | zurückgestellt bis Hebel trägt (E-169) | Eckpunkte in G18 §8 → Zielbild **P2** |
-| **G21** | **Strang 3 Multiasset** — Eckpunkte | offen bis der Krypto-Ansatz trägt (E-169); im System gänzlich anders zu handhaben | Eckpunkte in G18 §8 → Zielbild **P2** |
+| **G20** | **Strang 2 Krypto · Spot** — Eckpunkte | **zuerst** (E-327) | ✔ Eckpunkte in [Leistungsliste](Leistungsliste.md) §3/§4 und IK §4.4.9 (E-316–E-319), Rest [Voranalyse E](Voranalyse_E_Eckpunkte_19_12.md) §5 · Mail je Kaufschritt E-323 |
+| **G21** | **Strang 3 Multiasset** — Eckpunkte | nach Krypto Spot (E-327) | ✔ **E-320–E-322**: nur steuereinfach, Zweck Ertrag, Risikostufen ([Voranalyse E](Voranalyse_E_Eckpunkte_19_12.md)) · Grundlage Welt-ETF E-322 · Rest P3 |
 | **G22** | **Datenquellen im Rahmen ihrer Bedingungen** ([Rechtslage](Rechtslage_KI_Dienste_YouTube_28_11.docx) §11, [Voranalyse](Voranalyse_Scheideweg_Fall4_Ursachen_17_11.md) §24.10–16) | ✔ aus: Binance, FINRA, Yahoo ganz (E-203–E-205, E-208, E-211) · ✔ Kurse + Kerzen Bitpanda (E-207, E-211) · ✔ Umlauf CoinGecko nur Tageswert (E-212) · ✔ Kurshistorie CoinGecko aus (E-214) | ✔ K4, K5-a, W3-a NB ✔; E-212/E-214 am NB ✔ (K-UML-1, K-KH-1, K-KURS-3 ✔ 04.12.) |
 | **G8** | **NB-Bündel** | entschieden **b** (03.11.): **G8a** = S-2 (E-166) + G14 (E-167) + Z-1 (E-168) · **G8b** = Bau B1–B6, Ebenen 2/3, GDELT am NB, S7 live, Wal-Fünftel ([Voranalyse G8](Voranalyse_G8_NB_Buendel_03_11.md), [Bauplan B1–B6](Bauplan_Dashboard_A3_A4_28_10.md); Rest: Arbeitsstand 29.11.) | **P1:** ✔ K-W3-S2; K-G14-1 offen, nur Nutzerblick · G8b → **P3** |
 | **G4** | **Lücken schließen** | ✔ Nachweis S1–S4, S7, S8 ([Voranalyse Lücken](Voranalyse_Luecken_Prompt_Gesamtplan_28_10.md) A2) · ✔ ein Abrufer `api/sichten_quellen.py`, Desktop 7/7 · Grenzen: HY (ICE) ab 10/2023; GDELT-API live hält nicht (K-GD-1), Rohdaten gangbar | → **P3** (NB-Einbau mit G8b; S5/S6 siehe G5) |

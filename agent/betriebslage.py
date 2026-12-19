@@ -241,7 +241,7 @@ def regel0_heute(daten: str = DATEN, tag: str | None = None) -> dict:
                "signale_heute": heute[0] or 0, "schalter_an_heute": heute[1] or 0}
         if "mail_signal_am" in sp:
             erg["gemailt_heute"] = c.execute("SELECT COUNT(*) FROM signal WHERE substr(mail_signal_am,1,10)=?", (tag,)).fetchone()[0]
-        for sp_n, k in (("mail_gesperrt_am", "gesperrt_heute"), ("mail_verpasst_am", "verpasst_heute"),
+        for sp_n, k in (("mail_gesperrt_am", "gesperrt_heute"), ("mail_verpasst_am", "verpasst_heute"), ("mail_pausiert_am", "pausiert_heute"),
                         ("mail_korrektur_am", "korrektur_heute"), ("erinnerung_entfallen_am", "entfallen_heute"),
                         ("mail_erinnerung_am", "erinnerung_heute")):
             if sp_n in sp:
@@ -426,7 +426,7 @@ def neuaufnahme_und_abgleich(daten: str = DATEN, prod: str | None = None) -> dic
 # ══ Schalter, Jobs, Bestand, Kontingent ════════════════════════════════════════════════════════════════════════════════════
 SCHALTER = ("testwoche_freigegeben", "alter_hebelweg_aus", "spot_kette_angehalten", "ankuendigung_aktiv", "hebelfuehrung_aktiv",
             "thesen_pausiert", "spot_mitnahme_aktiv", "spot_upbit_aktiv", "spot_abbau_aktiv", "season_ampel_aktiv",
-            "asset_lage_aktiv")
+            "asset_lage_aktiv", "regel0_mail_aktiv")
 
 
 def schalter() -> dict:

@@ -97,8 +97,8 @@ for sym, sh in (("ALT", "2026-10-05 07:00"), ("NEU", "2026-10-05 10:00")):
               (sym, sh, (hh + timedelta(hours=1)).strftime("%Y-%m-%d %H:%M"), (hh + timedelta(hours=25)).strftime("%Y-%m-%d %H:%M"), 3, 3, 1, sym))
 c.commit(); c.close()
 post = []
-z = RM.versende(d, lambda b, t, *a: post.append(b) or True, jetzt=datetime(2026, 10, 5, 11, 9, tzinfo=timezone.utc), werte=__import__(
-    "agent.regel0_groesse", fromlist=["lade"]).lade(), kurse=lambda: (None, None))
+z = RM.versende(d, lambda b, t, *a: post.append(b) or True, jetzt=datetime(2026, 10, 5, 11, 9, tzinfo=timezone.utc), werte=dict(__import__(
+    "agent.regel0_groesse", fromlist=["lade"]).lade(), regel0_mail_aktiv=True), kurse=lambda: (None, None))
 c = sqlite3.connect(os.path.join(d, AB.ABLAGE_NAME))
 v = dict(c.execute("SELECT symbol, mail_verpasst_am FROM signal").fetchall())
 c.close()

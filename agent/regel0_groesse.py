@@ -27,6 +27,9 @@ VORGABE = dict(positionswert_eur=1500.0, einsatz_min_eur=300.0, einsatz_max_eur=
                testwoche_freigegeben=False,
                # R-4 (E-51, 03.10.2026): die Rollen-Kette (Spot) anhalten, ohne den alten Weg freizugeben - Vorgabe: sie laeuft
                spot_kette_angehalten=False,
+               # E-328 (19.12.2026, Nutzer: *"Hebelmails mit Regel0 koennen vorerst beendet werden"*): neue EINSTIEGSmails an/aus.
+               # Rechnung, Ablage, Korrektur und Erinnerung zu bereits gemailten Signalen sowie H15 laufen weiter. Vorgabe AUS
+               regel0_mail_aktiv=False,
                # O29 (E-83/E-84, 08.10.2026): Binance-Ankuendigung als Fakt in der Signalmail + Vorwaertsprotokoll - Vorgabe AUS
                ankuendigung_aktiv=False,
                # H15 (09.10.2026, Nutzer: *"Ja H15 zuerst, Warnung bei 15 % Abstand"*): Fuehrung ECHTER Hebelpositionen im
@@ -89,6 +92,8 @@ def lade(pfad: str | None = None) -> dict:
         raise ValueError("regel0_betrieb.yaml: season_ampel_aktiv muss true oder false sein")
     if not isinstance(werte["asset_lage_aktiv"], bool):
         raise ValueError("regel0_betrieb.yaml: asset_lage_aktiv muss true oder false sein")
+    if not isinstance(werte["regel0_mail_aktiv"], bool):
+        raise ValueError("regel0_betrieb.yaml: regel0_mail_aktiv muss true oder false sein")
     if not (0 < float(werte["liquidations_warnung_abstand"]) < 1):
         raise ValueError("regel0_betrieb.yaml: liquidations_warnung_abstand als Anteil zwischen 0 und 1 (z. B. 0.15)")
     werte["liquidations_warnung_abstand"] = float(werte["liquidations_warnung_abstand"])

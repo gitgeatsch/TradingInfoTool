@@ -301,7 +301,7 @@ Die Web-App bleibt die Rückfall-Lösung, falls der Bau in P3 hakt; Datenteil un
 | 3 | **Bestand & Risiko** | Was halte ich, wo liegt das Risiko? | Bestand frei + gestakt, Wert; offene Hebel mit H15-Abstand, Ergebnis **zum Schlusskurs**; Drawdown Z-3; EURCV-Anteil; SHORT-Warnung „nicht im Buch“; Auswirkung laufender Lage-Ereignisse **je Assetklasse** als Bewertung; eine Empfehlung nur aus gemessener Regel (E-284) |
 | 4 | **Lage** | Wo stehen wir im Markt? | Kryptophase („+x % vom Tief …“), Makrolage je Region und global, Wirkungsbild, Lage-Ereignisse L1–L13 mit Auswirkung je Strategie und Horizont (Information + Bewertung, Fallzahl, „unterdrückt wegen …“), Kumulation, Liquiditätsaussicht, Schock-Anzeige (E-279), Kann-Zusätze (Volatilität, Breite, Dominanz, Kopplung BTC–Nasdaq), **„Lücke“ an Ort und Stelle** (E-282) |
 | 5 | **Potential** | Wo ist am meisten zu holen? | Potential je Asset im Vergleich samt Gründen (Heute Bewertung, Ziel Signal), Season-Ampel, Kandidatenliste. **Nie** Hebel-Auswahl oder Hebelgröße (Regel 3); das Hebel-Potential steht im Detail der Regel |
-| 6 | **Termine** | Was kommt? | Vorschau aller Regionen und Verfall. Je Termin Information + Bewertung (E-286) und **Stand der Risiko-Regel** (heute trägt keine). Was E-285 zulässt: nur Senken/Schließen laufender Hebel, nur wenn gemessen; kein Meiden, kein Auslöser, nicht Spot |
+| 6 | **Termine** | Was kommt? | Vorschau aller Regionen und Verfall. Vor Zinsterminen die Markterwartung als Satz, Zahl klein darunter (E-311). Je Termin Information + Bewertung (E-286) und **Stand der Risiko-Regel** (heute trägt keine). Was E-285 zulässt: nur Senken/Schließen laufender Hebel, nur wenn gemessen; kein Meiden, kein Auslöser, nicht Spot |
 | 7 | **Bewährung** | Wie gut waren die Signale? | Bewährungsstand monatlich (E-256, E-269), Short-Bewährung als Zusammenfassung, Signalbilanz je Strategie und Asset, Erfolgsmessung |
 | 8 | **System** | Läuft alles? | Datenfrische je Quelle, Ausfälle, Jobs, Kontrollen, Kontingente je Verbraucher (CoinGecko, LLM), letzte Fehler, Hinweis zur Short-Freischaltung, die 4 Aktionen, **lesend** die Schalter und Parameter; Meldung bei NB-Ausfall (Wächter-Skript, E-300) |
 
@@ -452,6 +452,8 @@ Alles ist hier eingearbeitet.
    - **Wirkungsbild je Assetklasse** (E-277): Krypto Kern, Altcoins, Aktien, ETF, Rohstoffe/Metalle. Anleihen und Dollar erscheinen als **Kanal** (Information).
    - **Klassenfilter** inkl. Rohstoffe und Stablecoins (E-207).
    - Zeile „Multiasset (Platzhalter)“: Signale je Strategie × Phase × Assetklasse kommen aus **E**.
+   - *Nachtrag 19.12. zu Nr. 4 und 5 (E-306):* Wo hier „ohne Quote“ steht, gilt jetzt Stufe B: „k von n“ **mit Grundquote** und allen Gegenfällen, als
+     Information, ohne Wahrscheinlichkeit und ohne Wertungsfarbe.
 7. **Einordnung (ungeprüft)**, der Platz für IK: nur Verdichtung und Gegenargument, **kein** Urteil über die Zukunft (E-187).
 8. **§4.1 wird nachgezogen.** Farbe gibt es nur für den Kachelzustand und, je nach OB15, für Bewertungen mit Band. Der vierte Reiter steht unter dem Vorbehalt von OB14. *(Nachgezogen: OB14 = E-293, OB15 = F-a = E-294.)*
 

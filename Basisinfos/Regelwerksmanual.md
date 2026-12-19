@@ -326,6 +326,9 @@ oft "neu bemessen" und die Allokationsgrenze ignorieren). Die 20/30/50-Gewichte
 verteilen erst diesen bereits gedeckelten Gesamtbetrag auf die drei Runden.
 Cash-Reserve-Ziel (gesamt) = RM-4-Minimum + BTC-Ziel + ETH-Ziel.
 
+⚠️ **Nachtrag 19.12.2026:** Das ist die alte Kette. Im Zielregelwerk gilt für BTC/ETH/SOL der Stufenkauf mit eigener Cashreserve in drei gleichen
+Teilen (E-318, E-319), siehe §13 „Stand 19.12.2026 — Spot Kern“.
+
 **Live-Beispiel (2026-07-12, echte Daten):** BTC-Ziel 4.014 $ (RM-2-Headroom
 deckelte den naiven Bedarf von 3×6.137=18.411 $ auf 4.014 $ — das
 RM-2-Allokationslimit war der bindende Faktor), ETH-Ziel 5.678 $, RM-4-Minimum
@@ -1117,6 +1120,9 @@ kein Hinweis auf einen Fehler in der Engine selbst.
 ---
 
 ## 8. Lokale KI-Ebene (P-8) — Architektur vorbereitet, noch nicht aktiv
+
+⛔ **Überholt seit 19.12.2026 (E-313):** Auf Notebook und PC läuft im Betrieb kein LLM (Notebook zu schwach, PC nur Entwicklung). Ein LLM kommt nur über einen Dienst
+(geplant Gemini) und nur mit nachgewiesenem Nutzen gegenüber der Fassung ohne LLM; ohne LLM bleibt alles funktionsfähig. Der Text unten ist Historie.
 
 **Hintergrund:** P-8 verlangt seit Projektbeginn, dass der Agent perspektivisch
 auch **ohne** externen KI-Zugang funktionieren können soll. Groq ist bereits
@@ -2143,6 +2149,35 @@ Näherung dokumentiert, kein exakter Marktstandard-Wert).
 - ⚠️ **Wie „rot“ zu lesen ist:** In der Rückschau 1982–2026 kam ROT bei allen 5 Rezessionen, aber **1–3 Monate nach deren Beginn**; dazu ein Fehlalarm 2024. Es **bestätigt**, es warnt nicht vor.
 - **Quelle:** `agent/makro_lage.py` (Abschnitt `gesamtmarkt`, eigener Fehlerpfad), FRED und alternative.me, Job `externe_reihen`. GUI-Reiter *Markt (Krypto)*, Diagnose `makro_lage.gesamtmarkt`. E-137.
 
+### Stand 19.12.2026 — REGEL0 wird ersetzt (E-324), Einstiegsmails aus (E-328)
+
+- **Befund:** +0,66 % je Signal vor Kosten, davon +0,57 % Markt und +0,09 % Auswahl des Coins. Ein einzelnes Signal ist nichts wert; viele Signale am selben Tag sind eine einzige Wette auf den Markt.
+- **Regel für jede künftige Auswertung:** Ertrag immer in Markt und Auswahl zerlegen. Die Zahl der Signale eines Tages ist Rückschau; erlaubt ist nur die Zahl der letzten 24 Stunden.
+- **Regel für Bestätigungen:** Gespeicherte Fassungen vor dem Zählen auf gleiche Dateien prüfen (vier Fassungen mit anderem Datenbeginn waren byte-gleich).
+- **Regel für lernende Modelle:** Soll ein Modell **auswählen**, lernt es den Ertrag **gegen den Markt**, nicht den absoluten Ertrag; sonst kauft es an wenigen Tagen alles. „Besser als der eigene Durchschnitt“ nur mit nachlaufendem Durchschnitt rechnen.
+- **Regel für Schwellen:** Beim Übertragen auf eine andere Coin-Menge die Zahl der **tatsächlich gerechneten** Coins nehmen (21 von 127 = 16,5 %).
+- **Entwurf des Ersatzes:** „Marktsignal mit Lage“ ist **abgelehnt (E-325)**. Es gilt das Grundkonzept `Grundkonzept_Dynamische_Regeln_19_12.md`: Fassung 5 (E-326 bis E-328) mit fünf Stufen: Lage · Umfeld · Trend · Gefahr · Auslöser, davor bei Altcoins die Auswahl nach Nutzen, dazu laufende Kontrolle. Eine Stufe darf nur, was ihre Beweiskraft hergibt. Nichts gebaut.
+- **Regel für den 4-Jahres-Zyklus (E-326):** Der Kalender löst nie etwas aus. Die Bodenphase (über 40 % unter dem Hoch, Hoch mindestens ein Jahr her) ordnet nur Spot-Käufe ein; kein lang gehaltener Hebel am Boden. Je Zyklus zählt EINE Beobachtung, nie die Zahl der Tage; die Wenden-Definition immer mit mehreren Fenstern prüfen.
+- **Reihenfolge (E-327):** Krypto Spot → Multiasset → Hebel nur, wenn er funktioniert. Hebel auf andere Assets ist derzeit kein Thema.
+- **Regel für Ereignisse (E-327):** Ein Termin allein ist keine Information. Angezeigt werden Ausgang, Überraschung und Reaktion am selben Tag mit k von n. Für die Tage danach keine Wahrscheinlichkeit aus Ereignissen nennen, sie war nie besser als die Grundquote. Nie Auslöser.
+- **Regel für Ereignismessungen (E-327):** Tagesschluss gegen Uhrzeit des Ereignisses prüfen (Kupfer und Öl schließen vor dem Fed-Entscheid, der Bitcoin-Tag enthält 18 bis 19 Stunden davor); Termine gegen die Urquelle prüfen; nachträgliche Funde an nicht verwendeten Jahren und Märkten prüfen, bevor sie ins Konzept kommen.
+- **REGEL0-Mails (E-328):** Schalter `regel0_mail_aktiv` in `regel0_betrieb.yaml`, Vorgabe **aus**. Signale werden weiter gerechnet und mit `mail_pausiert_am` abgelegt. Die Hebelführung (H15) mailt unverändert. Wirksam am NB erst nach Pull und Neustart.
+- **Regel für die Altcoin-Auswahl (E-328):** fünf Fragen je Quartal (eigene Einnahmen und Wachstum; Gebühren allein zählen nicht, sie gehen oft an Anleger, Anteil der Halter, neue Coins, Nutzung durch das Finanzwesen, Zerstörungsrisiko), Gruppen A bis D. Proof of Work oder Stake ist ein Sicherheitsverfahren, kein Nutzen; Staking ohne Einnahmen ist Verwässerung. „Nicht erfasst“ heißt nicht „kein Nutzen“. Begründung nie aus der Zeit vor 2025. Maßstab ist Bitcoin. Kein Auslöser.
+- **Regel nach eigenem Einbruch (E-328):** Fällt ein großer Coin um mindestens 15 % in fünf Tagen und kommen mindestens 70 % aus ihm selbst, ist das kein Nachkaufgrund. Nur Krypto; für Aktien und ETF nicht belegt.
+- **Regel für Gerüstvergleiche (E-328):** Kosten immer auf beiden Seiten mit Wiederausgleich rechnen; Reihen dort enden lassen, wo die erste Klasse endet; gegen Zufallspfade gleicher Trägheit prüfen. Trend ist Schutz, kein Ertragsbringer.
+- **Regel für Coin-Historien (E-328):** vor jedem Langzeitvergleich Stückelungswechsel und Umbenennungen bereinigen (COCOS, DREP, SUN, QUICK, BNX, STRAX, VIDT, BTCST; MATIC→POL, RNDR→RENDER, FTM→S u. a.). Symbole sind mehrdeutig: Marktwert immer über die CoinGecko-Kennung, nie über das Kürzel.
+- **Regel für neue Assets (E-328):** Bei jedem NB-Export Bestand gegen Watchlist abgleichen, nicht nur Watchlist gegen Watchlist.
+- **Regel für Lagen:** Regelwahl, Menge und Ähnlichkeit je Lage schlagen den einfachen Trend nicht (E-326); nicht auf denselben Daten wiederholen.
+- **Regel für das Lernen:** Krypto lernt nur aus Krypto. Daten ab 1926 dienen dem Zählen seltener Ereignisse, nicht dem Einstellen von Regeln.
+- **Regel für Vergleiche mit Zufallseinstiegen:** gleiche feste Haltedauer oder gleiche Ausstiegsregel verwenden; die Haltedauer der Gewinner darf nicht in den Nullpunkt. Das Hoch immer laufend bestimmen.
+- **Regel gegen nachlaufende Signale:** Ein bereits gelaufener Anstieg ist kein Einstiegsgrund (E-325).
+- **Regel für Gewichte:** keine festen Gewichte auf Richtungsfaktoren. Die Richtung eines Faktors bleibt nur in 54 % der Fälle über eine Epoche gleich (Zufall rund 50 %). Dass laufendes Lernen besser ist als eine feste Trendregel, ist **nicht gezeigt**; die feste Trendregel ist der Maßstab.
+- **Regel für den Regelvorrat:** nie die eine beste Regel wählen, immer die besten 5 % gemeinsam; Auswahl nur aus der Vergangenheit, Maßstab ist die Zufallsauswahl gleicher Größe.
+- **Regel für geballte Signale:** Zum Vergleich ganze Signaltage auf Zufallstage desselben Monats verlegen und zusätzlich je Episode rechnen. Ertrag je Tag und je Signal immer beide ausweisen, dazu den Markt derselben Stunde und das Ergebnis ohne die zehn besten Tage.
+- **Regel für Nullwelten:** Verschobene Zielreihen müssen die echte Schwankung am Ort behalten; einfaches Verschieben gab im Großatlas rund 30 % Fehlalarm. Selbsttest vor dem Blick.
+- **Regel für Rückgänge:** Vergleich mit Halten nur bei gleicher Schwankung.
+- **Gefahr für Hebel:** Stundentiefstkurse aller Einstiege nehmen, nicht Schlusskurse ausgewählter Tage (Grundkonzept §6.1).
+
 ### Stand 24.10.2026 — REGEL0: Ergebnis nicht robust gegen die Datenlänge
 
 - Mit Kursdaten ab 2019 statt ab dem heutigen Sammelbeginn ergibt dieselbe REGEL0 2024–26 **−0,34 %** statt **+0,15 %** je Handel nach Bitpanda-Kosten. Nur 37,5 % der Einstiege sind gleich; 2020–22 entsteht kein Einstieg (E-136).
@@ -2227,9 +2262,61 @@ vorhandenen Lauf aus und ändert keinen Wert. Bau in P3.
 **Desktop (O, E-298, 18.12.2026):** am Desktop dieselbe App als Web-App/PWA in Edge, Benachrichtigung über denselben FCM-Weg (E-292/E-295 gelten).
 Der Betrieb am NB läuft künftig ohne Fenster unter dem bestehenden Watchdog (kein Windows-Dienst, kein Auto-Restart), gebaut mit dem Abbau der tkinter-GUI. Abnahme der Web-App in P3 nach neun Prüfungen mit festen Schwellen (E-299).
 **Ausfall des NB (O, E-300, 18.12.2026):** jeder Bereich der App zeigt „Stand vor x min“ (NB-Zeitstempel). Den Ausfall des NB selbst meldet ein Wächter-Skript im Google-Konto: das NB schickt aus dem Scheduler ein Lebenszeichen (nur Zeitpunkt und „Hebel offen ja/nein“), bleibt es aus (höchstens 45 min, gemessen beim Bau), kommt **eine** Meldung — [ALARM] bei offenem Hebel, sonst [SYSTEM]; abmelden nur ausdrücklich mit Ablaufzeit (nie über Exit-Code/Herunterfahren); ein Absturz meldet der Watchdog dem Wächter. Abschluss: Stillstand-Mail nach dem Neustart bzw. leise Entwarnung nach Netzrückkehr, mit [ENTWARNUNG], wenn der Wächter gemeldet hat — begründete Ausnahme zu „ein Ereignis, eine Mail“ (unabhängiger Absender). Die Skript-Adresse ist ein Geheimnis wie `.env`. Bau in P3. Gehandelt wird über den bestehenden Chrome Remote Desktop (E-301): Sitzung trennen, nie abmelden; nach Absturz „Neu starten“ im Tray. Künftig startet das Programm bei deiner Anmeldung über den Autostart-Ordner (E-302; die Verknüpfung legst du an, sinnvoll mit dem PID-Fix in P3; bis dahin Start von Hand; kein Dienst, kein Neustart nach Absturz, keine automatische Anmeldung).
+**Stufen der Aussagekraft im Dashboard (IA, E-306, 18.12.2026):** jede Einordnung trägt ihre Stufe — **A gemessen** (Messnorm, Band; nur hier
+Wahrscheinlichkeit und Wertungsfarbe, E-294) · **B Muster** („k von n Episoden, sonst an x % der Tage, Gegenfall …“; ohne Grundquote keine Anzeige;
+nach dem Blick gewählt = „ungeprüft“, E-63) · **C Wirkungsweg** (Literatur, Quelle genannt) · **D Lesart** (Analyst, „ungeprüft“). Die Messnorm bleibt
+Maßstab der **Auslösung**, B–D sind **Einordnung**. Krypto mittel/lang: nie Prozentzahl. Dauer seit Rekord/Halving nur Information (Regel 1).
 
 Die Tabelle „Flughöhe“ vom 16.10. darunter bleibt der **heutige Betrieb**. Ebene 3 „Termin“ ist dort Fakt mit Messwert (O52) — daran ändert sich
 nichts, bis eine Regel nach dem neuen Maßstab trägt.
+
+### Stand 19.12.2026 — Spot Kern BTC/ETH/SOL (N und IK, E-227 bis E-246, E-270 bis E-276, E-316 bis E-319, E-323) — Zielregelwerk, entschieden in P2, gebaut in P3
+
+**Am laufenden Betrieb ist nichts geändert.** Alle Schwellen sind Ausgangswerte für P3, keine Messergebnisse (E-63: dieselben wenigen Zyklen wurden mindestens neunmal angesehen). Einzelheiten: IK-Voranalyse §4.4.8 und §4.4.9.
+
+| Was | Gilt | Entscheidung |
+|---|---|---|
+| **Ziel** | langsam in Stufen bis zum Boden kaufen; zwei Risiken abwägen: zu früh alles ausgegeben, oder zu wenig investiert, wenn der Kurs dreht | E-316 |
+| **Tiefe Zone** | Bewertungsmaß q von BTC ≤ 0,20; ETH und SOL folgen der BTC-Lage. Eine neue Tiefphase beginnt erst, wenn q dazwischen über 0,50 lag | E-236, E-246 |
+| **Topf 1 Stufenkauf, rund 80 %** | je ein Drittel beim ersten Mal q ≤ 0,20 · 0,10 · 0,05. Was frei bleibt, kauft im weichen Übergang: ein Drittel nach einem Viertel des Wegs vom Tief zum alten Rekord, die Hälfte des dann freien nach der Hälfte des Wegs, der Rest bei q > 0,50. Braucht **keine** Kapitulation | E-317, E-318, E-319 |
+| **Topf 2 Cashreserve, rund 20 %** | nur nach einer **echten Kapitulation**: ein Drittel dort, je ein Drittel an den nächsten zwei von: zweites Tief · ein Viertel · die Hälfte des Wegs. Ohne echte Kapitulation bleibt sie unangetastet, auch im neuen Bullenmarkt | E-318, E-319 |
+| **Echte Kapitulation** (Bodenregel Fassung 2) | Tagessturz von mindestens 3 üblichen Schwankungen, am Vortag schon q ≤ 0,20, **und** hohes Volumen. Was „hoch“ heißt, misst P3; vorläufig 90. Perzentil nach Scheideweg §27.14 | E-229, E-230, E-317 |
+| **Marken schrumpfen mit** | Rückgänge von BTC werden kleiner; deshalb Marken als Anteil des Wegs zum alten Rekord (logarithmisch), nie „100 % über dem Tief“ | E-317 |
+| **Pause des Sparplans** | Maß q, Schwelle ist Messung; bis zur Freigabe still, nur Statusseite. Gesammelte Pause-Raten bleiben im eigenen Asset | E-243, E-272, E-274 |
+| **Teilverkauf** | K1 (BTC) und K2 (ETH, SOL), je ein Zehntel, mit Vorbehalt; Erlös ist Entnahme, Wiedereinstieg offen | E-232, E-237, E-270 |
+| **Mails** | eigene Mail für **jeden Kaufschritt** beider Töpfe, eine Mail für BTC, ETH und SOL gemeinsam, höchstens eine am Tag, Kennung [HANDLUNG], ohne Betrag, mit Vorbehalt; nach der Nachzeichnung 3 bis 6 je Tiefphase | E-323 |
+| **Beträge** | das System nennt Anteile, nie Euro; Zusatzgeld zuerst BTC, dann ETH; kaufen und verkaufen tust du | E-233, E-239 |
+| **Stufe** | Ziel „Signal (Ereignis)“, heute Bewertung mit Vorbehalt | E-242, E-244 |
+
+Die Reserve in drei Runden 20/30/50 % der alten Kette (AZ-4 Baustein 3, 12.07.2026) ist für das Zielregelwerk abgelöst. Das Reserve-Minimum RM-4 ist Sicherheitsgeld und **nicht** Teil von Topf 2.
+
+### Stand 19.12.2026 — Aktien, ETF, Metalle und Rohstoffe (Block E, E-320) — Zielregelwerk, Umsetzung erst, wenn Krypto trägt
+
+| Was | Gilt | Entscheidung |
+|---|---|---|
+| **Klassen** | Aktien · Themen-ETF · Gold/Silber · Kupfer/Erdgas, jede mit eigenem Maß; nie über Klassen hinweg ordnen | E-222, E-320 |
+| **Absicherung** | inverse ETF sind keine eigene Strategie, sondern Teil von „Risiko quer“; gemessen am Gesamtbestand, nur für Tage bis wenige Wochen | E-320 |
+| **Frage und Horizont** | **wann** handeln, nicht welcher Wert; rund ein Monat, länger nur Information | E-320 |
+| **Stufe** | Ziel Signal, heute Information; Führung vorhandener Werte vor Einstieg | E-320 |
+| **Zugelassen** | nur steuereinfache Werte aus dem Wertpapierbereich von Bitpanda; keine Bitpanda Metals, keine Wertpapiere mit hinterlegtem Metall (Lesart) | E-321 |
+| **Zweck** | **Ertrag** bei den eher sicheren Werten; ein Signal (Stufe 2 und 3) muss besser sein als Halten derselben Klasse | E-321 |
+| **Sparplan** | nur breiter Aktien-ETF, besser 15 bis 20 Jahre; läuft durch, keine Raten-Mail, keine Pause | E-321 |
+| **Stabile Grundlage** | ein breiter Aktien-ETF auf die ganze Welt; wird gehalten, kein Signal, Anzeige von Stand und Lage; Produkt und Rate legt der Nutzer fest; Aufnahme in P3 | E-322 |
+| **Risikostufen** | 0 ruhig (Geldmarkt, kurze Anleihen) · 1 Grundlage (breite Aktien; Gold als Ergänzung) · 2 erhöht · 3 hoch (Minen, Themen, Einzelaktien) · 4 sehr hoch (BTC, ETH, BNB, XRP) · 5 extrem (SOL, übrige Altcoins) · nicht zum Halten (Erdgas, inverse ETF, Hebel). Einordnung, kein Signal, keine Schwelle | Voranalyse E §6.2 |
+| **Daten** | Betrieb Bitpanda; Messen mit freien Reihen; Yahoo nie Grundlage einer Freischaltung | E-211, E-282, E-320 |
+
+Die alte Multi-Asset-Kette (§16) ruht und ist dafür keine Vorgabe (E-67).
+
+### Stand 19.12.2026 — Rolle der KI im Zielregelwerk (IK, E-303 bis E-315) — entschieden in P2, gebaut und gemessen in P3
+
+| Was | Gilt | Entscheidung |
+|---|---|---|
+| **Maßstab** | jede KI-Funktion muss bei der Bewertung und der Wahrscheinlichkeit für Kauf, Halten oder Verkauf helfen | E-314 |
+| **Nutzen** | KI nur mit nachgewiesenem Nutzen gegen die Fassung ohne KI; das System läuft auch ohne sie | E-313 |
+| **Umfang** | Texte, Einwand und eigenes Urteil werden **getestet**; ein Urteil wird erst bei Nachweis gezeigt und **löst nie aus** | E-315, E-289 |
+| **Standardfragen** | das System beantwortet feste Fragen selbständig, je Strategie, Handlung und Betragshöhe; kein Punkt spricht für sich allein dafür oder dagegen, und das Risiko, nicht investiert zu sein, zählt mit | E-315 |
+| **Anzeige** | ganze Sätze nach festen Regeln, die Zahl klein darunter | E-311 |
+| **Erste Messung** | Stichprobe zu Zinsterminen und Makrofragen als erste KI-Messung in P3 | E-309, E-310 |
 
 ### Stand 16.10.2026 — Flughöhe: was welche Ebene darf
 

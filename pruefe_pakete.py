@@ -33211,12 +33211,19 @@ def paket_regel0_betrieb() -> None:
                       "('BBB','2026-10-05 10:00','2026-10-05 11:00','2026-10-06 11:00',0.04,3,0,'BBB')")
             c.commit(); c.close()
             _j = _dt.datetime(2026, 10, 5, 11, 5, tzinfo=_tz.utc)
-            _w = dict(G.lade(), testwoche_bis="")
+            _w = dict(G.lade(), testwoche_bis="", regel0_mail_aktiv=True)
+            zp = RM.versende(d, lambda b, t: False, _j - _dt.timedelta(minutes=1), dict(_w, regel0_mail_aktiv=False), kurse=lambda: (None, None))
+            c = AB.oeffne(d); _np = c.execute("SELECT COUNT(mail_pausiert_am) FROM signal").fetchone()[0]
+            _pw = RM.versende(d, lambda b, t: True, _j, _w, kurse=lambda: (None, None))      # wieder an: das pausierte geht NICHT nach
+            c.execute("UPDATE signal SET mail_pausiert_am=NULL"); c.commit(); c.close()
             z0 = RM.versende(d, lambda b, t: False, _j, _w, kurse=lambda: (None, None))
             post = []
             z1 = RM.versende(d, lambda b, t: post.append(b) or True, _j, _w, kurse=lambda: (None, None))
             z2 = RM.versende(d, lambda b, t: post.append(b) or True, _j, _w, kurse=lambda: (None, None))
             z3 = RM.versende(d, lambda b, t: post.append(b) or True, _j + _dt.timedelta(hours=25), _w, kurse=lambda: (None, None))
+        pruefe(P, "⚠️ E-328: Einstiegsmails aus -> keine Mail, Vermerk nur bei Schalter an, nach dem Einschalten nicht nachgemailt; Datei AUS, Vorgabe AUS",
+               zp.get("pausiert") == 1 and zp["signal"] == zp["fehlgeschlagen"] == 0 and _np == 1 and _pw["signal"] == 0
+               and G.VORGABE["regel0_mail_aktiv"] is False and G.lade()["regel0_mail_aktiv"] is False, "%s %s %s" % (zp, _np, _pw))
         pruefe(P, "REGEL0-Mails: nur Schalter an; gescheiterter Versand wiederholt; kein Doppel; Erinnerung nach 24 h",
                z0["fehlgeschlagen"] == 1 and z1["signal"] == 1 and z2 == dict(signal=0, korrektur=0, erinnerung=0, fehlgeschlagen=0, gesperrt=0, entfallen=0, verpasst=0)
                and z3["erinnerung"] == 1 and len(post) == 2 and "AAA" in post[0], "%s %s %s %s" % (z0, z1, z2, z3))
@@ -33346,10 +33353,10 @@ def paket_regel0_betrieb() -> None:
 
             def _kaputt(r):
                 raise RuntimeError("Probe")
-            z = RM.versende(d, lambda b_, t_, bi=None: post.append((b_, t_, bi)) or True, _j, G.lade(), kurse=lambda: (None, None),
+            z = RM.versende(d, lambda b_, t_, bi=None: post.append((b_, t_, bi)) or True, _j, dict(G.lade(), regel0_mail_aktiv=True), kurse=lambda: (None, None),
                             bild=lambda r: b"PNG", pruefung=lambda r: ["PRUEFUNG-PROBE"])
             c = AB.oeffne(d); c.execute("UPDATE signal SET mail_signal_am=NULL"); c.commit(); c.close()
-            z2 = RM.versende(d, lambda b_, t_, bi=None: post.append((b_, t_, bi)) or True, _j, G.lade(), kurse=lambda: (None, None),
+            z2 = RM.versende(d, lambda b_, t_, bi=None: post.append((b_, t_, bi)) or True, _j, dict(G.lade(), regel0_mail_aktiv=True), kurse=lambda: (None, None),
                              bild=_kaputt, pruefung=_kaputt)
         pruefe(P, "N-f: Signalmail traegt Bild und Pruefblock; scheitern beide, geht sie trotzdem raus (P-8)",
                z["signal"] == 1 and post[0][2] and post[0][2][0]["png"] == b"PNG" and "PRUEFUNG-PROBE" in post[0][1]
@@ -33577,7 +33584,7 @@ def paket_regel0_betrieb() -> None:
             c3.commit(); c3.close()
             _gerechnet, _post = [], []
             _RMs.versende(d3, lambda b_, t_: _post.append(t_) or True, _dts.datetime(2026, 9, 15, 11, 30, tzinfo=_dts.timezone.utc),
-                          None, kurse=lambda: (None, None), pruefung=lambda r: (_gerechnet.append(r["symbol"]), [])[1])
+                          dict(__import__("agent.regel0_groesse", fromlist=["x"]).lade(), regel0_mail_aktiv=True), kurse=lambda: (None, None), pruefung=lambda r: (_gerechnet.append(r["symbol"]), [])[1])
         _z4 = LLM.mail_zeilen({"markt": {"urteil": "stuetzt", "begruendung": "Umfeldtext"}, "trader": {"urteil": "neutral", "begruendung": "t"}},
                               dict(_k, rollen=dict(_k["rollen"], markt=dict(_k["rollen"]["markt"], nur_auskunft=True))))
         pruefe(P, "0.1d: das Umfeld steht als AUSKUNFT ohne Urteilswort (es urteilte ueber 2025/26 zu 85 % gleich); der Entscheider "
@@ -33743,7 +33750,7 @@ def paket_regel0_betrieb() -> None:
 
         def _kaputt45(r):
             raise RuntimeError("Wache")
-        _z45 = _RM45.versende(_d45, lambda *a: True, jetzt=_dt45(2026, 9, 25, 11, 9, tzinfo=_tz45.utc), werte=_G45.lade(),
+        _z45 = _RM45.versende(_d45, lambda *a: True, jetzt=_dt45(2026, 9, 25, 11, 9, tzinfo=_tz45.utc), werte=dict(_G45.lade(), regel0_mail_aktiv=True),
                               kurse=lambda: ({"ETH": 2501.0}, {"ETHUSDT": 2500.0}, {"ETH": 2150.0}), bild=lambda r: b"PNG",
                               senden_html=lambda b_, t_, h_, bi: _post45.append(bi) or True, zusatzbilder=_kaputt45)
         pruefe(P, "⚠️ O45: scheitern die Charts, geht die Signalmail trotzdem - mit dem Signalbild (P-8)",

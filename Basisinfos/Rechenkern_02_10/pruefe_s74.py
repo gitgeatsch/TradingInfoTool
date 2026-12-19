@@ -40,7 +40,7 @@ def U(txt):
     return datetime.strptime(txt, "%Y-%m-%d %H:%M").replace(tzinfo=timezone.utc)
 
 
-W = dict(G.lade(), testwoche_bis="2026-10-10")
+W = dict(G.lade(), testwoche_bis="2026-10-10", regel0_mail_aktiv=True)
 print("A) Mails aus der Ablage")
 d = tempfile.mkdtemp()
 c = AB.oeffne(d)

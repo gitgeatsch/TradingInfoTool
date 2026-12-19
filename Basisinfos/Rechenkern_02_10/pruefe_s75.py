@@ -118,7 +118,7 @@ for sym, bp, paar, fak in (("ZK", "ZKX", "ZKUSDT", 1.0), ("BTC", "BTC", "BTCUSDT
 c.commit(); c.close()
 kurse = lambda: ({"ZKX": 0.0062, "BTC": 84640.0, "CAT": 0.0000301, "ETH": 2677.0}, {"ZKUSDT": 0.0125, "BTCUSDT": 84590.0, "1000CATUSDT": 0.0301})
 post, meld = [], []
-W = dict(G.lade(), testwoche_bis="")
+W = dict(G.lade(), testwoche_bis="", regel0_mail_aktiv=True)
 z = RM.versende(d2, lambda b, t: post.append((b, t)) or True, datetime(2026, 10, 5, 11, 5, tzinfo=timezone.utc), W, kurse=kurse, melden=meld.append)
 an = sorted(b.split()[3] for b, _t in post)
 pruef("Kollision (ZK, +101,6 %) -> keine Mail, eine Meldung; BTC und CAT (Faktor 1000) -> Mail; ETH ohne Binance-Kurs -> Mail *nicht gegengeprueft*",

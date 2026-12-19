@@ -220,7 +220,7 @@ def _post(dd, makro):
     c.commit()
     c.close()
     post = []
-    RM.versende(dd, lambda b, t, *a, **k: post.append(t) or True, jetzt=datetime(2026, 10, 14, 12, 10, tzinfo=timezone.utc),
+    RM.versende(dd, lambda b, t, *a, **k: post.append(t) or True, jetzt=datetime(2026, 10, 14, 12, 10, tzinfo=timezone.utc), werte=dict(__import__("agent.regel0_groesse", fromlist=["lade"]).lade(), regel0_mail_aktiv=True),
                 kurse=lambda: ({"TAO": 1.0}, {"TAOUSDT": 1.0}, {"TAO": 0.9}), makro=makro)
     return [t for t in post if "HEBEL-SIGNAL" in t]
 

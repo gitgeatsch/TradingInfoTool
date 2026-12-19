@@ -162,7 +162,7 @@ def ablage():
 def lauf(**kw):
     d = ablage()
     p = []
-    z = RM.versende(d, lambda *a: p.append(("alt",) + a) or True, jetzt=jetzt, werte=G.lade(),
+    z = RM.versende(d, lambda *a: p.append(("alt",) + a) or True, jetzt=jetzt, werte=dict(G.lade(), regel0_mail_aktiv=True),
                     kurse=lambda: ({"ETH": 2501.0}, {"ETHUSDT": 2500.0}, {"ETH": 2150.0}), bild=lambda r: b"PNG",   # (Bitpanda USD, Binance, Bitpanda EUR)
                     senden_html=lambda b_, t_, h_, bi: p.append(("html", b_, t_, h_, bi)) or True, **kw)
     return z, p

@@ -2038,8 +2038,8 @@ def _regel0_mails() -> None:
                                                            r.get("eur_je_usd"), praefix="regel0"))
         if any(z.values()):
             logger.info("REGEL0-Mails: %d Signal, %d Korrektur, %d Erinnerung, %d Erinnerung entfallen (keine offene Position), "
-                        "%d nicht zugestellt, %d gesperrt (Zuordnung)",
-                        z["signal"], z["korrektur"], z["erinnerung"], z["entfallen"], z["fehlgeschlagen"], z["gesperrt"])
+                        "%d nicht zugestellt, %d gesperrt (Zuordnung), %d Einstiegsmails ausgeschaltet (E-328)",
+                        z["signal"], z["korrektur"], z["erinnerung"], z["entfallen"], z["fehlgeschlagen"], z["gesperrt"], z.get("pausiert", 0))
         if z["fehlgeschlagen"]:
             logger.error("REGEL0-Mails: %d nicht zugestellt - naechster Versuch in einer Stunde", z["fehlgeschlagen"])
     except Exception as exc:                                 # noqa: BLE001

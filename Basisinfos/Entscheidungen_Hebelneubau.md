@@ -2902,6 +2902,7 @@ die Grundsatz-Vorlage (Gesamtübersicht der Wege, Haltepunkt, Wiedervorlage REGE
 *(Liste für **R** ergänzt durch **E-248**: Stufe und Ausgabeort der 24-h- und der 72-h-Erinnerung sowie der Korrekturmail, mit der Signalmail.)*
 *(Liste für **R** ergänzt durch **E-258**: die Bauregel (Reife ab echtem Handelsbeginn) ergibt auf REGEL0 Lauf A ohne Vorsprung — Lesart, Menge bestand; Deckung BTC/SOL in der Stunden-Messbasis erst ab 2023-09.)*
 *(**E-264** (15.12.): REGEL0 bleibt bei R; ein Durchstich mit REGEL0 als Anfang von P3 (ZL2) wurde nicht gewählt.)*
+*(Voranalyse R, 19.12.: marktweite Signaltage folgen auf zwei schwächere Tage, in den letzten Stunden davor steigt der Markt aber schon — die Nutzerbeobachtung aus E-266 ist belegt. „Wann anwenden“ ist rechenbar, aber ohne unverbrauchte Daten nicht zu belegen: zurückgestellt. `Voranalyse_R_REGEL0_19_12.md`.)*
 *(**E-266** (16.12.), Nutzerhaltung für R: *„… das liefert Regel0 aktuell nicht“* — REGEL0 gilt dem Nutzer derzeit nicht als valider Einstieg; bleibt bei R.)*
 *(Nutzerbegründung 16.12. zu **E-266**, für R: *„Meine Meinung hat einen grund, da diese ansclägt wenn der breite markt kurz anestiegen ist, bisher waren diese Einstiege meines erachtens nur blinde Einstiege nach dieser Regel und hätten kaum etwas gebracht.“* — Einordnung: deckt sich mit dem Fakt oben, dass marktweite Signaltage auf breite Rückgänge folgen und REGEL0 nur dort brutto im Plus liegt; ob das mehr ist als die Drift dieser Tage, ist die offene, messbare Spur K-b. Messung erst nach E-216, nicht in P2.)*
 
@@ -3860,6 +3861,7 @@ Nicht gewählt: P2 E-226 unverändert · P3 Pause nur als Information.
 *Nachtrag 09.12.:* Prüfmaßstab — **beantwortet durch E-242**.
 *Nachtrag 09.12.:* Prüfmaßstab der Pause-Raten — **E-243** (W7 F); der Nullpunkt DCA ohne Bedingung ist dort die Freigabe-Schwelle.
 *(Nachtrag 16.12.: Pause-Maß = q, still bis zur Freigabe W7 F (AN3s) — **E-272**.)*
+*(Geändert durch **E-317**, 19.12.: Kaufstufen kaufen jetzt selbst.)*
 
 # E-228 · §27.13 c: Wechselmail des bedingten Sparplans als Hinweis mit Vorbehalt — ausdrückliche Ausnahme von E-223/E-224 (WM1) (07.12.2026)
 
@@ -3886,6 +3888,7 @@ Nicht gewählt: WM2 nur Statusseite und Zusatz.
 *(Inhalt der Wechselmail erweitert um die Bilanz der vergangenen Episoden in Einheiten gegen DCA, zerlegt in Timing und Wartekosten: E-243 — keine neue Ausnahme.)*
 *(Zusatz „einsetzen“ der Wechselmail „Maximum“: dazu die Erinnerung ans Nachfüllen des bereitgehaltenen Geldes, **E-246**.)*
 *(Nachtrag 16.12.: für „aussetzen“/„wieder aufnehmen“ gilt der Hinweis mit Vorbehalt erst nach der Freigabe — Abweichung **E-272**.)*
+*(Geändert durch **E-317**, 19.12.: neue Mail-Anlässe.)*
 
 # E-229 · N Frage 8 b: Bodenbereich Spot Kern — Zone und Sturz entscheiden, Kapitulationsmarken zählen sichtbar mit, Stufen in Dollar und Kanal auf der Statusseite (KM6) (07.12.2026)
 
@@ -3920,6 +3923,7 @@ Nicht gewählt: KM5 (Kanal nur Messkandidat) · KM7 (Kanal ersetzt die Zone). Qu
 *Nachtrag 09.12.:* Prüfmaßstab der Bodenregel — **beantwortet durch E-242**; der Einsatz der Pause-Raten an der Bodenregel wird nach **E-243** gemessen.
 *(Muss/Soll/Kann: **E-245** (MS6) — Kapitulationsmarken samt Mitschreiben, Dollar-Stufen und Kanal sind Muss; Muss heißt vorsehen, nicht sperren und nicht vertrauen. Die Offen-Punkte „Geschichte am NB“ und „robots.txt und Bedingungen (CoinMetrics …)“ sind dort als Vorbedingungen **V2** und **V1** (Coin Metrics) für P3 gefasst; Fear & Greed dort als Quellenangabe (Bauanforderung).)*
 *(Nachtrag 16.12.: weitere Teile nur an weiteren Kapitulationen derselben Episode (D-a) — **E-275**.)*
+*(Geändert durch **E-317**, 19.12.: Umsatz wird Bedingung der echten Kapitulation.)*
 
 # E-230 · Bodenregel E-229 bleibt in Fassung 1 — kein Nachjustieren nach dem Blick auf 2018 (07.12.2026)
 
@@ -3937,6 +3941,7 @@ Nicht gewählt: Fassung 2 jetzt vorlegen.
 **Kein Code geändert. Betrieb unverändert.** Nächster Schritt: offene Punkte aus E-229 (Töpfe, ETH/SOL, Herkunft des Mehr,
 Prüfmaßstab), dann das Füllen der Zellen.
 *(Nachtrag 16.12.: für die Pause-Raten gilt S-b1 — erst ab Bestätigung; ohne Bestätigung bleibt das Geld sidelined, keine Rest-Regel; die 2018-Begründung trägt für sie nicht mehr — **E-273**.)*
+*(Geändert durch **E-317**, 19.12.: Bodenregel Fassung 2 mit Umsatz.)*
 
 # E-231 · N Frage 9 a: Raten, die im Bullenmarkt pausieren, sammeln sich und werden am Boden eingesetzt (A1) (07.12.2026)
 
@@ -4141,6 +4146,8 @@ Frage 12 Prüfmaßstab, die Zellen; Töpfe (Rest von Frage 10) später.
 *(Ziel-Stufe: **E-244** — „Signal (Ereignis)“; Muss/Soll/Kann: **E-245** — Muss.)*
 *(Setzung „neue Episode nach mehr als 30 T außerhalb der Zone“ beim Füllen **ersetzt** durch **E-246** (EP6): neue Episode erst, wenn q dazwischen über 0,50 war; dazu Nachfüll-Erinnerung im Zusatz „einsetzen“.)*
 *(Nachtrag 16.12.: W2 gilt auch für die Pause-Raten — **E-273**.)*
+*(Geändert durch **E-317**, 19.12.: einsetzen schon an den Stufen.)*
+*(Dazu **E-318**, 19.12.: gilt wieder für die Cashreserve, der Stufenkauf läuft daneben.)*
 
 # E-235 · N Frage 10 b: „bereithalten“ als eigene Mail mit Vorbehalt + Statusseite, „einsetzen“ als Zusatz der Wechselmail „Maximum“ + Statusseite (O1) (08.12.2026)
 
@@ -4193,6 +4200,8 @@ Episodenbeginn; Datenstand; Zählung „k von n“ als Lesart; Fakt/Regel 4 ausd
 *(Episodenregel: **E-246** — auf den bekannten Daten 5 Zonen-Episoden statt 8, 0 statt 2 ohne Boden; die Zahlen hier (8 Episoden, ≈ 0,7 je Jahr) galten für die 30-T-Setzung.)*
 *(Nachtrag 16.12.: „einsetzen“ an weiterer Kapitulation als eigene Mail mit Vorbehalt + Statusseite — die hier offen gelassene Erweiterung, **E-276**.)*
 *(Nachtrag 16.12.: „Maximum“ ist ein Ereignis (Einsatz an der Kapitulation), kein Dauerzustand — die Annahme „gilt fort“ entfällt, V34 — **E-277**.)*
+*(Geändert durch **E-317**, 19.12.: „bereithalten“ geht in der ersten Stufe auf.)*
+*(Dazu **E-318**, 19.12.: „bereithalten“ bleibt, jetzt für die Cashreserve.)*
 
 # E-236 · N Frage 11 a: die BTC-Lage steuert alle drei Sparpläne Spot Kern; die Wechselmail zeigt je Asset den eigenen Stand als Fakt (G1+) (08.12.2026)
 
@@ -4787,6 +4796,7 @@ Prüfmaßstab K1/K2) und die Punkte aus §27.20 Teil B (Pause- und Wiederaufnahm
 *(**E-263**: Frage 10 und §27.20 Teil B kommen gebündelt mit der Zeile Spot Alt; „hängt an F“-Teile bleiben bis F offen.)*
 *(Nachtrag 16.12.: Zonen-Episode auch für den Einsatz verwendet (Lesart); Nachfüll-Satz an jeder weiteren Bestätigung — **E-275**.)*
 *(Nachtrag 16.12.: Nachfüll-Satz hat seinen eigenen Anlass in der Mail an weiterer Kapitulation — **E-276**.)*
+*(Geändert durch **E-317**, 19.12.: q > 0,50 auch Auslöser des letzten Teils.)*
 
 # E-247 · N Zellen füllen, Frage 21 a: Ziel-Stufe „Signal“ in allen vier Spalten der Zeile Hebel Long (ZH1) (12.12.2026)
 
@@ -6203,6 +6213,8 @@ Fassungen messen) · S-c (nur q-Stufen).
 **Kein Code geändert. Betrieb unverändert.**
 
 *Gegenprüfung 16.12.:* treu; eingearbeitet: Nachtrag E-230 berichtigt („ohne Bestätigung sidelined“), Staffel je ⅓ als Lesart (V18, Stufen 2/3 → 31 d).
+*(Geändert durch **E-317**, 19.12.: Staffel statt nur Kapitulation; für Pause-Raten Lesart.)*
+*(Dazu **E-318**, 19.12.: ohne echte Kapitulation „sidelined“ gilt wieder, für die Cashreserve.)*
 
 # E-274 · Paket Spot Kern, 31 c: gesammelte Pause-Raten gehen ins eigene Asset zurück (T-a) (16.12.2026)
 
@@ -6286,6 +6298,8 @@ ersten) · D-m (zwei Fassungen messen).
 *(**E-283** (16.12.): „ob die Lage es zulässt“ wird über **Ereignisse** der Lage beantwortet; der Dauerzustand bleibt Information plus Bewertung.)*
 
 *(Klarstellung zu **E-283**: Spot Kern — Zone/Kapitulation (E-229) und Pause an q (E-272) bleiben wie entschieden; q ist die Lage des Assets selbst (E-64), kein Dauerzustand im Sinn von F-B (eigener Maßstab E-242).)*
+*(Geändert durch **E-317**, 19.12.: Hälfte des freien Gelds statt je ⅓, dazu Stufen und Übergang.)*
+*(Dazu **E-318**, 19.12.: Reserve in drei Teilen, auch ohne weitere Kapitulation.)*
 
 # E-276 · Paket Spot Kern, 31 e: „einsetzen“ an einer weiteren Kapitulation als eigene Mail mit Vorbehalt + Statusseite (E1) — Paket Spot Kern geschlossen (16.12.2026)
 
@@ -6318,6 +6332,7 @@ danach geschlossen“*) → **V16:** jetzt entsteht `Basisinfos/Leistungsliste.m
 **Kein Code geändert. Betrieb unverändert.**
 
 *Gegenprüfung 16.12.:* treu; eingearbeitet: „N geschlossen“ auf „außer den F-Vermerken“ (E-263) eingegrenzt, Nachtrag E-223 als Erweiterung, Voranalyse-Stellen „neue/vierte Ausnahme“ berichtigt.
+*(Geändert durch **E-317**, 19.12.: neue Mail-Anlässe.)*
 
 # E-277 · N taxativ abgeschlossen: Makrolage regional und global (Nutzervorgabe, ändert E-220); Restlücken als Vorgaben V29–V40 finalisiert (16.12.2026)
 
@@ -6476,6 +6491,7 @@ Den Verlauf ab 01.12. kennen wir (M §4.5); er ist nicht Grundlage.
 ---
 
 *(**E-283/E-286** (16./17.12.): Regelwahl nur über Ereignisse (z. B. Phasenwechsel); Makro-Bestätigung (F5) als Folge erledigt; eigene Mail → F8.)*
+*(Geändert durch **E-317**, 19.12.: Kaufmarken eigens; E-278 bleibt Beschreibung.)*
 
 # E-279 · M Schritt 4: Schock/Krise und Liquiditätsflut je Region und global — Vorgaben (16.12.2026)
 
@@ -7614,3 +7630,544 @@ Scheitert die Chrome-Remote-Desktop-Probe in K-OB13-1, lege ich S2-c/S2-d als **
 **Damit ist OB13 abgeschlossen** (E-300–E-302) und **alle in O vorzulegenden Entscheidungen sind getroffen** (E-291–E-302). Beim Bau vorgemerkt:
 FCM-Klingel des Wächters (E-300 Nr. 5); bedingt: Folgefrage aus K-O-1 (Bindung der Statusseite, nächstes NB-Bündel oder P3), S2-c/S2-d nur bei
 gescheiterter Probe. Offen bleiben die Fakten K-O-1 und K-OB13-1 (fällig 08.01.2027). Am Betrieb ändert sich jetzt nichts. Nächster Block: IK (E-290).
+
+---
+
+# E-303 · IK: Alle drei LLM-Messungen in den Messplan P3 (IK-1 = M-a) (18.12.2026)
+
+**Nutzer 18.12.:** *„M-a alle drei, denke hier ist luft nach oben hast du eigentlich alle relevanten Indikatoren für das dashboard und die
+Abhängigkeiten identifiziert?“* Vorlage: `Voranalyse_IK_Intelligente_Komponente_18_12.md` §4.1 (Fassung 2, gegen- und nachgeprüft).
+
+**Entschieden:** In den Messplan P3 kommen **L1 Notenbank-Ton** (Klassifikation; Vorlauf vor Wendepunkten nur Hinweis, solange nicht auflösbar),
+**L2 Ereignisindex** samt Risiko-Wächter (A2) und Kumulations-Erkennung (Zielzelle K-1), beide Ränder, und **L3 Ensemble-Wahrscheinlichkeiten für
+Ereignisfragen** — L3 nur, wenn IK-2 die Lesart bestätigt.
+
+**Fachlich dazu (§4.1):** L4 Treue und L5 Stabilität laufen für jede Stufe-C-Rolle mit; L6 nur, wenn billig. Die **Reihenfolge** reiht K nach
+Ziel-Lücken (E-264). Beim P3-Start bekommt jede Messung die volle Machbarkeitszeile (E-265); was nicht auflösbar ist, wird „ungemessen — nicht
+auflösbar bis …“, nicht verworfen. Prompts und Kodierung werden vor der Messung committet (E-200 A). Keine Messung in P2 (E-216).
+
+**Nutzer-Hinweis „Luft nach oben“ + Frage nach allen relevanten Indikatoren und Abhängigkeiten:** wird als eigener Prüfschritt behandelt
+(Lückenanalyse Dashboard-Indikatoren und Abhängigkeiten gegen eine Referenzmenge, Voranalyse IK §8).
+
+**Offen in IK:** IK-2 (Ensemble-Wahrscheinlichkeit, Lesart), IK-3 (Gemini bei unklarer Lage), IK-4 (Dialog in der App).
+
+---
+
+# E-304 · IK-5 = Z-a: Zusammenhangs-Analyst mit Prüfpflicht; Nutzervorgabe Indikator-Auswahl je Horizont (18.12.2026)
+
+**Nutzer 18.12.:** *„ja Z-a - wichtig ist jedenfalls es müssen relevante Indikatoren wie Geldmenge und Ausweitung mit den anderen Faktoren
+korrellieren oder nicht, BTC und Krypto hängen aktuell jedenfalls stark an der verfügbaren Geldmenge und dem Umfeld. Wenn wir das nicht schaffen ist
+auch das Dashboard mit Bewertung nicht umsetzbar - hier rede ich noch nicht von kauf oder verkaufssignalen. Wie bereits angemerkt sollen die
+Indikatoren und Bewertung (Regeln und LLM?) die möglichkeit bieten den aktuellen, kurzfristigen, mittelfristigen und längeren Zeitraum in die
+"Zukunft"(Wahrscheinlichkeit) zu sehen. Bei größeren Änderungen müssen diese angepasst werden. Du musst aus tausenden von Indikatoren etc. jene finden
+die wir benötigen diese in Abhängigkeit bringen (fachlich) und ob wir diese kostenfrei und rechtlich unproblematisch nutzen können. Wo stehen wir hier
+- was sagt der Experte?“* Vorlage: `Voranalyse_IK_Intelligente_Komponente_18_12.md` §8.5.
+
+**Entschieden (IK-5 = Z-a):** Bei jedem vom Bruch-Wächter gemessenen Bruch nennt ein Zusammenhangs-Analyst (LLM) 2–4 Ursachen-Hypothesen mit Quelle
+je Aussage, dafür und dagegen, Kennung „Einordnung (ungeprüft)“; je Hypothese ein Folgeereignis aus **vorab festgelegten Ereignisklassen**, mit
+Zeitstempel festgeschrieben. Der Messplan P3 aus E-303 wird um **P3-L7** (Treffer der Hypothesen, vorwärts ab P3-Start, Block = Episode) erweitert;
+Maß Trefferquote gegen Basisrate oder Brier je nach IK-2. Keine Wahrscheinlichkeit gezeigt, bevor P3-L7 trägt (E-187). Nachtrag zu N/O (neue
+Leistung). Erwartung: Urteil nach etwa 2–4 Jahren.
+
+**Nutzervorgabe (bindend, als Auftrag):**
+1. Die relevanten Indikatoren — ausdrücklich Geldmenge/Liquidität und ihre Ausweitung — sind **im Zusammenhang** mit den übrigen Faktoren zu prüfen
+   (korrelieren sie oder nicht), nicht einzeln.
+2. Ohne das ist das **Dashboard mit Bewertung** nicht umsetzbar — unabhängig von Kauf-/Verkaufssignalen.
+3. Indikatoren und Bewertung (Regeln und ggf. LLM) sollen je **Horizont aktuell / kurz / mittel / lang** eine Aussage in die Zukunft als
+   **Wahrscheinlichkeit** ermöglichen; bei größeren Änderungen werden sie **angepasst**.
+4. Aus der Gesamtmenge sind die **benötigten** Indikatoren zu finden, **fachlich in Abhängigkeit** zu bringen und auf **kostenfreie und rechtlich
+   unproblematische** Nutzung zu prüfen.
+
+**Folge:** Auftrag für einen eigenen Arbeitsschritt (Indikator-Architektur), siehe Arbeitsstand 18.12.; Reihenfolge zur Abstimmung.
+
+---
+
+# E-305 · Indikator-Architektur vor IK-2 (18.12.2026)
+
+**Nutzer 18.12.:** *„ja IK-2 - denke es macht sinn hier vorher Klarheit zu schaffen“* — auf die Frage, ob der Arbeitsschritt Indikator-Architektur
+jetzt (vor IK-2, Empfehlung) oder nach IK-2 bis IK-4 beginnt. Gelesen als: **jetzt, vor IK-2** — erst Klarheit über die Indikatoren, dann die
+Wahrscheinlichkeitsfrage IK-2 (Lesart im Chat genannt, widersprechbar).
+
+**Entschieden:** Der Arbeitsschritt Indikator-Architektur (Auftrag E-304) läuft jetzt, noch in P2, ohne Messung (E-216): Auswahlkriterien,
+Abhängigkeitskarte je Horizont mit globaler Liquidität im Zentrum, Rechtsprüfung je Reihe, Machbarkeit je Horizont (Vorzählung), Ergebnis in den
+Messplan P3. IK-2 bis IK-4 folgen danach.
+
+---
+
+# E-306 · Episoden-Atlas jetzt, Aussagekraft statt 100-%-Beweis für das Dashboard (18.12.2026)
+
+**Nutzer 18.12. (während der Indikator-Architektur):** *„Wenn du den Zusammenhang mit der Geldmenge nicht nachweisen kannst dann gehe die gesamten
+Indikatoren in der Historie von btc und Aktien, ETF zurück und messe die Nachweise wann ein Bärenmarkt / Bullenmarkt eingetreten ist und warum
+aktuell haben wir eine ähnliche Situation wie 2018. Du versuchst immer alles auf 100 Prozent zu messen das ist aufgrund der Komplexität nicht
+sinnvoll. Gewisse Regeln und Kalkulationen sollte jedenfalls eine Aussagekraft haben. Wenn wir 1+1 =2 bei der Messung suchen wird das nichts.“*
+
+**Entschieden (Nutzervorgabe):**
+1. **Episoden-Atlas jetzt** als **Beschreibung** (wie E-135 T3, M §9 — keine Messung im Sinn der Messnorm, daher mit E-216 verträglich): alle
+   BTC-Phasen (E-278) und Nasdaq-Bärenmärkte (−20 %), je Rekord/Bärbeginn/Tief/Erholung der Stand aller Ebenen E1–E7, dazu der Vergleich heute
+   gegen die früheren Zyklen (insbesondere 2018). Werkzeug `Rechenkern_02_10/p86_episoden_atlas.py`, Ausgabe `data/_ia/`.
+2. **Für das Dashboard gilt Aussagekraft, nicht Beweis:** Aussagen werden nach **Stufen der Aussagekraft** ausgewiesen (Voranalyse IA §10.1) — die
+   Messnorm bleibt der Maßstab für **Auslösung** (Signale, Hebel), nicht für die **Einordnung**.
+
+**Grenze (fachlich, unverändert):** Ein Muster aus 3–4 Zyklen ist Information mit Fallzahl und Gegenfällen, keine Wahrscheinlichkeit (Messnorm
+< 20 Blöcke); der Takt (Halving, Zyklusdauer) ist nie Signalgeber (Regel 1).
+
+---
+
+# E-307 · IA-R1 = R-a: FRED wird über Urquellen abgelöst, keine Anfrage an die Fed (18.12.2026)
+
+**Nutzer 18.12.:** *„urquellen ja - eine Anfrage an die FED ist überschießend und finde ich sinnbefreit. Unabhängig davon wird das Projekt mühsamer
+und schwieriger, gibt es noch freie und offene Quellen als Alternative. Wenn wir die wichtigsten Daten zur Abdeckung der Märkte nicht kostenfrei ohne
+Aufwand erhalten brauchen wir nicht weitermachen. Gilt analog für Binance.“*
+
+**Entschieden:** IA-R1 = **R-a** (Voranalyse IA §7.2): Urquellen laut Quellenkarte §6.4, **keine** Anfrage an die St. Louis Fed; jeder Abruf mit
+Abrufdatum. **Nutzervorgabe (Abbruchkriterium):** Die wichtigsten Daten zur Abdeckung der Märkte müssen **kostenfrei und ohne nennenswerten
+Aufwand** erreichbar sein — sonst wird das Projekt nicht fortgesetzt; gilt ebenso für Binance. Daraus folgt der Arbeitsschritt **Abdeckungsurteil
+je Kernbedarf** (freie/offene Alternativen, Krypto-Daten samt Binance, Rechtslage EU/AT) vor IK-2.
+
+---
+
+# E-308 · Abdeckung reicht — das Projekt wird fortgesetzt (18.12.2026)
+
+**Vorlage:** Abdeckungsurteil IA §6.5/§6.6 (Makro sauber und kostenfrei; Krypto über Binance mit den ausdrücklich angebotenen Schnittstellen, Bybit
+als Zweitquelle und Ausfallplan; einmaliger Umbau der Abrufe in P3; offene Lücken Umlaufmenge breit, Bitpanda-Bedingungen/Historie, tägliche
+Indexstände/VIX, KI-Klausel je Quelle). **Nutzer 18.12.:** *„Ja, weitermachen“* — das Abbruchkriterium aus E-307 ist nicht erfüllt.
+
+**Folgen:** Weiter in P2 mit IK-2; die Befunde im Betrieb (EZB-Kennung, `/bapi`-Ankündigungen, CoinGecko-Speichern, yfinance ohne Schalter) ins
+nächste NB-Bündel; die offenen Lücken als K-Punkte vor P3.
+
+---
+
+# E-309 · IK-2: W-a verworfen — Stichprobenmessung (rückblickend), sonst W-b (18.12.2026)
+
+Nutzer 18.12.: *„nein W a ist keine option wenn wir so lange keinen nutzen haben. Wenn dann sollten wir eine Stichprobenmessung machen wenn dies
+technisch und zeitlich möglich ist. Sonst wäre eher W b eine Option.“* · Anlass: IK §4.2.1 (W-a/W-b/W-c).
+
+**Entschieden:** IK-2 = **Ja, mit Stichprobenmessung** statt Warten. **Machbarkeit fachlich festgestellt** (IK §4.2.2 Fassung 2, gegengeprüft):
+rückblickend Okt. 2025 – Nov. 2026 (nach dem Wissensstand von gpt-oss-120b + qwen auf Groq, vor der Siegelzeit), alle Zinstermine Fed/EZB/BoE/BoJ +
+Makrofragen fester Form je Region (~120–150 Fragen); **entscheidbar nur mit den Makrofragen** (Termine allein 11–18 Blöcke = kein Befund);
+Lagebild aus OECD/Eurostat/ONS (FRED/ALFRED fallen weg); geprüft nur „LLM + Lagebild“ ohne Nachrichten; Katalog und Prompt vorab festgeschrieben
+(E-63); Stichtag = Vortag (Block 15 T); Termine allein = Stufe B (E-306); Bau ~1 Woche + Lauf ~4–10 Tage. **Folgen:** trägt → Anzeige Stufe A/B; trägt nicht → keine LLM-Zahl aus diesem Aufbau; kein Befund → Vorlage
+vor dem Lauf. **Offen:** Zeitpunkt (E-216; E-200 Grenze A verlangt dein eigenes Ja).
+
+---
+
+# E-310 · IK-2: Zeitpunkt der Stichprobe — erste Messung in P3 (18.12.2026)
+
+Nutzer 18.12.: *„Erste Messung in P3“* · Anlass: offener Punkt aus E-309 (IK §4.2.2), Optionen „Erste Messung in P3“ (Empfehlung) / „Jetzt in P2“.
+
+**Entschieden:** Die IK-2-Stichprobe läuft **in P3, nicht in P2**. **Stelle in P3** (Gegenprüfung): W-XI bleibt nach E-216/E-264 „erste Messung nach dem Grundsatz“, die Reihenfolge legt **K** fest (E-264, höchstens zwei Vorhaben gleichzeitig) — Vorschlag an K: die Stichprobe **vorrangig, neben W-XI** als eines der zwei Vorhaben (kleiner Bau, Ergebnis entscheidet P3-L3). **E-216 bleibt unberührt** (keine Messung in P2), die P2-Frist
+**08.01.2027 hält**; E, R, K/H folgen in P2 wie geplant. Die Lagebild-Quellen (OECD/Eurostat/ONS, Termine EZB/BoE/BoJ) werden **in P3 einmal**
+gebaut, nicht in P2 vorgezogen. **Folgen:** Ergebnis frühestens etwa Ende Jänner, **realistisch Februar 2027** — P3 beginnt mit dem Grundsatzentscheid (E-206, E-198), davor kommen Vorprüfungen, Quellenbedingungen (e-Stat, robots je Notenbank), Festschreibung und Selbsttest; dann Bau ~1 Woche + Lauf 4–10 Tage; bis dahin
+zeigt das Dashboard für Ereignisfragen **keine LLM-Zahl** (nur Grundquote/Rückblick, Stufe B). **Vor dem Bau:** Vorprüfungen (Positivkontrolle der Modellhorizonte auf Zins-/Makrofragen, qwen-Verfügbarkeit und -Topf, Stand Mistral) —
+sie bestimmen Prüffenster und Katalog. **Vor dem Lauf** vorzulegen und festzuschreiben: Fragenkatalog, Prompt, Lagebild, Stichtag (Vortag), die
+Folge bei „kein Befund“ (W-b oder Grundquote). **E-200 Grenze A:** dein Ja zur Stichprobe liegt mit E-309/E-310 vor; die Festschreibung vor dem
+Lauf ist die letzte Freigabe — **außer** die Vorprüfungen verkürzen das Fenster unter 20 Blöcke (dann neue Vorlage, E-265) oder Lagebild-Abrufe
+berühren die Prüfzeit ab 01.12.2026 (dann Werte kappen bzw. Datenmarke mit eigenem Ja, E-200).
+
+---
+
+# E-311 · Marktanzeige: Markterwartung vor Zinsterminen als Satz, Zahl klein darunter (18.12.2026)
+
+Nutzer 18.12.: *„die Auskunft soll ja für mich als Grundlage Dienen und möglichst anschaulich sein … kannst du das nicht besser textuell
+formulieren?“*, danach auf den Textvorschlag: *„Ja, als Satz“* · Anlass: IK §4.2.3 (Nachtrag N/O), Formen P-a/P-b/P-c.
+
+**Entschieden:** Die eingepreiste Zinserwartung je Notenbank erscheint in Kachel 6 „Termine“ als **ganzer Satz**, die **Zahl klein darunter**
+(eingepreiste Änderung in Prozentpunkten, „grobe Schätzung“, Stand = Handelstag). P-a/P-b/P-c (reine Zahlenformen) entfallen.
+Mit vorgelegt, nicht gewählt: nur der Satz ohne Zahl (knapp und deutlich sähen gleich aus).
+
+**Fachlich vorgegeben:** Sätze nach **festen Regeln aus der Zahl**, nicht durch ein LLM; Abstufungen (keine Änderung erwartet · unentschieden ·
+überwiegend · fest · mehr als ein Schritt) mit Richtung, eigene Satzform für Summen („bis Juni“), Grenzen **vor dem Bau** begründet festgeschrieben; zu grob → der Satz sagt das. Der Satz beschreibt die Erwartung des
+Marktes: **Fakt** (keine Stufe nach E-306), Kennung „marktimpliziert, enthält Prämien“, keine Prognose des Systems, nie Auslöser, keine
+Wertungsfarbe; ersetzt nicht die Bewertung je Termin (E-286). EZB nur „bis <Monat>“, nie je Sitzung; BoJ erst nach geprüften
+Quellenbedingungen. Dass vor allem die **Überraschung** bewegt, ist für Aktien Literatur (M §8), für Krypto **nicht gemessen** (Kandidat M-a, K).
+Rechenweg, Quellen, Datenstand, Grenzen je Notenbank: IK §4.2.3. Bau in P3.
+
+**Nachtrag zu E-309/E-310 (18.12.):** Groq schließt wie Gemini „consumer use“ aus; die Modelle der Stichprobe (gpt-oss-120b, qwen über Groq) stehen
+damit unter Vorbehalt von IK-3. Der Wissenshorizont von gpt-oss-120b ist nur Anbieterangabe (30.06.2024), nicht gemessen. Mistral entfällt.
+
+---
+
+# E-312 · IK-3 = K-a: KI-Dienste mit unklaren Bedingungen (Gemini, Groq) ganz meiden (18.12.2026)
+
+Nutzer 18.12.: *„Ganz meiden“* · Anlass: IK §4.3 Fassung 2 (K-a ganz meiden / K-b nur für Messungen / K-c auch im Betrieb).
+
+⛔ **Nicht in Kraft getreten, ersetzt durch E-313 (19.12.).** Verlauf: **Angehalten (Nutzer 18.12.):** *„kurzer stop warum gemini meiden und was ist die Alternative ?“* — gilt erst nach erneuter Bestätigung. Danach: *„bevor wir eine Entscheidung treffen zu gemini - welche die bisher beste Variante war. Open Router
+haben wir bereits mit anderen Alternativen geprüft und dokumentiert - wenn du eine bessere Lösung als Gemini findest können wir gerne wechseln.“*
+→ Bis zur Entscheidung gilt weiter **E-202**; der Vergleich steht in IK §4.3.1. Alles unten ist die **angehaltene** Fassung.
+
+**Entschieden:** Das neue System **und** neue Messungen nutzen keine KI-Dienste mit unklaren Bedingungen. Betroffen: **Gemini**, **Groq** (beide
+*„not for consumer use“*) und, solange unklar, **Z.ai** (Klausel 05.12.2026). Zulässige Wege: **lokal am Desktop** (RTX 3090, offene Modelle unter
+Apache 2.0), **OpenRouter** (Gratismodelle, 1.000 Anfragen/Tag), **Cloudflare Workers AI** erst nach gelesenem Hauptvertrag.
+
+**Ersetzt:** E-202, Punkt *„Desktop-Messungen (Gemini Schlüssel 2, Groq) bleiben wie bisher“*. Vorhandene Messergebnisse behalten ihre Gültigkeit
+(R-R11); nicht mehr zulässig sind **neue** Abrufe.
+
+**Folgen:**
+- **IK-2-Stichprobe (E-309/E-310):** nicht über Groq. Kandidaten lokal gpt-oss-20b und qwen3.8-27b (4-Bit), dazu OpenRouter-Gratismodelle bzw.
+  Cloudflare gpt-oss-120b. **Vor dem Bau:** Wissenshorizont je Modell (20b nie gemessen), Lesegüte gegen die Handeinordnung, danach Prüffenster und
+  Blöcke neu zählen; unter 20 Blöcken neue Vorlage (E-265).
+- **YouTube (E-201):** der Weg über Gemini bleibt gesperrt; er braucht eine eigene Ausnahme des Nutzers.
+- **Betrieb:** unverändert, das NB ruft seit E-202 kein LLM auf. Die Schlüssel in `.env` fasst Claude nicht an; Code-Anbindungen werden in P3 nach
+  Rücksprache entfernt (Umbau-Regel).
+- Vorgaben IK §4.3 Nr. 1–5 gelten (Modellwahl durch Messung, gleiches Modell in Messung und Betrieb, keine Bestände an Dienste, funktionsfähig ohne LLM).
+- Downloads (~32 GB, Ablage D:) und Programme erst in P3 mit eigenem Ja.
+
+---
+
+# E-313 · IK-3 = G-a: Gemini bleibt, bis etwas Besseres gemessen ist; LLM nur mit nachgewiesenem Nutzen; kein LLM auf Notebook oder PC (19.12.2026)
+
+Nutzer 19.12.: *„Gemini bis wir etwas besseres messen bzw. wenn wir kein LLM nutzen wenn kein Nutzen gegeben ist. Am Notebook kann kein LLM laufen. Der PC
+bleibt nur Entwicklung.“* · Anlass: Vergleich IK §4.3.1 (G-a / G-b). **Ersetzt E-312** (war angehalten, nie in Kraft).
+
+**Entschieden:**
+1. **Gemini bleibt** das geplante Modell (heute 3.5-flash-lite). Gewechselt wird nur bei **gemessen Besserem**; gleich gut
+   genügt als **Reserve**. Für das Lesen von Meldungen gelten dieselben 60 + 110 Titel; andere Aufgaben brauchen ihre eigene Messung (IK §4.3 Nr. 1).
+2. **LLM nur mit Nutzen:** Ist kein Nutzen gegeben, wird kein LLM eingesetzt; es bleibt bei der Fassung ohne LLM.
+3. **Kein LLM läuft auf eigenen Geräten im Betrieb.** Das Notebook ist zu schwach, der PC ist nur Entwicklung.
+
+**Meine Lesart (widersprechbar):** „Am Notebook kann kein LLM laufen“ meint das Modell selbst. Das Notebook darf einen Dienst wie Gemini über das Netz
+fragen — sonst wäre Gemini im Betrieb gar nicht nutzbar. „Nutzen“ lese ich als: mehr als dieselbe Anzeige ohne LLM; wie das geprüft wird (unten), ist
+meine Ausgestaltung. Nicht betroffen sind Komponenten **außer** LLM (kleine Klassifikatoren, Lernverfahren, IK §3.2) und das **Ansehen** der App am PC (E-298).
+
+**Folgen (fachlich):**
+- **Lokale Modelle scheiden auch als Herausforderer aus** (gemessen wird nur, was später laufen kann); der Download (~32 GB) entfällt. Herausforderer:
+  OpenRouter-Gratismodelle; Cloudflare erst nach gelesenem Hauptvertrag. Reserve bei einer Sperre wird, wer mindestens gleich gut liest.
+- **Keine Betriebsaufgabe am PC:** IK §4.3 Nr. 2 (Tagestexte und Analyst am Desktop, Übergabedatei) entfällt. Jede Rolle im Betrieb fragt vom Notebook aus
+  oder gibt es nicht; das gilt auch für den Ereignis-Leser, der bisher nur am PC lief.
+- **Nutzenprüfung je Rolle (P3):** gemessene Rollen gegen die Fassung ohne KI (Grundquote, einfache Regel); Erklär-Rollen gegen den festen Satz aus dem
+  Code, an denselben Fällen, ohne dass der Nutzer weiß, welcher Text von wem ist. Umfang und Schwelle stehen vor dem ersten Blick fest.
+  „Stufe C ohne Messung zulässig“ (IK §2, §3) heißt damit: **keine Trefferquote nötig, aber Nutzenprüfung und Treue vor dem Betrieb**.
+- **Zusammenhangs-Analyst (E-304):** Er hat keine Fassung ohne LLM zum Vergleich, und sein Urteil (P3-L7) entsteht erst aus einem Archiv über Jahre. E-304
+  bleibt bestehen; ob er ab P3-Start **still mitschreibt** (ohne Anzeige) oder erst gar nicht anläuft, lege ich beim P3-Start eigens vor.
+- **IK-2-Stichprobe (E-309/E-310):** Was mit Groq gemessen wird, gilt nur für Groq. Für den Betrieb muss Gemini mitgemessen werden; sein Wissen endet erst
+  ~Okt./Nov. 2025. Mit Puffer bleiben rund 11–12 Monate, höchstens 22–24 Blöcke, belegt geschätzt **16–17, also unter 20**. Nach heutiger Schätzung wäre das
+  nach der Messnorm **kein Befund** (Stufe A); möglich bliebe Stufe B (k von n mit Grundquote, E-306). Vor dem Bau neu zählen und **neu vorlegen** (E-265).
+- **E-202 gilt weiter:** Das Notebook ruft bis zur Umstellung in P3 kein LLM auf; Einschalten nur nach Nutzenprüfung, Prüfung der Bedingungen und eigenem Ja.
+  Desktop-Messungen mit Gemini (Schlüssel 2) und Groq bleiben erlaubt (Entwicklung). **YouTube bleibt gesperrt** (E-201).
+- **Restrisiko:** Googles Bedingungen bleiben unklar; bei einer Sperre fehlen KI-Texte, Signale und Schutz laufen weiter.
+
+---
+
+# E-314 · Nutzervorgabe: Die KI soll bei der Bewertung für Kauf und Verkauf unterstützen; Fragefunktion (D-a bis D-c) zurückgezogen (19.12.2026)
+
+Nutzer 19.12.: *„Verstehe deinen Vorschlag für vorbereitete Fragen ohne KI nicht vollständig. Was bringt mir das genau im Betrieb und für meinen Handel? Dein
+Beispiel - Regelxy lief zuletzt um 9 Uhr ist für mich kein Anwendungsfall. Die KI soll mich bei der Bewertung der Daten,Indikatoren und der Wahrscheinlichkeit
+in der Zukunft für Handel, kauf, verkauf unterstützen.“*
+
+**Vorgabe (Nutzer):** Die KI soll bei der **Bewertung** von Daten und Indikatoren und bei der **Wahrscheinlichkeit** für Handel, Kauf und Verkauf
+unterstützen. Bestätigt E-304 Nr. 3 und das übergeordnete Ziel.
+
+**Meine Lesart (widersprechbar):** Das ist der Maßstab für jede KI-Funktion, auch beim Halten eines Bestands. Die Frage „Soll die App Fragen beantworten?“
+ziehe ich deshalb zurück und plane keine Fragefunktion; Auskünfte zum Systemzustand bleiben in Kachel 8.
+
+**Folge:**
+- An ihre Stelle tritt das **Handelsblatt je Asset** (IK §4.4 Fassung 4): Ausblick je Horizont, dafür und dagegen, was die Einschätzung kippen würde, was die
+  KI aus Texten beiträgt.
+- **Offen, beim Nutzer:** wie weit die KI gehen darf (U-a Information liefern und abwägen, die Messung rechnet die Wahrscheinlichkeit · U-b zusätzlich ein
+  eigenes Kauf-/Verkaufsurteil testen · U-c das Urteil sofort zeigen). Das zieht die in E-289 Teil C für P3 vorgemerkte Frage nach der Öffnung von E-187 vor.
+
+---
+
+# E-315 · IK-4 = U-b: volle Nutzung der KI als Test; das System beantwortet Standardfragen selbständig; Antworten je Strategie und Betragshöhe (19.12.2026)
+
+Nutzer 19.12.: *„Vollständige Nutzung testen bzw. Designen - wir können mit zB 10 Standardfragen als Vorgabe starten, eigene Texte und Fragen in der App würde ich
+nicht oder selten nutzen, das System soll vor allem autonom liefern.“* · dazu: *„Wenn sinnvoll lasse auch bereits bekannte und gemessene Informationen einfließen damit
+sparen wir Zeit …“* · und: *„wie bereits angemerkt du kannst nicht 1+1 zusammenzählen z.B. nur ein Beispiel: realisierter Preis btc, kaufen, verkaufen, halten? das kommt auf die Strategie
+an - verkaufen ist zu spät, kaufen ja mittlere Beträge, kaufen hohe Beträge  NEIN - wenn es nicht der boden bzw. Kapitulation ist - es hängt davon ab was man möchte und der Markt darf einem
+nicht uninvestiert davonlaufen.“* · Vorlage: IK §4.4.
+
+**Entschieden:**
+1. **Volle Nutzung wird entworfen und getestet.** Meine Lesart: das ist U-b, also auch die Abwägung und ein eigenes Urteil der KI, gezeigt erst bei Nachweis.
+2. **Das System liefert selbständig** Antworten auf feste Standardfragen („z. B. 10“ ist ein Startwert, keine Grenze).
+3. **Eigene Fragen in der App** würde er *„nicht oder selten“* nutzen. Meine Lesart: nicht im ersten Bau.
+4. **Vorhandene Messungen werden genutzt**, nichts wird doppelt gemessen (IK §4.4.6).
+
+**Nutzervorgabe (Grundsatz, der realisierte Preis ist nur das Beispiel):** Kein Punkt spricht für sich „dafür“ oder „dagegen“. Die Antwort hängt an der **Strategie**, an der **Handlung** und an der
+**Höhe des Betrags**; das Risiko, **nicht investiert zu sein**, zählt mit. *Lesart:* Punkte werden im Blatt nie ungemessen zusammengezählt.
+
+**Folge (fachlich, widersprechbar):**
+- **Öffnet für den Test** E-187 (das LLM urteilt nicht über die Zukunft) sowie IK §2 Nr. 1 und 4, §3.1 Zeile 6 und 9, §4.2.1 Nr. 1. **Nicht geöffnet:** Auslösen (P8, E-289 C), Anzeige des Richtungsurteils ohne Nachweis.
+- Handelsblatt: Antworten je Strategie × Handlung mit Betragshöhe (§4.4.3), zehn Standardfragen (§4.4.4), selbständiger Ablauf (§4.4.5), Test T1 Texte → T2 Einwand und Antwort zur Handlung → T3 Richtung (§4.4.7). Die Antwort zur
+  Handlung kommt aus einer Regeltabelle je Strategie; die KI antwortet still mit, bis sie nachweislich besser ist.
+- E-313 gilt weiter: ohne nachgewiesenen Nutzen tritt die feste Regeltabelle an die Stelle der KI. E-202, E-216, E-200, E-264 und E-265 gelten; in P2 wird nicht gemessen, nichts gebaut.
+- Bestände gehen nie an einen Dienst; gefragt wird für alle beobachteten Werte.
+- **Formprobe** (`p87`, `p87b`, `p87c`, keine Messung; ein Wert, ein Tag): Mit neutralem Ziel sagte Gemini von sich aus „nicht verkaufen“ (10 von 10) und „keinen hohen Betrag“ (8 von 10), beim mittleren
+  Betrag legte es sich nicht fest. Beim Ton der US-Notenbank schwankte gpt-oss, und 7 von 10 seiner Zitate waren nicht wörtlich → der Ton braucht erst die handgeprüfte Menge (L1).
+- Gegenprüfung: 9 Muss behoben (u. a. geleitete Probe, einseitige Zahl zum Warten, Prüfversprechen beim mittleren Betrag).
+
+*(Die offene Frage zum „mittleren Betrag“ ist durch E-316 neu gefasst.)*
+
+---
+
+# E-316 · Nutzervorgabe: Spot Kern kauft langsam in Stufen bis zum Boden; Maßstab sind zwei Risiken — zu früh alles investiert, zu wenig investiert (19.12.2026)
+
+Nutzer 19.12.: *„Wir haben doch die Bereiche bzw. Stufen sollte das dort nicht abgebildet werden mit den mittleren Beträgen? Es geht darum langsam bei Spot bis zum Boden zu kaufen in einem Bereich zu
+kaufen - sicherheit da man den echten Boden selten treffen kann. Risiko verringern für: zu früh alles investiert - kein Geld für tiefere Kurse oder zu wenig investiert Boden war bereits drinnen und
+kurse steigen wieder Übergang Bullenmarkt und man ist auf der Seitenlinie.“* · Anlass: IK §4.4.8 Fassung 1 (MB-a bis MB-c), zurückgezogen.
+
+**Vorgabe (Nutzer):** Spot kauft langsam in einem Bereich bis zum Boden. Zu verringern sind beide Risiken: kein Geld mehr für tiefere Kurse, und an der Seitenlinie stehen, wenn der Markt wieder steigt.
+
+**Meine Lesart (widersprechbar):** Die mittleren Beträge gehören auf die vorhandenen Stufen q ≤ 0,20 / 0,10 / 0,05 (E-229). Das gilt für frisches Geld und, falls es sie nach der Freigabe gibt, für die gesammelten Raten.
+
+**Widerspruch, offen benannt:** E-234 (Zusatzgeld „einsetzen“ erst an der Kapitulation), E-273 (Pause-Raten erst ab der Kapitulation, sonst „sidelined“) und E-275 (weitere Teile nur an weiteren Kapitulationen)
+gelten, bis der Nutzer die Frage unten beantwortet. Die Nachzeichnung (`p87d`, Beschreibung, keine Messung): Mit der heutigen Regel wäre 2018/19 nichts investiert worden.
+
+**Entschieden durch E-317** (Stufen mit weichem Übergang). Vorgelegt war: ST-d Stufen, Kapitulation und Rest in zwei Schritten im Übergang (Empfehlung) · ST-b Stufen und Kapitulation · ST-c wie am 16.12. Danach: Größe der Teile.
+
+*Gegenprüfung 19.12.:* 7 Muss behoben. Das Startdatum der ersten Rechnung blendete den Fehlstart vom Mai 2014 aus; die erste Empfehlung (Rest auf einmal) hätte dort am Tief kein Geld mehr gehabt und ist verworfen.
+
+---
+
+# E-317 · Spot Kern: Stufen mit weichem Übergang; Marken schrumpfen mit den Rückgängen; echte Kapitulation nur mit hohem Volumen (19.12.2026)
+
+Nutzer 19.12.: *„stufen mit weichem übergang - ein Fehler bei dir 100 Prozent gibt es nicht. Die Rückgänge bei btc wurden immer kleiner das ist zu berücksichtigen. Echte Kapitulationen sind durch hohes Volumen
+gekennzeichnet ohne dieses ist es keine echte Kapitulation.“* · Vorlage: IK §4.4.8 Fassung 3 (E-316).
+
+**Entschieden (Nutzer):**
+- Spot Kern kauft in **Stufen** (q ≤ 0,20 / 0,10 / 0,05), an **echten Kapitulationen** und in einem **weichen Übergang**.
+- Die kleiner werdenden Rückgänge von BTC sind zu berücksichtigen.
+- **Ohne hohes Volumen keine echte Kapitulation.**
+
+**Meine Lesart (widersprechbar):** „100 Prozent gibt es nicht“ meint die Marke „100 % über dem Tief“; sie läge heute fast am alten Rekord. Für die zweite mögliche Lesart („nie zu 100 % investiert“) gilt: Das letzte Geld bleibt frei, bis die
+tiefe Zone verlassen ist.
+
+**Fachlich ausgearbeitet (widersprechbar, IK §4.4.8):** Übergang nach einem Viertel und nach der Hälfte des logarithmischen Wegs vom Tief zum alten Rekord, letzter Teil bei q > 0,50 (E-246; nach Blick gesetzt, in P3 zu prüfen). Bodenregel
+**Fassung 2:** Sturz ≤ −3 σ, q des Vortags ≤ 0,20 **und** Umsatz ≥ 90. Perzentil nach §27.14 (dort am 07.12. vorab gesetzt). An jeder echten Kapitulation die Hälfte des noch freien Gelds.
+
+**Geändert:**
+- E-229: „sperrt nichts“ gilt **für den Umsatz** nicht mehr; die Zählung „k von n“ ist ohne ihn neu festzulegen.
+- E-230: Fassung 1 ohne Volumen. Die geforderte Begründung ist die Fachvorgabe des Nutzers, nicht 2018; geprüft werden kann sie nur an neuen Daten.
+- E-234: „einsetzen“ erst an der Kapitulation. E-275 und V18: je ⅓ nur an Kapitulationen.
+- E-273 (Pause-Raten erst ab der Kapitulation, keine Rest-Regel) — *dass die Staffel auch für Pause-Raten gilt, ist meine Lesart.*
+- E-228, E-235, E-276: neue Mail-Anlässe an Stufen und Wegmarken; „bereithalten“ geht in der ersten Stufe auf.
+- E-246: q > 0,50 ist jetzt auch der Auslöser für den letzten Teil.
+- E-278 bleibt als **Beschreibung** der Marktphase („Erholung“ +50 %, „gefestigt“ +100 % vom Tief). Der weiche Übergang beim Kaufen hat eigene Marken. Ob die Beschreibung ebenfalls mitschrumpfen soll, ist fachlich nachzuziehen.
+- E-233 bleibt: Das System nennt Teile, der Betrag bleibt beim Nutzer.
+
+**Folge:** Der 05.06.2026 war nach der vorab gesetzten Grenze keine echte Kapitulation; gegen das letzte Jahr gemessen wäre er eine. Die Definition von „hoch“ ist in P3 vorab festzulegen.
+
+**Grenzen:** Beschreibung an fünf bekannten Phasen, keine Messung (E-63, E-216); 2015 ohne Umsatzdaten, November 2022 gestört. Prüfung in P3 (E-242), womöglich erst in Jahren belegt. Es gibt heute keinen Code dafür; der Betrieb bleibt unverändert.
+
+**Anteil der drei Stufen:** vorgelegt 30 / 50 / 75 %. Nutzer 19.12.: *„Eine Mischvariante von 50 und 70 ausarbeiten“* → 60 %. Aufteilung GM-1/2/3 vorgelegt, überholt durch **E-318** (zwei Töpfe).
+
+*Gegenprüfung 19.12.:* Zahlen reproduziert, 9 Muss zum Text behoben. Nach Nutzerangabe (04.12., rund 41.000 $) ist Bitcoin nach dem Datenende weiter gefallen; nichts wurde daran eingestellt (E-200).
+*(Dazu **E-318**, 19.12.: Geldfluss ersetzt durch zwei Töpfe.)*
+
+---
+
+# E-318 · Spot Kern: zwei getrennte Töpfe — Stufenkauf ohne Kapitulation, eigene Cashreserve für die Bodenbildung nach einer echten Kapitulation (19.12.2026)
+
+Nutzer 19.12.: *„Bin mir unsicher da die Varianten sehr ähnlich sind - bin der Meinung, dass man ohne Kapitulation bereits gut investiert sein sollte - die Kapitulation könnte schwach oder gar nihct eintreten - weiters ist die
+Bodenbildung aus der Kapitulation ein längerer Prozess und sollte aus einer eigenen definierten Cashreserve erfolgen.“* · Vorlage: IK §4.4.8, Nachtrag Mischvariante.
+
+**Entschieden (Nutzer):**
+- Ohne Kapitulation soll man bereits **gut investiert** sein; sie kann schwach sein oder ausbleiben.
+- Die **Bodenbildung nach der Kapitulation** ist ein längerer Prozess und wird aus einer **eigenen, definierten Cashreserve** gekauft.
+
+**Fachlich ausgearbeitet (widersprechbar, IK §4.4.9):** Topf 1 je ein Drittel an q ≤ 0,20 / 0,10 / 0,05, Freigebliebenes über den weichen Übergang (E-317). Topf 2 in drei gleichen Teilen: echte Kapitulation, dann die nächsten
+zwei der Ereignisse zweites Tief (oder weitere echte Kapitulation) · ein Viertel · die Hälfte des Wegs. Ohne echte Kapitulation bleibt Topf 2 unangetastet. Abweichung von der Nutzervorgabe 12.07.2026 (20/30/50 in der alten Kette): gleiche Teile.
+
+**Ändert E-317:** „Hälfte des noch freien Gelds“ an der Kapitulation und die gemeinsamen Anteile entfallen; „das letzte Geld bleibt frei, bis die tiefe Zone verlassen ist“ gilt nur noch für den Rest von Topf 1; „fehlt die Kapitulation, kauft der Übergang“
+gilt **nicht** für die Reserve. Definition der echten Kapitulation und Wegmarken bleiben. **Stellt für Topf 2 wieder her:** E-234, E-235 („bereithalten“, jetzt für die Reserve), E-273/E-275 (ohne Kapitulation „sidelined“). Aus E-275 geändert: Teile
+auch ohne weitere Kapitulation. RM-4 bleibt getrennt.
+
+**Konflikt mit E-316, offen benannt:** Ohne echte Kapitulation bleibt die Reserve auch im neuen Bullenmarkt draußen (streng gezählt in vier von fünf Phasen). Folgt aus den Nutzerworten vom 07.12. und 16.12.; jederzeit widersprechbar.
+
+**Größe der Reserve:** vorgelegt 20 / 30 (Empfehlung) / 40 % → entschieden in **E-319: rund 20 %**. Beschreibung, keine Messung (E-63, E-216); Prüfung in P3 (E-242). Kein Code, Betrieb unverändert.
+
+*Gegenprüfung 19.12.:* Zahlen reproduziert, 6 Muss behoben; Regel für Teil 2 und 3 geändert (Fassung 1 hing an einer 30-Tage-Frist, also am Kalender, und war 2020 nach 24 Tagen leer).
+
+---
+
+# E-319 · Spot Kern: Cashreserve für Kapitulation und Bodenbildung rund 20 % des Gelds für den Bodenkauf (19.12.2026)
+
+Nutzer 19.12.: *„Kapitulation bzw. Boden ca. 20 Prozent wäre ausreichend denke ich“* · Vorlage: IK §4.4.9 (E-318).
+
+**Entschieden:** Topf 2 (Cashreserve) **rund 20 %**, damit Topf 1 (Stufenkauf mit weichem Übergang) rund 80 %. Meine Empfehlung war 30 %.
+
+**Was daraus folgt (in runden Anteilen am Geld für den Bodenkauf, nie Euro, E-233):** je Stufe rund 27 %, je Teil der Reserve rund 7 %. Ohne echte Kapitulation bleiben rund 20 % draußen, auch im neuen Bullenmarkt. Am Boden bleibt weniger Geld für eine
+lange Bodenbildung; das ist der angenommene Preis. Beschreibung, keine Messung; die Regel geht als Ausgangsfassung in den Messplan P3 (E-242). Es ist eine Risikowahl des Nutzers, keine gemessene Schwelle.
+
+**Kein Code geändert. Betrieb unverändert.**
+
+---
+
+# E-320 · Block E: Eckpunkte Multiasset (G21) und Rest Spot (G20) als Vorgabe; Zweck der Signale offen (19.12.2026)
+
+Nutzer 19.12.: *„Ja, weitermachen“* · dazu: *„immer prüfen gegenprüfen und in die doku, plan und regelwerksdokumente“* · Vorlage: [`Voranalyse_E_Eckpunkte_19_12.md`](Voranalyse_E_Eckpunkte_19_12.md) (unabhängig gegengeprüft, 8 Muss und 12 Soll eingearbeitet).
+
+**Fachlich festgelegt (widersprechbar, keine Nutzerentscheidung):**
+- **Klassen** Aktien · Themen-ETF · Gold/Silber · Kupfer/Erdgas. **Absicherung** (inverse ETF) ist keine eigene Strategie, sondern gehört zu „Risiko quer“ (Abweichung von E-67).
+- **Ziel-Stufe** Signal in allen vier Handlungsphasen (Nutzer 24.11.), **Heute-Stufe** Information. Führung vorhandener Werte vor Einstieg. Horizont rund ein Monat, länger nur Information. Frage **wann**, keine Rangliste. Vorerst kein Hebel-Strang.
+- **Daten:** Messen mit den Branchen der Datenbibliothek Kenneth French, PAXG, Weltbank und EIA; Betrieb mit Bitpanda. Die Binance-Kontrakte auf Aktien und Rohstoffe (seit 11.12.2025) sind Gegenprobe. Bitpanda-Kerzen beginnen am 30.11.2026 und dürfen nur bestätigen (E-200).
+- **Messbar** im vereinbarten Fenster ab 2018: 1 Monat 36 Blöcke, 3 Monate 12 = kein Befund.
+- **Umsetzung** erst, wenn Krypto trägt (E-67, E-169), im Rahmen von höchstens zwei Vorhaben (E-264).
+- **Rest Spot, Ausgangsfassung:** Zusatzgeld und Pause-Raten teilen sich im selben Verhältnis auf beide Töpfe (rund 80 zu 20); eine übrige Reserve wird am nächsten Boden neu gedrittelt (Prüfung in P3, E-275); Erlös aus Teilverkäufen bleibt offen (E-270).
+
+*(Nachtrag 19.12.: (1) beantwortet durch **E-321**: Ertrag, nur steuereinfache Werte.)*
+
+**Offen beim Nutzer:** (1) **Zweck der Multiasset-Signale** — E-a mehr Ertrag · **E-b weniger Rückgang (Empfehlung)**, Voranalyse E §6; greift die nie entschiedene engere Wahl W1 aus E-129 auf. (2) danach: eigene Mails für Stufen, Wegmarken und zweites Tief (neue Ausnahmen von E-223).
+
+**Dabei nachgezogen:** Spot Kern (E-227 bis E-319) und die Rolle der KI (E-303 bis E-315) standen nicht im Regelwerksmanual; jetzt §13. **Kein Code geändert. Betrieb unverändert.**
+
+---
+
+# E-321 · Multiasset: nur steuereinfache Bitpanda-Werte, Zweck Ertrag, Sparplan wo sinnvoll (19.12.2026)
+
+Nutzer 19.12.: *„ok zuerst korrektur - nur steuereinfache BP Assets: Aktien, ETF und Rohstoffe ohne echte Metalle mit Einlage. Die eher sicheren Werte sollen auf Ertrag gehen, ggf. auch mit Sparplänen wenn sinnvoll. Krypto ist am riskantesten mit hohem Potential hier hast du als Experte die korrekten Informatinen wo grundsätzlich stabil Investiert werde kann und wo sehr hohes Risiko besteht.“* · Vorlage: [`Voranalyse_E_Eckpunkte_19_12.md`](Voranalyse_E_Eckpunkte_19_12.md) §6 (unabhängig gegengeprüft).
+
+**Entschieden (Nutzer):**
+- **Nur steuereinfache Werte** aus dem Wertpapierbereich von Bitpanda. Bitpanda Metals scheiden aus; *Lesart:* auch Wertpapiere mit physisch hinterlegtem Metall. Gold (OD7H) und Silber (OD7N) der Watchlist bleiben, sie sind Wertpapiere auf Terminkontrakte.
+- **Zweck: Ertrag** (Lesart: Wertzuwachs samt Ausschüttungen) bei den **eher sicheren** Werten. Für Einzelaktien, Themen, Kupfer und Silber ist damit nichts weiter entschieden. Die Wahl E-a/E-b aus E-320 ist damit beantwortet; die Trendbremse bleibt nur ein möglicher Kandidat für „Risiko quer“.
+- **Sparplan**, wo fachlich sinnvoll.
+
+**Fachlich festgelegt (vom Nutzer übertragen, widersprechbar):**
+- **Risikostufen:** 0 ruhig (Geldmarkt, kurze Anleihen) · 1 Grundlage (breite Aktien Welt/USA; Gold als Ergänzung) · 2 erhöht (Regionen, Nasdaq, Kupfer, Silber) · 3 hoch (Minen, Themen, Einzelaktien) · 4 sehr hoch (BTC, ETH, BNB, XRP) · 5 extrem (SOL und übrige Altcoins) · nicht zum Halten (Erdgas, inverse ETF, Hebel). Beschreibung, keine Messung, keine Schwelle, kein Asset-Urteil für Signale (Regel 3).
+- **Sparplan sinnvoll** nur für einen breiten Aktien-ETF, besser 15 bis 20 Jahre (nach zehn Jahren blieb die Kaufkraft in 85 bis 89 % der Fälle erhalten), Gold höchstens als kleiner Zusatz; nicht für Themen, Einzelaktien, Erdgas, Absicherung. Er läuft durch, keine Raten-Mail, keine Pause (Regel 1). Für Krypto gilt weiter E-227/E-272.
+- **Prüfung eines Signals** (Stufe 2 und 3): besser als Halten derselben Klasse; der Welt-ETF ist nur Auskunft. Die Grundlage ist eine Ausnahme vom Ziel „Signal je Klasse“ (24.11.): dort ist Halten die Antwort.
+- **Rückgangsalarm 15 %** bleibt auf dem Gesamtbestand; er stoppt keinen Sparplan (E-271).
+- Belegt ist Ertrag aus dem Halten, nicht aus dem Handeln (E-129).
+
+*(Nachtrag 19.12.: beantwortet durch **E-322**: G-a Welt-ETF.)*
+
+**Offen beim Nutzer:** stabile Grundlage — G-a Welt-ETF mit Sparplan (Empfehlung) · G-b gemischt mit ruhigem Teil · G-c keine, Voranalyse E §7. In der Watchlist steht heute kein breiter Aktien-ETF.
+
+**Kein Code geändert. Betrieb unverändert.**
+
+---
+
+# E-322 · Multiasset: ein breiter Welt-ETF wird die stabile Grundlage (G-a) (19.12.2026)
+
+Nutzer 19.12.: *„Welt-ETF“* · Vorlage: [`Voranalyse_E_Eckpunkte_19_12.md`](Voranalyse_E_Eckpunkte_19_12.md) §7.
+
+**Entschieden — G-a (von 3):** Neben Krypto bekommt das System **einen breiten Aktien-ETF auf die ganze Welt** als stabile Grundlage, mit Sparplan.
+
+**Folgerungen (fachlich, widersprechbar):**
+- Er wird **gehalten**; kein Signal, keine Raten-Mail, keine Pause. Das System zeigt Stand und Lage (E-321). Er ist Auskunft zum Vergleich, keine Prüfung für andere Klassen.
+- **Angenommener Preis:** Rückgang seit 2018 bis 34 %, 2008/09 rund 56 %; Erholung 5 bis 7 Jahre. Der Alarm bei 15 % auf dem Gesamtbestand bleibt und stoppt den Sparplan nicht (E-271).
+- **Beim Nutzer:** Produkt, Rate, Anteil und Beginn. Vor der Aufnahme prüfen: steuereinfach, Meldefonds, ausschüttend oder thesaurierend, kein hinterlegtes Metall.
+- **Aufnahme ins System** in P3 mit dem gebündelten Notebook-Paket; die Watchlist bleibt bis dahin unverändert.
+
+Nicht gewählt: G-b gemischt mit ruhigem Teil (jederzeit nachholbar) · G-c keine Grundlage. **Kein Code geändert. Betrieb unverändert.**
+
+*(Nachtrag 19.12.: beantwortet durch **E-323**: ML-a.)*
+
+**Offen beim Nutzer (letzte Frage von Block E):** eigene Mail für jeden Kaufschritt am Boden bei Spot Kern — ML-a jeder Schritt (Empfehlung) · ML-b nur Anfang und Kapitulation, Voranalyse E §5.1.
+
+---
+
+# E-323 · Spot Kern: eigene Mail für jeden Kaufschritt am Boden (ML-a); Block E abgeschlossen (19.12.2026)
+
+Nutzer 19.12.: *„Jeder Kaufschritt“* · Vorlage: [`Voranalyse_E_Eckpunkte_19_12.md`](Voranalyse_E_Eckpunkte_19_12.md) §5.1.
+
+**Entschieden — ML-a (von 2):** Jeder Kaufschritt der zwei Töpfe (E-317, E-318) bekommt eine **eigene Mail** als Hinweis mit Vorbehalt und steht auf der Statusseite: die drei Stufen, die Wegmarken ein Viertel und die Hälfte, das Verlassen der Zone,
+die echte Kapitulation, das zweite Tief. **Vierte ausdrückliche Ausnahme von E-223** in dieser Zeile, nach E-228, E-232/E-237 und E-235/E-276.
+
+**Fachlich festgelegt (widersprechbar):** eine Mail für BTC, ETH und SOL gemeinsam (E-236) · Anlässe am selben Tag in einer Sammelmail · Kennung [HANDLUNG], dieselbe Meldung klingelt in der App (E-292) · nennt Anlass, Topf, Teil und was danach frei ist, **nie einen Betrag** (E-233) ·
+„bereithalten“ für die Reserve steht in der Mail der ersten Stufe · Vorbehalt: gemessen nicht belegt; 2014 alle drei Stufen neun Monate vor dem Tief.
+
+**Größenordnung** (Nachzeichnung p87f, Beschreibung bis 04.10.2026): 3 bis 6 Mails je Tiefphase, 17 bis 23 seit 2014.
+
+**Block E (G20, G21) ist damit abgeschlossen.** Nicht gewählt: ML-b nur Anfang und Kapitulation. Kein Code geändert, Betrieb unverändert. **Nächster Block: R (Rolle REGEL0).**
+
+---
+
+# E-324 · REGEL0 wird sofort ersetzt, nicht erst nach P3: Schwachpunkte aufarbeiten, selektiver und lageabhängiger Hebel (19.12.2026)
+
+Nutzer 19.12.: *„Wir benötigen eine saubere Aufarbeitung der Schwachpunkte von Regel0 und einen SOFORTIGEN und verbesserten Ersatz, das bedeutet nicht, dass Regel0 vollständig falsch ist sondern hier sind mehrere Parameter relevant, 1. der gesamte Markt ist bereits gestiegen, das sehe ich selbst. 2. Die neuen Regeln sollen
+selektiv einen Hebel erzeugen wie vorgesehen aber je nach Lage, Markt, Politik und Finanzen, etc. … Das System soll intelligent und dynamisch funktionieren und du willst mir einfache Kalkulationen mit einem simplen Regelwerk verkaufen.“*
+
+**Entschieden (Nutzervorgabe):** Ersatz jetzt; selektiv; abhängig von Lage, Markt, Politik, Finanzen. Die Frage RZ-a/b/c (Voranalyse R §4) ist damit überholt.
+**Meine Lesart (widersprechbar):** öffnet für dieses Vorhaben E-216 (keine Messung in P2), E-156 (nur neue Information) und E-170 F-B (Lage nur Information). Nicht geöffnet: Messnorm, E-200 (Daten ab 01.12.), E-313 (KI nur mit Nutzen), Regeln 1 bis 4.
+
+**Gemessen am selben Tag** ([`Voranalyse_R`](Voranalyse_R_REGEL0_19_12.md) §6 bis §9, [`Vorabfestlegung`](Vorabfestlegung_Regel1_19_12.md) §8 und §10; vier Prüfdurchgänge):
+- REGEL0: +0,66 % je Signal vor Kosten, davon +0,57 % Markt, +0,09 % Coin-Auswahl. Ein einzelnes Signal ist nichts wert.
+- Lineares Modell aus Lage, Politik, Finanzen und Coin sowie „der Markt dreht“: **tragen nicht**.
+- Coin-Auswahl mit lernendem Modell: bestes Zehntel +0,36 % [+0,23; +0,50] je 72 h gegen den Markt, über allen 20 Zufallswelten; nur relativ, vor Kosten kein eigener Ertrag, am Marktsignal kein Zusatznutzen. → **Auskunft**, kein Signal.
+- Breites Anschlagen bei angespannten Aktienmärkten, BTC/ETH/SOL, 24 h: +1,51 % / +1,23 % vor Kosten — **Hinweis, kein Beleg** (Vorabkriterium verfehlt, September und Oktober 2026 ohne Stütze).
+
+**Offen beim Nutzer:** wie der Ersatz REGEL0 ablöst (ER-a sofort, Mail als Hinweis ohne Hebelstufe, bräuchte eine Ausnahme von E-223 · ER-b erst still, Empfehlung des Prüfers · ER-c nebeneinander). Kein Code geändert, Betrieb unverändert.
+
+---
+
+# E-325 · „Marktsignal mit Lage“ abgelehnt; gefordert ist ein dynamisches Grundkonzept je Anlageklasse auf breiter Messung (19.12.2026)
+
+Nutzer 19.12.: *„hast du alle u.U. tausende von INdikatoren und Marklagen gemessen … Du nimmst immer meine Beispiele her - ein Beispiel ist eines von vielen also du musst selbst den rest Evaluieren … wenn alles gestiegen ist - eine Info dass ich mit irgendeinem Asset einsteigen soll - ist das dein Ernst
+… du hast mir noch immer kein Grundkonzept für den Ersatz der statischen Regel für eine dynamische und Marktflexible je Assetklasse und Lösung erstellt.“*
+
+**Entschieden (Nutzervorgabe):** ER-a, ER-b und ER-c sind vom Tisch, der Entwurf in Voranalyse R §8 ist überholt. Kein Einstiegshinweis, der nur auf einem bereits gelaufenen Anstieg beruht. Statt einer Regel ein dynamisches System je Anlageklasse. Beispiele des Nutzers sind Beispiele; die Breite ist meine Aufgabe.
+
+**Dazu gemessen:** Großatlas A bis M ([`Vorabfestlegung_Grossatlas`](Vorabfestlegung_Grossatlas_19_12.md)): 47.536 Einzelzusammenhänge, 4,4 Mio. Paare, 1.044 Tagesregeln, 2.700 Stundenregeln, tiefster Stand (M). Ergebnis und Konzept: [`Grundkonzept_Dynamische_Regeln`](Grundkonzept_Dynamische_Regeln_19_12.md).
+
+**Offen beim Nutzer:** Freigabe, die ersten beiden Schritte (§8: Gefahr, Trend und Stärke je Asset; Regelvorrat Krypto im Wettbewerb mit REGEL0 und fester Trendregel) am Desktop zu bauen.
+
+**Nach unabhängiger Prüfung (8 Muss eingearbeitet):** Gefahr ist erkennbar, Richtung nicht belegt; Trend ist eine Tendenz; „lernend besser als starr“ nicht gezeigt; einziger Hebel-Hinweis ist der Marktrückprall nach breiten Abverkäufen, seit 2025 verblasst. Ein belegtes selektives Hebelsignal ist nicht gelungen. Kein Code im Betrieb geändert, REGEL0 unverändert.
+
+---
+
+# E-326 · Das Konzept wird in Stufen gebaut; die Methode ist zu finden, nicht das Beispiel nachzubauen (19.12.2026)
+
+Nutzer 19.12.: *„das muss in mehrere Stufen funktionieren … das Konzept sauber und ausreichend prüfen … Wie stark und warum (ob überhaupt) wirkt der btc 4 Jahreszyklus und wie wenden wir diesen an … Der REGELVORRAT - ist und war wieder nur ein Beispiel von mir eigentlich sollst du eine funktionierende Methode finden … „dort wo diese TRAGEN und WARUM““*
+
+**Entschieden (Nutzervorgabe):** Stufenaufbau; alte Zeiträume zum Lernen nur mit Vorbehalt; nur sinnvolle Zusammenhänge; Zyklus auf Stärke, Ursache und Anwendung prüfen; der Regelvorrat ist kein Ziel an sich.
+
+**Gemessen und unabhängig nachgerechnet** ([Plan und Ergebnis](Vorabfestlegung_Konzeptpruefung_19_12.md)):
+- Regelwahl je Lage, Menge je Lage, Ähnlichkeit mit früheren Zuständen: **kein Nachweis** eines Vorteils gegen den einfachen Trend, in keiner Klasse. Sichtbar wären nur sehr große Vorteile.
+- Gefahr: belegt. Ertrag: nur bei Krypto schwach lernbar, im Kern der Trend.
+- 4-Jahres-Zyklus: **Hinweis**. Halving und US-Wahlzyklus sind nicht trennbar. Bodenphase (über 40 % unter dem Hoch, Hoch mindestens ein Jahr her): 3 von 4 Zyklen im Plus nach 180 Tagen, Grundquote 65 %.
+- Am Boden Spot statt Hebel: Hebel 2 über 180 Tage bei Bitcoin je nach Zyklus bis 27 % Totalverluste, bei Ethereum bis 45 %.
+- Einziger Vorlauf unter 25 Ketten: fallender Dollar → Bitcoin, Hinweis, ab 2023 nicht belegt.
+- Hebel-Einstieg beim Trendwechsel und nach Zwangsverkauf: trägt nicht.
+
+**Konzept:** [`Grundkonzept_Dynamische_Regeln`](Grundkonzept_Dynamische_Regeln_19_12.md) Fassung 3 mit den Stufen Lage · Umfeld · Trend · Gefahr · Auslöser und laufender Kontrolle.
+
+**Offen beim Nutzer:** Fassung 3 als Grundlage für P3, mit Spot-Kaufstufen als erstem Signal und Hebel-Auslösern im stillen Wettbewerb. Kein Code geändert, REGEL0 unverändert.
+
+---
+
+# E-327 · Reihenfolge Krypto Spot → Multiasset → Hebel nur, wenn er funktioniert; nicht der Termin zählt, sondern die Reaktion (19.12.2026)
+
+Nutzer 19.12.: *„1. aktuell ist die primäre Investition über Krypto Spot, dann Multiasset und dann Hebel nur wenn diese "funktionieren". Zusatzinfo auf BP können auch Aktien und andere Assets gehebelt werden,ist aber aktuell keine Thema. 2. Der Nachweis ob Hebel funktioniert wird meines Erachtens auch nach 300 Tagen nicht erfolgen - du musst alle relevanten Muster und Parameter, Indikatoren und Abhängigkeiten kennen um darauf zu reagieren. … wie reagiert der Markt darauf bzw. wie "warscheinlich" reagiert dieser. Der Termin selbst ist irrelevant als Info.“*
+
+**Entschieden (Nutzervorgabe):**
+- Reihenfolge Krypto Spot → Multiasset → Hebel. Löst die Reihenfolge aus E-169 ab (Hebel zuerst, Spot erst danach).
+- Hebel nur, wenn er funktioniert. Hebel auf Aktien und andere Assets bei Bitpanda ist derzeit kein Thema.
+- Warten auf einen Nachweis nach 300 Tagen ist kein Weg.
+- Termine allein sind keine Information; verlangt sind Ausgang, Reaktion und Wahrscheinlichkeit. Die Fed ist ein Beispiel.
+
+**Meine Lesart (widersprechbar):** Damit ist das Grundkonzept in Stufen die Grundlage für P3, mit den Spot-Kaufstufen als erstem Signal.
+
+**Gemessen und unabhängig nachgerechnet** ([Plan und Ergebnis](Vorabfestlegung_Ereignis_Reaktion_19_12.md)): 120 Fed-Entscheide ab 2012, Zinsschocks ab 1976, 21 Größen gegen 11 Märkte, Stunden nach Fed und US-Inflation.
+- Die **Überraschung** erklärt die Reaktion am selben Tag, der Zinsschritt nicht. Gold stieg bei strafferer Überraschung in 10 von 42, bei lockerer in 44 von 54 Fällen; Bitcoin ab 06/2019 in 9 von 22 und 17 von 26.
+- **Danach** kein belegter Vorsprung, weder nach Stunden noch nach 5 oder 20 Tagen; 346 weitere Fassungen des Prüfers ohne Treffer aus Ereignissen.
+- Zusatzfund „fallende 2J-Rendite → Aktien“ an nicht verwendeten Jahren (1977 bis 2014) und Märkten geprüft: **nicht bestätigt**.
+
+**Folge:** Reaktionstabellen kommen als Szenario und Erklärung in die Stufe Umfeld. Kein Auslöser. Konzept Fassung 4.
+
+**Offen beim Nutzer:** ob die REGEL0-Mails bis zu einem funktionierenden Auslöser ruhen (Rechnung, Protokoll und Führung offener Hebelpositionen laufen weiter). E-199 hielt sie unverändert. Kein Code geändert.
+
+---
+
+# E-328 · REGEL0-Einstiegsmails enden; Gerüst sofort in die Praxisprüfung; Coins nach echtem Nutzen (19.12.2026)
+
+Nutzer 19.12.: *„ja hebelmails mit Regel0 können vorerst beendet werden. … DU / WIR brauchen ein Tragfähiges Gerüst … Dann muss das System SOFORT in der Praxis geprüft werden“* · *„ich habe neue Assets warum hast du das nihct erwähnt, berücksichtigt MSCI World, ....?“* · *„eine Auswahl und Bewertung … welche primär Assets mit tatsächlichem Nutzen für die Investoren bevorzugt“* · *„vor 2025 und der Wallstreet, Blackrock der Markt ein Spielcasino war jeder Müll ist gestiegen“*
+
+**Entschieden (Nutzervorgabe):**
+- REGEL0-Einstiegsmails aus, bis ein Auslöser funktioniert. Rechnung, Aufzeichnung und Führung offener Hebelpositionen laufen weiter. Ändert E-199.
+- Das Gerüst wird ab sofort in der Praxis geprüft, ohne Mails.
+- Auswahl bevorzugt Coins mit echtem Nutzen; Begründung aus heutigen Tatsachen, nicht aus der Zeit vor 2025.
+- Beispiele des Nutzers sind zu vervollständigen; das Warum ist zu klären.
+
+**Gemessen, zweimal unabhängig nachgerechnet** ([Plan und Ergebnis](Vorabfestlegung_Geldfluss_Geruest_19_12.md), [Grundkonzept Fassung 5](Grundkonzept_Dynamische_Regeln_19_12.md) §3.6, §3.7):
+- Schwache KI-Aktien: Geld ging in Energie, Rohstoffe, defensive Aktien; Zufluss zu Bitcoin **nicht belegt** (16 von 32).
+- Altcoins laufen derzeit besser, weil **Bitcoin** einen eigenen Schock hatte (Quantenwarnung 02.12., ETF-Abflüsse, Zwangsverkäufe). In früheren Fällen gab es keine belegte Fortsetzung.
+- Großer Coin bricht aus eigener Ursache ein: danach meist weiter schwach (28 von 97 besser als der typische Coin).
+- Gerüst: Schutz (Rückgang −30 statt −54 %), kein Ertragsbringer (nach Kosten 24 statt 31 % je Jahr; seit 2023 ist Halten besser).
+- Coins besser als Bitcoin: 83 % (2021), seit 2022 je Kalenderjahr 3 bis 22 %; kurze Altcoin-Phasen gab es weiter (08 bis 12/2024: 80 %). Große genutzte Coins liefen seit 2022 besser als gleich große ungenutzte, aber nur SOL schlug Bitcoin (Hinweis).
+- Heute am klarsten: HYPE (735 Mio. $ im Jahr an Halter), dann TRX, UNI, LINK, AERO, BNB; ETH und SOL als größte Plattformen mit wenig Ertrag für Halter. MORPHO und ONDO haben keine eigenen Einnahmen.
+
+**Gebaut (Desktop, noch nicht am Notebook):** Schalter `regel0_mail_aktiv=false` in `regel0_betrieb.yaml` samt Anzeige und Prüfungen (K-R0M-1) · sechs gehaltene Positionen in der Watchlist: EUNL, AMZN, MSFT, XOM, OOEA, UNI (K-WL-6) · Praxisprotokoll `g5_praxis.py` (nur lesend auf der NB-Kopie).
+
+**Mein Fehler:** Die sechs Positionen standen seit 16.12. im NB-Log als „ohne Watchlist-Eintrag“; ich hatte nur Watchlist gegen Watchlist verglichen.
+
+**Vorschlag (widersprechbar):** Gruppe D („kein messbarer Nutzen“) bekommt keine Kaufhinweise; Prüfung je Quartal, kein Dauerurteil (Regel 3).

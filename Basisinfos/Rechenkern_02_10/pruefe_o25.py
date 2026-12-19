@@ -51,7 +51,7 @@ post = []        # gemeinsam fuer beide Versandwege, je Lauf geleert
 def lauf(**kw):
     d = ablage()
     post.clear()
-    z = RM.versende(d, lambda *a: post.append(("alt",) + a) or True, jetzt=jetzt, werte=G.lade(),
+    z = RM.versende(d, lambda *a: post.append(("alt",) + a) or True, jetzt=jetzt, werte=dict(G.lade(), regel0_mail_aktiv=True),
                     kurse=lambda: ({"KAIA": 0.0376}, {"KAIAUSDT": 0.0375}, {"KAIA": 0.0321}), bild=lambda r: b"PNG", **kw)
     wegwerf.aufraeumen(d)
     return z, list(post)

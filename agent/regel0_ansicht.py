@@ -149,6 +149,8 @@ def mailstand(r: dict) -> list:
     elif r.get("mail_verpasst_am"):
         z.append("  Signalmail: KEINE (%s UTC) - nach einem Ausfall nachgerechnet, der Einstiegszeitpunkt war schon vorbei (N-1)"
                  % r["mail_verpasst_am"])
+    elif r.get("mail_pausiert_am"):
+        z.append("  Signalmail: KEINE (%s UTC) - REGEL0-Einstiegsmails sind ausgeschaltet (E-328), nur Aufzeichnung" % r["mail_pausiert_am"])
     elif r.get("mail_signal_am"):
         z.append("  Signalmail: verschickt %s UTC mit %sx" % (r["mail_signal_am"], r.get("mail_signal_stufe")))
     elif not r.get("hebel_schalter"):

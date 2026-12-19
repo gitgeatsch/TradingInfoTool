@@ -82,7 +82,7 @@ def mail_fuer(d, sym, st, an=True):
     jetzt = jetzt.replace(minute=10) if jetzt.minute == 0 else jetzt
     from datetime import timedelta
     post = []
-    RM.versende(d, lambda b, t, *a, **k: post.append(t) or True, jetzt=jetzt + timedelta(hours=1),
+    RM.versende(d, lambda b, t, *a, **k: post.append(t) or True, jetzt=jetzt + timedelta(hours=1), werte=dict(__import__("agent.regel0_groesse", fromlist=["lade"]).lade(), regel0_mail_aktiv=True),
                 kurse=lambda: ({sym: 1.0}, {sym + "USDT": 1.0}, {sym: 0.9}),
                 ankuendigung=(lambda r: BA.mailteile_aus_ablage(d, r)) if an else None)
     return post[0] if post else ""

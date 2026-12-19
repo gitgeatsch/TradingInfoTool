@@ -1546,7 +1546,7 @@ Im Phasenbild steht eine Lücke immer **sichtbar als „Lücke“**, nie leer.
 | Immobilien USA | (i) | FRED HOUST, PERMIT → Bau; Case-Shiller nur nach Klärung der S&P-Rechte |
 | Immobilien China | (ii) | Lücke |
 | Repo/SOFR, Reserven, Standing Repo | (i) | FRED SOFR, WRESBAL, RPONTSYD → Bau |
-| Fed-Funds-Futures | (ii) | nicht frei (CME) → Ersatz: 2-J-Rendite minus Zielsatz |
+| Fed-Funds-Futures | (ii) | nicht frei (CME) → Ersatz: 2-J-Rendite minus Zielsatz — *für die Anzeige ersetzt durch Forward-Differenz je Kurve, IK §4.2.3 (18.12.)* |
 | Yen-Carry | (i) | DEXJPUS, JGB 10 J; **Positionierung**: CFTC-Bericht *Traders in Financial Futures* für JPY. Gleiches Portal wie `api/cftc_cot.py`, aber ein anderer Datensatz (der vorhandene Code liest nur den Rohstoffbericht) → Bau |
 
 ### 9.4 Punkt 4 — Stablecoins: Vorgabe

@@ -177,7 +177,7 @@ def _post(d, sym, st, termin):
     c.close()
     post = []
     jetzt = datetime.strptime(st, "%Y-%m-%d %H:%M").replace(tzinfo=timezone.utc, minute=10) + timedelta(hours=1)
-    RM.versende(d, lambda b, t, *a, **k: post.append(t) or True, jetzt=jetzt,
+    RM.versende(d, lambda b, t, *a, **k: post.append(t) or True, jetzt=jetzt, werte=dict(__import__("agent.regel0_groesse", fromlist=["lade"]).lade(), regel0_mail_aktiv=True),
                 kurse=lambda: ({sym: 1.0}, {sym + "USDT": 1.0}, {sym: 0.9}), termin=termin)
     return [t for t in post if "HEBEL-SIGNAL" in t]      # nur die Signalmail - der Ausstieg ist im Test sofort faellig (Erinnerung)
 

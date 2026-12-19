@@ -647,7 +647,7 @@ fehlt“ heißt: Es ist kein Ereignis, bis M es definiert (M-Nachtrag); bis dahi
   - Schock in Straffung gegen in Lockerung/Flut (2022 gegen 2020);
   - Gegenlauf;
   - Kapitulation mit/ohne einsetzende Lockerung;
-  - Zinsschritt gegen die Erwartung (Erwartung über 2-J-Rendite minus Zielsatz; Fed-Funds-Futures nicht frei → Bau/K);
+  - Zinsschritt gegen die Erwartung (Erwartung über 2-J-Rendite minus Zielsatz; Fed-Funds-Futures nicht frei → Bau/K; Rechenweg für die Anzeige seit 18.12. IK §4.2.3, Maß für die Messung entscheidet K);
   - Risk-off in Krypto-Aufwärts gegen in Bärenmarkt;
   - Flut-Beginn im Bärenmarkt (Gegenfälle 2013–16, M §6.2).
 

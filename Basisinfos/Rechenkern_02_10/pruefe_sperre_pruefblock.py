@@ -56,7 +56,7 @@ def lauf(d):
             fehler["typ"] = "%s: %s (nach %.0f s)" % (type(exc).__name__, exc, time.time() - t0)
             raise
     gesendet = []
-    z = RM.versende(d, lambda b, t, *a, **k: gesendet.append(b) or True, jetzt=jetzt,
+    z = RM.versende(d, lambda b, t, *a, **k: gesendet.append(b) or True, jetzt=jetzt, werte=dict(__import__("agent.regel0_groesse", fromlist=["lade"]).lade(), regel0_mail_aktiv=True),
                     kurse=lambda: ({"BEAMX": 0.00256}, {"BEAMXUSDT": 0.002566}, {"BEAMX": 0.0022}), pruefung=pruef)
     c = sqlite3.connect(os.path.join(d, AB.ABLAGE_NAME))
     zeilen = c.execute("SELECT rolle, fassung, fehler FROM pruefung").fetchall()

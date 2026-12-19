@@ -28,6 +28,9 @@ _SIGNAL_SPALTEN = (
     # N-1 (E-57, 04.10.2026): ein Signal, dessen Einstiegszeitpunkt beim Mailen schon vorbei ist (nachgeholt nach einem Ausfall),
     # bekommt KEINE Signalmail - gemessen ist der Einstieg zum Schluss der Folgestunde; spaeter ist ein anderer Handel
     ("mail_verpasst_am", "TEXT"),
+    # E-328 (19.12.2026): Einstiegsmails sind ausgeschaltet (regel0_mail_aktiv=false) - Vermerk als Fakt; ein so vermerktes Signal
+    # wird auch nach dem Wiedereinschalten NICHT nachtraeglich gemailt
+    ("mail_pausiert_am", "TEXT"),
     # ... ebenso eine Korrektur, deren Einstieg laenger als VERPASST_NACH vorbei ist (die endgueltige Stufe kam erst nach einem Ausfall)
     ("korrektur_verpasst_am", "TEXT"),
     # E2 (18.10.2026, Schritt7 §23.68): EINMALIGE zweite Erinnerung, wenn die Position nach 72 h noch offen ist - oder warum sie entfiel

@@ -993,6 +993,53 @@ watchlist:
     rolle: taktisch
     beobachtungsstatus: beobachtung
     coingecko_id: aerodrome-finance  # 04.11. geprueft: CoinGecko 0,5576 EUR = Bitpanda 0,5571 EUR; Binance nur Futures AEROUSDT (kein Spot)
+  # E-328 (Nutzer 19.12.2026: "ich habe neue Assets ... MSCI World"): sechs gehaltene Positionen, im NB-Log seit 16.12. alle 30 min
+  # "Position ohne Watchlist-Eintrag". Kurse kommen von Bitpanda (E-207); yfinance_symbol nur als Kennung, Yahoo ist aus (E-204).
+  - symbol: EUNL                   # Welt-ETF = Grundlage Multiasset (E-322), ISIN IE00B4L5Y983
+    name: iShares Core MSCI World UCITS ETF
+    rolle: taktisch
+    beobachtungsstatus: beobachtung
+    assetklasse: etf
+    yfinance_symbol: EUNL.DE
+    hauptgruppe: aktien_regionen
+    unterkategorie: global
+  - symbol: AMZN                   # ISIN US0231351067
+    name: Amazon.com Inc
+    rolle: taktisch
+    beobachtungsstatus: beobachtung
+    assetklasse: aktien
+    yfinance_symbol: AMZN
+    hauptgruppe: aktien_sektoren
+    unterkategorie: konsum_zyklisch
+  - symbol: MSFT                   # ISIN US5949181045
+    name: Microsoft Corp
+    rolle: taktisch
+    beobachtungsstatus: beobachtung
+    assetklasse: aktien
+    yfinance_symbol: MSFT
+    hauptgruppe: technologie_ki
+    unterkategorie: ki
+  - symbol: XOM                    # ISIN US30233Q1085
+    name: Exxon Mobil Corp
+    rolle: taktisch
+    beobachtungsstatus: beobachtung
+    assetklasse: aktien
+    yfinance_symbol: XOM
+    hauptgruppe: energie
+    unterkategorie: rohoel
+  - symbol: OOEA                   # ISIN JE00B78CGV99
+    name: WisdomTree Brent Crude Oil
+    rolle: taktisch
+    beobachtungsstatus: beobachtung
+    assetklasse: rohstoffe
+    yfinance_symbol: OOEA.DE
+    hauptgruppe: energie
+    unterkategorie: rohoel
+  - symbol: UNI
+    name: Uniswap
+    rolle: taktisch
+    beobachtungsstatus: beobachtung
+    coingecko_id: uniswap
 
 # --- Strategie-Katalog (siehe Spezifikation Kap. 6) ---
 strategien:

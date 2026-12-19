@@ -427,11 +427,19 @@ def versende(ordner_ablage: str, senden, jetzt: datetime | None = None, werte: d
     c = AB.oeffne(ordner_ablage)
     c.row_factory = __import__("sqlite3").Row
     try:
+        # 00 PAUSE (E-328, 19.12.2026): Einstiegsmails ausgeschaltet -> jedes offene Signal der letzten 24 h bekommt den Vermerk und geht
+        #    nie raus. Korrektur und Erinnerung (Abschnitte 2 bis 4) gelten weiter fuer Signale, die schon gemailt sind.
+        if not werte.get("regel0_mail_aktiv", True):           # lade() fuellt den Schluessel immer; nur Pruefstaende lassen ihn weg
+            zaehl["pausiert"] = c.execute(
+                "UPDATE signal SET mail_pausiert_am=? WHERE hebel_schalter=1 AND mail_signal_am IS NULL AND mail_gesperrt_am IS NULL "
+                "AND mail_verpasst_am IS NULL AND mail_pausiert_am IS NULL AND COALESCE(stufe, stufe_vorlaeufig) > 0 AND einstieg >= ?",
+                (jt, (jetzt - timedelta(hours=24)).strftime("%Y-%m-%d %H:%M"))).rowcount
+            c.commit()
         # 0  VERPASST (N-1, E-57): jedes ungemailte Signal der letzten 24 h, dessen gemessener Einstieg laenger als VERPASST_NACH
         #    vorbei ist, bekommt den Vermerk - auch die nach einem Ausfall nachgeholten, die das Fenster unten (NICHT_AELTER_H) nie
         #    sieht. Sonst stuenden sie als *ohne Mail* da, als waere etwas schiefgegangen.
         _v = c.execute("UPDATE signal SET mail_verpasst_am=? WHERE hebel_schalter=1 AND mail_signal_am IS NULL AND mail_gesperrt_am IS NULL "
-                       "AND mail_verpasst_am IS NULL AND COALESCE(stufe, stufe_vorlaeufig) > 0 AND einstieg < ? AND einstieg >= ?",
+                       "AND mail_verpasst_am IS NULL AND mail_pausiert_am IS NULL AND COALESCE(stufe, stufe_vorlaeufig) > 0 AND einstieg < ? AND einstieg >= ?",
                        (jt, (jetzt - timedelta(hours=1) - VERPASST_NACH).strftime("%Y-%m-%d %H:%M"),
                         (jetzt - timedelta(hours=24)).strftime("%Y-%m-%d %H:%M"))).rowcount
         # ⚠️ IMMER committen (08.10.2026, Schritt7 §23.25): sqlite3 oeffnet schon mit dem UPDATE eine Schreibtransaktion, auch wenn es
@@ -442,7 +450,7 @@ def versende(ordner_ablage: str, senden, jetzt: datetime | None = None, werte: d
             zaehl["verpasst"] += _v
         # 1  SIGNAL: Schalter an, Stufe > 0, noch nicht gemailt, Einstieg nicht laenger als NICHT_AELTER_H vorbei
         for r in c.execute("SELECT * FROM signal WHERE hebel_schalter=1 AND mail_signal_am IS NULL AND mail_gesperrt_am IS NULL "
-                           "AND mail_verpasst_am IS NULL "
+                           "AND mail_verpasst_am IS NULL AND mail_pausiert_am IS NULL "
                            "AND COALESCE(stufe, stufe_vorlaeufig) > 0 AND einstieg >= ? ORDER BY signalstunde", (grenze_alt,)).fetchall():
             r = dict(r)
             # N-1 (E-57): ist der Einstiegszeitpunkt (Schluss der Einstiegsstunde) schon vorbei - nach einem Ausfall nachgeholt -,
